@@ -72,8 +72,8 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
   Google İşletme Profilinden gelir — **5,0 · 6 değerlendirme**, canlı profilden
   ölçüldü. Sayı uydurulmuyor ve ziyaretçi doğrulayabilsin diye profile
   **linkli** veriliyor (`links.js` → `GOOGLE_BUSINESS`). Puan veya sayı
-  değişirse `translations.js`'teki `eyebrow.rating` **üç dilde birlikte**
-  güncellenir; eski sayı bırakılırsa gösterge yanlış iddiaya dönüşür.
+  değişirse `translations.js`'teki `eyebrow.rating` **18 dilde birlikte**
+  (ana üç + `src/i18n/extra/*.js`) güncellenir; eski sayı bırakılırsa gösterge yanlış iddiaya dönüşür.
 - **Konum "Lyon, France"** (2026-08-23, kullanıcı talimatı). **Açık adres
   hiçbir yere yazılmaz** — ne siteye, ne Google İşletme Profiline, ne sosyal
   hesaplara. GBP bilerek "hizmet bölgesi" işletmesi olarak kurulu: konum alanı
@@ -122,8 +122,8 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
   TOLE et TOLE-PERCAGE du DXF de METALIQ") doğru kalır.
 - Kesim listesi tablosu gerçek çıktıdır (2000 mm korkuluk, canlı araçtan
   ölçüldü; 2800 mm notu da). Araç değişirse `translations.js → metaliq.example`
-  üç dilde birlikte güncellenir. Diziler şema denetiminde yalnız uzunlukla
-  karşılaştırılır — üç dili elle eş tut.
+  18 dilde birlikte güncellenir (ek diller `extra/*.js`). Diziler şema
+  denetiminde yalnız uzunlukla karşılaştırılır — dilleri elle eş tut.
 - 11 iş türünün hepsi gösterilir (video 11 sahne + 11 kutucuk). Pergola
   sahnesi kullanıcı seçimi: duvara dayalı, lamelli düz çatı (Gibus Twist),
   üç cephe motorlu zip perde — açık/eğimli pergola **reddedildi**.
@@ -209,7 +209,7 @@ kullanıcının açık seçimi > **ülke** > tarayıcı dili > fr.
     metin değişince 15 paket de güncellenir, yoksa ek dil eski bilgiyi gösterir.
   - Ek dillerin **anadili denetimi yapılmadı**; BENDIQ terimleri uygulamanın kendi
     çevirilerinden alındı. Anadili denetimi yapılmadan "denetlendi" denmez.
-  - İletişim satırı her dilde "fransızca, İngilizce veya Türkçe yanıt verilir" der
+  - İletişim satırı her dilde "Fransızca, İngilizce veya Türkçe yanıt verilir" der
     — yanıt dili 18 değil, 3'tür.
 - Varsayılan dil **fr**; hedef pazar Fransa. Türkçe metin "asıl", Fransızca
   "çeviri" değildir; Fransızca birinci sınıf metindir.
