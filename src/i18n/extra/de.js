@@ -182,7 +182,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: 'ANDROID · IOS · WINDOWS · LINUX', logo: '/bendiq-logo.webp', cover: '/bendiq-kapak.webp', screen: '/bendiq-4d-pres.webp', platformNote: 'Neu, Linux: Snap Store, gleiche Oberfläche wie unter Windows. Android: Google Play. iPhone und iPad: öffnet sich in Safari unter app.ozerlabs.com, ohne App Store. Windows: Microsoft Store. Windows und Linux teilen sich die Computer-Lizenz; das Telefon hat seine eigene.', platformShot: '/bendiq/en/win.webp', platformShotAlt: 'Neue BENDIQ-Oberfläche unter Windows (englische Ansicht): Befehlsleiste oben, Maße eines U-Profils links, bemaßte technische Zeichnung in der Mitte, Zuschnittlänge, Gewicht und die Schaltflächen DXF, 1:1, PDF und Drucken rechts.', title: 'BENDIQ', segments: ['industry'], desc: 'Biegeberechnung für Abkantpressen: Abwicklung und Biegeverkürzung, gelernt von Ihrer eigenen Maschine, bemaßte 2D-Zeichnung, 3D mit echtem Radius, die komplette Abkantpresse in 4D mit Kollisionssimulator, DXF für den Laser, 1:1-Schablone und PDF. 18 Sprachen (25 am Computer). Für Android, iPhone und iPad, Windows und Linux.', meta: ['2026'], path: '/bendiq' },
+    { tag: 'ANDROID · IOS · WINDOWS · LINUX', logo: '/bendiq-logo.webp', cover: '/bendiq-kapak.webp', screen: '/bendiq-4d-pres.webp', platformNote: 'Neu, Linux: Snap Store, gleiche Oberfläche wie unter Windows. Android: Google Play. iPhone und iPad: öffnet sich in Safari unter app.ozerlabs.com, ohne App Store. Windows: Microsoft Store. Windows und Linux teilen sich die Computer-Lizenz; das Telefon hat seine eigene.', platformShot: '/bendiq/en/win.webp', platformShotAlt: 'Neue BENDIQ-Oberfläche unter Windows (englische Ansicht): Befehlsleiste oben, Maße eines U-Profils links, bemaßte technische Zeichnung in der Mitte, Zuschnittlänge, Gewicht und die Schaltflächen DXF, 1:1, PDF und Drucken rechts.', title: 'BENDIQ', segments: ['industry'], desc: 'Biegeberechnung für Abkantpressen: Abwicklung und Biegeverkürzung, gelernt von Ihrer eigenen Maschine, bemaßte 2D-Zeichnung, 3D mit echtem Radius, die komplette Abkantpresse in 4D mit Kollisionssimulator, DXF für den Laser, 1:1-Schablone und PDF. 18 Sprachen (27 am Computer). Für Android, iPhone und iPad, Windows und Linux.', meta: ['2026'], path: '/bendiq' },
     { tag: 'BRANCHENSOFTWARE · WEB', title: 'METALIQ', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: '3D-Konstruktionssoftware für den Metallbau: Geländer, Treppen, Türen und Tore, Zäune, Zwischengeschosse und Pergolen, mit Zuschnittliste, DXF und Fertigungsmappe.', meta: ['2026'], anchor: 'metaliq' },
     { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: 'E-Rechnungen für Handwerk und Kleinbetriebe: Angebote, Anzahlung, Schlussrechnung und Gutschrift, Factur-X-Rechnungen geprüft nach EN 16931, FEC-Export für den Steuerberater.', meta: ['2026'] },
     { tag: 'KUNDENWEBSITE · WEB', title: 'HD Auto', segments: ['local'], desc: 'Präsentationswebsite für eine Autowerkstatt, mit Vorstellung der Leistungen und Terminbuchung.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
@@ -322,7 +322,7 @@ export const bendiq = {
       points: [
         'Installation aus dem Snap Store, auf 64-Bit-PCs',
         'Gleiches Konto und gleiche Computer-Lizenz wie unter Windows',
-        'Oberfläche in 25 Sprachen, wie unter Windows',
+        'Oberfläche in 27 Sprachen, wie unter Windows',
       ],
       note: '3D und 4D benötigen die Grafikbeschleunigung des Computers.',
       cta: 'Im Snap Store ansehen',
@@ -357,7 +357,7 @@ export const bendiq = {
       { q: 'Was kann ich ohne Lizenz tun?', a: 'Auf Android: 7 Tage vollständig testen ohne Kreditkarte (Google-Anmeldung), danach die Abwicklung von 3 Teilen pro Tag mit 2D/3D-Vorschau. Auf iPhone und iPad: 7 Tage vollständig testen mit einem Google-Konto, ohne Kreditkarte. Unter Windows: 3 Tage testen ohne Kreditkarte, danach einmalig das Ergebnis eines Teils. Auf Android und Windows werden Ihre Projekte und Kalibrierungen nicht gelöscht.' },
       { q: 'Gilt eine Lizenz auf anderen Geräten?', a: 'Nein, außer zwischen Windows und Linux, die sich die Computer-Lizenz teilen. Android, iPhone/iPad und Computer haben jeweils eine eigene Lizenz. Das Werkstattpaket umfasst einen Computer und ein Android-Handy. Die Preise stehen in jedem Store und, auf dem iPhone und unter Linux, in der App.' },
       { q: 'Mein Werkzeug ist nicht im Katalog.', a: 'Senden Sie uns die DXF Ihrer Matrize: Wir testen sie und nehmen sie in den Katalog auf.' },
-      { q: 'In welchen Sprachen?', a: 'Die Android- und iPhone-Apps gibt es in 18 Sprachen, darunter Französisch, Englisch und Türkisch. Die Computer-Version (Windows und Linux) bietet 25.' },
+      { q: 'In welchen Sprachen?', a: 'Die Android- und iPhone-Apps gibt es in 18 Sprachen, darunter Französisch, Englisch und Türkisch. Die Computer-Version (Windows und Linux) bietet 27.' },
     ],
   },
   final: {

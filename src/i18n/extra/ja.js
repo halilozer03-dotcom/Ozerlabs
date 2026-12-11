@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新着、Linux：Snap Store、Windows と同じ画面。Android：Google Play。iPhone と iPad：App Store を使わず、Safari で app.ozerlabs.com を開きます。Windows：Microsoft Store。Windows と Linux はパソコン用ライセンスを共有し、スマホは別ライセンスです。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 版 BENDIQ の新しい画面（英語表示）：上にコマンドバー、左に U 形材の寸法、中央に寸法入りの技術図面、右に切断長・重量と DXF・1:1・PDF・印刷ボタン。", title: "BENDIQ", segments: ["industry"], desc: "プレスブレーキの曲げ計算：自社の機械から学習した展開長と曲げ減算値、寸法入り 2D 図、実際の R で描く 3D、衝突シミュレーター付きでプレスブレーキ全体を表示する 4D、レーザー用 DXF、1:1 型紙、PDF。18 言語（パソコン版は 25）。Android、iPhone・iPad、Windows、Linux に対応。", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新着、Linux：Snap Store、Windows と同じ画面。Android：Google Play。iPhone と iPad：App Store を使わず、Safari で app.ozerlabs.com を開きます。Windows：Microsoft Store。Windows と Linux はパソコン用ライセンスを共有し、スマホは別ライセンスです。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 版 BENDIQ の新しい画面（英語表示）：上にコマンドバー、左に U 形材の寸法、中央に寸法入りの技術図面、右に切断長・重量と DXF・1:1・PDF・印刷ボタン。", title: "BENDIQ", segments: ["industry"], desc: "プレスブレーキの曲げ計算：自社の機械から学習した展開長と曲げ減算値、寸法入り 2D 図、実際の R で描く 3D、衝突シミュレーター付きでプレスブレーキ全体を表示する 4D、レーザー用 DXF、1:1 型紙、PDF。18 言語（パソコン版は 27）。Android、iPhone・iPad、Windows、Linux に対応。", meta: ["2026"], path: "/bendiq" },
     { tag: "業界向けソフト · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "金物・鉄工向け 3D 設計ソフト：手すり、階段、扉と門扉、フェンス、中二階、パーゴラ。切断リスト、DXF、製作図一式付き。", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "職人と小規模事業者向けの電子請求書：見積もり、前受金、最終請求書、赤伝、EN 16931 で検証した Factur-X 請求書、会計士向け FEC 出力。", meta: ["2026"] },
     { tag: "クライアントサイト · WEB", title: "HD Auto", segments: ["local"], desc: "自動車整備工場の紹介サイト。サービス紹介と来店予約。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Snap Store からインストール、64 ビット PC 向け",
         "Windows と同じアカウント、同じパソコン用ライセンス",
-        "Windows と同じく 25 言語の画面",
+        "Windows と同じく 27 言語の画面",
       ],
       note: "3D と 4D にはパソコンのグラフィックアクセラレーションが必要です。",
       cta: "Snap Store で見る",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "ライセンスなしで何ができますか？", a: "Android：クレジットカード不要で 7 日間フル機能トライアル（Google でログイン）、その後は 2D/3D プレビュー付きで 1 日 3 部品の展開長。iPhone・iPad：Google アカウントで 7 日間フル機能トライアル、クレジットカード不要。Windows：クレジットカード不要で 3 日間トライアル、その後は 1 部品の結果を 1 回。Android と Windows では、プロジェクトと校正は削除されません。" },
       { q: "1 つのライセンスを他の端末でも使えますか？", a: "いいえ。ただし Windows と Linux はパソコン用ライセンスを共有します。Android、iPhone/iPad、パソコンはそれぞれ別ライセンスです。工場パックはパソコン 1 台と Android スマホ 1 台のセットです。価格は各ストア、iPhone と Linux ではアプリ内に表示されます。" },
       { q: "使っている金型がカタログにありません。", a: "ダイの DXF をお送りください。テストしてカタログに追加します。" },
-      { q: "対応言語は？", a: "Android と iPhone のアプリは、フランス語・英語・トルコ語を含む 18 言語に対応しています。パソコン版（Windows・Linux）は 25 言語です。" },
+      { q: "対応言語は？", a: "Android と iPhone のアプリは、フランス語・英語・トルコ語を含む 18 言語に対応しています。パソコン版（Windows・Linux）は 27 言語です。" },
     ],
   },
   final: {

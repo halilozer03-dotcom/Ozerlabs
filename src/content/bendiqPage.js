@@ -27,10 +27,11 @@
      200; api.snapcraft.io → stable amd64 rev 2 = 1.1.36 (14.11 yayın). Arayüz
      Windows masaüstü arayüzünün aynısı (bendiq-linux, a658383'ten ayrıldı);
      hesap ve bilgisayar lisansı Windows ile ORTAK (K42; 14.11 canlı sunucuda
-     Linux girişi geçti, cihaz yuvası Linux'a taşındı). 25 dil (Windows ile aynı
-     kod). 11.12.2026: masaüstü kodu 27 dil (fa + az) ama canlıda DEĞİL —
-     MS Store 1.1.57 paketinde 25 dil (displaycatalog), Snap stable 1.1.52.
-     Store/Snap yeni sürüme geçince 25 → 27 (Linux kartı + SSS, 3 dil).
+     Linux girişi geçti, cihaz yuvası Linux'a taşındı). Dil sayısı Windows ile aynı
+     kod). 11.12.2026 ~21:00: 27 dil (fa + az) canlıda — MS Store
+     displaycatalog paketi 1.1.58 (27 dil, fa-ir + az-latn-az), Snap
+     latest/stable 1.1.53 rev 15 → site 25 → 27 (Linux kartı, SSS, BENDIQ kartı;
+     18 dilde).
      GPU'suz makinede Chromium WebGL'i kapatıyor (K44) → 3D/4D için grafik
      hızlandırma notu. YAZILMAYANLAR: Linux'ta deneme süresi (ölçülmedi),
      mağazadan gerçek kurulum (denenmedi), dosya/yazdırma (ölçülmedi).
@@ -177,7 +178,7 @@ export const bendiqPage = {
         points: [
           'Installation depuis le Snap Store, sur PC 64 bits',
           'Même compte et même licence ordinateur que sous Windows',
-          'Interface en 25 langues, comme sous Windows',
+          'Interface en 27 langues, comme sous Windows',
         ],
         note: 'La 3D et la 4D ont besoin de l’accélération graphique de l’ordinateur.',
         cta: 'Voir sur le Snap Store',
@@ -212,7 +213,7 @@ export const bendiqPage = {
         { q: 'Que puis-je faire sans licence ?', a: "Sur Android : 7 jours d'essai complet sans carte bancaire (connexion Google), puis le développé de 3 pièces par jour avec aperçu 2D/3D. Sur iPhone et iPad : 7 jours d'essai complet avec un compte Google, sans carte bancaire. Sur Windows : 3 jours d'essai sans carte bancaire, puis le résultat d'une pièce, une fois. Sur Android et Windows, vos projets et calibrages ne sont pas supprimés." },
         { q: 'Une licence vaut-elle sur les autres appareils ?', a: "Non, sauf entre Windows et Linux, qui partagent la licence ordinateur. Android, iPhone/iPad et ordinateur ont chacun leur licence. Le pack atelier réunit un ordinateur et un téléphone Android. Les prix sont affichés dans chaque store et, sur iPhone et sous Linux, dans l'application." },
         { q: "Mon outil n'est pas dans le catalogue.", a: "Envoyez le DXF de votre matrice : nous le testons et l'ajoutons au catalogue." },
-        { q: "Dans quelles langues ?", a: "Les applications Android et iPhone sont en 18 langues, dont le français, l'anglais et le turc. La version ordinateur (Windows et Linux) en propose 25." },
+        { q: "Dans quelles langues ?", a: "Les applications Android et iPhone sont en 18 langues, dont le français, l'anglais et le turc. La version ordinateur (Windows et Linux) en propose 27." },
       ],
     },
     final: {
@@ -330,7 +331,7 @@ export const bendiqPage = {
         points: [
           'Installed from the Snap Store, on 64-bit PCs',
           'Same account and same computer licence as on Windows',
-          'Interface in 25 languages, as on Windows',
+          'Interface in 27 languages, as on Windows',
         ],
         note: '3D and 4D need the computer’s graphics acceleration.',
         cta: 'View on the Snap Store',
@@ -365,7 +366,7 @@ export const bendiqPage = {
         { q: 'What can I do without a licence?', a: 'On Android: a 7-day full trial without a credit card (Google sign-in), then the flat pattern of 3 parts a day with 2D/3D preview. On iPhone and iPad: a 7-day full trial with a Google account, no credit card. On Windows: a 3-day trial without a credit card, then the result of one part, once. On Android and Windows, your projects and calibrations are not deleted.' },
         { q: 'Does one licence work on other devices?', a: 'No, except between Windows and Linux, which share the computer licence. Android, iPhone/iPad and computer each have their own licence. The shop pack combines one computer and one Android phone. Prices are shown in each store and, on iPhone and Linux, in the app.' },
         { q: 'My tool is not in the catalogue.', a: 'Send us your die’s DXF file: we test it and add it to the catalogue.' },
-        { q: 'Which languages?', a: 'The Android and iPhone apps are available in 18 languages, including French, English and Turkish. The computer version (Windows and Linux) offers 25.' },
+        { q: 'Which languages?', a: 'The Android and iPhone apps are available in 18 languages, including French, English and Turkish. The computer version (Windows and Linux) offers 27.' },
       ],
     },
     final: {
@@ -483,7 +484,7 @@ export const bendiqPage = {
         points: [
           'Snap Store’dan kurulum, 64 bit PC’de',
           'Windows’la aynı hesap ve aynı bilgisayar lisansı',
-          'Windows’taki gibi 25 dilde arayüz',
+          'Windows’taki gibi 27 dilde arayüz',
         ],
         note: '3D ve 4D için bilgisayarın grafik hızlandırması gerekir.',
         cta: "Snap Store'da gör",
@@ -518,7 +519,7 @@ export const bendiqPage = {
         { q: 'Lisans olmadan ne yapabilirim?', a: 'Android’de: kredi kartı istemeyen 7 gün tam deneme (Google girişi), sonra günde 3 parçanın açınımı ve 2D/3D önizleme. iPhone ve iPad’de: Google hesabıyla 7 gün tam deneme, kredi kartı yok. Windows’ta: kredi kartı istemeyen 3 gün deneme, sonra bir parçanın sonucu, bir kez. Android ve Windows’ta projeleriniz ve kalibrasyonlarınız silinmez.' },
         { q: 'Bir lisans öteki cihazlarda geçer mi?', a: 'Hayır; yalnız Windows ve Linux bilgisayar lisansını paylaşır. Android, iPhone/iPad ve bilgisayarın her birinin kendi lisansı var. Atölye paketi bir bilgisayar ile bir Android telefonu birleştirir. Fiyatlar her mağazada, iPhone’da ve Linux’ta ise uygulamanın içinde görünür.' },
         { q: 'Takımım katalogda yok.', a: 'Kalıbınızın DXF dosyasını gönderin: test edip kataloğa ekleyelim.' },
-        { q: 'Hangi dillerde?', a: 'Android ve iPhone uygulamaları Türkçe, Fransızca ve İngilizce dahil 18 dilde. Bilgisayar sürümü (Windows ve Linux) 25 dil sunar.' },
+        { q: 'Hangi dillerde?', a: 'Android ve iPhone uygulamaları Türkçe, Fransızca ve İngilizce dahil 18 dilde. Bilgisayar sürümü (Windows ve Linux) 27 dil sunar.' },
       ],
     },
     final: {

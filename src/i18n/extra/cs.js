@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novinka, Linux: Snap Store, stejné rozhraní jako ve Windows. Android: Google Play. iPhone a iPad: otevírá se v Safari na adrese app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows a Linux sdílejí počítačovou licenci; telefon má vlastní.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nové rozhraní BENDIQ ve Windows (anglické zobrazení): panel příkazů nahoře, kóty profilu U vlevo, okótovaný technický výkres uprostřed, řezná délka, hmotnost a tlačítka DXF, 1:1, PDF a Tisk vpravo.", title: "BENDIQ", segments: ["industry"], desc: "Výpočet ohybu pro ohraňovací lis: rozvin a ohybový úbytek naučené z vašeho vlastního stroje, okótovaný 2D výkres, 3D se skutečným poloměrem, celý ohraňovací lis ve 4D se simulátorem kolizí, DXF pro laser, šablona 1:1 a PDF. 18 jazyků (25 na počítači). Pro Android, iPhone a iPad, Windows a Linux.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novinka, Linux: Snap Store, stejné rozhraní jako ve Windows. Android: Google Play. iPhone a iPad: otevírá se v Safari na adrese app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows a Linux sdílejí počítačovou licenci; telefon má vlastní.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nové rozhraní BENDIQ ve Windows (anglické zobrazení): panel příkazů nahoře, kóty profilu U vlevo, okótovaný technický výkres uprostřed, řezná délka, hmotnost a tlačítka DXF, 1:1, PDF a Tisk vpravo.", title: "BENDIQ", segments: ["industry"], desc: "Výpočet ohybu pro ohraňovací lis: rozvin a ohybový úbytek naučené z vašeho vlastního stroje, okótovaný 2D výkres, 3D se skutečným poloměrem, celý ohraňovací lis ve 4D se simulátorem kolizí, DXF pro laser, šablona 1:1 a PDF. 18 jazyků (27 na počítači). Pro Android, iPhone a iPad, Windows a Linux.", meta: ["2026"], path: "/bendiq" },
     { tag: "OBOROVÝ SOFTWARE · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software pro 3D návrh v zámečnictví: zábradlí, schodiště, dveře a brány, ploty, mezipatra a pergoly, s řezným seznamem, DXF a výrobní dokumentací.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Elektronická fakturace pro řemeslníky a malé firmy: nabídky, záloha, konečná faktura a dobropis, faktury Factur-X ověřené podle EN 16931, export FEC pro účetní.", meta: ["2026"] },
     { tag: "WEB KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Prezentační web autoservisu s představením služeb a objednáním termínu.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Instalace ze Snap Store, na 64bitových PC",
         "Stejný účet a stejná počítačová licence jako ve Windows",
-        "Rozhraní ve 25 jazycích, stejně jako ve Windows",
+        "Rozhraní ve 27 jazycích, stejně jako ve Windows",
       ],
       note: "3D a 4D potřebují grafickou akceleraci počítače.",
       cta: "Zobrazit ve Snap Store",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "Co mohu dělat bez licence?", a: "Na Androidu: 7 dní plné zkušební verze bez platební karty (přihlášení Google), pak rozvin 3 dílů denně s náhledem 2D/3D. Na iPhonu a iPadu: 7 dní plné zkušební verze s účtem Google, bez platební karty. Ve Windows: 3 dny zkušební verze bez platební karty, pak jednou výsledek jednoho dílu. Na Androidu a ve Windows se vaše projekty a kalibrace nemažou." },
       { q: "Platí licence i na dalších zařízeních?", a: "Ne, kromě Windows a Linuxu, které sdílejí počítačovou licenci. Android, iPhone/iPad a počítač mají každý vlastní licenci. Dílenský balíček spojuje jeden počítač a jeden telefon s Androidem. Ceny jsou uvedeny v každém obchodě a na iPhonu a Linuxu v aplikaci." },
       { q: "Můj nástroj není v katalogu.", a: "Pošlete nám DXF své matrice: otestujeme ji a přidáme do katalogu." },
-      { q: "V jakých jazycích?", a: "Aplikace pro Android a iPhone jsou v 18 jazycích, mimo jiné ve francouzštině, angličtině a turečtině. Verze pro počítač (Windows a Linux) nabízí 25." },
+      { q: "V jakých jazycích?", a: "Aplikace pro Android a iPhone jsou v 18 jazycích, mimo jiné ve francouzštině, angličtině a turečtině. Verze pro počítač (Windows a Linux) nabízí 27." },
     ],
   },
   final: {

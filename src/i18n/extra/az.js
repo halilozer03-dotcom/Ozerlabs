@@ -184,7 +184,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Yeni, Linux: Snap Store, Windows ilə eyni interfeys. Android: Google Play. iPhone və iPad: App Store olmadan Safari-də app.ozerlabs.com ünvanında açılır. Windows: Microsoft Store. Windows və Linux kompüter lisenziyasını bölüşür; telefonun öz lisenziyası var.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows-da BENDIQ-in yeni interfeysi (ingiliscə görünüş): yuxarıda əmr paneli, solda U profilinin ölçüləri, ortada ölçülü texniki çertyoj, sağda kəsim uzunluğu, çəki və DXF, 1:1, PDF və Çap düymələri.", title: "BENDIQ", segments: ["industry"], desc: "Abkant üçün əymə hesabı: öz dəzgahınızdan öyrənilən açılış və BD, ölçülü 2D çertyoj, real radiusla 3D, toqquşma simulyatoru ilə bütün abkant 4D-də, lazer üçün DXF, 1:1 şablon və PDF. 18 dil (kompüterdə 25). Android, iPhone və iPad, Windows və Linux-da.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Yeni, Linux: Snap Store, Windows ilə eyni interfeys. Android: Google Play. iPhone və iPad: App Store olmadan Safari-də app.ozerlabs.com ünvanında açılır. Windows: Microsoft Store. Windows və Linux kompüter lisenziyasını bölüşür; telefonun öz lisenziyası var.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows-da BENDIQ-in yeni interfeysi (ingiliscə görünüş): yuxarıda əmr paneli, solda U profilinin ölçüləri, ortada ölçülü texniki çertyoj, sağda kəsim uzunluğu, çəki və DXF, 1:1, PDF və Çap düymələri.", title: "BENDIQ", segments: ["industry"], desc: "Abkant üçün əymə hesabı: öz dəzgahınızdan öyrənilən açılış və BD, ölçülü 2D çertyoj, real radiusla 3D, toqquşma simulyatoru ilə bütün abkant 4D-də, lazer üçün DXF, 1:1 şablon və PDF. 18 dil (kompüterdə 27). Android, iPhone və iPad, Windows və Linux-da.", meta: ["2026"], path: "/bendiq" },
     { tag: "SAHƏ PROQRAMI · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Metal konstruksiyalar üçün 3D layihələndirmə proqramı: məhəccərlər, pilləkənlər, qapılar və darvazalar, hasarlar, antresollar və pergolalar, kəsim siyahısı, DXF və istehsal qovluğu ilə.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Sənətkarlar və kiçik bizneslər üçün elektron faktura: təkliflər, avans, yekun faktura və kredit qeydi, EN 16931-ə görə yoxlanan Factur-X fakturaları, mühasib üçün FEC ixracı.", meta: ["2026"] },
     { tag: "MÜŞTƏRİ SAYTI · WEB", title: "HD Auto", segments: ["local"], desc: "Avtoservis üçün tanıtım saytı: xidmətlər və vaxt rezervasiyası.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -324,7 +324,7 @@ export const bendiq = {
       points: [
         "Snap Store-dan quraşdırma, 64 bitlik kompüterlərdə",
         "Windows ilə eyni hesab və eyni kompüter lisenziyası",
-        "Windows-dakı kimi 25 dildə interfeys",
+        "Windows-dakı kimi 27 dildə interfeys",
       ],
       note: "3D və 4D üçün kompüterin qrafik sürətləndirməsi lazımdır.",
       cta: "Snap Store-da bax",
@@ -359,7 +359,7 @@ export const bendiq = {
       { q: "Lisenziyasız nə edə bilərəm?", a: "Android-də: kredit kartsız 7 günlük tam sınaq (Google girişi), sonra 2D/3D önizləmə ilə gündə 3 hissənin açılışı. iPhone və iPad-də: Google hesabı ilə 7 günlük tam sınaq, kredit kartı lazım deyil. Windows-da: kredit kartsız 3 günlük sınaq, sonra bir dəfə bir hissənin nəticəsi. Android və Windows-da layihələriniz və kalibrləmələriniz silinmir." },
       { q: "Lisenziya başqa cihazlarda keçərlidirmi?", a: "Xeyr, yalnız kompüter lisenziyasını bölüşən Windows və Linux arasında keçərlidir. Android, iPhone/iPad və kompüterin hər birinin öz lisenziyası var. Sex paketi bir kompüter və bir Android telefonu birləşdirir. Qiymətlər hər mağazada, iPhone və Linux-da isə tətbiqin içində göstərilir." },
       { q: "Alətim kataloqda yoxdur.", a: "Matritsanızın DXF faylını bizə göndərin: sınaqdan keçirib kataloqa əlavə edirik." },
-      { q: "Hansı dillərdə?", a: "Android və iPhone tətbiqləri fransız, ingilis və türk dilləri daxil olmaqla 18 dildədir. Kompüter versiyası (Windows və Linux) 25 dil təklif edir." },
+      { q: "Hansı dillərdə?", a: "Android və iPhone tətbiqləri fransız, ingilis və türk dilləri daxil olmaqla 18 dildədir. Kompüter versiyası (Windows və Linux) 27 dil təklif edir." },
     ],
   },
   final: {

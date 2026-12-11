@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Новое, Linux: Snap Store, тот же интерфейс, что и в Windows. Android: Google Play. iPhone и iPad: открывается в Safari по адресу app.ozerlabs.com, без App Store. Windows: Microsoft Store. У Windows и Linux общая лицензия для компьютера; у телефона своя.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Новый интерфейс BENDIQ в Windows (английская версия): панель команд вверху, размеры П-профиля слева, технический чертёж с размерами в центре, длина заготовки, масса и кнопки DXF, 1:1, PDF и Печать справа.", title: "BENDIQ", segments: ["industry"], desc: "Расчёт гибки для листогибочного пресса: развёртка и вычет на гиб, выученные на вашем станке, 2D-чертёж с размерами, 3D с реальным радиусом, весь листогибочный пресс в 4D с симулятором столкновений, DXF для лазера, шаблон 1:1 и PDF. 18 языков (25 на компьютере). Для Android, iPhone и iPad, Windows и Linux.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Новое, Linux: Snap Store, тот же интерфейс, что и в Windows. Android: Google Play. iPhone и iPad: открывается в Safari по адресу app.ozerlabs.com, без App Store. Windows: Microsoft Store. У Windows и Linux общая лицензия для компьютера; у телефона своя.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Новый интерфейс BENDIQ в Windows (английская версия): панель команд вверху, размеры П-профиля слева, технический чертёж с размерами в центре, длина заготовки, масса и кнопки DXF, 1:1, PDF и Печать справа.", title: "BENDIQ", segments: ["industry"], desc: "Расчёт гибки для листогибочного пресса: развёртка и вычет на гиб, выученные на вашем станке, 2D-чертёж с размерами, 3D с реальным радиусом, весь листогибочный пресс в 4D с симулятором столкновений, DXF для лазера, шаблон 1:1 и PDF. 18 языков (27 на компьютере). Для Android, iPhone и iPad, Windows и Linux.", meta: ["2026"], path: "/bendiq" },
     { tag: "ОТРАСЛЕВАЯ ПРОГРАММА · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Программа 3D-проектирования металлоконструкций: ограждения, лестницы, двери и ворота, заборы, антресоли и перголы, с ведомостью раскроя, DXF и производственным пакетом.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Электронные счета для ремесленников и малого бизнеса: сметы, аванс, итоговый счёт и кредит-нота, счета Factur-X с проверкой по EN 16931, выгрузка FEC для бухгалтера.", meta: ["2026"] },
     { tag: "САЙТ КЛИЕНТА · WEB", title: "HD Auto", segments: ["local"], desc: "Сайт-визитка автосервиса с описанием услуг и онлайн-записью.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Установка из Snap Store, на 64-битных ПК",
         "Тот же аккаунт и та же лицензия для компьютера, что и в Windows",
-        "Интерфейс на 25 языках, как в Windows",
+        "Интерфейс на 27 языках, как в Windows",
       ],
       note: "Для 3D и 4D нужно графическое ускорение компьютера.",
       cta: "Открыть в Snap Store",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "Что можно делать без лицензии?", a: "На Android: 7 дней полного пробного периода без банковской карты (вход через Google), затем развёртка 3 деталей в день с просмотром 2D/3D. На iPhone и iPad: 7 дней полного пробного периода с аккаунтом Google, без банковской карты. В Windows: 3 дня пробного периода без банковской карты, затем один раз результат одной детали. На Android и в Windows ваши проекты и калибровки не удаляются." },
       { q: "Действует ли лицензия на других устройствах?", a: "Нет, кроме Windows и Linux, у которых общая лицензия для компьютера. У Android, iPhone/iPad и компьютера своя лицензия. Пакет для цеха объединяет один компьютер и один телефон на Android. Цены указаны в каждом магазине, а на iPhone и в Linux — в приложении." },
       { q: "Моего инструмента нет в каталоге.", a: "Пришлите нам DXF вашей матрицы: мы проверим её и добавим в каталог." },
-      { q: "На каких языках?", a: "Приложения для Android и iPhone доступны на 18 языках, в том числе на французском, английском и турецком. Версия для компьютера (Windows и Linux) — на 25." },
+      { q: "На каких языках?", a: "Приложения для Android и iPhone доступны на 18 языках, в том числе на французском, английском и турецком. Версия для компьютера (Windows и Linux) — на 27." },
     ],
   },
   final: {

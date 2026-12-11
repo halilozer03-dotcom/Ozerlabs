@@ -185,7 +185,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "تازه، Linux: از Snap Store، با همان رابط Windows. Android: از Google Play. iPhone و iPad: بدون App Store، در Safari با نشانی app.ozerlabs.com باز می‌شود. Windows: از Microsoft Store. Windows و Linux مجوز رایانه را با هم دارند؛ گوشی مجوز جداگانه دارد.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "رابط تازه BENDIQ در Windows (نمای انگلیسی): نوار فرمان در بالا، ابعاد یک پروفیل U در چپ، نقشه فنی اندازه‌گذاری‌شده در وسط، طول برش، وزن و دکمه‌های DXF، 1:1، PDF و چاپ در راست.", title: "BENDIQ", segments: ["industry"], desc: "محاسبه خم برای پرس برک: طول گسترده و کسر خم که از دستگاه خود شما آموخته می‌شود، نقشه 2D اندازه‌گذاری‌شده، 3D با شعاع واقعی، کل پرس برک در 4D با شبیه‌ساز برخورد، DXF برای لیزر، الگوی 1:1 و PDF. 18 زبان (25 روی رایانه). روی Android، iPhone و iPad، Windows و Linux.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "تازه، Linux: از Snap Store، با همان رابط Windows. Android: از Google Play. iPhone و iPad: بدون App Store، در Safari با نشانی app.ozerlabs.com باز می‌شود. Windows: از Microsoft Store. Windows و Linux مجوز رایانه را با هم دارند؛ گوشی مجوز جداگانه دارد.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "رابط تازه BENDIQ در Windows (نمای انگلیسی): نوار فرمان در بالا، ابعاد یک پروفیل U در چپ، نقشه فنی اندازه‌گذاری‌شده در وسط، طول برش، وزن و دکمه‌های DXF، 1:1، PDF و چاپ در راست.", title: "BENDIQ", segments: ["industry"], desc: "محاسبه خم برای پرس برک: طول گسترده و کسر خم که از دستگاه خود شما آموخته می‌شود، نقشه 2D اندازه‌گذاری‌شده، 3D با شعاع واقعی، کل پرس برک در 4D با شبیه‌ساز برخورد، DXF برای لیزر، الگوی 1:1 و PDF. 18 زبان (27 روی رایانه). روی Android، iPhone و iPad، Windows و Linux.", meta: ["2026"], path: "/bendiq" },
     { tag: "نرم‌افزار تخصصی · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "نرم‌افزار طراحی سه‌بعدی برای سازه‌های فلزی: نرده، پله، در و درب حیاط، فنس، نیم‌طبقه و آلاچیق، همراه با فهرست برش، DXF و پرونده ساخت.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "صورت‌حساب الکترونیکی برای پیشه‌وران و کسب‌وکارهای کوچک: پیش‌فاکتور، پیش‌پرداخت، صورت‌حساب نهایی و اعلامیه بستانکاری، صورت‌حساب‌های Factur-X بررسی‌شده طبق EN 16931 و خروجی FEC برای حسابدار.", meta: ["2026"] },
     { tag: "سایت مشتری · WEB", title: "HD Auto", segments: ["local"], desc: "سایت معرفی برای یک تعمیرگاه خودرو، با معرفی خدمات و نوبت‌دهی.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -325,7 +325,7 @@ export const bendiq = {
       points: [
         "نصب از Snap Store، روی رایانه‌های 64 بیتی",
         "همان حساب و همان مجوز رایانه Windows",
-        "رابط به 25 زبان، مثل Windows",
+        "رابط به 27 زبان، مثل Windows",
       ],
       note: "3D و 4D به شتاب‌دهنده گرافیکی رایانه نیاز دارند.",
       cta: "دیدن در Snap Store",
@@ -360,7 +360,7 @@ export const bendiq = {
       { q: "بدون مجوز چه کاری می‌توانم بکنم؟", a: "روی Android: 7 روز آزمایش کامل بدون کارت اعتباری (ورود با Google)، سپس گسترده 3 قطعه در روز با پیش‌نمایش 2D/3D. روی iPhone و iPad: 7 روز آزمایش کامل با حساب Google، بدون کارت اعتباری. روی Windows: 3 روز آزمایش بدون کارت اعتباری، سپس یک بار نتیجه یک قطعه. روی Android و Windows پروژه‌ها و کالیبراسیون‌های شما پاک نمی‌شوند." },
       { q: "آیا یک مجوز روی دستگاه‌های دیگر هم کار می‌کند؟", a: "خیر، مگر میان Windows و Linux که مجوز رایانه را با هم دارند. Android، iPhone/iPad و رایانه هر کدام مجوز خود را دارند. بسته کارگاه یک رایانه و یک گوشی Android را با هم دارد. قیمت‌ها در هر فروشگاه و، روی iPhone و Linux، داخل اپلیکیشن نمایش داده می‌شوند." },
       { q: "ابزار من در کاتالوگ نیست.", a: "فایل DXF ماتریس خود را برای ما بفرستید: آن را آزمایش می‌کنیم و به کاتالوگ اضافه می‌کنیم." },
-      { q: "به چه زبان‌هایی؟", a: "اپلیکیشن‌های Android و iPhone به 18 زبان در دسترس‌اند، از جمله فرانسوی، انگلیسی و ترکی. نسخه رایانه (Windows و Linux) 25 زبان دارد." },
+      { q: "به چه زبان‌هایی؟", a: "اپلیکیشن‌های Android و iPhone به 18 زبان در دسترس‌اند، از جمله فرانسوی، انگلیسی و ترکی. نسخه رایانه (Windows و Linux) 27 زبان دارد." },
     ],
   },
   final: {

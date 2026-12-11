@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novità, Linux: Snap Store, stessa interfaccia di Windows. Android: Google Play. iPhone e iPad: si apre in Safari su app.ozerlabs.com, senza App Store. Windows: Microsoft Store. Windows e Linux condividono la licenza computer; il telefono ha la sua.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nuova interfaccia di BENDIQ su Windows (vista in inglese): barra dei comandi in alto, quote di un profilo a U a sinistra, disegno tecnico quotato al centro, lunghezza di taglio, peso e i pulsanti DXF, 1:1, PDF e Stampa a destra.", title: "BENDIQ", segments: ["industry"], desc: "Calcolo di piegatura per pressa piegatrice: sviluppo e deduzione di piega appresi dalla tua macchina, disegno 2D quotato, 3D con il raggio reale, la pressa piegatrice completa in 4D con simulatore di collisioni, DXF per il laser, dima 1:1 e PDF. 18 lingue (25 su computer). Su Android, iPhone e iPad, Windows e Linux.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novità, Linux: Snap Store, stessa interfaccia di Windows. Android: Google Play. iPhone e iPad: si apre in Safari su app.ozerlabs.com, senza App Store. Windows: Microsoft Store. Windows e Linux condividono la licenza computer; il telefono ha la sua.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nuova interfaccia di BENDIQ su Windows (vista in inglese): barra dei comandi in alto, quote di un profilo a U a sinistra, disegno tecnico quotato al centro, lunghezza di taglio, peso e i pulsanti DXF, 1:1, PDF e Stampa a destra.", title: "BENDIQ", segments: ["industry"], desc: "Calcolo di piegatura per pressa piegatrice: sviluppo e deduzione di piega appresi dalla tua macchina, disegno 2D quotato, 3D con il raggio reale, la pressa piegatrice completa in 4D con simulatore di collisioni, DXF per il laser, dima 1:1 e PDF. 18 lingue (27 su computer). Su Android, iPhone e iPad, Windows e Linux.", meta: ["2026"], path: "/bendiq" },
     { tag: "SOFTWARE DI SETTORE · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software di progettazione 3D per la carpenteria metallica: parapetti, scale, porte e cancelli, recinzioni, soppalchi e pergole, con distinta di taglio, DXF e fascicolo di produzione.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Fatturazione elettronica per artigiani e piccole imprese: preventivi, acconto, saldo e nota di credito, fatture Factur-X validate secondo EN 16931, esportazione FEC per il commercialista.", meta: ["2026"] },
     { tag: "SITO CLIENTE · WEB", title: "HD Auto", segments: ["local"], desc: "Sito vetrina per un'officina auto, con presentazione dei servizi e prenotazione degli appuntamenti.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Installazione dallo Snap Store, su PC a 64 bit",
         "Stesso account e stessa licenza computer di Windows",
-        "Interfaccia in 25 lingue, come su Windows",
+        "Interfaccia in 27 lingue, come su Windows",
       ],
       note: "Il 3D e il 4D richiedono l'accelerazione grafica del computer.",
       cta: "Vedi sullo Snap Store",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "Cosa posso fare senza licenza?", a: "Su Android: 7 giorni di prova completa senza carta di credito (accesso Google), poi lo sviluppo di 3 pezzi al giorno con anteprima 2D/3D. Su iPhone e iPad: 7 giorni di prova completa con un account Google, senza carta di credito. Su Windows: 3 giorni di prova senza carta di credito, poi il risultato di un pezzo, una volta. Su Android e Windows i tuoi progetti e le tue calibrazioni non vengono cancellati." },
       { q: "Una licenza vale su altri dispositivi?", a: "No, tranne tra Windows e Linux, che condividono la licenza computer. Android, iPhone/iPad e computer hanno ciascuno la propria licenza. Il pacchetto officina riunisce un computer e un telefono Android. I prezzi sono indicati in ogni store e, su iPhone e Linux, nell'app." },
       { q: "Il mio utensile non è nel catalogo.", a: "Inviaci il DXF della tua matrice: lo testiamo e lo aggiungiamo al catalogo." },
-      { q: "In quali lingue?", a: "Le app Android e iPhone sono in 18 lingue, tra cui francese, inglese e turco. La versione per computer (Windows e Linux) ne offre 25." },
+      { q: "In quali lingue?", a: "Le app Android e iPhone sono in 18 lingue, tra cui francese, inglese e turco. La versione per computer (Windows e Linux) ne offre 27." },
     ],
   },
   final: {

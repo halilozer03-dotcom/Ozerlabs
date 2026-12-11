@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Baru, Linux: Snap Store, antarmuka sama dengan Windows. Android: Google Play. iPhone dan iPad: terbuka di Safari di app.ozerlabs.com, tanpa App Store. Windows: Microsoft Store. Windows dan Linux berbagi lisensi komputer; ponsel punya lisensinya sendiri.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Antarmuka baru BENDIQ di Windows (tampilan bahasa Inggris): bilah perintah di atas, ukuran profil U di kiri, gambar teknik berukuran di tengah, panjang potong, berat, dan tombol DXF, 1:1, PDF, serta Cetak di kanan.", title: "BENDIQ", segments: ["industry"], desc: "Perhitungan tekuk untuk mesin tekuk (press brake): bentangan dan pengurangan tekuk yang dipelajari dari mesin Anda sendiri, gambar 2D berukuran, 3D dengan radius sebenarnya, seluruh mesin tekuk dalam 4D dengan simulator tabrakan, DXF untuk laser, templat 1:1, dan PDF. 18 bahasa (25 di komputer). Di Android, iPhone dan iPad, Windows, dan Linux.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Baru, Linux: Snap Store, antarmuka sama dengan Windows. Android: Google Play. iPhone dan iPad: terbuka di Safari di app.ozerlabs.com, tanpa App Store. Windows: Microsoft Store. Windows dan Linux berbagi lisensi komputer; ponsel punya lisensinya sendiri.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Antarmuka baru BENDIQ di Windows (tampilan bahasa Inggris): bilah perintah di atas, ukuran profil U di kiri, gambar teknik berukuran di tengah, panjang potong, berat, dan tombol DXF, 1:1, PDF, serta Cetak di kanan.", title: "BENDIQ", segments: ["industry"], desc: "Perhitungan tekuk untuk mesin tekuk (press brake): bentangan dan pengurangan tekuk yang dipelajari dari mesin Anda sendiri, gambar 2D berukuran, 3D dengan radius sebenarnya, seluruh mesin tekuk dalam 4D dengan simulator tabrakan, DXF untuk laser, templat 1:1, dan PDF. 18 bahasa (27 di komputer). Di Android, iPhone dan iPad, Windows, dan Linux.", meta: ["2026"], path: "/bendiq" },
     { tag: "PERANGKAT LUNAK SEKTORAL · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Perangkat lunak desain 3D untuk konstruksi logam: pagar balkon, tangga, pintu dan gerbang, pagar, mezanin, dan pergola, dengan daftar potong, DXF, dan berkas produksi.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Faktur elektronik untuk perajin dan usaha kecil: penawaran, uang muka, faktur akhir dan nota kredit, faktur Factur-X yang divalidasi menurut EN 16931, ekspor FEC untuk akuntan.", meta: ["2026"] },
     { tag: "SITUS KLIEN · WEB", title: "HD Auto", segments: ["local"], desc: "Situs profil untuk bengkel mobil, dengan penjelasan layanan dan pemesanan janji temu.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Dipasang dari Snap Store, di PC 64-bit",
         "Akun dan lisensi komputer yang sama dengan Windows",
-        "Antarmuka dalam 25 bahasa, seperti di Windows",
+        "Antarmuka dalam 27 bahasa, seperti di Windows",
       ],
       note: "3D dan 4D memerlukan akselerasi grafis komputer.",
       cta: "Lihat di Snap Store",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "Apa yang bisa saya lakukan tanpa lisensi?", a: "Di Android: uji coba penuh 7 hari tanpa kartu kredit (masuk dengan Google), lalu bentangan 3 benda per hari dengan pratinjau 2D/3D. Di iPhone dan iPad: uji coba penuh 7 hari dengan akun Google, tanpa kartu kredit. Di Windows: uji coba 3 hari tanpa kartu kredit, lalu hasil satu benda, sekali. Di Android dan Windows, proyek dan kalibrasi Anda tidak dihapus." },
       { q: "Apakah lisensi berlaku di perangkat lain?", a: "Tidak, kecuali antara Windows dan Linux yang berbagi lisensi komputer. Android, iPhone/iPad, dan komputer masing-masing punya lisensi. Paket bengkel menggabungkan satu komputer dan satu ponsel Android. Harga tertera di setiap toko dan, di iPhone dan Linux, di dalam aplikasi." },
       { q: "Perkakas saya tidak ada di katalog.", a: "Kirimkan DXF die Anda: kami mengujinya dan menambahkannya ke katalog." },
-      { q: "Dalam bahasa apa saja?", a: "Aplikasi Android dan iPhone tersedia dalam 18 bahasa, termasuk Prancis, Inggris, dan Turki. Versi komputer (Windows dan Linux) menawarkan 25." },
+      { q: "Dalam bahasa apa saja?", a: "Aplikasi Android dan iPhone tersedia dalam 18 bahasa, termasuk Prancis, Inggris, dan Turki. Versi komputer (Windows dan Linux) menawarkan 27." },
     ],
   },
   final: {

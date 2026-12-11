@@ -184,7 +184,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "جديد، Linux: من Snap Store، بالواجهة نفسها كما في Windows. Android: من Google Play. iPhone وiPad: يفتح في Safari على app.ozerlabs.com دون App Store. Windows: من Microsoft Store. يتشارك Windows وLinux رخصة الحاسوب؛ وللهاتف رخصته الخاصة.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "واجهة BENDIQ الجديدة على Windows (بالإنجليزية): شريط الأوامر في الأعلى، أبعاد مقطع U على اليسار، رسم فني بالأبعاد في الوسط، طول القص والوزن وأزرار DXF و1:1 وPDF والطباعة على اليمين.", title: "BENDIQ", segments: ["industry"], desc: "حساب الثني لمكبس الثني: الطول المفرود وخصم الثني يُتعلَّمان من آلتك نفسها، ورسم 2D بالأبعاد، و3D بنصف القطر الحقيقي، ومكبس الثني كاملًا في 4D مع محاكي التصادم، وDXF لليزر، وقالب 1:1 وPDF. 18 لغة (25 على الحاسوب). على Android وiPhone وiPad وWindows وLinux.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "جديد، Linux: من Snap Store، بالواجهة نفسها كما في Windows. Android: من Google Play. iPhone وiPad: يفتح في Safari على app.ozerlabs.com دون App Store. Windows: من Microsoft Store. يتشارك Windows وLinux رخصة الحاسوب؛ وللهاتف رخصته الخاصة.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "واجهة BENDIQ الجديدة على Windows (بالإنجليزية): شريط الأوامر في الأعلى، أبعاد مقطع U على اليسار، رسم فني بالأبعاد في الوسط، طول القص والوزن وأزرار DXF و1:1 وPDF والطباعة على اليمين.", title: "BENDIQ", segments: ["industry"], desc: "حساب الثني لمكبس الثني: الطول المفرود وخصم الثني يُتعلَّمان من آلتك نفسها، ورسم 2D بالأبعاد، و3D بنصف القطر الحقيقي، ومكبس الثني كاملًا في 4D مع محاكي التصادم، وDXF لليزر، وقالب 1:1 وPDF. 18 لغة (27 على الحاسوب). على Android وiPhone وiPad وWindows وLinux.", meta: ["2026"], path: "/bendiq" },
     { tag: "برنامج قطاعي · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "برنامج تصميم ثلاثي الأبعاد لأعمال الحدادة: درابزين وأدراج وأبواب وبوابات وأسيجة وميزانين وبرغولا، مع قائمة القص وDXF وملف التصنيع.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "فوترة إلكترونية للحرفيين والشركات الصغيرة: عروض أسعار، دفعة مقدمة، فاتورة نهائية وإشعار دائن، فواتير Factur-X متحقق منها وفق EN 16931، وتصدير FEC للمحاسب.", meta: ["2026"] },
     { tag: "موقع عميل · WEB", title: "HD Auto", segments: ["local"], desc: "موقع تعريفي لورشة سيارات، يعرض الخدمات ويتيح حجز المواعيد.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -324,7 +324,7 @@ export const bendiq = {
       points: [
         "التثبيت من Snap Store على حواسيب 64 بت",
         "الحساب نفسه ورخصة الحاسوب نفسها كما في Windows",
-        "واجهة بـ25 لغة، كما في Windows",
+        "واجهة بـ27 لغة، كما في Windows",
       ],
       note: "يحتاج 3D و4D إلى تسريع الرسوميات في الحاسوب.",
       cta: "عرض على Snap Store",
@@ -359,7 +359,7 @@ export const bendiq = {
       { q: "ماذا يمكنني أن أفعل بلا رخصة؟", a: "على Android: تجربة كاملة 7 أيام بلا بطاقة ائتمان (تسجيل الدخول بـGoogle)، ثم الطول المفرود لـ3 قطع يوميًا مع معاينة 2D/3D. على iPhone وiPad: تجربة كاملة 7 أيام بحساب Google، بلا بطاقة ائتمان. على Windows: تجربة 3 أيام بلا بطاقة ائتمان، ثم نتيجة قطعة واحدة مرة واحدة. على Android وWindows لا تُحذف مشاريعك ومعايراتك." },
       { q: "هل تصلح الرخصة على أجهزة أخرى؟", a: "لا، إلا بين Windows وLinux اللذين يتشاركان رخصة الحاسوب. لكلٍّ من Android وiPhone/iPad والحاسوب رخصته. وتجمع حزمة الورشة حاسوبًا واحدًا وهاتف Android واحدًا. الأسعار معروضة في كل متجر، وعلى iPhone وLinux داخل التطبيق." },
       { q: "أداتي غير موجودة في الكتالوج.", a: "أرسل إلينا ملف DXF لقالبك: نختبره ونضيفه إلى الكتالوج." },
-      { q: "بأي اللغات؟", a: "تطبيقا Android وiPhone متاحان بـ18 لغة، منها الفرنسية والإنجليزية والتركية. ونسخة الحاسوب (Windows وLinux) تقدم 25 لغة." },
+      { q: "بأي اللغات؟", a: "تطبيقا Android وiPhone متاحان بـ18 لغة، منها الفرنسية والإنجليزية والتركية. ونسخة الحاسوب (Windows وLinux) تقدم 27 لغة." },
     ],
   },
   final: {

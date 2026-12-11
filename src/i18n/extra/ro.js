@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Nou, Linux: Snap Store, aceeași interfață ca pe Windows. Android: Google Play. iPhone și iPad: se deschide în Safari la app.ozerlabs.com, fără App Store. Windows: Microsoft Store. Windows și Linux împart licența de calculator; telefonul o are pe a lui.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Noua interfață BENDIQ pe Windows (afișare în engleză): bara de comenzi sus, cotele unui profil U în stânga, desenul tehnic cotat în centru, lungimea de debitare, masa și butoanele DXF, 1:1, PDF și Tipărire în dreapta.", title: "BENDIQ", segments: ["industry"], desc: "Calcul de îndoire pentru presa de îndoit: desfășurata și deducția de îndoire învățate de la propria mașină, desen 2D cotat, 3D cu raza reală, presa de îndoit completă în 4D cu simulator de coliziuni, DXF pentru laser, șablon 1:1 și PDF. 18 limbi (25 pe calculator). Pe Android, iPhone și iPad, Windows și Linux.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Nou, Linux: Snap Store, aceeași interfață ca pe Windows. Android: Google Play. iPhone și iPad: se deschide în Safari la app.ozerlabs.com, fără App Store. Windows: Microsoft Store. Windows și Linux împart licența de calculator; telefonul o are pe a lui.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Noua interfață BENDIQ pe Windows (afișare în engleză): bara de comenzi sus, cotele unui profil U în stânga, desenul tehnic cotat în centru, lungimea de debitare, masa și butoanele DXF, 1:1, PDF și Tipărire în dreapta.", title: "BENDIQ", segments: ["industry"], desc: "Calcul de îndoire pentru presa de îndoit: desfășurata și deducția de îndoire învățate de la propria mașină, desen 2D cotat, 3D cu raza reală, presa de îndoit completă în 4D cu simulator de coliziuni, DXF pentru laser, șablon 1:1 și PDF. 18 limbi (27 pe calculator). Pe Android, iPhone și iPad, Windows și Linux.", meta: ["2026"], path: "/bendiq" },
     { tag: "SOFTWARE DE NIȘĂ · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de proiectare 3D pentru confecții metalice: balustrade, scări, uși și porți, garduri, mezanine și pergole, cu listă de debitare, DXF și dosar de execuție.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Facturare electronică pentru meșteșugari și firme mici: oferte, avans, factură finală și stornare, facturi Factur-X validate conform EN 16931, export FEC pentru contabil.", meta: ["2026"] },
     { tag: "SITE DE CLIENT · WEB", title: "HD Auto", segments: ["local"], desc: "Site de prezentare pentru un service auto, cu serviciile oferite și programare online.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Instalare din Snap Store, pe PC-uri pe 64 de biți",
         "Același cont și aceeași licență de calculator ca pe Windows",
-        "Interfață în 25 de limbi, ca pe Windows",
+        "Interfață în 27 de limbi, ca pe Windows",
       ],
       note: "3D-ul și 4D-ul au nevoie de accelerarea grafică a calculatorului.",
       cta: "Vezi în Snap Store",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "Ce pot face fără licență?", a: "Pe Android: 7 zile de probă completă fără card de credit (conectare Google), apoi desfășurata a 3 piese pe zi cu previzualizare 2D/3D. Pe iPhone și iPad: 7 zile de probă completă cu un cont Google, fără card de credit. Pe Windows: 3 zile de probă fără card de credit, apoi rezultatul unei piese, o singură dată. Pe Android și Windows, proiectele și calibrările tale nu se șterg." },
       { q: "O licență e valabilă pe alte dispozitive?", a: "Nu, cu excepția Windows și Linux, care împart licența de calculator. Android, iPhone/iPad și calculatorul au fiecare licența lor. Pachetul atelier reunește un calculator și un telefon Android. Prețurile sunt afișate în fiecare magazin și, pe iPhone și Linux, în aplicație." },
       { q: "Scula mea nu este în catalog.", a: "Trimite-ne DXF-ul matriței tale: o testăm și o adăugăm în catalog." },
-      { q: "În ce limbi?", a: "Aplicațiile pentru Android și iPhone sunt în 18 limbi, printre care franceza, engleza și turca. Versiunea pentru calculator (Windows și Linux) oferă 25." },
+      { q: "În ce limbi?", a: "Aplicațiile pentru Android și iPhone sunt în 18 limbi, printre care franceza, engleza și turca. Versiunea pentru calculator (Windows și Linux) oferă 27." },
     ],
   },
   final: {

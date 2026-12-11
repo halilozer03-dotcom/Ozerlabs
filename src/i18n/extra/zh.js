@@ -182,7 +182,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新，Linux：Snap Store，与 Windows 界面相同。Android：Google Play。iPhone 和 iPad：在 Safari 中打开 app.ozerlabs.com，无需 App Store。Windows：Microsoft Store。Windows 和 Linux 共用电脑许可；手机另有许可。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 上的 BENDIQ 新界面（英文显示）：顶部为命令栏，左侧为 U 型材尺寸，中间为带尺寸的技术图纸，右侧为下料长度、重量以及 DXF、1:1、PDF 和打印按钮。", title: "BENDIQ", segments: ["industry"], desc: "折弯机折弯计算：从你自己的机床学到的展开长度和折弯扣除，带尺寸的 2D 图，按真实半径显示的 3D，带碰撞模拟的整台折弯机 4D，用于激光的 DXF，1:1 样板和 PDF。18 种语言（电脑版 25 种）。支持 Android、iPhone 和 iPad、Windows 和 Linux。", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新，Linux：Snap Store，与 Windows 界面相同。Android：Google Play。iPhone 和 iPad：在 Safari 中打开 app.ozerlabs.com，无需 App Store。Windows：Microsoft Store。Windows 和 Linux 共用电脑许可；手机另有许可。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 上的 BENDIQ 新界面（英文显示）：顶部为命令栏，左侧为 U 型材尺寸，中间为带尺寸的技术图纸，右侧为下料长度、重量以及 DXF、1:1、PDF 和打印按钮。", title: "BENDIQ", segments: ["industry"], desc: "折弯机折弯计算：从你自己的机床学到的展开长度和折弯扣除，带尺寸的 2D 图，按真实半径显示的 3D，带碰撞模拟的整台折弯机 4D，用于激光的 DXF，1:1 样板和 PDF。18 种语言（电脑版 27 种）。支持 Android、iPhone 和 iPad、Windows 和 Linux。", meta: ["2026"], path: "/bendiq" },
     { tag: "行业软件 · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "面向金属制品的 3D 设计软件：栏杆、楼梯、门和大门、围栏、夹层平台和凉棚，附带下料清单、DXF 和生产文件包。", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "面向手工业者和小企业的电子发票：报价、预付款、尾款发票和红字发票，按 EN 16931 校验的 Factur-X 发票，为会计导出 FEC。", meta: ["2026"] },
     { tag: "客户网站 · WEB", title: "HD Auto", segments: ["local"], desc: "汽车修理厂的展示网站，介绍服务项目并支持预约。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -322,7 +322,7 @@ export const bendiq = {
       points: [
         "从 Snap Store 安装，适用于 64 位电脑",
         "与 Windows 使用同一账号和同一电脑许可",
-        "界面支持 25 种语言，与 Windows 相同",
+        "界面支持 27 种语言，与 Windows 相同",
       ],
       note: "3D 和 4D 需要电脑的图形加速。",
       cta: "在 Snap Store 查看",
@@ -357,7 +357,7 @@ export const bendiq = {
       { q: "没有许可能做什么？", a: "Android：免信用卡完整试用 7 天（Google 登录），之后每天可计算 3 个零件的展开，并预览 2D/3D。iPhone 和 iPad：用 Google 账号完整试用 7 天，无需信用卡。Windows：免信用卡试用 3 天，之后可查看一次单个零件的结果。在 Android 和 Windows 上，你的项目和校准不会被删除。" },
       { q: "一个许可能在其他设备上用吗？", a: "不能，但 Windows 和 Linux 共用电脑许可。Android、iPhone/iPad 和电脑各有各的许可。车间套装包含一台电脑和一部 Android 手机。价格显示在各个应用商店中，在 iPhone 和 Linux 上则显示在应用内。" },
       { q: "我的模具不在目录里。", a: "把你的下模 DXF 发给我们：我们测试后加入目录。" },
-      { q: "支持哪些语言？", a: "Android 和 iPhone 应用支持 18 种语言，包括法语、英语和土耳其语。电脑版（Windows 和 Linux）支持 25 种。" },
+      { q: "支持哪些语言？", a: "Android 和 iPhone 应用支持 18 种语言，包括法语、英语和土耳其语。电脑版（Windows 和 Linux）支持 27 种。" },
     ],
   },
   final: {

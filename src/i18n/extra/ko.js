@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "신규, Linux: Snap Store, Windows와 같은 화면. Android: Google Play. iPhone과 iPad: App Store 없이 Safari에서 app.ozerlabs.com으로 엽니다. Windows: Microsoft Store. Windows와 Linux는 컴퓨터 라이선스를 공유하고, 휴대폰은 별도 라이선스입니다.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows용 BENDIQ 새 화면(영어 표시): 위쪽 명령 막대, 왼쪽 U형강 치수, 가운데 치수가 들어간 기술 도면, 오른쪽 절단 길이·무게와 DXF, 1:1, PDF, 인쇄 버튼.", title: "BENDIQ", segments: ["industry"], desc: "프레스 브레이크 굽힘 계산: 내 기계에서 배운 전개 길이와 굽힘 공제값, 치수가 들어간 2D 도면, 실제 반경으로 그린 3D, 충돌 시뮬레이터가 있는 프레스 브레이크 전체 4D, 레이저용 DXF, 1:1 형판, PDF. 18개 언어(컴퓨터는 25개). Android, iPhone·iPad, Windows, Linux 지원.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "신규, Linux: Snap Store, Windows와 같은 화면. Android: Google Play. iPhone과 iPad: App Store 없이 Safari에서 app.ozerlabs.com으로 엽니다. Windows: Microsoft Store. Windows와 Linux는 컴퓨터 라이선스를 공유하고, 휴대폰은 별도 라이선스입니다.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows용 BENDIQ 새 화면(영어 표시): 위쪽 명령 막대, 왼쪽 U형강 치수, 가운데 치수가 들어간 기술 도면, 오른쪽 절단 길이·무게와 DXF, 1:1, PDF, 인쇄 버튼.", title: "BENDIQ", segments: ["industry"], desc: "프레스 브레이크 굽힘 계산: 내 기계에서 배운 전개 길이와 굽힘 공제값, 치수가 들어간 2D 도면, 실제 반경으로 그린 3D, 충돌 시뮬레이터가 있는 프레스 브레이크 전체 4D, 레이저용 DXF, 1:1 형판, PDF. 18개 언어(컴퓨터는 27개). Android, iPhone·iPad, Windows, Linux 지원.", meta: ["2026"], path: "/bendiq" },
     { tag: "업종 전문 소프트웨어 · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "금속 가공용 3D 설계 소프트웨어: 난간, 계단, 문과 대문, 울타리, 중이층, 퍼걸러. 절단 목록, DXF, 제작 도면 묶음 포함.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "장인과 소규모 사업자를 위한 전자 청구서: 견적, 선금, 최종 청구서와 대변 전표, EN 16931로 검증한 Factur-X 청구서, 회계사용 FEC 내보내기.", meta: ["2026"] },
     { tag: "고객 사이트 · WEB", title: "HD Auto", segments: ["local"], desc: "자동차 정비소 소개 사이트. 서비스 소개와 방문 예약.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Snap Store에서 설치, 64비트 PC용",
         "Windows와 같은 계정, 같은 컴퓨터 라이선스",
-        "Windows와 같이 25개 언어 화면",
+        "Windows와 같이 27개 언어 화면",
       ],
       note: "3D와 4D에는 컴퓨터의 그래픽 가속이 필요합니다.",
       cta: "Snap Store에서 보기",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "라이선스 없이 무엇을 할 수 있나요?", a: "Android: 신용카드 없이 7일 전체 기능 체험(Google 로그인), 이후 2D/3D 미리보기와 함께 하루 3개 부품 전개 길이. iPhone·iPad: Google 계정으로 7일 전체 기능 체험, 신용카드 불필요. Windows: 신용카드 없이 3일 체험, 이후 부품 하나의 결과를 한 번. Android와 Windows에서는 프로젝트와 보정값이 삭제되지 않습니다." },
       { q: "라이선스 하나로 다른 기기에서도 쓸 수 있나요?", a: "아니요. 단, Windows와 Linux는 컴퓨터 라이선스를 공유합니다. Android, iPhone/iPad, 컴퓨터는 각각 라이선스가 있습니다. 작업장 패키지는 컴퓨터 1대와 Android 휴대폰 1대를 묶은 것입니다. 가격은 각 스토어에, iPhone과 Linux에서는 앱 안에 표시됩니다." },
       { q: "제 금형이 카탈로그에 없습니다.", a: "다이의 DXF를 보내 주세요. 테스트한 뒤 카탈로그에 추가합니다." },
-      { q: "어떤 언어를 지원하나요?", a: "Android와 iPhone 앱은 프랑스어, 영어, 튀르키예어를 포함한 18개 언어를 지원합니다. 컴퓨터 버전(Windows와 Linux)은 25개 언어를 지원합니다." },
+      { q: "어떤 언어를 지원하나요?", a: "Android와 iPhone 앱은 프랑스어, 영어, 튀르키예어를 포함한 18개 언어를 지원합니다. 컴퓨터 버전(Windows와 Linux)은 27개 언어를 지원합니다." },
     ],
   },
   final: {

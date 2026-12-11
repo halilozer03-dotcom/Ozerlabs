@@ -183,7 +183,7 @@ export const site = {
     ],
   },
   projects: [
-    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Nowość, Linux: Snap Store, ten sam interfejs co w Windows. Android: Google Play. iPhone i iPad: otwiera się w Safari pod adresem app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows i Linux dzielą licencję komputerową; telefon ma własną.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nowy interfejs BENDIQ w Windows (widok angielski): pasek poleceń u góry, wymiary profilu U po lewej, zwymiarowany rysunek techniczny pośrodku, długość cięcia, masa i przyciski DXF, 1:1, PDF i Drukuj po prawej.", title: "BENDIQ", segments: ["industry"], desc: "Obliczenia gięcia dla prasy krawędziowej: rozwinięcie i odliczenie gięcia wyuczone z Twojej maszyny, zwymiarowany rysunek 2D, 3D z prawdziwym promieniem, cała prasa krawędziowa w 4D z symulatorem kolizji, DXF dla lasera, szablon 1:1 i PDF. 18 języków (25 na komputerze). Na Androidzie, iPhonie i iPadzie, Windows i Linuksie.", meta: ["2026"], path: "/bendiq" },
+    { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Nowość, Linux: Snap Store, ten sam interfejs co w Windows. Android: Google Play. iPhone i iPad: otwiera się w Safari pod adresem app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows i Linux dzielą licencję komputerową; telefon ma własną.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nowy interfejs BENDIQ w Windows (widok angielski): pasek poleceń u góry, wymiary profilu U po lewej, zwymiarowany rysunek techniczny pośrodku, długość cięcia, masa i przyciski DXF, 1:1, PDF i Drukuj po prawej.", title: "BENDIQ", segments: ["industry"], desc: "Obliczenia gięcia dla prasy krawędziowej: rozwinięcie i odliczenie gięcia wyuczone z Twojej maszyny, zwymiarowany rysunek 2D, 3D z prawdziwym promieniem, cała prasa krawędziowa w 4D z symulatorem kolizji, DXF dla lasera, szablon 1:1 i PDF. 18 języków (27 na komputerze). Na Androidzie, iPhonie i iPadzie, Windows i Linuksie.", meta: ["2026"], path: "/bendiq" },
     { tag: "OPROGRAMOWANIE BRANŻOWE · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Oprogramowanie do projektowania 3D dla ślusarstwa: balustrady, schody, drzwi i bramy, ogrodzenia, antresole i pergole, z listą cięcia, DXF i teczką produkcyjną.", meta: ["2026"], anchor: "metaliq" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "E-faktury dla rzemieślników i małych firm: oferty, zaliczka, faktura końcowa i korekta, faktury Factur-X sprawdzane według EN 16931, eksport FEC dla księgowego.", meta: ["2026"] },
     { tag: "STRONA KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Strona wizytówka warsztatu samochodowego z prezentacją usług i rezerwacją terminów.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
@@ -323,7 +323,7 @@ export const bendiq = {
       points: [
         "Instalacja ze Snap Store, na komputerach 64-bitowych",
         "To samo konto i ta sama licencja komputerowa co w Windows",
-        "Interfejs w 25 językach, jak w Windows",
+        "Interfejs w 27 językach, jak w Windows",
       ],
       note: "3D i 4D wymagają akceleracji graficznej komputera.",
       cta: "Zobacz w Snap Store",
@@ -358,7 +358,7 @@ export const bendiq = {
       { q: "Co mogę zrobić bez licencji?", a: "Na Androidzie: 7 dni pełnego okresu próbnego bez karty kredytowej (logowanie Google), potem rozwinięcie 3 detali dziennie z podglądem 2D/3D. Na iPhonie i iPadzie: 7 dni pełnego okresu próbnego z kontem Google, bez karty kredytowej. W Windows: 3 dni próbne bez karty kredytowej, potem jednorazowo wynik jednego detalu. Na Androidzie i w Windows Twoje projekty i kalibracje nie są usuwane." },
       { q: "Czy licencja działa na innych urządzeniach?", a: "Nie, poza Windows i Linuksem, które dzielą licencję komputerową. Android, iPhone/iPad i komputer mają każdy własną licencję. Pakiet warsztatowy łączy jeden komputer i jeden telefon z Androidem. Ceny są podane w każdym sklepie, a na iPhonie i Linuksie w aplikacji." },
       { q: "Mojego narzędzia nie ma w katalogu.", a: "Wyślij nam plik DXF swojej matrycy: przetestujemy ją i dodamy do katalogu." },
-      { q: "W jakich językach?", a: "Aplikacje na Androida i iPhone'a są dostępne w 18 językach, w tym po francusku, angielsku i turecku. Wersja na komputer (Windows i Linux) oferuje 25." },
+      { q: "W jakich językach?", a: "Aplikacje na Androida i iPhone'a są dostępne w 18 językach, w tym po francusku, angielsku i turecku. Wersja na komputer (Windows i Linux) oferuje 27." },
     ],
   },
   final: {
