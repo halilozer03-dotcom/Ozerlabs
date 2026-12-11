@@ -185,7 +185,7 @@
   }
 }
 
-/* 16 dil: görünen yüz (küre + kod) ve üstünde saydam yerel <select>.
+/* 18 dil: görünen yüz (küre + kod) ve üstünde saydam yerel <select>.
    Tıklama/dokunma doğrudan kutuya gider; odak halkası yüze çizilir. */
 .lang {
   position: relative;

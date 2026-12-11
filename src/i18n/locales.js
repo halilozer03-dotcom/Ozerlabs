@@ -1,10 +1,10 @@
 /* Sitenin dilleri — tek kaynak (kullanıcı kararı 15.11.2026: "ozerlabs'ı da 16
    dile çevir, giren insan kendi dilini seçsin"). Liste BENDIQ Android/iPhone'un
-   16 diliyle aynıdır.
+   18 diliyle aynıdır (11.12.2026: az + fa eklendi, fa sağdan sola).
 
    - fr / en / tr ana paketle gelir (translations.js, bendiqPage.js) ve kendi
      görselleri, kullanım kılavuzu ve blog yazıları vardır.
-   - Diğer 13 dil ayrı pakettir (src/i18n/extra/<kod>.js), yalnız o dil
+   - Diğer 15 dil ayrı pakettir (src/i18n/extra/<kod>.js), yalnız o dil
      seçildiğinde indirilir. Uygulama ekran görüntüleri, kılavuz ve blog yazıları
      bu dillerde YOK: İngilizcesi gösterilir ve sayfada bu açıkça yazar
      (contentLang). Şema eşitliğini scripts/prerender.mjs denetler.
@@ -28,6 +28,8 @@ export const LOCALES = [
   { code: 'zh', label: '简体中文', html: 'zh-CN' },
   { code: 'ja', label: '日本語', html: 'ja' },
   { code: 'ko', label: '한국어', html: 'ko' },
+  { code: 'az', label: 'Azərbaycan dili', html: 'az' },
+  { code: 'fa', label: 'فارسی', html: 'fa', dir: 'rtl' },
 ]
 
 export const LANG_CODES = LOCALES.map((l) => l.code)

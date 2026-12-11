@@ -82,7 +82,7 @@ const blogSection = translations[LANG].sections.blog
 
 const REPO = join(HERE, '..')
 
-/* Diller (src/i18n/locales.js). LANGS = sitenin 16 dili: metin şeması hepsinde
+/* Diller (src/i18n/locales.js). LANGS = sitenin 18 dili: metin şeması hepsinde
    aynı olmalı. CORE = kendi görselleri, kılavuzu ve blog yazıları olan fr/en/tr;
    ek diller bunlarda İngilizceye düşer, o yüzden dosya denetimleri yalnız CORE'da.
    Ek dil paketleri tarayıcıda ayrı parça olarak yüklenir; burada hepsi okunup
@@ -120,10 +120,10 @@ for (const l of EXTRA_LANGS) {
    Aşağıdaki denetimler, derlemeyi KIRMADAN yanlış çalışabilecek hataları
    kapatır — sessiz yanlış çıktı üretilmez:
      1. index.html'in marka adı brand.js ile ayrışması
-     2. 16 dilden birinin marka yazımını kaçırması
+     2. 18 dilden birinin marka yazımını kaçırması
      3. eski "Ozer Labs" yazımının kaynakta kalması
      4. ana sayfanın fr <head> metninin translations.fr.meta ile ayrışması
-     5. 16 dilin anahtar/tip şemasının ayrışması (ör. bir dilde meta'nın
+     5. 18 dilin anahtar/tip şemasının ayrışması (ör. bir dilde meta'nın
         eksik olması -> o dilde sekme başlığı sessizce güncellenmez)
      6. bir blog yazısının fr/en/tr'den birinde eksik olması
      7. sitede gösterilen sosyal profillerle JSON-LD sameAs'in ayrışması
@@ -386,7 +386,7 @@ for (const l of CORE_LANGS) {
   }
 }
 
-/* 11. denetim — blog arayüz metinleri 16 dilde aynı anahtarlarla; ek dilde
+/* 11. denetim — blog arayüz metinleri 18 dilde aynı anahtarlarla; ek dilde
    yazının İngilizce olduğunu söyleyen not boş olamaz. */
 const blRef = sekil(BLOG_LABELS[LANG])
 for (const l of LANGS) {

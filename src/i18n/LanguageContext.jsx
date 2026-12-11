@@ -14,7 +14,7 @@ const STORAGE_KEY = 'ozerlabs-lang-v2'
 /* Ülke → dil. Listede olmayan ülke İngilizce görür.
    Fransızca listesi: Fransa ve Fransızcanın resmî/yaygın olduğu komşular +
    Mağrip — işin müşteri kitlesi bu coğrafyada (CH ve BE bilerek fr kalır).
-   Diğerleri sitenin 16 dilinin (locales.js) ana ülkeleri; Çin için yalnız
+   Diğerleri sitenin 18 dilinin (locales.js) ana ülkeleri; Çin için yalnız
    basitleştirilmiş yazının kullanıldığı ülkeler. */
 const COUNTRY_LANG = {
   TR: 'tr',
@@ -82,6 +82,9 @@ const COUNTRY_LANG = {
   SG: 'zh',
   JP: 'ja',
   KR: 'ko',
+  AZ: 'az',
+  IR: 'fa',
+  AF: 'fa',
 }
 
 function okuSecim() {

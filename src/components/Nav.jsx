@@ -61,7 +61,7 @@ export default function Nav() {
   const isCurrent = (item) =>
     item.path ? location.pathname.startsWith(item.path) : isHome && activeSection === item.section
 
-  /* 16 dil (locales.js): düğme dizisi sığmaz, yerel seçim kutusu kullanılır —
+  /* 18 dil (locales.js): düğme dizisi sığmaz, yerel seçim kutusu kullanılır —
      telefonda işletim sisteminin kendi listesi açılır, klavye ve ekran okuyucu
      desteği hazır gelir. Görünen yüz: küre + dil kodu (başlıkta) ya da dilin
      kendi adı (çekmecede); kutu bu yüzün üstünde görünmez durur. */
