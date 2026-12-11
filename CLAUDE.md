@@ -29,7 +29,7 @@ güncellenir.
 | Yığın | React 18 · react-router-dom 7 · Vite 5 · marked (blog) · sharp (marka scripti) |
 | Yayın | Cloudflare, `wrangler.toml` → `wild-firefly-6ee1`, SPA fallback, `./dist` |
 | Dev sunucu | `ozerlabs-dev` (preview_start ile). Proje içi `.claude/launch.json` 5199 der ama cwd genelde `C:\Users\halil` olduğu için oradaki launch.json okunur; 5199'u BENDIQ tuttuğundan OzerLabs **5200**'e tanımlandı (`cwd` alanıyla) |
-| Diller | fr (varsayılan) · en · tr — `src/i18n/translations.js` tek kaynak. Açılış dili ziyaretçinin **ülkesine** göre; kullanıcının açık seçimi `localStorage: ozerlabs-lang-v2` |
+| Diller | **18 dil** (11.12.2026) — liste BENDIQ Android/iPhone ile aynı, tek kaynak `src/i18n/locales.js`; fa ve ar sağdan sola. fr (varsayılan) · en · tr tam içerik (`translations.js`, `bendiqPage.js`); diğer 15 dil `src/i18n/extra/<kod>.js`. Açılış dili ziyaretçinin **ülkesine** göre; kullanıcının açık seçimi `localStorage: ozerlabs-lang-v2` (ayrıntı §4) |
 | Sayfalar | `/` (yedi bölüm) · `/blog` · `/blog/:slug`; eski slug kalıcı yönlendirmede |
 | İletişim | `mailto:` ile — sunucu yok, form verisi hiçbir yere gönderilmez |
 
@@ -183,8 +183,10 @@ kullanıcının açık seçimi > **ülke** > tarayıcı dili > fr.
   sunar, `loc=XX` satırı ziyaretçinin ülkesini verir. **Üçüncü taraf IP
   servisi kullanılmaz**, ziyaretçinin IP'si dışarı çıkmaz — yeni bir dil
   kaynağı eklenecekse bu sınır korunur.
-- Eşleme `COUNTRY_LANG`: TR → tr; FR, BE, CH, LU, MC, MA, DZ, TN → fr;
-  listede olmayan her ülke → en. Ülke eklemek bu tablonun tek satırı.
+- Eşleme `COUNTRY_LANG` (`LanguageContext.jsx`): TR → tr; FR, BE, CH, LU, MC, MA,
+  DZ, TN → fr; diğer 15 dilin ana ülkeleri kendi diline (ör. DE/AT → de, BR/PT →
+  pt, AZ → az, IR/AF → fa); listede olmayan her ülke → en. Ülke eklemek bu
+  tablonun tek satırı.
 - İlk boyama senkron kalsın diye tarayıcı dili başlangıç değeridir; ülke
   bilgisi ağdan gelince düzeltir. Yerelde `/cdn-cgi/trace` olmadığından tespit
   sessizce atlanır — bu yüzden **ülke davranışı ancak canlıda doğrulanabilir**.
@@ -192,9 +194,23 @@ kullanıcının açık seçimi > **ülke** > tarayıcı dili > fr.
   Anahtar `ozerlabs-lang-v2`; eskisi (`ozerlabs-lang`) her açılışta otomatik
   yazıldığı için seçim ile tahmin ayırt edilemiyordu, artık okunmuyor.
 
-- **Üç dil eşzamanlı.** `translations.js` içinde `fr`, `en`, `tr` blokları aynı
-  anahtar setini taşır. Bir dile metin ekleyip diğerini eski bırakmak hatadır —
-  üçü birlikte güncellenir.
+- **18 dil, iki katman (kullanıcı kararları 15.11.2026 + 11.12.2026).** Dil listesi
+  `src/i18n/locales.js` tek kaynaktır ve BENDIQ Android/iPhone'un dil listesiyle
+  aynı tutulur (uygulamaya dil eklenirse buraya da). fa ve ar `dir: 'rtl'`.
+  - **Ana diller fr / en / tr** tam içeriklidir: metin, uygulama görselleri,
+    kullanım kılavuzu, blog yazıları. `translations.js`, `bendiqPage.js`,
+    `blogLabels.js` içinde üçü aynı anahtar setini taşır ve **birlikte**
+    güncellenir — bir dile metin ekleyip diğerini eski bırakmak hatadır.
+  - **Ek 15 dil** (de es it pt pl ro cs ru ar id zh ja ko az fa) ayrı paketlerdir:
+    `src/i18n/extra/<kod>.js` (`site`, `bendiq`, `blog` dışa aktarır), yalnız o dil
+    seçilince iner. Bu dillerde görsel, kılavuz ve blog **İngilizce** gösterilir;
+    sayfada bunu söyleyen not satırı vardır (`guideLangNote`, `langNote` — boş
+    olamaz). Şema eşitliğini `scripts/prerender.mjs` denetler; ana dillerde bir
+    metin değişince 15 paket de güncellenir, yoksa ek dil eski bilgiyi gösterir.
+  - Ek dillerin **anadili denetimi yapılmadı**; BENDIQ terimleri uygulamanın kendi
+    çevirilerinden alındı. Anadili denetimi yapılmadan "denetlendi" denmez.
+  - İletişim satırı her dilde "fransızca, İngilizce veya Türkçe yanıt verilir" der
+    — yanıt dili 18 değil, 3'tür.
 - Varsayılan dil **fr**; hedef pazar Fransa. Türkçe metin "asıl", Fransızca
   "çeviri" değildir; Fransızca birinci sınıf metindir.
 - Ton: sakin, net, işini bilen. Abartı, ünlem, "en iyi / lider / devrim" yok.
@@ -284,11 +300,12 @@ ve footer telifinde öyle kalır. Blog başlık kalıpları (`blogListTitle`,
 lint ve typecheck yok; tek kapı `npm run build`. Şunlar artık **derlemeyi
 kırar** (üçü de bozularak test edildi):
 1. `index.html` markası `brand.js` ile ayrışırsa
-2. üç dilden biri marka yazımını kaçırırsa
+2. 18 dilden biri marka yazımını kaçırırsa
 3. kaynakta eski `Ozer Labs` yazımı kalırsa
 4. ana sayfanın fr `<head>` metni `translations.fr.meta` ile ayrışırsa
-5. üç dilin anahtar/tip şeması ayrışırsa (bir dilde eksik anahtar)
-6. bir blog yazısı bir dilde eksikse
+5. 18 dilin anahtar/tip şeması ayrışırsa (bir dilde eksik anahtar; ek dil
+   paketi eksik ya da `guideLangNote` / `langNote` boş)
+6. bir blog yazısı fr/en/tr'den birinde eksikse
 - `npm run deploy` = `build && wrangler deploy`. **Bayat `dist` yayına
   çıkmasın diye** eklendi; elle `npx wrangler deploy` çağırmadan önce
   `npm run build` çalıştırılmış olmalı.
@@ -313,7 +330,8 @@ kırar** (üçü de bozularak test edildi):
    tekrarlanır, `?cb=<rastgele>` ile gerçek dosya doğrudan kontrol edilebilir.
 2. `preview_start` → `ozerlabs-dev` (port 5199). Bash ile sunucu başlatma.
 3. `read_console_messages` (hata var mı) + `read_page` (içerik ve yapı).
-4. **Üç dilde** kontrol: fr, en, tr. Dil düğmesiyle geçilir.
+4. **Dil kontrolü:** fr, en, tr her zaman; metin değiştiyse en az bir ek dil
+   ve bir sağdan sola dil (fa veya ar). Dil seçici (`<select>`) ile geçilir.
 5. Etkileşim değiştiyse: çekmece aç/kapa, Escape, form gönderimi.
 6. Mobil görünüm kendi ekranında telefon modunda: `resize_window`
    `width: 384, height: 832`, iş bitince `preset: "desktop"`; hayalet görüntü
