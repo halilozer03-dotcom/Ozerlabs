@@ -1,17 +1,21 @@
 import { createContext, useContext, useState, useEffect } from 'react'
 import { translations } from './translations.js'
+import { LANG_CODES, localeOf } from './locales.js'
+import { isLoaded, loadLocale } from './registry.js'
 
 const LanguageContext = createContext(null)
-const SUPPORTED = ['fr', 'en', 'tr']
+const SUPPORTED = LANG_CODES
 
 /* Anahtar v2: eskisi ("ozerlabs-lang") her açılışta otomatik yazılıyordu, bu
    yüzden "kullanıcı seçti" ile "tarayıcıdan tahmin edildi" ayırt edilemiyordu.
-   Artık buraya YALNIZCA kullanıcının dil düğmesine basması yazar. */
+   Artık buraya YALNIZCA kullanıcının dil seçiciyi kullanması yazar. */
 const STORAGE_KEY = 'ozerlabs-lang-v2'
 
-/* Ülke → dil. Site üç dil sunuyor; listede olmayan ülke İngilizce görür.
+/* Ülke → dil. Listede olmayan ülke İngilizce görür.
    Fransızca listesi: Fransa ve Fransızcanın resmî/yaygın olduğu komşular +
-   Mağrip — işin müşteri kitlesi bu coğrafyada. */
+   Mağrip — işin müşteri kitlesi bu coğrafyada (CH ve BE bilerek fr kalır).
+   Diğerleri sitenin 16 dilinin (locales.js) ana ülkeleri; Çin için yalnız
+   basitleştirilmiş yazının kullanıldığı ülkeler. */
 const COUNTRY_LANG = {
   TR: 'tr',
   FR: 'fr',
@@ -22,6 +26,62 @@ const COUNTRY_LANG = {
   MA: 'fr',
   DZ: 'fr',
   TN: 'fr',
+  DE: 'de',
+  AT: 'de',
+  LI: 'de',
+  ES: 'es',
+  MX: 'es',
+  AR: 'es',
+  CO: 'es',
+  CL: 'es',
+  PE: 'es',
+  VE: 'es',
+  EC: 'es',
+  GT: 'es',
+  CU: 'es',
+  BO: 'es',
+  DO: 'es',
+  HN: 'es',
+  PY: 'es',
+  SV: 'es',
+  NI: 'es',
+  CR: 'es',
+  PA: 'es',
+  UY: 'es',
+  IT: 'it',
+  SM: 'it',
+  BR: 'pt',
+  PT: 'pt',
+  AO: 'pt',
+  MZ: 'pt',
+  PL: 'pl',
+  RO: 'ro',
+  MD: 'ro',
+  CZ: 'cs',
+  RU: 'ru',
+  BY: 'ru',
+  KZ: 'ru',
+  KG: 'ru',
+  SA: 'ar',
+  AE: 'ar',
+  EG: 'ar',
+  QA: 'ar',
+  KW: 'ar',
+  BH: 'ar',
+  OM: 'ar',
+  JO: 'ar',
+  LB: 'ar',
+  IQ: 'ar',
+  YE: 'ar',
+  LY: 'ar',
+  PS: 'ar',
+  SD: 'ar',
+  SY: 'ar',
+  ID: 'id',
+  CN: 'zh',
+  SG: 'zh',
+  JP: 'ja',
+  KR: 'ko',
 }
 
 function okuSecim() {
@@ -33,30 +93,42 @@ function okuSecim() {
   }
 }
 
+/* Tarayıcının dil tercih sırası; ilk desteklenen dil alınır (pt-BR → pt, zh-CN → zh). */
 function tarayiciDili() {
-  const code = (navigator.language || '').slice(0, 2).toLowerCase()
-  return SUPPORTED.includes(code) ? code : null
+  const liste = navigator.languages?.length ? navigator.languages : [navigator.language || '']
+  for (const tag of liste) {
+    const code = String(tag).slice(0, 2).toLowerCase()
+    if (SUPPORTED.includes(code)) return code
+  }
+  return null
 }
 
 /* İlk boyama senkron olmak zorunda: kullanıcının kendi seçimi, yoksa tarayıcı
    dili, o da tutmuyorsa sitenin varsayılanı (fr). Ülke bilgisi ağdan geldiği
-   için bir adım sonra devreye girer. */
-function baslangicDili() {
+   için bir adım sonra devreye girer. Ek dil ise main.jsx paketini ilk
+   çizimden ÖNCE indirir (preloadInitialLang) — sayfa önce yanlış dilde
+   görünüp sonra değişmez. */
+export function baslangicDili() {
   if (typeof window === 'undefined') return 'fr'
   return okuSecim() || tarayiciDili() || 'fr'
 }
 
-/* Ülkeyi kendi origin'imizden okuruz: Cloudflare her sitede /cdn-cgi/trace
-   sunar ve `loc=XX` satırında ziyaretçinin ülkesini verir. Üçüncü taraf bir
-   IP servisine istek gitmez, ziyaretçinin IP'si dışarı çıkmaz. */
-async function ulkeKodu(signal) {
-  const res = await fetch('/cdn-cgi/trace', { signal })
-  if (!res.ok) return null // yerel geliştirmede bu uç nokta yok
-  return res.text().then((t) => t.match(/^loc=([A-Z]{2})$/m)?.[1] || null)
+export function preloadInitialLang() {
+  return loadLocale(baslangicDili()).catch(() => false)
+}
+
+/* <html lang/dir>: ek dilin paketi henüz yoksa (ağ hatası) içerik İngilizce
+   çizilir; etiket de ona uyar. */
+function belgeyeYaz(code) {
+  const loc = localeOf(code)
+  document.documentElement.lang = loc.html
+  document.documentElement.dir = loc.dir || 'ltr'
 }
 
 export function LanguageProvider({ children }) {
   const [lang, setLangState] = useState(baslangicDili)
+  // Paketi gelmemiş dilde İngilizceye düşülür (yalnız ağ hatasında olur).
+  const etkin = isLoaded(lang) ? lang : 'en'
 
   // Açık seçim kalıcıdır ve ülke tespitini kalıcı olarak devre dışı bırakır.
   const setLang = (code) => {
@@ -66,12 +138,16 @@ export function LanguageProvider({ children }) {
     } catch {
       /* depolama yoksa seçim yalnızca bu oturumda geçerli olur */
     }
-    setLangState(code)
+    loadLocale(code)
+      .then((ok) => ok && setLangState(code))
+      .catch(() => {
+        /* paket inmedi: mevcut dil kalır */
+      })
   }
 
   useEffect(() => {
-    document.documentElement.lang = lang
-  }, [lang])
+    belgeyeYaz(etkin)
+  }, [etkin])
 
   // Ülkeye göre dil — yalnızca kullanıcı henüz kendi seçimini yapmadıysa.
   useEffect(() => {
@@ -80,12 +156,13 @@ export function LanguageProvider({ children }) {
     const controller = new AbortController()
 
     ulkeKodu(controller.signal)
-      .then((loc) => {
+      .then(async (loc) => {
         if (!loc) return
         // Bilinen ülke kendi dilini, bilinmeyen ülke İngilizceyi alır.
         const hedef = COUNTRY_LANG[loc] || 'en'
+        if (!(await loadLocale(hedef)) || controller.signal.aborted) return
         // Seçim değil tespit: localStorage'a yazılmaz, kullanıcı istediğinde
-        // düğmeyle değiştirebilsin ve bir sonraki ziyarette yine ülkesi geçerli olsun.
+        // seçiciyle değiştirebilsin ve bir sonraki ziyarette yine ülkesi geçerli olsun.
         setLangState((mevcut) => (mevcut === hedef ? mevcut : hedef))
       })
       .catch(() => {
@@ -95,9 +172,18 @@ export function LanguageProvider({ children }) {
     return () => controller.abort()
   }, [])
 
-  const value = { lang, setLang, t: translations[lang] }
+  const value = { lang: etkin, setLang, t: translations[etkin] }
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>
+}
+
+/* Ülkeyi kendi origin'imizden okuruz: Cloudflare her sitede /cdn-cgi/trace
+   sunar ve `loc=XX` satırında ziyaretçinin ülkesini verir. Üçüncü taraf bir
+   IP servisine istek gitmez, ziyaretçinin IP'si dışarı çıkmaz. */
+async function ulkeKodu(signal) {
+  const res = await fetch('/cdn-cgi/trace', { signal })
+  if (!res.ok) return null // yerel geliştirmede bu uç nokta yok
+  return res.text().then((t) => t.match(/^loc=([A-Z]{2})$/m)?.[1] || null)
 }
 
 export function useLanguage() {

@@ -253,9 +253,11 @@ function CalibTour({ lang, c, onClose }) {
  * ölç" de öyle: uygulamanın 19 ölçüsü gerçek karelerle tek tek (25.10.2026).
  * Sayfanın birincil butonları değişmez; buradaki Play bağlantısı ikincildir.
  */
-export default function BendiqGuide({ lang }) {
-  const g = bendiqGuide[lang] || bendiqGuide.fr
-  const mm = bendiqMeasure[lang] || bendiqMeasure.fr
+export default function BendiqGuide({ lang, note = '' }) {
+  // lang = kılavuzun kendi dili (fr/en/tr); ek dilde sayfa İngilizcesini verir
+  // ve ziyaretçinin dilindeki notu (note) başlığın altına koyar.
+  const g = bendiqGuide[lang] || bendiqGuide.en
+  const mm = bendiqMeasure[lang] || bendiqMeasure.en
   const [ch, setCh] = useState(0)
   const [sc, setSc] = useState(0)
   const [tour, setTour] = useState(null)
@@ -287,6 +289,8 @@ export default function BendiqGuide({ lang }) {
   return (
     <section className="section" data-surface="base" aria-labelledby="bq-guide" id="kilavuz">
       <div className="container">
+        {note && <p className="lang-note lang-note--top">{note}</p>}
+        <div lang={lang}>
         <SectionHead id="bq-guide" eyebrow={g.head.eyebrow} title={g.head.title} sub={g.head.sub} />
 
         <div className="bq-tabs" role="tablist" aria-label={g.ui.tabs} onKeyDown={onTabKey}>
@@ -400,9 +404,14 @@ export default function BendiqGuide({ lang }) {
             <Icon name="arrow-up-right" size={16} className="btn__icon" />
           </a>
         </div>
+        </div>
       </div>
 
-      {tour && <CalibTour lang={lang} c={tour === 'measure' ? mm : g.calib} onClose={closeTour} key={tour} />}
+      {tour && (
+        <div lang={lang}>
+          <CalibTour lang={lang} c={tour === 'measure' ? mm : g.calib} onClose={closeTour} key={tour} />
+        </div>
+      )}
     </section>
   )
 }

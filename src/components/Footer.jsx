@@ -6,6 +6,7 @@ import Logo from './Logo.jsx'
 import Icon from './Icon.jsx'
 import { SOCIAL_PROFILES, CONTACT_EMAIL } from '../content/links.js'
 import { BENDIQ_PATH } from '../content/bendiqPage.js'
+import { contentLang } from '../i18n/locales.js'
 
 /**
  * Sosyal hesaplar tek yerden yönetilir: src/content/links.js.
@@ -23,7 +24,8 @@ const SOCIAL_LINKS = [
 
 export default function Footer() {
   const { lang, t } = useLanguage()
-  const blogLabels = BLOG_LABELS[lang] || BLOG_LABELS.tr
+  const blogLabels = BLOG_LABELS[lang] || BLOG_LABELS.en
+  const postLang = contentLang(lang) // yazılar fr/en/tr; ek dilde İngilizcesi
 
   // Süreç ayrı bölüm olmaktan çıkıp Çalışma biçimi içine girdi.
   // BENDIQ ilk sırada, kendi sayfasına gider (kullanıcı kararı 15.11.2026);
@@ -90,14 +92,16 @@ export default function Footer() {
             <h2 className="footer__col-title">{blogLabels.section}</h2>
             <ul className="footer__list footer__posts">
               {sonYazilar.map((post) => {
-                const yerel = post[lang] || post.tr
+                const yerel = post[postLang] || post.en
                 return (
                   <li key={post.slug}>
                     <Link to={`/blog/${post.slug}`}>
                       <time className="footer__post-date" dateTime={post.date}>
                         {post.date}
                       </time>
-                      <span className="footer__post-title">{yerel.title}</span>
+                      <span className="footer__post-title" lang={postLang !== lang ? postLang : undefined}>
+                        {yerel.title}
+                      </span>
                     </Link>
                   </li>
                 )

@@ -185,14 +185,26 @@
   }
 }
 
+/* 16 dil: görünen yüz (küre + kod) ve üstünde saydam yerel <select>.
+   Tıklama/dokunma doğrudan kutuya gider; odak halkası yüze çizilir. */
 .lang {
-  display: flex;
+  position: relative;
+  display: inline-flex;
   align-items: center;
-  gap: 2px;
-  padding: 3px;
+  gap: var(--space-1);
+  height: 36px;
+  padding-inline: var(--space-3);
   border-radius: var(--r-full);
   border: 1px solid var(--border);
   background: var(--surface-2);
+  color: var(--nav-fg);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease-out);
 }
 
 .nav[data-solid='false'] .lang {
@@ -202,30 +214,50 @@
   -webkit-backdrop-filter: blur(12px);
 }
 
-.lang__btn {
-  min-width: 38px;
-  height: 30px;
-  padding-inline: var(--space-2);
-  border-radius: var(--r-full);
-  font-family: var(--font-mono);
-  font-size: var(--fs-2xs);
-  font-weight: var(--fw-medium);
-  letter-spacing: 0.04em;
-  color: var(--nav-fg);
-  transition:
-    background-color var(--dur-fast) var(--ease-out),
-    color var(--dur-fast) var(--ease-out);
-}
-
-.lang__btn:hover {
+.lang:hover {
   color: var(--nav-fg-strong);
 }
 
-/* Neon dolgu koyu metin ister (beyazla 2,7:1). */
-.lang__btn[aria-pressed='true'] {
-  background: var(--brand-600);
-  color: var(--brand-contrast);
-  box-shadow: var(--shadow-xs);
+.lang:focus-within {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+.lang__globe {
+  flex: 0 0 auto;
+}
+
+.lang__chev {
+  flex: 0 0 auto;
+  transform: rotate(90deg);
+  opacity: 0.7;
+}
+
+/* 16 px: iOS Safari daha küçük yazılı alana odaklanınca sayfayı büyütür. */
+.lang__select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  font-size: 16px;
+  appearance: none;
+}
+
+/* Çekmecede tam genişlik, dilin kendi adıyla. */
+.lang--wide {
+  justify-content: flex-start;
+  height: 48px;
+  padding-inline: var(--space-4);
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  letter-spacing: normal;
+}
+
+.lang--wide .lang__current {
+  flex: 1 1 auto;
+  text-align: start;
 }
 
 /* ---------- Hamburger ---------- */
@@ -1398,9 +1430,8 @@ a.contact-detail:hover {
     font-size: 1rem;
   }
 
-  .lang__btn {
-    min-width: 32px;
-    padding-inline: var(--space-1);
+  .nav__right .lang {
+    padding-inline: var(--space-2);
   }
 }
 
@@ -2344,4 +2375,26 @@ a.contact-detail:hover {
 .project-card:not(.project-card--featured) .project-card__platforms,
 .project-card:not(.project-card--featured) .project-card__platform-shot {
   display: none;
+}
+
+/* ------------------------------------------------------------
+   Ek diller (locales.js): içerik İngilizce gösterildiğinde not
+   ------------------------------------------------------------ */
+.lang-note {
+  margin: var(--space-4) 0 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px dashed var(--border);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-xs);
+  line-height: var(--lh-normal);
+  color: var(--text-muted);
+}
+
+.lang-note--top {
+  margin: 0 0 var(--space-6);
+}
+
+/* Arapça sağdan sola: ileri/dış bağlantı okları aynalanır. */
+[dir='rtl'] .btn__icon {
+  transform: scaleX(-1);
 }

@@ -19,6 +19,7 @@ import Reveal from './Reveal.jsx'
 import SectionHead from './SectionHead.jsx'
 import Icon from './Icon.jsx'
 import BendiqGuide from './BendiqGuide.jsx'
+import { contentLang } from '../i18n/locales.js'
 
 /** Dışarı (mağazaya) giden bağlantı: yeni sekme, ok ikonu. */
 function StoreLink({ href, className, children }) {
@@ -84,7 +85,9 @@ function isAppleMobile() {
  */
 export default function BendiqPage() {
   const { lang } = useLanguage()
-  const p = bendiqPage[lang] || bendiqPage.fr
+  const p = bendiqPage[lang] || bendiqPage.en
+  // Uygulama ekran görüntüleri ve kılavuz yalnız fr/en/tr: ek dilde İngilizcesi.
+  const shotLang = contentLang(lang)
 
   // Başlığın sahibi rota (bkz. hooks/useDocumentMeta.js).
   useDocumentMeta(p.meta?.title, p.meta?.description)
@@ -136,7 +139,7 @@ export default function BendiqPage() {
             <figure className="device">
               <img
                 className="device__screen bq-shot"
-                src={shotSrc(lang, BENDIQ_SHOTS[0])}
+                src={shotSrc(shotLang, BENDIQ_SHOTS[0])}
                 alt={p.hero.shotAlt}
                 width={SHOT_W}
                 height={SHOT_H}
@@ -150,7 +153,7 @@ export default function BendiqPage() {
       </section>
 
       {/* ---------- Kullanım kılavuzu: hero'nun hemen altında (kullanıcı isteği 25.10) ---------- */}
-      <BendiqGuide lang={lang} />
+      <BendiqGuide lang={shotLang} note={shotLang !== lang ? p.guideLangNote : ''} />
 
       {/* ---------- Almazsa ne kaybeder ---------- */}
       <section className="section" data-surface="raise" aria-labelledby="bq-cost">
@@ -259,7 +262,7 @@ export default function BendiqPage() {
               </div>
               <img
                 className="bq-platform__shot"
-                src={winShotSrc(lang)}
+                src={winShotSrc(shotLang)}
                 alt={pf.windows.shotAlt}
                 width={WIN_SHOT_W}
                 height={WIN_SHOT_H}

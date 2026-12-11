@@ -5,14 +5,17 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
 import { blogPostTitle } from '../content/brand.js'
 import { posts } from '../content/blog.js'
 import { BLOG_LABELS } from './BlogShared.jsx'
+import { contentLang } from '../i18n/locales.js'
 import Icon from './Icon.jsx'
 
 export default function BlogPost() {
   const { slug } = useParams()
   const { lang, t } = useLanguage()
   const post = posts.find((p) => p.slug === slug)
-  const localized = post ? post[lang] || post.tr : null
-  const labels = BLOG_LABELS[lang] || BLOG_LABELS.tr
+  // Yazılar fr/en/tr: ek dilde İngilizcesi gösterilir ve bu açıkça yazılır.
+  const cl = contentLang(lang)
+  const localized = post ? post[cl] || post.en : null
+  const labels = BLOG_LABELS[lang] || BLOG_LABELS.en
 
   // SEO: başlık ve açıklama yazıya ve dile göre güncellenir.
   // Yazı bulunamazsa (veya o dilde metni yoksa) BOŞ BIRAKILMAZ — sitenin
@@ -34,7 +37,9 @@ export default function BlogPost() {
           {labels.back}
         </Link>
 
-        <article>
+        {cl !== lang && labels.langNote && <p className="lang-note">{labels.langNote}</p>}
+
+        <article lang={cl}>
           <header style={{ marginBottom: 'var(--space-10)' }}>
             <time className="post-card__date" dateTime={post.date}>
               {post.date}

@@ -71,6 +71,9 @@ export const bendiqPage = {
       description:
         "Développé et perte au pli calibrés sur votre presse plieuse, ordre de pliage, contrôle de collision 4D, DXF, gabarit 1:1 et PDF. Sur Android, iPhone, iPad, Windows et Linux. Essai gratuit sans carte sur Android, iPhone et Windows.",
     },
+    /* Ek dillerde kılavuz İngilizce gösterilir; bu satır onu söyler. Kılavuz
+       fr/en/tr'de kendi dilinde olduğu için burada boş (gösterilmez). */
+    guideLangNote: '',
     hero: {
       news: 'Nouveau : BENDIQ sur Linux · iPhone et iPad · nouvelle interface Windows',
       eyebrow: 'BENDIQ · Pour les opérateurs de presse plieuse',
@@ -223,6 +226,7 @@ export const bendiqPage = {
       description:
         'Flat pattern and bend deduction calibrated on your own press brake, bend sequence, 4D collision check, DXF, 1:1 template and PDF. On Android, iPhone, iPad, Windows and Linux. Free trial with no card on Android, iPhone and Windows.',
     },
+    guideLangNote: '',
     hero: {
       news: 'New: BENDIQ on Linux · iPhone and iPad · new Windows interface',
       eyebrow: 'BENDIQ · Built for press brake operators',
@@ -375,6 +379,7 @@ export const bendiqPage = {
       description:
         'Kendi abkantınıza kalibre edilmiş açınım ve büküm payı, büküm sırası, 4D çarpışma kontrolü, DXF, 1:1 şablon ve PDF. Android, iPhone, iPad, Windows ve Linux’ta. Android, iPhone ve Windows’ta kartsız ücretsiz deneme.',
     },
+    guideLangNote: '',
     hero: {
       news: 'Yeni: BENDIQ artık Linux’ta · iPhone ve iPad · Windows’ta yeni arayüz',
       eyebrow: 'BENDIQ · Abkant operatörleri için',

@@ -4,10 +4,11 @@ import { blogListTitle } from '../content/brand.js'
 import { posts } from '../content/blog.js'
 import Reveal from './Reveal.jsx'
 import { PostCard, BLOG_LABELS } from './BlogShared.jsx'
+import { CORE_LANGS } from '../i18n/locales.js'
 
 export default function BlogList() {
   const { lang, t } = useLanguage()
-  const labels = BLOG_LABELS[lang] || BLOG_LABELS.tr
+  const labels = BLOG_LABELS[lang] || BLOG_LABELS.en
 
   // /blog kendi statik <title>'ıyla sunuluyor (scripts/prerender.mjs).
   // Ziyaretçi SPA içinde bu sayfaya geldiğinde aynı başlığı kendi dilinde
@@ -24,6 +25,7 @@ export default function BlogList() {
             <span className="eyebrow">{labels.section}</span>
             <h1 className="section-title">{t.sections.blog.title}</h1>
             <p className="section-sub">{t.sections.blog.sub}</p>
+            {!CORE_LANGS.includes(lang) && labels.langNote && <p className="lang-note">{labels.langNote}</p>}
           </div>
         </Reveal>
 

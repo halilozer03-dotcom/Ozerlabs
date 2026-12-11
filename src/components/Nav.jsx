@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
-import { languages } from '../i18n/translations.js'
+import { LOCALES, localeOf } from '../i18n/locales.js'
 import { useScrolled, useActiveSection, useBodyScrollLock } from '../hooks/useScrollState.js'
 import Logo from './Logo.jsx'
 import Icon from './Icon.jsx'
@@ -61,20 +61,30 @@ export default function Nav() {
   const isCurrent = (item) =>
     item.path ? location.pathname.startsWith(item.path) : isHome && activeSection === item.section
 
-  const langSwitch = (
-    <div className="lang" role="group" aria-label="Language">
-      {languages.map((l) => (
-        <button
-          key={l.code}
-          type="button"
-          className="lang__btn"
-          onClick={() => setLang(l.code)}
-          aria-pressed={l.code === lang}
-        >
-          {l.label}
-        </button>
-      ))}
-    </div>
+  /* 16 dil (locales.js): düğme dizisi sığmaz, yerel seçim kutusu kullanılır —
+     telefonda işletim sisteminin kendi listesi açılır, klavye ve ekran okuyucu
+     desteği hazır gelir. Görünen yüz: küre + dil kodu (başlıkta) ya da dilin
+     kendi adı (çekmecede); kutu bu yüzün üstünde görünmez durur. */
+  const langSwitch = (wide) => (
+    <label className={`lang${wide ? ' lang--wide' : ''}`}>
+      <Icon name="globe" size={15} className="lang__globe" />
+      <span className="lang__current" aria-hidden="true">
+        {wide ? localeOf(lang).label : lang.toUpperCase()}
+      </span>
+      <Icon name="chevron-right" size={14} className="lang__chev" />
+      <select
+        className="lang__select"
+        value={lang}
+        onChange={(e) => setLang(e.target.value)}
+        aria-label={t.nav.language}
+      >
+        {LOCALES.map((l) => (
+          <option key={l.code} value={l.code} lang={l.html}>
+            {l.label}
+          </option>
+        ))}
+      </select>
+    </label>
   )
 
   return (
@@ -99,7 +109,7 @@ export default function Nav() {
           </nav>
 
           <div className="nav__right">
-            {langSwitch}
+            {langSwitch(false)}
 
             <Link
               to={{ pathname: '/', hash: '#iletisim' }}
@@ -158,7 +168,7 @@ export default function Nav() {
             ))}
 
             <div className="drawer__foot">
-              {langSwitch}
+              {langSwitch(true)}
               <Link
                 to={{ pathname: '/', hash: '#iletisim' }}
                 className="btn btn--primary btn--full"

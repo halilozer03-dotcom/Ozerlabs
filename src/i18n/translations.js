@@ -25,6 +25,7 @@ export const translations = {
       close: 'Fermer le menu',
       home: "Retour à l'accueil",
       skip: 'Aller au contenu',
+      language: 'Langue du site',
     },
     eyebrow: {
       brand: { label: 'Marque', value: 'OzerLabs' },
@@ -197,6 +198,7 @@ export const translations = {
         { label: 'E-mail', value: 'contact@ozerlabs.com', icon: 'mail' },
         { label: 'Localisation', value: 'Lyon, France', icon: 'map-pin' },
         { label: 'Réponse', value: '1-2 jours ouvrés', icon: 'clock' },
+        { label: 'Nous répondons en', value: 'français, anglais ou turc', icon: 'globe' },
       ],
       form: { budget: 'Budget estimé', budgetOptions: ['Je ne sais pas encore', 'Moins de 1 000 €', '1 000 – 5 000 €', '5 000 – 15 000 €', 'Plus de 15 000 €'], name: 'Nom', email: 'E-mail', message: 'Message', submit: 'Envoyer', namePlaceholder: 'Votre nom', emailPlaceholder: 'vous@exemple.com', messagePlaceholder: 'Que voulez-vous construire ?' },
       status: {
@@ -238,6 +240,7 @@ export const translations = {
       close: 'Close menu',
       home: 'Back to home',
       skip: 'Skip to content',
+      language: 'Site language',
     },
     eyebrow: {
       brand: { label: 'Brand', value: 'OzerLabs' },
@@ -410,6 +413,7 @@ export const translations = {
         { label: 'Email', value: 'contact@ozerlabs.com', icon: 'mail' },
         { label: 'Location', value: 'Lyon, France', icon: 'map-pin' },
         { label: 'Response', value: '1-2 business days', icon: 'clock' },
+        { label: 'We reply in', value: 'French, English or Turkish', icon: 'globe' },
       ],
       form: { budget: 'Budget range', budgetOptions: ['Not sure yet', 'Under €1,000', '€1,000 – €5,000', '€5,000 – €15,000', 'Over €15,000'], name: 'Name', email: 'Email', message: 'Message', submit: 'Send', namePlaceholder: 'Your name', emailPlaceholder: 'you@example.com', messagePlaceholder: 'What do you want to build?' },
       status: {
@@ -451,6 +455,7 @@ export const translations = {
       close: 'Menüyü kapat',
       home: 'Ana sayfaya dön',
       skip: 'İçeriğe atla',
+      language: 'Site dili',
     },
     eyebrow: {
       brand: { label: 'Marka', value: 'OzerLabs' },
@@ -623,6 +628,7 @@ export const translations = {
         { label: 'E-posta', value: 'contact@ozerlabs.com', icon: 'mail' },
         { label: 'Konum', value: 'Lyon, Fransa', icon: 'map-pin' },
         { label: 'Yanıt', value: '1-2 iş günü', icon: 'clock' },
+        { label: 'Yanıt dili', value: 'Fransızca, İngilizce veya Türkçe', icon: 'globe' },
       ],
       form: { budget: 'Bütçe aralığı', budgetOptions: ['Henüz bilmiyorum', '1.000 € altı', '1.000 – 5.000 €', '5.000 – 15.000 €', '15.000 € üzeri'], name: 'İsim', email: 'E-posta', message: 'Mesaj', submit: 'Gönder', namePlaceholder: 'Adın', emailPlaceholder: 'sen@ornek.com', messagePlaceholder: 'Ne yapmak istiyorsun?' },
       status: {
@@ -644,8 +650,6 @@ export const translations = {
   },
 }
 
-export const languages = [
-  { code: 'fr', label: 'FR' },
-  { code: 'en', label: 'EN' },
-  { code: 'tr', label: 'TR' },
-]
+/* Dil listesi ve ek dillerin (de, es, it …) paketleri: src/i18n/locales.js,
+   src/i18n/extra/<kod>.js. Ek dil dosyaları bu dosyayla AYNI şemayı taşır
+   (prerender.mjs 5. denetim). */

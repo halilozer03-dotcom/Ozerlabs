@@ -33,8 +33,10 @@ güncellenir.
 | Sayfalar | `/` (yedi bölüm) · `/blog` · `/blog/:slug`; eski slug kalıcı yönlendirmede |
 | İletişim | `mailto:` ile — sunucu yok, form verisi hiçbir yere gönderilmez |
 
-Ana sayfa sırası: Hero → TechStrip → METALIQ (`#metaliq`) → Hizmetler →
-Projeler → Çalışma biçimi → Kapsam → İletişim → Footer.
+Ana sayfa sırası (2026-11-15, kullanıcı: "BENDIQ'i eskisi gibi ön plana al"):
+Hero (görsel BENDIQ) → Projeler (öne çıkan kart BENDIQ) → Hizmetler →
+METALIQ (`#metaliq`) → Çalışma biçimi → Kapsam → İletişim → Footer.
+Menüde ve footer'da BENDIQ ilk öğe (`/bendiq`). Zemin ritmi değişmedi.
 
 ## 2. Ticari zincir — her değişiklik bunun bir halkasına dokunur
 
@@ -60,8 +62,10 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
   (`Projects.jsx`). Tasarım aşamasındaki iş yayındaymış gibi gösterilmez.
 - Hero görseli gerçek BENDIQ ekranı; eski uydurma maket pano kaldırıldı
   (`HeroVisual.jsx`).
-- Teknoloji şeridi proje `meta` alanlarından türetilir, elle yazılmaz
-  (`TechStrip.jsx`).
+- **Teknoloji yığını yazılmaz (2026-10-25, kullanıcı):** "teslim ettiğimiz projelerin
+  arkasındaki teknolojiler" şeridi kopyalayana yol gösterdiği için kaldırıldı (`TechStrip.jsx`
+  silindi); proje kartı `meta` yalnız yılı taşır, hizmet metninde ve blogda çerçeve/servis
+  adı (React, Capacitor, Supabase…) geçmez. Yeni içerikte de yığın adı yazılmaz.
 - Hero güven göstergeleri sitede zaten var olan bilgilerden gelir; yeni ve
   doğrulanamaz iddia eklenmez (`Hero.jsx`).
 - **Google puanı göstergesi (2026-08-23):** dördüncü güven göstergesi gerçek
@@ -98,8 +102,9 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
 
 **Bağlantısız ürün — ana sayfa bölümü `#metaliq` (2026-10-07, kullanıcı kararı)**
 - Ücretli verilecek ürün (**METALIQ**, eski adı "CIMS CAD") canlı adrese
-  **bağlanmaz**. Tanıtım hero'nun hemen altında ayrı bölümdür
-  (`Metaliq.jsx`, `data-surface="raise"`), nav'da ilk öğe. Projeler kartı
+  **bağlanmaz**. Tanıtım ayrı bölümdür (`Metaliq.jsx`, `data-surface="raise"`);
+  07.10–15.11 hero'nun altında ve nav'da ilkti, 15.11'den beri Hizmetler'in
+  altında, BENDIQ öne alındı (kullanıcı kararı). Projeler kartı
   `anchor: 'metaliq'` taşır ve bölüme iner. İlk sürümdeki açılır pencere
   (ProjectShowcase) kaldırıldı: kullanıcı tanıtımı eksik ve geride buldu.
 - **Ana mesaj (kullanıcı):** basit bir 3D görsel değil — atölyeye giden
@@ -310,9 +315,10 @@ kırar** (üçü de bozularak test edildi):
 3. `read_console_messages` (hata var mı) + `read_page` (içerik ve yapı).
 4. **Üç dilde** kontrol: fr, en, tr. Dil düğmesiyle geçilir.
 5. Etkileşim değiştiyse: çekmece aç/kapa, Escape, form gönderimi.
-6. `resize_window` **kullanma** — cihaz öykünmesi açıp hayalet görüntü
-   üretiyor; responsive bakılacaksa sekme yeniden açılır.
-7. Görsel değişiklikte ekran görüntüsü ile kanıtla.
+6. Mobil görünüm kendi ekranında telefon modunda: `resize_window`
+   `width: 384, height: 832`, iş bitince `preset: "desktop"`; hayalet görüntü
+   olursa `tabs_close` + `preview_start` (2026-10-23, `memory/test-ve-dogrulama-duzeni.md`).
+7. Ekran görüntüsü yalnız kritik görsel kanıtta; iş bitince silinir.
 
 Test edilmediyse "doğrulandı" denmez. Ölçülmediyse "hızlandı / iyileşti /
 dönüşüm arttı" denmez.

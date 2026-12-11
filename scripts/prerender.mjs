@@ -81,7 +81,37 @@ const shell = await readFile(join(DIST, 'index.html'), 'utf8')
 const blogSection = translations[LANG].sections.blog
 
 const REPO = join(HERE, '..')
-const LANGS = ['fr', 'en', 'tr']
+
+/* Diller (src/i18n/locales.js). LANGS = sitenin 16 dili: metin şeması hepsinde
+   aynı olmalı. CORE = kendi görselleri, kılavuzu ve blog yazıları olan fr/en/tr;
+   ek diller bunlarda İngilizceye düşer, o yüzden dosya denetimleri yalnız CORE'da.
+   Ek dil paketleri tarayıcıda ayrı parça olarak yüklenir; burada hepsi okunup
+   aynı sözlüklere eklenir ki şema denetimleri onları da görsün. */
+const { LANG_CODES, CORE_LANGS, EXTRA_LANGS } = await import(
+  new URL('../src/i18n/locales.js', import.meta.url).href
+)
+const { bendiqPage, BENDIQ_PATH, BENDIQ_SHOTS } = await import(
+  new URL('../src/content/bendiqPage.js', import.meta.url).href
+)
+const { BLOG_LABELS } = await import(new URL('../src/content/blogLabels.js', import.meta.url).href)
+const LANGS = LANG_CODES
+const ekKaynaklar = []
+for (const l of EXTRA_LANGS) {
+  const yol = join(REPO, 'src', 'i18n', 'extra', `${l}.js`)
+  let mod
+  try {
+    mod = await import(new URL(`../src/i18n/extra/${l}.js`, import.meta.url).href)
+  } catch (e) {
+    throw new Error(`prerender: ek dil paketi src/i18n/extra/${l}.js yüklenemedi — ${e.message}`)
+  }
+  for (const alan of ['site', 'bendiq', 'blog']) {
+    if (!mod[alan]) throw new Error(`prerender: src/i18n/extra/${l}.js "${alan}" dışa aktarmıyor`)
+  }
+  translations[l] = mod.site
+  bendiqPage[l] = mod.bendiq
+  BLOG_LABELS[l] = mod.blog
+  ekKaynaklar.push(await readFile(yol, 'utf8'))
+}
 
 /* ---------------------------------------------------------------------
    DERLEME DENETİMLERİ
@@ -90,12 +120,12 @@ const LANGS = ['fr', 'en', 'tr']
    Aşağıdaki denetimler, derlemeyi KIRMADAN yanlış çalışabilecek hataları
    kapatır — sessiz yanlış çıktı üretilmez:
      1. index.html'in marka adı brand.js ile ayrışması
-     2. üç dilden birinin marka yazımını kaçırması
+     2. 16 dilden birinin marka yazımını kaçırması
      3. eski "Ozer Labs" yazımının kaynakta kalması
      4. ana sayfanın fr <head> metninin translations.fr.meta ile ayrışması
-     5. üç dilin anahtar/tip şemasının ayrışması (ör. bir dilde meta'nın
+     5. 16 dilin anahtar/tip şemasının ayrışması (ör. bir dilde meta'nın
         eksik olması -> o dilde sekme başlığı sessizce güncellenmez)
-     6. bir blog yazısının bir dilde eksik olması
+     6. bir blog yazısının fr/en/tr'den birinde eksik olması
      7. sitede gösterilen sosyal profillerle JSON-LD sameAs'in ayrışması
    --------------------------------------------------------------------- */
 
@@ -132,7 +162,7 @@ const metinKaynaklari = await Promise.all([
   readFile(join(REPO, 'src', 'i18n', 'translations.js'), 'utf8'),
   readFile(join(REPO, 'src', 'content', 'blog.js'), 'utf8'),
 ])
-const eskiYazim = metinKaynaklari.join('\n').match(/Ozer\s+Labs/gi)
+const eskiYazim = [...metinKaynaklari, ...ekKaynaklar].join('\n').match(/Ozer\s+Labs/gi)
 if (eskiYazim) {
   throw new Error(
     `prerender: eski marka yazımı kalmış (${eskiYazim.length} yer) — translations.js / blog.js içinde "${BRAND}" kullanın`,
@@ -195,7 +225,7 @@ for (const l of LANGS.filter((x) => x !== LANG)) {
      prerender yalnızca fr'yi okur, o dilde okuyan ziyaretçi ise yarım bir
      sayfa görürdü. */
 for (const p of posts) {
-  for (const l of LANGS) {
+  for (const l of CORE_LANGS) {
     for (const alan of ['title', 'excerpt', 'content']) {
       const v = p[l]?.[alan]
       if (typeof v !== 'string' || !v.trim()) {
@@ -271,9 +301,6 @@ for (const pr of SOCIAL_PROFILES.filter((x) => x.footer)) {
      kendi dosyasında (src/content/bendiqPage.js) durduğu için 5. denetim onu
      görmez; aynı karşılaştırma burada yapılır. Görsel sayısı da kare listesiyle
      eşleşmeli: eksik alt metin sessizce boş kalırdı. */
-const { bendiqPage, BENDIQ_PATH, BENDIQ_SHOTS } = await import(
-  new URL('../src/content/bendiqPage.js', import.meta.url).href
-)
 const bqRef = sekil(bendiqPage[LANG])
 for (const l of LANGS) {
   if (!bendiqPage[l]) throw new Error(`prerender: bendiqPage.${l} yok`)
@@ -284,6 +311,18 @@ for (const l of LANGS) {
       `prerender: bendiqPage.${l} şekli ${LANG} ile ayrışıyor — eksik/farklı: ${bqRef.filter((x) => !curSet.has(x)).join(', ')}`,
     )
   }
+  // Ek dilde kılavuz İngilizce gösterilir: bunu söyleyen not boş olamaz.
+  if (!CORE_LANGS.includes(l) && !bendiqPage[l].guideLangNote.trim()) {
+    throw new Error(`prerender: bendiqPage.${l}.guideLangNote boş — ek dilde kılavuzun İngilizce olduğu yazılmalı`)
+  }
+  // Ana sayfa BENDIQ kartındaki Windows karesi her dilde var olan bir dosyayı göstermeli.
+  const kare = translations[l].projects[0].platformShot
+  try {
+    await readFile(join(REPO, 'public', kare))
+  } catch {
+    throw new Error(`prerender: translations.${l} BENDIQ kartı karesi yok: public${kare}`)
+  }
+  if (!CORE_LANGS.includes(l)) continue
   // win = Windows yeni arayüz karesi (platform kartı + ana sayfa BENDIQ kartı).
   for (const key of [...BENDIQ_SHOTS, 'win']) {
     try {
@@ -300,7 +339,7 @@ for (const l of LANGS) {
 const { bendiqGuide, GUIDE_DIAGRAMS } = await import(new URL('../src/content/bendiqGuide.js', import.meta.url).href)
 const { GUIDE_MARKERS } = await import(new URL('../src/content/bendiqGuideMarkers.js', import.meta.url).href)
 const gRef = sekil(bendiqGuide[LANG])
-for (const l of LANGS) {
+for (const l of CORE_LANGS) {
   const gl = bendiqGuide[l]
   if (!gl) throw new Error(`prerender: bendiqGuide.${l} yok`)
   if (sekil(gl).join('|') !== gRef.join('|')) throw new Error(`prerender: bendiqGuide.${l} şekli ${LANG} ile ayrışıyor`)
@@ -331,7 +370,7 @@ for (const l of LANGS) {
    birebir (uygulamanın 19 adımı + açılış + doğrulama). */
 const { bendiqMeasure, MEASURE_SHOTS } = await import(new URL('../src/content/bendiqMeasure.js', import.meta.url).href)
 const mRef = sekil(bendiqMeasure[LANG])
-for (const l of LANGS) {
+for (const l of CORE_LANGS) {
   const ml = bendiqMeasure[l]
   if (!ml) throw new Error(`prerender: bendiqMeasure.${l} yok`)
   if (sekil(ml).join('|') !== mRef.join('|')) throw new Error(`prerender: bendiqMeasure.${l} şekli ${LANG} ile ayrışıyor`)
@@ -345,6 +384,15 @@ for (const l of LANGS) {
       throw new Error(`prerender: public/bendiq/kilavuz/${l}/${k}.webp yok`)
     }
   }
+}
+
+/* 11. denetim — blog arayüz metinleri 16 dilde aynı anahtarlarla; ek dilde
+   yazının İngilizce olduğunu söyleyen not boş olamaz. */
+const blRef = sekil(BLOG_LABELS[LANG])
+for (const l of LANGS) {
+  if (!BLOG_LABELS[l]) throw new Error(`prerender: BLOG_LABELS.${l} yok`)
+  if (sekil(BLOG_LABELS[l]).join('|') !== blRef.join('|')) throw new Error(`prerender: BLOG_LABELS.${l} şekli ${LANG} ile ayrışıyor`)
+  if (!CORE_LANGS.includes(l) && !BLOG_LABELS[l].langNote.trim()) throw new Error(`prerender: BLOG_LABELS.${l}.langNote boş`)
 }
 
 /* Dizine girmesi istenen rotalar — sitemap de bu listeden üretilir. */

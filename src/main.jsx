@@ -1,6 +1,7 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
+import { preloadInitialLang } from './i18n/LanguageContext.jsx'
 import './index.css'
 
 // Beliren-içerik animasyonunun başlangıç (gizli) hâlini yalnızca JS
@@ -10,8 +11,12 @@ if (typeof IntersectionObserver !== 'undefined') {
 }
 
 // Dil sağlayıcısı App içinde kuruluyor — burada ikinci kez sarmalamaya gerek yok.
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>,
-)
+// Ziyaretçinin dili ek dillerden biriyse (de, ja …) paketi ilk çizimden önce
+// iner; fr/en/tr ana pakette olduğu için beklemeden çizilir.
+preloadInitialLang().finally(() => {
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>,
+  )
+})
