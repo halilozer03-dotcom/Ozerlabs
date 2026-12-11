@@ -96,7 +96,7 @@ export const bendiqGuide = {
             shot: 'g05_settings',
             title: 'Réglages',
             items: [
-              "Langue : 16 langues, appliquée tout de suite.",
+              "Langue : 18 langues, appliquée tout de suite.",
               'Matière : acier doux, galvanisé, inox 304 / 316, aluminium 1050 / 5754, Hardox.',
               "Épaisseur : une ligne en rouge est hors des limites catalogue de l'outil choisi.",
               "Machine : la presse dessinée en 4D. Elle ne change pas le calcul de la déduction.",
@@ -400,7 +400,7 @@ export const bendiqGuide = {
             shot: 'g05_settings',
             title: 'Settings',
             items: [
-              'Language: 16 languages, applied at once.',
+              'Language: 18 languages, applied at once.',
               'Material: mild steel, galvanised, stainless 304 / 316, aluminium 1050 / 5754, Hardox.',
               'Sheet Thickness: a row in red is outside the catalogue limits of the selected tool.',
               'Machine: the press brake drawn in 4D. It does not change the bend deduction.',
@@ -696,7 +696,7 @@ export const bendiqGuide = {
             shot: 'g05_settings',
             title: 'Ayarlar',
             items: [
-              'Dil: 16 dil, hemen uygulanır.',
+              'Dil: 18 dil, hemen uygulanır.',
               'Malzeme: DKP, galvaniz, paslanmaz 304 / 316, alüminyum 1050 / 5754, Hardox.',
               'Sac Kalınlığı: kırmızı satır, seçili takımın katalog sınırlarının dışındadır.',
               'Makine: 4D’de çizilen abkant. Büküm payı hesabını değiştirmez.',
