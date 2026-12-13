@@ -134,7 +134,7 @@ export const site = {
   sectionLabels: { about: "일하는 방식", services: "서비스", projects: "프로젝트", pricing: "범위", contact: "문의" },
   sections: {
     services: { title: "사업을 키우는 디지털 솔루션", sub: "랜딩 페이지부터 주문 시스템까지: 템플릿을 잘라 붙이지 않고 필요에 맞게 만듭니다." },
-    projects: { title: "납품 완료, 운영 중, 매일 사용", sub: "데모가 아닙니다. 실제 고객, 실제 사용자입니다.", statusLive: "운영 중", statusDesign: "개발 중", view: "프로젝트 보기", noLink: "고객 프로젝트", filterLabel: "프로젝트 필터", filterAll: "전체", filterIndustry: "산업", filterLocal: "지역 사업장", watch: "소개 보기" },
+    projects: { title: "납품 완료, 운영 중, 매일 사용", sub: "데모가 아닙니다. 실제 고객, 실제 사용자입니다.", statusLive: "운영 중", statusDesign: "개발 중", statusMaintenance: "점검 중", view: "프로젝트 보기", noLink: "고객 프로젝트", filterLabel: "프로젝트 필터", filterAll: "전체", filterIndustry: "산업", filterLocal: "지역 사업장", watch: "소개 보기" },
     why: { title: "코드를 쓰는 사람과 직접 이야기합니다", sub: "당신과 코드 사이에 에이전시는 없습니다. 네 단계로, 다음에 무엇이 오는지 항상 알 수 있습니다." },
     pricing: { title: "받게 될 것을 미리 말씀드립니다", sub: "프로젝트마다 범위가 다릅니다. 상담 후 고정 가격의 서면 견적을 드립니다." },
     blog: { title: "작업장 노트", sub: "실제 제품을 설계하고 납품하며 배운 것들." },
@@ -188,8 +188,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "장인과 소규모 사업자를 위한 전자 청구서: 견적, 선금, 최종 청구서와 대변 전표, EN 16931로 검증한 Factur-X 청구서, 회계사용 FEC 내보내기.", meta: ["2026"] },
     { tag: "고객 사이트 · WEB", title: "HD Auto", segments: ["local"], desc: "자동차 정비소 소개 사이트. 서비스 소개와 방문 예약.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "고객 사이트 · WEB", title: "Maison Fairouz", segments: ["local"], desc: "수제 중동 과자점의 3개 언어 소개 사이트. 작품 갤러리와 관리 화면 포함.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "소개 사이트 · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "론알프 지역 금속 가공·철물 공방의 소개 사이트: 대문, 울타리, 계단, 난간, 퍼걸러, 시공 사례 갤러리, 온라인 견적 요청.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "고객 사이트 · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "기업법 법률사무소 소개 사이트. 업무 분야와 사무소 위치.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "소개 사이트 · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "론알프 지역 금속 가공·철물 공방의 소개 사이트: 대문, 울타리, 계단, 난간, 퍼걸러, 철골 조립·해체, 시공 사례 갤러리, 온라인 견적 요청.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "고객 사이트 · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "기업법 법률사무소 소개 사이트. 업무 분야와 사무소 위치.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "만들고 싶은 것을 알려 주세요.",

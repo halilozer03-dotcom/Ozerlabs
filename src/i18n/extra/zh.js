@@ -133,7 +133,7 @@ export const site = {
   sectionLabels: { about: "工作方式", services: "服务", projects: "项目", pricing: "范围", contact: "联系" },
   sections: {
     services: { title: "助你业务增长的数字化方案", sub: "从落地页到点单系统：按你的需求打造，绝不从模板里裁出来。" },
-    projects: { title: "已交付、已上线、每天在用", sub: "不是演示：真实客户，真实用户。", statusLive: "已上线", statusDesign: "开发中", view: "查看项目", noLink: "客户项目", filterLabel: "筛选项目", filterAll: "全部", filterIndustry: "工业", filterLocal: "本地商户", watch: "观看介绍" },
+    projects: { title: "已交付、已上线、每天在用", sub: "不是演示：真实客户，真实用户。", statusLive: "已上线", statusDesign: "开发中", statusMaintenance: "维护中", view: "查看项目", noLink: "客户项目", filterLabel: "筛选项目", filterAll: "全部", filterIndustry: "工业", filterLocal: "本地商户", watch: "观看介绍" },
     why: { title: "你直接和写代码的人对话", sub: "你和代码之间没有代理公司。四个步骤，你总是知道下一步是什么。" },
     pricing: { title: "你能得到什么，事先说清楚", sub: "每个项目都有自己的范围。沟通之后，你会收到一份固定价格的书面报价。" },
     blog: { title: "车间笔记", sub: "我在设计和交付真实产品中学到的东西。" },
@@ -187,8 +187,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "面向手工业者和小企业的电子发票：报价、预付款、尾款发票和红字发票，按 EN 16931 校验的 Factur-X 发票，为会计导出 FEC。", meta: ["2026"] },
     { tag: "客户网站 · WEB", title: "HD Auto", segments: ["local"], desc: "汽车修理厂的展示网站，介绍服务项目并支持预约。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "客户网站 · WEB", title: "Maison Fairouz", segments: ["local"], desc: "一家手工东方甜点店的三语展示网站，带作品图库和管理后台。", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "展示网站 · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "罗讷-阿尔卑斯地区一家金属制品与锁具工坊的展示网站：大门、围栏、楼梯、栏杆和凉棚，已完成作品图库，以及在线询价。", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "客户网站 · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "一家商法律师事务所的展示网站，介绍执业领域和事务所位置。", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "展示网站 · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "罗讷-阿尔卑斯地区一家金属制品与锁具工坊的展示网站：大门、围栏、楼梯、栏杆和凉棚，钢结构安装与拆卸，已完成作品图库，以及在线询价。", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "客户网站 · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "一家商法律师事务所的展示网站，介绍执业领域和事务所位置。", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "告诉我们你想做什么。",

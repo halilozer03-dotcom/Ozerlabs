@@ -134,7 +134,7 @@ export const translations = {
     sectionLabels: { about: 'Méthode', services: 'Services', projects: 'Projets', pricing: 'Périmètre', contact: 'Contact' },
     sections: {
       services: { title: 'Des solutions numériques qui font grandir votre activité', sub: "De la vitrine au système de commande : construit pour votre besoin, jamais découpé dans un template." },
-      projects: { title: 'Livrés, en ligne, utilisés tous les jours', sub: 'Pas des démos : de vrais clients, de vrais utilisateurs.', statusLive: 'En ligne', statusDesign: 'En conception', view: 'Voir le projet', noLink: 'Projet client', filterLabel: 'Filtrer les projets', filterAll: 'Tous', filterIndustry: 'Industrie', filterLocal: 'Commerces locaux', watch: 'Voir la présentation' },
+      projects: { title: 'Livrés, en ligne, utilisés tous les jours', sub: 'Pas des démos : de vrais clients, de vrais utilisateurs.', statusLive: 'En ligne', statusDesign: 'En conception', statusMaintenance: 'En maintenance', view: 'Voir le projet', noLink: 'Projet client', filterLabel: 'Filtrer les projets', filterAll: 'Tous', filterIndustry: 'Industrie', filterLocal: 'Commerces locaux', watch: 'Voir la présentation' },
       why: { title: 'La personne à qui vous parlez écrit le code', sub: "Pas d'agence entre vous et le code. Quatre étapes, et vous savez d'avance ce qui vient." },
       pricing: { title: "Ce que vous obtenez, annoncé d'avance", sub: 'Chaque projet a son périmètre. Après un échange, vous recevez un devis écrit à prix fixe.' },
       blog: { title: "Notes de l'atelier", sub: "Ce que j'apprends en concevant et en livrant de vrais produits." },
@@ -188,8 +188,8 @@ export const translations = {
       { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: "Facturation électronique pour artisans et TPE : devis, acompte, solde et avoir, factures Factur-X vérifiées selon la norme EN 16931, export FEC pour le comptable.", meta: ['2026'] },
       { tag: 'SITE CLIENT · WEB', title: 'HD Auto', segments: ['local'], desc: 'Site vitrine pour un garage automobile, avec présentation des services et prise de rendez-vous.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
       { tag: 'SITE CLIENT · WEB', title: 'Maison Fairouz', segments: ['local'], desc: "Site vitrine trilingue pour une pâtisserie orientale artisanale, avec galerie de créations et espace admin.", meta: ['2026'], logo: '/brand/maison-fairouz.webp', url: 'https://maisonfairouz.com' },
-      { tag: 'SITE VITRINE · WEB', title: 'HM Metal', segments: ['industry', 'local'], logo: '/brand/hm-metal.webp', desc: "Site vitrine d'une métallerie-serrurerie en Rhône-Alpes : portails, clôtures, escaliers, garde-corps et pergolas, galerie de chantiers et demande de devis en ligne.", meta: ['2026'], url: 'https://hm-metal.fr' },
-      { tag: 'SITE CLIENT · WEB', title: 'Yürük Hukuk & Danışmanlık', segments: ['local'], desc: "Site vitrine pour un cabinet d'avocats spécialisé en droit commercial, avec présentation des domaines d'expertise et localisation.", meta: ['2026'], logo: 'https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png', url: 'https://yurukhukuk.com' },
+      { tag: 'SITE VITRINE · WEB', title: 'HM Metal', segments: ['industry', 'local'], logo: '/brand/hm-metal.webp', desc: "Site vitrine d'une métallerie-serrurerie en Rhône-Alpes : portails, clôtures, escaliers, garde-corps et pergolas, montage et démontage de charpentes métalliques, galerie de chantiers et demande de devis en ligne.", meta: ['2026'], url: 'https://hm-metal.fr' },
+      { tag: 'SITE CLIENT · WEB', title: 'Yürük Hukuk & Danışmanlık', segments: ['local'], status: 'maintenance', desc: "Site vitrine pour un cabinet d'avocats spécialisé en droit commercial, avec présentation des domaines d'expertise et localisation.", meta: ['2026'], logo: 'https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png', url: 'https://yurukhukuk.com' },
     ],
     contact: {
       heading: 'Racontez-nous votre projet.',
@@ -349,7 +349,7 @@ export const translations = {
     sectionLabels: { about: 'How we work', services: 'Services', projects: 'Projects', pricing: 'Scope', contact: 'Contact' },
     sections: {
       services: { title: 'Digital solutions built to grow your business', sub: 'From a landing page to a full ordering system — built for your need, never cut from a template.' },
-      projects: { title: 'Shipped, live, and used every day', sub: 'Not demos: real clients, real users.', statusLive: 'Live', statusDesign: 'In design', view: 'View project', noLink: 'Client project', filterLabel: 'Filter projects', filterAll: 'All', filterIndustry: 'Industry', filterLocal: 'Local businesses', watch: 'Watch the demo' },
+      projects: { title: 'Shipped, live, and used every day', sub: 'Not demos: real clients, real users.', statusLive: 'Live', statusDesign: 'In design', statusMaintenance: 'Under maintenance', view: 'View project', noLink: 'Client project', filterLabel: 'Filter projects', filterAll: 'All', filterIndustry: 'Industry', filterLocal: 'Local businesses', watch: 'Watch the demo' },
       why: { title: 'You talk to the person who writes the code', sub: 'No agency between you and the code. Four steps, and you always know what comes next.' },
       pricing: { title: 'What you get, stated up front', sub: 'Every project has its own scope. After a call, you get a written fixed-price quote.' },
       blog: { title: 'Notes from the workshop', sub: 'What I learn while designing and shipping real products.' },
@@ -403,8 +403,8 @@ export const translations = {
       { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: 'E-invoicing for tradespeople and small businesses: quotes, deposits, balance and credit notes, Factur-X invoices checked against EN 16931, and an FEC export for the accountant.', meta: ['2026'] },
       { tag: 'CLIENT SITE · WEB', title: 'HD Auto', segments: ['local'], desc: 'Showcase site for an auto garage, with service highlights and appointment booking.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
       { tag: 'CLIENT SITE · WEB', title: 'Maison Fairouz', segments: ['local'], desc: 'Trilingual showcase site for an artisan oriental pastry shop, with a creations gallery and admin panel.', meta: ['2026'], logo: '/brand/maison-fairouz.webp', url: 'https://maisonfairouz.com' },
-      { tag: 'SHOWCASE SITE · WEB', title: 'HM Metal', segments: ['industry', 'local'], logo: '/brand/hm-metal.webp', desc: 'Showcase site for a metalwork and locksmith business in the Rhône-Alpes region: gates, fences, stairs, railings and pergolas, a gallery of completed jobs and an online quote request.', meta: ['2026'], url: 'https://hm-metal.fr' },
-      { tag: 'CLIENT SITE · WEB', title: 'Yürük Hukuk & Danışmanlık', segments: ['local'], desc: 'Showcase site for a commercial law firm, with practice areas presentation and office location.', meta: ['2026'], logo: 'https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png', url: 'https://yurukhukuk.com' },
+      { tag: 'SHOWCASE SITE · WEB', title: 'HM Metal', segments: ['industry', 'local'], logo: '/brand/hm-metal.webp', desc: 'Showcase site for a metalwork and locksmith business in the Rhône-Alpes region: gates, fences, stairs, railings and pergolas, steel-frame assembly and dismantling, a gallery of completed jobs and an online quote request.', meta: ['2026'], url: 'https://hm-metal.fr' },
+      { tag: 'CLIENT SITE · WEB', title: 'Yürük Hukuk & Danışmanlık', segments: ['local'], status: 'maintenance', desc: 'Showcase site for a commercial law firm, with practice areas presentation and office location.', meta: ['2026'], logo: 'https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png', url: 'https://yurukhukuk.com' },
     ],
     contact: {
       heading: 'Tell us what you want to build.',
@@ -564,7 +564,7 @@ export const translations = {
     sectionLabels: { about: 'Çalışma biçimi', services: 'Hizmetler', projects: 'Projeler', pricing: 'Kapsam', contact: 'İletişim' },
     sections: {
       services: { title: 'İşini büyüten dijital çözümler', sub: 'Kurumsal sayfadan sipariş sistemine kadar — ihtiyacına göre kurulur, hazır şablondan kesilmez.' },
-      projects: { title: 'Teslim edildi, yayında, her gün kullanılıyor', sub: 'Demo değil: gerçek müşteriler, gerçek kullanıcılar.', statusLive: 'Yayında', statusDesign: 'Tasarım aşamasında', view: 'Projeyi İncele', noLink: 'Müşteri projesi', filterLabel: 'Projeleri filtrele', filterAll: 'Tümü', filterIndustry: 'Endüstriyel', filterLocal: 'Yerel işletme', watch: 'Tanıtımı izle' },
+      projects: { title: 'Teslim edildi, yayında, her gün kullanılıyor', sub: 'Demo değil: gerçek müşteriler, gerçek kullanıcılar.', statusLive: 'Yayında', statusDesign: 'Tasarım aşamasında', statusMaintenance: 'Bakımda', view: 'Projeyi İncele', noLink: 'Müşteri projesi', filterLabel: 'Projeleri filtrele', filterAll: 'Tümü', filterIndustry: 'Endüstriyel', filterLocal: 'Yerel işletme', watch: 'Tanıtımı izle' },
       why: { title: 'Konuştuğun kişi kodu yazar', sub: 'Seninle kodun arasında ajans yok. Dört adım, her adımda ne olacağını önceden bilirsin.' },
       pricing: { title: 'Ne aldığını baştan bil', sub: 'Her projenin kapsamı farklı. Görüşmeden sonra sabit fiyatlı, yazılı teklif alırsın.' },
       blog: { title: 'Atölyeden notlar', sub: 'Gerçek ürün tasarlarken ve teslim ederken öğrendiklerim.' },
@@ -618,8 +618,8 @@ export const translations = {
       { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: 'Zanaatkâr ve küçük işletmeler için e-fatura: teklif, avans, bakiye ve iade faturası; EN 16931 kurallarıyla denetlenen Factur-X faturaları ve muhasebeci için FEC dışa aktarımı.', meta: ['2026'] },
       { tag: 'MÜŞTERİ · WEB', title: 'HD Auto', segments: ['local'], desc: 'Oto tamir ve bakım servisi için hizmet tanıtımı ve randevu alma özellikli tanıtım sitesi.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
       { tag: 'MÜŞTERİ · WEB', title: 'Maison Fairouz', segments: ['local'], desc: 'Doğu pastacılığı için üç dilli (FR/TR/AR) tanıtım sitesi, ürün galerisi ve admin paneliyle.', meta: ['2026'], logo: '/brand/maison-fairouz.webp', url: 'https://maisonfairouz.com' },
-      { tag: 'TANITIM SİTESİ · WEB', title: 'HM Metal', segments: ['industry', 'local'], logo: '/brand/hm-metal.webp', desc: 'Rhône-Alpes bölgesinde metal doğrama ve demir işleri yapan bir işletmenin tanıtım sitesi: kapı, çit, merdiven, korkuluk ve pergola, şantiye galerisi ve online teklif talebi.', meta: ['2026'], url: 'https://hm-metal.fr' },
-      { tag: 'MÜŞTERİ · WEB', title: 'Yürük Hukuk & Danışmanlık', segments: ['local'], desc: 'Ticaret hukuku alanında uzman bir avukatlık bürosu için uzmanlık alanları ve konum bilgisi içeren tanıtım sitesi.', meta: ['2026'], logo: 'https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png', url: 'https://yurukhukuk.com' },
+      { tag: 'TANITIM SİTESİ · WEB', title: 'HM Metal', segments: ['industry', 'local'], logo: '/brand/hm-metal.webp', desc: 'Rhône-Alpes bölgesinde metal doğrama ve demir işleri yapan bir işletmenin tanıtım sitesi: kapı, çit, merdiven, korkuluk ve pergola, çelik çatı montajı ve sökümü, şantiye galerisi ve online teklif talebi.', meta: ['2026'], url: 'https://hm-metal.fr' },
+      { tag: 'MÜŞTERİ · WEB', title: 'Yürük Hukuk & Danışmanlık', segments: ['local'], status: 'maintenance', desc: 'Ticaret hukuku alanında uzman bir avukatlık bürosu için uzmanlık alanları ve konum bilgisi içeren tanıtım sitesi.', meta: ['2026'], logo: 'https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png', url: 'https://yurukhukuk.com' },
     ],
     contact: {
       heading: 'Ne yapmak istediğini anlat.',

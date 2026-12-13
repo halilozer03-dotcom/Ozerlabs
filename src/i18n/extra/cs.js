@@ -134,7 +134,7 @@ export const site = {
   sectionLabels: { about: "Jak pracuji", services: "Služby", projects: "Projekty", pricing: "Rozsah", contact: "Kontakt" },
   sections: {
     services: { title: "Digitální řešení, se kterými vaše firma roste", sub: "Od landing page po objednávkový systém: postavené pro vaši potřebu, nikdy vystřižené ze šablony." },
-    projects: { title: "Dodané, spuštěné, denně používané", sub: "Žádná dema: skuteční zákazníci, skuteční uživatelé.", statusLive: "Spuštěno", statusDesign: "Ve vývoji", view: "Zobrazit projekt", noLink: "Zakázka pro klienta", filterLabel: "Filtrovat projekty", filterAll: "Vše", filterIndustry: "Průmysl", filterLocal: "Místní firmy", watch: "Zobrazit prezentaci" },
+    projects: { title: "Dodané, spuštěné, denně používané", sub: "Žádná dema: skuteční zákazníci, skuteční uživatelé.", statusLive: "Spuštěno", statusDesign: "Ve vývoji", statusMaintenance: "V údržbě", view: "Zobrazit projekt", noLink: "Zakázka pro klienta", filterLabel: "Filtrovat projekty", filterAll: "Vše", filterIndustry: "Průmysl", filterLocal: "Místní firmy", watch: "Zobrazit prezentaci" },
     why: { title: "Mluvíte s tím, kdo píše kód", sub: "Mezi vámi a kódem není žádná agentura. Čtyři kroky a vždy víte, co přijde dál." },
     pricing: { title: "Co dostanete, řečeno předem", sub: "Každý projekt má vlastní rozsah. Po rozhovoru dostanete písemnou nabídku s pevnou cenou." },
     blog: { title: "Poznámky z dílny", sub: "Co se učím při navrhování a dodávání skutečných produktů." },
@@ -188,8 +188,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Elektronická fakturace pro řemeslníky a malé firmy: nabídky, záloha, konečná faktura a dobropis, faktury Factur-X ověřené podle EN 16931, export FEC pro účetní.", meta: ["2026"] },
     { tag: "WEB KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Prezentační web autoservisu s představením služeb a objednáním termínu.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "WEB KLIENTA · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Trojjazyčný prezentační web řemeslné orientální cukrárny s galerií výrobků a administrací.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "PREZENTAČNÍ WEB · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Prezentační web zámečnické firmy v regionu Rhône-Alpes: brány, ploty, schodiště, zábradlí a pergoly, galerie hotových prací a poptávka nabídky online.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "WEB KLIENTA · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "Prezentační web advokátní kanceláře pro obchodní právo s oblastmi praxe a umístěním kanceláře.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "PREZENTAČNÍ WEB · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Prezentační web zámečnické firmy v regionu Rhône-Alpes: brány, ploty, schodiště, zábradlí a pergoly, montáž a demontáž ocelových konstrukcí, galerie hotových prací a poptávka nabídky online.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "WEB KLIENTA · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "Prezentační web advokátní kanceláře pro obchodní právo s oblastmi praxe a umístěním kanceláře.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "Řekněte nám, co chcete postavit.",

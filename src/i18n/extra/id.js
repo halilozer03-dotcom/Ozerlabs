@@ -134,7 +134,7 @@ export const site = {
   sectionLabels: { about: "Cara kerja", services: "Layanan", projects: "Proyek", pricing: "Cakupan", contact: "Kontak" },
   sections: {
     services: { title: "Solusi digital yang menumbuhkan usaha Anda", sub: "Dari landing page hingga sistem pemesanan: dibangun untuk kebutuhan Anda, tidak pernah dipotong dari templat." },
-    projects: { title: "Diserahkan, tayang, dipakai setiap hari", sub: "Bukan demo: klien nyata, pengguna nyata.", statusLive: "Tayang", statusDesign: "Dalam pengembangan", view: "Lihat proyek", noLink: "Proyek klien", filterLabel: "Saring proyek", filterAll: "Semua", filterIndustry: "Industri", filterLocal: "Usaha lokal", watch: "Lihat presentasi" },
+    projects: { title: "Diserahkan, tayang, dipakai setiap hari", sub: "Bukan demo: klien nyata, pengguna nyata.", statusLive: "Tayang", statusDesign: "Dalam pengembangan", statusMaintenance: "Dalam pemeliharaan", view: "Lihat proyek", noLink: "Proyek klien", filterLabel: "Saring proyek", filterAll: "Semua", filterIndustry: "Industri", filterLocal: "Usaha lokal", watch: "Lihat presentasi" },
     why: { title: "Anda berbicara dengan penulis kodenya", sub: "Tidak ada agensi di antara Anda dan kode. Empat langkah, dan Anda selalu tahu langkah berikutnya." },
     pricing: { title: "Yang Anda dapat, dijelaskan di awal", sub: "Setiap proyek punya cakupannya sendiri. Setelah berbincang, Anda menerima penawaran tertulis dengan harga tetap." },
     blog: { title: "Catatan dari bengkel", sub: "Yang saya pelajari saat merancang dan menyerahkan produk nyata." },
@@ -188,8 +188,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Faktur elektronik untuk perajin dan usaha kecil: penawaran, uang muka, faktur akhir dan nota kredit, faktur Factur-X yang divalidasi menurut EN 16931, ekspor FEC untuk akuntan.", meta: ["2026"] },
     { tag: "SITUS KLIEN · WEB", title: "HD Auto", segments: ["local"], desc: "Situs profil untuk bengkel mobil, dengan penjelasan layanan dan pemesanan janji temu.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITUS KLIEN · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Situs profil tiga bahasa untuk toko kue oriental buatan tangan, dengan galeri kreasi dan area administrasi.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "SITUS PROFIL · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Situs profil untuk bengkel konstruksi logam dan las di wilayah Rhône-Alpes: gerbang, pagar, tangga, pagar balkon, dan pergola, galeri hasil kerja, serta permintaan penawaran online.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "SITUS KLIEN · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "Situs profil untuk kantor hukum bisnis, dengan bidang praktik dan lokasi kantor.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "SITUS PROFIL · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Situs profil untuk bengkel konstruksi logam dan las di wilayah Rhône-Alpes: gerbang, pagar, tangga, pagar balkon, dan pergola, pemasangan dan pembongkaran rangka baja, galeri hasil kerja, serta permintaan penawaran online.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "SITUS KLIEN · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "Situs profil untuk kantor hukum bisnis, dengan bidang praktik dan lokasi kantor.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "Ceritakan apa yang ingin Anda bangun.",

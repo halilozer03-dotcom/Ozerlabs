@@ -135,7 +135,7 @@ export const site = {
   sectionLabels: { about: "طريقة العمل", services: "الخدمات", projects: "المشاريع", pricing: "النطاق", contact: "تواصل" },
   sections: {
     services: { title: "حلول رقمية تُنمّي عملك", sub: "من صفحة الهبوط إلى نظام الطلبات: مبني لحاجتك، لا مقصوص من قالب جاهز." },
-    projects: { title: "مُسلَّمة، منشورة، مستخدمة يوميًا", sub: "لا عروض تجريبية: عملاء حقيقيون ومستخدمون حقيقيون.", statusLive: "منشور", statusDesign: "قيد التطوير", view: "عرض المشروع", noLink: "مشروع عميل", filterLabel: "تصفية المشاريع", filterAll: "الكل", filterIndustry: "الصناعة", filterLocal: "الأعمال المحلية", watch: "مشاهدة العرض" },
+    projects: { title: "مُسلَّمة، منشورة، مستخدمة يوميًا", sub: "لا عروض تجريبية: عملاء حقيقيون ومستخدمون حقيقيون.", statusLive: "منشور", statusDesign: "قيد التطوير", statusMaintenance: "قيد الصيانة", view: "عرض المشروع", noLink: "مشروع عميل", filterLabel: "تصفية المشاريع", filterAll: "الكل", filterIndustry: "الصناعة", filterLocal: "الأعمال المحلية", watch: "مشاهدة العرض" },
     why: { title: "تتحدث مع من يكتب الكود", sub: "لا وكالة بينك وبين الكود. أربع خطوات، وتعرف دائمًا ما التالي." },
     pricing: { title: "ما ستحصل عليه، مُعلن مسبقًا", sub: "لكل مشروع نطاقه. بعد محادثة تتسلم عرض سعر مكتوبًا بسعر ثابت." },
     blog: { title: "ملاحظات من الورشة", sub: "ما أتعلمه وأنا أصمم منتجات حقيقية وأسلمها." },
@@ -189,8 +189,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "فوترة إلكترونية للحرفيين والشركات الصغيرة: عروض أسعار، دفعة مقدمة، فاتورة نهائية وإشعار دائن، فواتير Factur-X متحقق منها وفق EN 16931، وتصدير FEC للمحاسب.", meta: ["2026"] },
     { tag: "موقع عميل · WEB", title: "HD Auto", segments: ["local"], desc: "موقع تعريفي لورشة سيارات، يعرض الخدمات ويتيح حجز المواعيد.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "موقع عميل · WEB", title: "Maison Fairouz", segments: ["local"], desc: "موقع تعريفي بثلاث لغات لمحل حلويات شرقية حرفي، مع معرض للمنتجات ولوحة إدارة.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "موقع تعريفي · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "موقع تعريفي لورشة حدادة وأعمال معدنية في منطقة رون-ألب: بوابات وأسيجة وأدراج ودرابزين وبرغولا، ومعرض للأعمال المنجزة وطلب عرض سعر عبر الإنترنت.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "موقع عميل · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "موقع تعريفي لمكتب محاماة في القانون التجاري، يعرض مجالات الممارسة وموقع المكتب.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "موقع تعريفي · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "موقع تعريفي لورشة حدادة وأعمال معدنية في منطقة رون-ألب: بوابات وأسيجة وأدراج ودرابزين وبرغولا، وتركيب وتفكيك الهياكل الفولاذية، ومعرض للأعمال المنجزة وطلب عرض سعر عبر الإنترنت.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "موقع عميل · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "موقع تعريفي لمكتب محاماة في القانون التجاري، يعرض مجالات الممارسة وموقع المكتب.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "أخبرنا بما تريد بناءه.",

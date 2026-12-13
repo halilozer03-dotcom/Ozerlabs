@@ -17,7 +17,10 @@ function ProjectCard({ project, viewLabel, labels, featured = false }) {
   // Logolar müşteri sitelerinden gelir; erişilemezse baş harflere düşülür.
   const [logoFailed, setLogoFailed] = useState(false)
   const showLogo = project.logo && !logoFailed
-  const linked = Boolean(project.url)
+  // Bakımdaki müşteri sitesine bağlantı verilmez: ziyaretçi bakım sayfasına
+  // düşmesin. Site dönünce karttan `status: 'maintenance'` silinir (18 dil).
+  const maintenance = project.status === 'maintenance'
+  const linked = Boolean(project.url) && !maintenance
   // Bağlantısı verilmeyen ürün (ücretli, METALIQ): kart canlı adrese
   // gitmez, aynı sayfadaki tanıtım bölümüne (#metaliq) iner.
   const anchored = !linked && Boolean(project.anchor)
@@ -59,11 +62,15 @@ function ProjectCard({ project, viewLabel, labels, featured = false }) {
           verir. Tasarım aşamasındaki iş açıkça öyle işaretlenir. */}
       <span
         className={`tag project-card__status${
-          project.status === 'design' ? '' : ' tag--live'
+          project.status === 'design' || maintenance ? '' : ' tag--live'
         }`}
       >
-        {project.status !== 'design' && <span className="tag__dot" />}
-        {project.status === 'design' ? labels.statusDesign : labels.statusLive}
+        {project.status !== 'design' && !maintenance && <span className="tag__dot" />}
+        {project.status === 'design'
+          ? labels.statusDesign
+          : maintenance
+            ? labels.statusMaintenance
+            : labels.statusLive}
       </span>
 
       <div

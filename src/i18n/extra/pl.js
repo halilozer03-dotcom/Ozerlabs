@@ -134,7 +134,7 @@ export const site = {
   sectionLabels: { about: "Jak pracuję", services: "Usługi", projects: "Projekty", pricing: "Zakres", contact: "Kontakt" },
   sections: {
     services: { title: "Rozwiązania cyfrowe, które rozwijają Twoją firmę", sub: "Od landing page po system zamówień: zbudowane pod Twoje potrzeby, nigdy wycięte z szablonu." },
-    projects: { title: "Dostarczone, opublikowane, używane codziennie", sub: "Żadnych wersji demo: prawdziwi klienci, prawdziwi użytkownicy.", statusLive: "Opublikowany", statusDesign: "W przygotowaniu", view: "Zobacz projekt", noLink: "Projekt klienta", filterLabel: "Filtruj projekty", filterAll: "Wszystkie", filterIndustry: "Przemysł", filterLocal: "Lokalne firmy", watch: "Zobacz prezentację" },
+    projects: { title: "Dostarczone, opublikowane, używane codziennie", sub: "Żadnych wersji demo: prawdziwi klienci, prawdziwi użytkownicy.", statusLive: "Opublikowany", statusDesign: "W przygotowaniu", statusMaintenance: "Przerwa techniczna", view: "Zobacz projekt", noLink: "Projekt klienta", filterLabel: "Filtruj projekty", filterAll: "Wszystkie", filterIndustry: "Przemysł", filterLocal: "Lokalne firmy", watch: "Zobacz prezentację" },
     why: { title: "Rozmawiasz z osobą, która pisze kod", sub: "Żadnej agencji między Tobą a kodem. Cztery kroki i zawsze wiesz, co dalej." },
     pricing: { title: "Co dostajesz, powiedziane z góry", sub: "Każdy projekt ma własny zakres. Po rozmowie otrzymujesz pisemną wycenę ze stałą ceną." },
     blog: { title: "Notatki z warsztatu", sub: "Czego uczę się, projektując i dostarczając prawdziwe produkty." },
@@ -188,8 +188,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "E-faktury dla rzemieślników i małych firm: oferty, zaliczka, faktura końcowa i korekta, faktury Factur-X sprawdzane według EN 16931, eksport FEC dla księgowego.", meta: ["2026"] },
     { tag: "STRONA KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Strona wizytówka warsztatu samochodowego z prezentacją usług i rezerwacją terminów.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "STRONA KLIENTA · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Trzyjęzyczna strona wizytówka rzemieślniczej cukierni orientalnej, z galerią wyrobów i panelem administracyjnym.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "STRONA WIZYTÓWKA · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Strona wizytówka zakładu ślusarskiego w regionie Rodan-Alpy: bramy, ogrodzenia, schody, balustrady i pergole, galeria wykonanych prac i zapytanie ofertowe online.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "STRONA KLIENTA · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "Strona wizytówka kancelarii prawa gospodarczego, z obszarami praktyki i lokalizacją kancelarii.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "STRONA WIZYTÓWKA · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Strona wizytówka zakładu ślusarskiego w regionie Rodan-Alpy: bramy, ogrodzenia, schody, balustrady i pergole, montaż i demontaż konstrukcji stalowych, galeria wykonanych prac i zapytanie ofertowe online.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "STRONA KLIENTA · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "Strona wizytówka kancelarii prawa gospodarczego, z obszarami praktyki i lokalizacją kancelarii.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "Powiedz nam, co chcesz zbudować.",

@@ -135,7 +135,7 @@ export const site = {
   sectionLabels: { about: "İş qaydası", services: "Xidmətlər", projects: "Layihələr", pricing: "Əhatə", contact: "Əlaqə" },
   sections: {
     services: { title: "Biznesinizi böyüdən rəqəmsal həllər", sub: "Açılış səhifəsindən sifariş sisteminə qədər: ehtiyacınız üçün qurulur, heç vaxt şablondan kəsilmir." },
-    projects: { title: "Təhvil verilib, yayımdadır, hər gün istifadə olunur", sub: "Demo yoxdur: real müştərilər, real istifadəçilər.", statusLive: "Yayımda", statusDesign: "Hazırlanır", view: "Layihəyə bax", noLink: "Müştəri layihəsi", filterLabel: "Layihələri süz", filterAll: "Hamısı", filterIndustry: "Sənaye", filterLocal: "Yerli biznes", watch: "Təqdimata bax" },
+    projects: { title: "Təhvil verilib, yayımdadır, hər gün istifadə olunur", sub: "Demo yoxdur: real müştərilər, real istifadəçilər.", statusLive: "Yayımda", statusDesign: "Hazırlanır", statusMaintenance: "Texniki baxımda", view: "Layihəyə bax", noLink: "Müştəri layihəsi", filterLabel: "Layihələri süz", filterAll: "Hamısı", filterIndustry: "Sənaye", filterLocal: "Yerli biznes", watch: "Təqdimata bax" },
     why: { title: "Kodu yazan adamla danışırsınız", sub: "Sizinlə kod arasında agentlik yoxdur. Dörd addım və həmişə növbəti addımı bilirsiniz." },
     pricing: { title: "Nə alacağınız əvvəlcədən deyilir", sub: "Hər layihənin öz əhatəsi var. Söhbətdən sonra sabit qiymətli yazılı təklif alırsınız." },
     blog: { title: "Emalatxanadan qeydlər", sub: "Real məhsullar layihələndirib təhvil verərkən öyrəndiklərim." },
@@ -189,8 +189,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Sənətkarlar və kiçik bizneslər üçün elektron faktura: təkliflər, avans, yekun faktura və kredit qeydi, EN 16931-ə görə yoxlanan Factur-X fakturaları, mühasib üçün FEC ixracı.", meta: ["2026"] },
     { tag: "MÜŞTƏRİ SAYTI · WEB", title: "HD Auto", segments: ["local"], desc: "Avtoservis üçün tanıtım saytı: xidmətlər və vaxt rezervasiyası.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "MÜŞTƏRİ SAYTI · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Əl işi şərq şirniyyatları dükanı üçün üçdilli tanıtım saytı, məhsul qalereyası və idarəetmə paneli ilə.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "TANITIM SAYTI · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Ron-Alp regionunda metal konstruksiya və dəmirçilik emalatxanası üçün tanıtım saytı: darvazalar, hasarlar, pilləkənlər, məhəccərlər və pergolalar, görülən işlərin qalereyası və onlayn təklif sorğusu.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "MÜŞTƏRİ SAYTI · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "Kommersiya hüququ üzrə hüquq bürosu üçün tanıtım saytı: fəaliyyət sahələri və ofisin yeri.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "TANITIM SAYTI · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Ron-Alp regionunda metal konstruksiya və dəmirçilik emalatxanası üçün tanıtım saytı: darvazalar, hasarlar, pilləkənlər, məhəccərlər və pergolalar, polad karkasların quraşdırılması və sökülməsi, görülən işlərin qalereyası və onlayn təklif sorğusu.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "MÜŞTƏRİ SAYTI · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "Kommersiya hüququ üzrə hüquq bürosu üçün tanıtım saytı: fəaliyyət sahələri və ofisin yeri.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "Nə qurmaq istədiyinizi bizə deyin.",

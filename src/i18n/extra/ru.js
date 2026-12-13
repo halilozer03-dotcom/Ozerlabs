@@ -134,7 +134,7 @@ export const site = {
   sectionLabels: { about: "Как я работаю", services: "Услуги", projects: "Проекты", pricing: "Объём работ", contact: "Контакты" },
   sections: {
     services: { title: "Цифровые решения, которые помогают бизнесу расти", sub: "От лендинга до системы заказов: сделано под вашу задачу, а не вырезано из шаблона." },
-    projects: { title: "Сдано, работает, используется каждый день", sub: "Никаких демо: настоящие клиенты, настоящие пользователи.", statusLive: "Работает", statusDesign: "В разработке", view: "Открыть проект", noLink: "Клиентский проект", filterLabel: "Фильтр проектов", filterAll: "Все", filterIndustry: "Промышленность", filterLocal: "Местный бизнес", watch: "Смотреть презентацию" },
+    projects: { title: "Сдано, работает, используется каждый день", sub: "Никаких демо: настоящие клиенты, настоящие пользователи.", statusLive: "Работает", statusDesign: "В разработке", statusMaintenance: "На обслуживании", view: "Открыть проект", noLink: "Клиентский проект", filterLabel: "Фильтр проектов", filterAll: "Все", filterIndustry: "Промышленность", filterLocal: "Местный бизнес", watch: "Смотреть презентацию" },
     why: { title: "Вы говорите с тем, кто пишет код", sub: "Между вами и кодом нет агентства. Четыре шага — и вы всегда знаете, что дальше." },
     pricing: { title: "Что вы получите — сказано заранее", sub: "У каждого проекта свой объём. После разговора вы получаете письменную смету с фиксированной ценой." },
     blog: { title: "Заметки из мастерской", sub: "Чему я учусь, проектируя и выпуская настоящие продукты." },
@@ -188,8 +188,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Электронные счета для ремесленников и малого бизнеса: сметы, аванс, итоговый счёт и кредит-нота, счета Factur-X с проверкой по EN 16931, выгрузка FEC для бухгалтера.", meta: ["2026"] },
     { tag: "САЙТ КЛИЕНТА · WEB", title: "HD Auto", segments: ["local"], desc: "Сайт-визитка автосервиса с описанием услуг и онлайн-записью.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "САЙТ КЛИЕНТА · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Трёхъязычный сайт-визитка ремесленной восточной кондитерской с галереей изделий и панелью управления.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "САЙТ-ВИЗИТКА · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Сайт-визитка мастерской металлоконструкций и слесарных работ в регионе Рона — Альпы: ворота, заборы, лестницы, ограждения и перголы, галерея выполненных работ и онлайн-запрос сметы.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "САЙТ КЛИЕНТА · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "Сайт-визитка юридической фирмы в области коммерческого права, с направлениями практики и адресом офиса.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "САЙТ-ВИЗИТКА · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Сайт-визитка мастерской металлоконструкций и слесарных работ в регионе Рона — Альпы: ворота, заборы, лестницы, ограждения и перголы, монтаж и демонтаж металлоконструкций, галерея выполненных работ и онлайн-запрос сметы.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "САЙТ КЛИЕНТА · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "Сайт-визитка юридической фирмы в области коммерческого права, с направлениями практики и адресом офиса.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "Расскажите, что вы хотите создать.",

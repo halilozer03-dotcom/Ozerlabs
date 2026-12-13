@@ -134,7 +134,7 @@ export const site = {
   sectionLabels: { about: "進め方", services: "サービス", projects: "実績", pricing: "範囲", contact: "お問い合わせ" },
   sections: {
     services: { title: "ビジネスを伸ばすデジタルソリューション", sub: "ランディングページから注文システムまで。テンプレートの切り貼りではなく、ご要望に合わせて作ります。" },
-    projects: { title: "納品済み、公開中、毎日使われています", sub: "デモではありません。実際のお客様と実際のユーザーです。", statusLive: "公開中", statusDesign: "開発中", view: "プロジェクトを見る", noLink: "クライアント案件", filterLabel: "実績を絞り込む", filterAll: "すべて", filterIndustry: "製造業", filterLocal: "地域のお店", watch: "紹介を見る" },
+    projects: { title: "納品済み、公開中、毎日使われています", sub: "デモではありません。実際のお客様と実際のユーザーです。", statusLive: "公開中", statusDesign: "開発中", statusMaintenance: "メンテナンス中", view: "プロジェクトを見る", noLink: "クライアント案件", filterLabel: "実績を絞り込む", filterAll: "すべて", filterIndustry: "製造業", filterLocal: "地域のお店", watch: "紹介を見る" },
     why: { title: "コードを書く本人と話せます", sub: "あなたとコードの間に代理店はいません。4つのステップで、次に何が来るかいつも分かります。" },
     pricing: { title: "受け取るものを、先にお伝えします", sub: "プロジェクトごとに範囲は異なります。お話のあと、固定価格の書面見積もりをお送りします。" },
     blog: { title: "工房ノート", sub: "実際のプロダクトを設計し届ける中で学んだこと。" },
@@ -188,8 +188,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "職人と小規模事業者向けの電子請求書：見積もり、前受金、最終請求書、赤伝、EN 16931 で検証した Factur-X 請求書、会計士向け FEC 出力。", meta: ["2026"] },
     { tag: "クライアントサイト · WEB", title: "HD Auto", segments: ["local"], desc: "自動車整備工場の紹介サイト。サービス紹介と来店予約。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "クライアントサイト · WEB", title: "Maison Fairouz", segments: ["local"], desc: "手作りの中東菓子店の3言語紹介サイト。作品ギャラリーと管理画面付き。", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "紹介サイト · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "ローヌ＝アルプ地域の金物・鉄工所の紹介サイト：門扉、フェンス、階段、手すり、パーゴラ、施工事例ギャラリー、オンライン見積もり依頼。", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "クライアントサイト · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "企業法務の法律事務所の紹介サイト。取扱分野と事務所の所在地。", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "紹介サイト · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "ローヌ＝アルプ地域の金物・鉄工所の紹介サイト：門扉、フェンス、階段、手すり、パーゴラ、鉄骨の組立・解体、施工事例ギャラリー、オンライン見積もり依頼。", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "クライアントサイト · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "企業法務の法律事務所の紹介サイト。取扱分野と事務所の所在地。", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "作りたいものを教えてください。",

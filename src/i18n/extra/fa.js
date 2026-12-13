@@ -136,7 +136,7 @@ export const site = {
   sectionLabels: { about: "شیوه کار", services: "خدمات", projects: "پروژه‌ها", pricing: "دامنه کار", contact: "تماس" },
   sections: {
     services: { title: "راهکارهای دیجیتال برای رشد کسب‌وکار شما", sub: "از صفحه فرود تا سامانه سفارش: ساخته‌شده برای نیاز شما، هرگز بریده از یک قالب." },
-    projects: { title: "تحویل‌شده، منتشرشده، هر روز در استفاده", sub: "نه دمو: مشتریان واقعی، کاربران واقعی.", statusLive: "منتشرشده", statusDesign: "در حال توسعه", view: "دیدن پروژه", noLink: "پروژه مشتری", filterLabel: "فیلتر پروژه‌ها", filterAll: "همه", filterIndustry: "صنعتی", filterLocal: "کسب‌وکار محلی", watch: "دیدن معرفی" },
+    projects: { title: "تحویل‌شده، منتشرشده، هر روز در استفاده", sub: "نه دمو: مشتریان واقعی، کاربران واقعی.", statusLive: "منتشرشده", statusDesign: "در حال توسعه", statusMaintenance: "در حال به‌روزرسانی", view: "دیدن پروژه", noLink: "پروژه مشتری", filterLabel: "فیلتر پروژه‌ها", filterAll: "همه", filterIndustry: "صنعتی", filterLocal: "کسب‌وکار محلی", watch: "دیدن معرفی" },
     why: { title: "با کسی حرف می‌زنید که کد را می‌نویسد", sub: "هیچ آژانسی میان شما و کد نیست. چهار گام، و همیشه می‌دانید گام بعدی چیست." },
     pricing: { title: "آنچه می‌گیرید، از پیش گفته می‌شود", sub: "هر پروژه دامنه خودش را دارد. پس از یک گفت‌وگو، پیش‌فاکتور مکتوب با قیمت ثابت دریافت می‌کنید." },
     blog: { title: "یادداشت‌های کارگاه", sub: "آنچه هنگام طراحی و تحویل محصولات واقعی یاد می‌گیرم." },
@@ -190,8 +190,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "صورت‌حساب الکترونیکی برای پیشه‌وران و کسب‌وکارهای کوچک: پیش‌فاکتور، پیش‌پرداخت، صورت‌حساب نهایی و اعلامیه بستانکاری، صورت‌حساب‌های Factur-X بررسی‌شده طبق EN 16931 و خروجی FEC برای حسابدار.", meta: ["2026"] },
     { tag: "سایت مشتری · WEB", title: "HD Auto", segments: ["local"], desc: "سایت معرفی برای یک تعمیرگاه خودرو، با معرفی خدمات و نوبت‌دهی.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "سایت مشتری · WEB", title: "Maison Fairouz", segments: ["local"], desc: "سایت معرفی سه‌زبانه برای یک شیرینی‌فروشی دست‌ساز شرقی، با گالری محصولات و بخش مدیریت.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "سایت معرفی · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "سایت معرفی برای یک کارگاه سازه‌های فلزی و آهنگری در منطقه رون-آلپ: درب حیاط، فنس، پله، نرده و آلاچیق، گالری کارهای انجام‌شده و درخواست آنلاین پیش‌فاکتور.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "سایت مشتری · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "سایت معرفی برای یک دفتر حقوقی در حقوق تجارت، با حوزه‌های فعالیت و نشانی دفتر.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "سایت معرفی · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "سایت معرفی برای یک کارگاه سازه‌های فلزی و آهنگری در منطقه رون-آلپ: درب حیاط، فنس، پله، نرده و آلاچیق، نصب و برچیدن سازه‌های فولادی، گالری کارهای انجام‌شده و درخواست آنلاین پیش‌فاکتور.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "سایت مشتری · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "سایت معرفی برای یک دفتر حقوقی در حقوق تجارت، با حوزه‌های فعالیت و نشانی دفتر.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "بگویید چه می‌خواهید بسازید.",

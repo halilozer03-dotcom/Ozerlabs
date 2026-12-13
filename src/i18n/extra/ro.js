@@ -134,7 +134,7 @@ export const site = {
   sectionLabels: { about: "Cum lucrez", services: "Servicii", projects: "Proiecte", pricing: "Perimetru", contact: "Contact" },
   sections: {
     services: { title: "Soluții digitale care îți dezvoltă afacerea", sub: "De la landing page la sistemul de comenzi: construit pentru nevoia ta, niciodată decupat dintr-un șablon." },
-    projects: { title: "Livrate, online, folosite zilnic", sub: "Fără demo-uri: clienți reali, utilizatori reali.", statusLive: "Online", statusDesign: "În dezvoltare", view: "Vezi proiectul", noLink: "Proiect de client", filterLabel: "Filtrează proiectele", filterAll: "Toate", filterIndustry: "Industrie", filterLocal: "Afaceri locale", watch: "Vezi prezentarea" },
+    projects: { title: "Livrate, online, folosite zilnic", sub: "Fără demo-uri: clienți reali, utilizatori reali.", statusLive: "Online", statusDesign: "În dezvoltare", statusMaintenance: "În mentenanță", view: "Vezi proiectul", noLink: "Proiect de client", filterLabel: "Filtrează proiectele", filterAll: "Toate", filterIndustry: "Industrie", filterLocal: "Afaceri locale", watch: "Vezi prezentarea" },
     why: { title: "Vorbești cu cel care scrie codul", sub: "Nicio agenție între tine și cod. Patru pași și știi mereu ce urmează." },
     pricing: { title: "Ce primești, spus dinainte", sub: "Fiecare proiect are perimetrul lui. După o discuție primești o ofertă scrisă la preț fix." },
     blog: { title: "Note din atelier", sub: "Ce învăț proiectând și livrând produse reale." },
@@ -188,8 +188,8 @@ export const site = {
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Facturare electronică pentru meșteșugari și firme mici: oferte, avans, factură finală și stornare, facturi Factur-X validate conform EN 16931, export FEC pentru contabil.", meta: ["2026"] },
     { tag: "SITE DE CLIENT · WEB", title: "HD Auto", segments: ["local"], desc: "Site de prezentare pentru un service auto, cu serviciile oferite și programare online.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITE DE CLIENT · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Site de prezentare în trei limbi pentru o cofetărie orientală artizanală, cu galerie de creații și zonă de administrare.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
-    { tag: "SITE DE PREZENTARE · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Site de prezentare pentru un atelier de confecții metalice și feronerie din regiunea Ron-Alpi: porți, garduri, scări, balustrade și pergole, galerie de lucrări realizate și cerere de ofertă online.", meta: ["2026"], url: "https://hm-metal.fr" },
-    { tag: "SITE DE CLIENT · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], desc: "Site de prezentare pentru un cabinet de drept comercial, cu domeniile de practică și locația cabinetului.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
+    { tag: "SITE DE PREZENTARE · WEB", title: "HM Metal", segments: ["industry", "local"], logo: "/brand/hm-metal.webp", desc: "Site de prezentare pentru un atelier de confecții metalice și feronerie din regiunea Ron-Alpi: porți, garduri, scări, balustrade și pergole, montaj și demontaj de structuri metalice, galerie de lucrări realizate și cerere de ofertă online.", meta: ["2026"], url: "https://hm-metal.fr" },
+    { tag: "SITE DE CLIENT · WEB", title: "Yürük Hukuk & Danışmanlık", segments: ["local"], status: "maintenance", desc: "Site de prezentare pentru un cabinet de drept comercial, cu domeniile de practică și locația cabinetului.", meta: ["2026"], logo: "https://yurukhukuk.com/assets/logo-mark-CCAZKFpe.png", url: "https://yurukhukuk.com" },
   ],
   contact: {
     heading: "Spune-ne ce vrei să construiești.",
