@@ -1,0 +1,167 @@
+/* ============================================================
+   OZERLABS CAD SAYFASI (/cad) — CadPage.jsx
+   Hero, kart, buton, SSS, sınırlar BENDIQ sayfasının ortak
+   sınıflarından gelir (bendiq.css, .bq-*); burada yalnız bu sayfaya
+   özgü düzen var. Ham renk yok, token.
+   ============================================================ */
+
+/* Hero tek sütun: masaüstü ekran karesi yatay (1200×720), telefon
+   cihaz çerçevesine sığmaz — metnin altında tam genişlik. */
+.cad-hero__inner {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.cad-hero .hero__copy {
+  max-width: var(--container-read);
+}
+
+.cad-langnote {
+  margin: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+/* Gerçek uygulama ekranı: çerçeveli, kırpılmadan. */
+.cad-shot {
+  margin: 0;
+}
+
+.cad-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 720;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-inset);
+  box-shadow: var(--shadow-lg);
+}
+
+.cad-shot--phone img {
+  aspect-ratio: 480 / 1039;
+  max-width: 280px;
+  margin-inline: auto;
+  border-radius: var(--r-xl);
+}
+
+/* ---------- Arayüz turu ---------- */
+.cad-tour {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cad-tour__step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.cad-tour__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+@media (min-width: 900px) {
+  .cad-tour__step {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: var(--space-12);
+  }
+
+  /* Telefon karesi dar: metin solda, kare sağda. */
+  .cad-tour__step--mobile {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .cad-tour__step--mobile .cad-shot {
+    order: 2;
+  }
+}
+
+/* ---------- Fiyat ---------- */
+.cad-price {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .cad-price {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  }
+}
+
+.cad-price__plans {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.cad-plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cad-plan {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--surface-inset);
+}
+
+.cad-plan__name {
+  font-size: var(--fs-sm);
+  color: var(--text-soft);
+}
+
+/* Rakam = veri: camgöbeği (CLAUDE.md §5). */
+.cad-plan__price {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  color: var(--data);
+}
+
+.cad-plan__per {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+  color: var(--text-muted);
+}
+
+.cad-plan__note {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.cad-price__compare {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.cad-compare__us th,
+.cad-compare__us td {
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}
+
+.cad-limits {
+  margin-top: 0;
+  margin-bottom: var(--space-12);
+}

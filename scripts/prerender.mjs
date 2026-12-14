@@ -93,6 +93,7 @@ const { LANG_CODES, CORE_LANGS, EXTRA_LANGS } = await import(
 const { bendiqPage, BENDIQ_PATH, BENDIQ_SHOTS } = await import(
   new URL('../src/content/bendiqPage.js', import.meta.url).href
 )
+const { cadPage, CAD_PATH, CAD_SHOTS } = await import(new URL('../src/content/cadPage.js', import.meta.url).href)
 const { BLOG_LABELS } = await import(new URL('../src/content/blogLabels.js', import.meta.url).href)
 const LANGS = LANG_CODES
 const ekKaynaklar = []
@@ -395,6 +396,25 @@ for (const l of LANGS) {
   if (!CORE_LANGS.includes(l) && !BLOG_LABELS[l].langNote.trim()) throw new Error(`prerender: BLOG_LABELS.${l}.langNote boş`)
 }
 
+/* 12. denetim — Ozerlabs CAD sayfası (src/content/cadPage.js): fr/en/tr aynı
+   şekilde; her ana dilde ekran kareleri var; ek dilde sayfa İngilizce
+   gösterildiği için bunu söyleyen not (metaliq.pageNote) boş olamaz. */
+const cadRef = sekil(cadPage[LANG])
+for (const l of CORE_LANGS) {
+  if (!cadPage[l]) throw new Error(`prerender: cadPage.${l} yok`)
+  if (sekil(cadPage[l]).join('|') !== cadRef.join('|')) throw new Error(`prerender: cadPage.${l} şekli ${LANG} ile ayrışıyor`)
+  for (const k of [...CAD_SHOTS, 'mobile']) {
+    try {
+      await readFile(join(REPO, 'public', 'cad', l, `${k}.webp`))
+    } catch {
+      throw new Error(`prerender: public/cad/${l}/${k}.webp yok`)
+    }
+  }
+}
+for (const l of EXTRA_LANGS) {
+  if (!translations[l].metaliq.pageNote.trim()) throw new Error(`prerender: translations.${l}.metaliq.pageNote boş — ek dilde /cad sayfasının İngilizce olduğu yazılmalı`)
+}
+
 /* Dizine girmesi istenen rotalar — sitemap de bu listeden üretilir. */
 const routes = [
   {
@@ -402,6 +422,14 @@ const routes = [
     url: `${ORIGIN}${BENDIQ_PATH}`,
     title: bendiqPage[LANG].meta.title,
     description: bendiqPage[LANG].meta.description,
+    priority: '0.9',
+    changefreq: 'monthly',
+  },
+  {
+    path: CAD_PATH.slice(1),
+    url: `${ORIGIN}${CAD_PATH}`,
+    title: cadPage[LANG].meta.title,
+    description: cadPage[LANG].meta.description,
     priority: '0.9',
     changefreq: 'monthly',
   },

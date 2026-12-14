@@ -12,7 +12,7 @@ export const site = {
       "Veb saytlar, iOS/Android tətbiqləri və süni intellektlə işləyən sistemlər. Layihədən yayına qədər tək əlaqə şəxsi: vasitəçi yoxdur, sürpriz yoxdur.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "İş qaydası",
     services: "Xidmətlər",
@@ -75,10 +75,10 @@ export const site = {
   },
   banner: { tagline: "İdeyanı məhsula, məhsulu nəticəyə çeviririk." },
   metaliq: {
-    eyebrow: "METALIQ · metal konstruksiyalar üçün öz proqramımız",
+    eyebrow: "Ozerlabs CAD · metal konstruksiyalar üçün öz proqramımız",
     title: "Sadəcə 3D görünüş deyil: sexə gedən sənədlər",
-    sub: "Usta ölçülərini daxil edir. METALIQ işi 3D-də modelləşdirir və kəsim siyahısını, PDF istehsal qovluğunu, AutoCAD və lazer kəsim üçün DXF fayllarını hazırlayır.",
-    video: "METALIQ nümayişi: lazerlə kəsilmiş təbəqə panelli U formalı məhəccər 360° görünüşdə, sonra döymə, alüminium və şüşə məhəccərlər, qapı, vitrin, hasar, alçaq divar üzərində hasar, antresol, pilləkəndə addım sınağı və zip pərdəli pergola.",
+    sub: "Usta ölçülərini daxil edir. Ozerlabs CAD işi 3D-də modelləşdirir və kəsim siyahısını, PDF istehsal qovluğunu, AutoCAD və lazer kəsim üçün DXF fayllarını hazırlayır.",
+    video: "Ozerlabs CAD nümayişi: lazerlə kəsilmiş təbəqə panelli U formalı məhəccər 360° görünüşdə, sonra döymə, alüminium və şüşə məhəccərlər, qapı, vitrin, hasar, alçaq divar üzərində hasar, antresol, pilləkəndə addım sınağı və zip pərdəli pergola.",
     outputsTitle: "Sex nə alır",
     outputs: [
       { icon: "list", title: "Kəsim siyahısı", formats: "CSV · PDF", text: "Hər hissə mövqeyi, profili, mm ilə kəsim uzunluğu və sayı ilə. Uc emalları (düz, maili, 45°, boru üçün oyuq) və deşiklər göstərilir; alınan hissələrin və qaynaq tikişlərinin ayrıca siyahısı var." },
@@ -87,11 +87,11 @@ export const site = {
     ],
     example: {
       title: "Nümunə: 2000 mm düz məhəccər",
-      caption: "METALIQ-in hazırladığı kəsim siyahısı: kəsiləcək və alınan hissələr",
+      caption: "Ozerlabs CAD-in hazırladığı kəsim siyahısı: kəsiləcək və alınan hissələr",
       cols: ["Mövq.", "Hissə", "Profil", "Kəsim (mm)", "Say"],
       rows: [
-        ["DK-01", "Dirək", "40×40×3", "950", "3"],
-        ["KP-01", "Tutacaq", "40×40×3", "2000", "1"],
+        ["DK-01", "Dirək", "40×40×2", "950", "3"],
+        ["KP-01", "Tutacaq", "40×40×2", "2000", "1"],
         ["UL-01", "Üst tir", "30×30×2", "940", "2"],
         ["AL-01", "Alt tir", "30×30×2", "940", "2"],
         ["DC-01", "Çubuq", "12×12", "750", "16"],
@@ -101,10 +101,10 @@ export const site = {
       note: "Eyni məhəccər 2800 mm olanda iki modula bölünür və siyahı yenidən hesablanır: tutacaq 2 × 1400 mm, 22 çubuq, 4 əsas lövhə, birləşmə lövhələri, M12 bərkidicilər (4 bolt, 4 qayka, 8 şayba) və 20 ankraj.",
     },
     model: {
-      title: "METALIQ-i 3D-də sınayın",
-      text: "Videodakı 11 işlə METALIQ-in əsl baxış proqramı. Birini seçin, fırladın, ölçüləri və tikişləri göstərin və ya gizlədin, öndən və ya yuxarıdan görünüşə keçin, ölçün. Polad, döymə, alüminium və şüşə məhəccərlər döşəmə plitəsinin kənarına yandan bərkidilir, hasar isə əsas lövhələr üzərindədir; pilləkən bir mərtəbə qalxır (birinci mərtəbə → ikinci mərtəbə).",
+      title: "Ozerlabs CAD-i 3D-də sınayın",
+      text: "Videodakı 11 işlə Ozerlabs CAD-in əsl baxış proqramı. Birini seçin, fırladın, ölçüləri və tikişləri göstərin və ya gizlədin, öndən və ya yuxarıdan görünüşə keçin, ölçün. Polad, döymə, alüminium və şüşə məhəccərlər döşəmə plitəsinin kənarına yandan bərkidilir, hasar isə əsas lövhələr üzərindədir; pilləkən bir mərtəbə qalxır (birinci mərtəbə → ikinci mərtəbə).",
       note: "Yalnız baxış üçün nümayiş: ölçü daxil etmək və ixrac tam versiyaya aiddir. Baxış proqramının interfeysi fransızcadır.",
-      frameTitle: "METALIQ 3D baxış proqramı",
+      frameTitle: "Ozerlabs CAD 3D baxış proqramı",
     },
     docs: {
       title: "Sex sənədlərindən nümunələr",
@@ -113,7 +113,7 @@ export const site = {
         { key: "dossier", caption: "Üz qabığı: qovluğun vəziyyəti və tərkibi", alt: "İstehsal qovluğunun üz qabığı: qovluğun vəziyyəti, hazırlanacaq hissələr və tərkib" },
         { key: "platine", caption: "Əsas lövhə: X/Y ölçülü deşiklər", alt: "Dörd Ø13 deşiyi və onların X/Y mövqeləri ilə 120 × 120 × 10 əsas lövhənin çertyoju" },
         { key: "module", caption: "Qaynaqlı modul: mövqelər və tikişlər", alt: "Qaynaqlı məhəccər modulunun çertyoju, dairələrdə hissə mövqeləri, 980, 980 və 2080 mm ölçülər" },
-        { key: "laser", caption: "Lazer kəsim: yalnız təbəqə, 940 × 770 mm", alt: "Məhəccərin SP-01 təbəqəsi, 940 × 770 mm, 73 oyuğu ilə: METALIQ DXF-inin TOLE və TOLE-PERCAGE qatları" },
+        { key: "laser", caption: "Lazer kəsim: yalnız təbəqə, 940 × 770 mm", alt: "Məhəccərin SP-01 təbəqəsi, 940 × 770 mm, 73 oyuğu ilə: Ozerlabs CAD DXF-inin TOLE və TOLE-PERCAGE qatları" },
       ],
     },
     types: {
@@ -129,8 +129,9 @@ export const site = {
         "Mühəndis təsdiqi yenə də lazımdır: proqram nə möhkəmliyi, nə də ankrajı hesablayır.",
       ],
     },
-    cta: "Nümayiş istə",
-    note: "Lisenziyalı proqram: nümayiş və qiymətlər sorğu ilə.",
+    cta: "Ozerlabs CAD ilə tanış olun",
+    note: "Google hesabı ilə 14 gün pulsuz sınaq, kart tələb olunmur. Təqdimat qiyməti: ayda 19 € və ya ildə 190 €.",
+    pageNote: "Bu səhifə ingilis dilində göstərilir.",
   },
   sectionLabels: { about: "İş qaydası", services: "Xidmətlər", projects: "Layihələr", pricing: "Əhatə", contact: "Əlaqə" },
   sections: {
@@ -185,7 +186,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Yeni, Linux: Snap Store, Windows ilə eyni interfeys. Android: Google Play. iPhone və iPad: App Store olmadan Safari-də app.ozerlabs.com ünvanında açılır. Windows: Microsoft Store. Windows və Linux kompüter lisenziyasını bölüşür; telefonun öz lisenziyası var.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows-da BENDIQ-in yeni interfeysi (ingiliscə görünüş): yuxarıda əmr paneli, solda U profilinin ölçüləri, ortada ölçülü texniki çertyoj, sağda kəsim uzunluğu, çəki və DXF, 1:1, PDF və Çap düymələri.", title: "BENDIQ", segments: ["industry"], desc: "Abkant üçün əymə hesabı: öz dəzgahınızdan öyrənilən açılış və BD, ölçülü 2D çertyoj, real radiusla 3D, toqquşma simulyatoru ilə bütün abkant 4D-də, lazer üçün DXF, 1:1 şablon və PDF. 18 dil (kompüterdə 27). Android, iPhone və iPad, Windows və Linux-da.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SAHƏ PROQRAMI · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Metal konstruksiyalar üçün 3D layihələndirmə proqramı: məhəccərlər, pilləkənlər, qapılar və darvazalar, hasarlar, antresollar və pergolalar, kəsim siyahısı, DXF və istehsal qovluğu ilə.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "SAHƏ PROQRAMI · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Metal konstruksiyalar üçün 3D layihələndirmə proqramı: məhəccərlər, pilləkənlər, qapılar və darvazalar, hasarlar, antresollar və pergolalar, kəsim siyahısı, DXF və istehsal qovluğu ilə.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Sənətkarlar və kiçik bizneslər üçün elektron faktura: təkliflər, avans, yekun faktura və kredit qeydi, EN 16931-ə görə yoxlanan Factur-X fakturaları, mühasib üçün FEC ixracı.", meta: ["2026"] },
     { tag: "MÜŞTƏRİ SAYTI · WEB", title: "HD Auto", segments: ["local"], desc: "Avtoservis üçün tanıtım saytı: xidmətlər və vaxt rezervasiyası.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "MÜŞTƏRİ SAYTI · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Əl işi şərq şirniyyatları dükanı üçün üçdilli tanıtım saytı, məhsul qalereyası və idarəetmə paneli ilə.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

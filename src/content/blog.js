@@ -1,4 +1,415 @@
 export const posts = [
+  /* Ozerlabs CAD dizisi (15.12.2026) — 3 yazı. Kaynak ve doğrulama notları:
+     src/content/cadPage.js (Store açıklaması, cims-cad DEVAM_NOTU, canlı ekran,
+     autodesk.com/fr fiyatları 15.12.2026). Fiyat değişirse burası da güncellenir. */
+  {
+    slug: 'ozerlabs-cad-logiciel-cao-metallerie',
+    date: '2026-12-15',
+    fr: {
+      title: 'Ozerlabs CAD : le logiciel de CAO pour serruriers-métalliers — à quoi il sert, pour qui, combien',
+      excerpt:
+        "Garde-corps, escaliers, portails, clôtures, mezzanines, pergolas : vous saisissez les cotes, Ozerlabs CAD sort le modèle 3D, la liste de débit, le devis et le dossier de fabrication. Sur ordinateur et téléphone, au tarif de lancement de 19 € par mois.",
+      content: `
+Dans un atelier de métallerie, le dessin n'est pas le but. Le but, c'est la feuille de débit juste, le devis envoyé le soir même et un dossier que l'atelier lit sans poser de questions. C'est pour ça qu'**Ozerlabs CAD** existe.
+
+## À quoi sert Ozerlabs CAD
+
+Vous choisissez un ouvrage, vous saisissez ses cotes. Le logiciel construit le modèle 3D et produit, à partir de ces mêmes cotes :
+
+- la **liste de débit** (repère, profil, longueur en mm, quantité), en CSV et en PDF ;
+- le **plan de coupe des barres** avec le rendement par profil ;
+- le **métré** (poids, surface à peindre) et une **estimation de devis** avec vos propres prix ;
+- le **dossier de fabrication PDF** (A4 / A3) ;
+- les **DXF** des pièces et le **DXF de découpe laser** avec la tôle seule ;
+- le modèle 3D en **STL**.
+
+Une cote change ? Tout se recalcule. Il n'y a rien à redessiner.
+
+## Les 13 ouvrages
+
+Garde-corps acier, fer forgé, aluminium et verre ; porte et portail ; devanture vitrée ; fenêtre fixe et verrière ; grillage et clôture ; grille sur muret ; mezzanine ; escalier ; pergola et auvent ; tôle pliée. Pour une pièce hors catalogue, le mode **Dessin CAO** libre (2D / 3D, import et export DXF) prend le relais.
+
+## Pour qui
+
+- **L'artisan serrurier-métallier** qui chiffre et fabrique lui-même.
+- **Le chef d'atelier** qui veut un dossier clair : plan de pose, débit, platines percées.
+- **Le dessinateur** qui cote les ouvrages courants au lieu de les redessiner.
+- **Le poseur ou le commercial** qui fait un premier chiffrage chez le client, sur le téléphone.
+
+## Sur ordinateur et sur téléphone
+
+Ozerlabs CAD s'ouvre dans le navigateur, à l'adresse [cad.ozerlabs.com](https://cad.ozerlabs.com/), sur ordinateur comme sur téléphone. Sur Windows, il existe aussi dans le Microsoft Store. L'interface est disponible en 16 langues.
+
+## Combien ça coûte
+
+- **14 jours d'essai complet**, avec un compte Google, **sans carte bancaire**.
+- Ensuite, **tarif de lancement : 19 € par mois ou 190 € par an**. Ces prix sont réservés au lancement.
+- Sans abonnement, la conception à l'écran et le PDF avec filigrane restent gratuits.
+
+Pour comparer : sur autodesk.com/fr, le 15 décembre 2026, AutoCAD LT est affiché à 582 € par an et AutoCAD à 2 226 € par an (abonnement annuel, TVA estimée incluse). Ce sont des logiciels de CAO généralistes, pas des équivalents fonction par fonction — mais l'écart de prix est là : sur un an, Ozerlabs CAD coûte près de 12 fois moins qu'AutoCAD.
+
+## Ce qu'il ne fait pas à votre place
+
+Les documents doivent être vérifiés par un professionnel avant fabrication : le logiciel ne calcule ni la résistance ni les ancrages. Les garde-corps sont contrôlés selon la NF P01-012, et un document auquel il manque une donnée porte la mention BROUILLON.
+
+[Découvrir Ozerlabs CAD en détail](/cad) · [Ouvrir l'application](https://cad.ozerlabs.com/)
+`.trim(),
+    },
+    en: {
+      title: 'Ozerlabs CAD: CAD software for metal fabricators — what it does, who it is for, what it costs',
+      excerpt:
+        'Railings, staircases, gates, fences, mezzanines, pergolas: enter the dimensions and Ozerlabs CAD outputs the 3D model, cut list, quote and fabrication file. On computer and phone, at a launch price of €19 a month.',
+      content: `
+In a metal workshop, the drawing is not the goal. The goal is a correct cut list, a quote sent the same evening and a file the shop reads without asking questions. That is why **Ozerlabs CAD** exists.
+
+## What Ozerlabs CAD does
+
+You pick a job type and enter its dimensions. The software builds the 3D model and, from those same dimensions, produces:
+
+- the **cut list** (mark, profile, length in mm, quantity), as CSV and PDF;
+- the **bar cutting plan** with the yield per profile;
+- the **take-off** (weight, paint area) and a **quote estimate** with your own prices;
+- the **PDF fabrication file** (A4 / A3);
+- **DXF** files of the parts and a **laser-cutting DXF** with the sheet only;
+- the 3D model as **STL**.
+
+Change a dimension and everything is recalculated. Nothing to redraw.
+
+## The 13 job types
+
+Steel, wrought-iron, aluminium and glass railings; doors and gates; glazed shopfronts; fixed windows and glass roofs; wire fences; fences on a low wall; mezzanines; staircases; pergolas and canopies; bent sheet metal. For a part outside the catalogue, the free **CAD Drawing** mode (2D / 3D, DXF import and export) takes over.
+
+## Who it is for
+
+- **The metal fabricator** who quotes and builds.
+- **The workshop manager** who wants a clear file: setting-out plan, cutting, drilled base plates.
+- **The draughtsperson** who dimensions standard jobs instead of redrawing them.
+- **The installer or salesperson** who gives a first price at the customer's, on the phone.
+
+## On computer and on phone
+
+Ozerlabs CAD opens in the browser at [cad.ozerlabs.com](https://cad.ozerlabs.com/), on a computer or a phone. On Windows it is also in the Microsoft Store. The interface is available in 16 languages.
+
+## What it costs
+
+- **A full 14-day trial** with a Google account, **no credit card**.
+- Then the **launch price: €19 a month or €190 a year**. These prices are reserved for the launch.
+- Without a subscription, designing on screen and the watermarked PDF stay free.
+
+For comparison: on autodesk.com/fr, on 15 December 2026, AutoCAD LT is listed at €582 a year and AutoCAD at €2,226 a year (yearly subscription, estimated VAT included). They are general-purpose CAD programs, not feature-for-feature equivalents — but the price gap is real: over a year, Ozerlabs CAD costs almost 12 times less than AutoCAD.
+
+## What it does not do for you
+
+Documents must be checked by a professional before fabrication: the software does not calculate strength or anchors. Railings are checked against NF P01-012, and a document with missing data is marked DRAFT.
+
+[See Ozerlabs CAD in detail](/cad) · [Open the app](https://cad.ozerlabs.com/)
+`.trim(),
+    },
+    tr: {
+      title: 'Ozerlabs CAD: metal imalatçıları için CAD programı — ne işe yarar, kimler için, ne kadar',
+      excerpt:
+        'Korkuluk, merdiven, kapı, çit, asma kat, pergola: ölçüleri girersiniz, Ozerlabs CAD 3D modeli, kesim listesini, teklifi ve imalat dosyasını çıkarır. Bilgisayarda ve telefonda, ayda 19 € lansman fiyatıyla.',
+      content: `
+Bir demir atölyesinde amaç çizim değildir. Amaç doğru kesim listesi, aynı akşam gönderilen teklif ve atölyenin soru sormadan okuduğu bir dosyadır. **Ozerlabs CAD** bunun için var.
+
+## Ozerlabs CAD ne işe yarar
+
+Bir iş türü seçer, ölçülerini girersiniz. Program 3D modeli kurar ve aynı ölçülerden şunları üretir:
+
+- **kesim listesi** (poz, profil, mm cinsinden boy, adet), CSV ve PDF;
+- her profilin verimiyle **boy profil kesim planı**;
+- **metraj** (ağırlık, boya yüzeyi) ve kendi fiyatlarınızla **teklif özeti**;
+- **PDF imalat dosyası** (A4 / A3);
+- parçaların **DXF**'i ve yalnız sacı içeren **lazer kesim DXF**'i;
+- **STL** 3D model.
+
+Bir ölçü mü değişti? Her şey yeniden hesaplanır. Yeniden çizilecek bir şey yoktur.
+
+## 13 iş türü
+
+Çelik, ferforje, alüminyum ve cam korkuluk; kapı ve bahçe kapısı; camekân; sabit pencere ve cam çatı; tel çit; duvar üstü çit; asma kat; merdiven; pergola ve sundurma; sac büküm. Katalog dışı bir parça için serbest **CAD Çizim** modu (2D / 3D, DXF içe ve dışa aktarma) devreye girer.
+
+## Kimler için
+
+- Teklifi de imalatı da kendisi yapan **demir doğrama ustası**.
+- Anlaşılır bir dosya isteyen **atölye şefi**: montaj planı, kesim, delikli platineler.
+- Sık yapılan işleri yeniden çizmek yerine ölçülendiren **teknik ressam**.
+- Müşterinin yanında, telefonda ilk fiyatı veren **montajcı ya da satışçı**.
+
+## Bilgisayarda ve telefonda
+
+Ozerlabs CAD tarayıcıda, [cad.ozerlabs.com](https://cad.ozerlabs.com/) adresinde açılır; bilgisayarda da telefonda da. Windows'ta Microsoft Store'da da var. Arayüz 16 dilde.
+
+## Ne kadar
+
+- Google hesabıyla, **kart gerekmeden 14 gün tam deneme**.
+- Sonra **lansman fiyatı: ayda 19 € ya da yılda 190 €**. Bu fiyatlar yalnız lansmana özeldir.
+- Abonelik olmadan ekranda tasarım ve filigranlı PDF ücretsiz kalır.
+
+Karşılaştırma için: autodesk.com/fr'de, 15 Aralık 2026'da AutoCAD LT yılda 582 €, AutoCAD yılda 2 226 € (yıllık abonelik, tahmini KDV dahil) olarak görünüyor. Bunlar genel amaçlı CAD programlarıdır, özellik özellik karşılığı değildir — ama fiyat farkı ortada: bir yılda Ozerlabs CAD, AutoCAD'den yaklaşık 12 kat daha ucuz.
+
+## Sizin yerinize yapmadıkları
+
+Belgeler imalattan önce bir uzman tarafından kontrol edilmelidir: program dayanım ya da ankraj hesabı yapmaz. Korkuluklar NF P01-012'ye göre denetlenir; eksik verili belge TASLAK olarak çıkar.
+
+[Ozerlabs CAD'i ayrıntılı görün](/cad) · [Uygulamayı açın](https://cad.ozerlabs.com/)
+`.trim(),
+    },
+  },
+  {
+    slug: 'ozerlabs-cad-interface-visite-guidee',
+    date: '2026-12-15',
+    fr: {
+      title: "Visite guidée de l'interface d'Ozerlabs CAD : cotes, 3D, liste de débit, devis",
+      excerpt:
+        "Où se trouvent les cotes, la 3D, la liste de débit, le métré et le dossier de fabrication ? Un tour de l'écran d'Ozerlabs CAD, zone par zone, sur ordinateur puis sur téléphone.",
+      content: `
+Un logiciel d'atelier doit se comprendre en quelques minutes. Voici l'écran d'Ozerlabs CAD tel qu'il s'ouvre sur un ordinateur, zone par zone. Les captures sont sur la [page Ozerlabs CAD](/cad).
+
+## En haut : l'ouvrage et le dossier
+
+La barre du haut contient le **menu des ouvrages** (garde-corps, portes et entrées, clôtures, structures, tôlerie), l'état des **contrôles du dessin**, Annuler / Rétablir, Ouvrir, Enregistrer, Projets, la langue, et le bouton **Dossier de fabrication** qui produit le PDF en un clic.
+
+## À gauche : les cotes
+
+Chaque cote a un champ en millimètres et un curseur : largeur, hauteur, angle de pente, vide entre barreaux… Des **modèles prêts** servent de point de départ (« Tout afficher »), et les profils se choisissent sur image (par exemple fer carré plein 12 × 12). Quand une cote a une conséquence, le panneau la signale : « longueur totale avec platines 2080 mm — à vérifier pour une pose entre deux murs ».
+
+## Au centre : la 3D
+
+Le modèle se tourne à la souris ou au doigt. Les vues **3D, Face, Arrière, Dessus, Côté**, l'outil **Mesurer**, le bouton **Personne** pour tester le passage dans un escalier, l'affichage des **cotes** et des **soudures** (une couleur par type d'assemblage) et le mode **Réaliste** sont au-dessus. Cliquer sur un côté affiche ses cotes détaillées.
+
+## À droite : quatre onglets
+
+- **Contrôle** : ce qui est vérifié, ce qui manque.
+- **Documents** : les fichiers à télécharger (PDF, DXF, DXF laser, STL).
+- **Liste de débit** : repère, pièce, profil, longueur de débit, quantité — CSV et PDF.
+- **Métré / Devis** : poids, surface à peindre, optimisation des barres avec le rendement, tarif fournisseur et estimation de devis.
+
+## En bas : la barre de commande
+
+Pas besoin de chercher le bon champ : tapez « largeur 2200 », « plus large » ou « diminuer le vide entre barreaux », puis Appliquer.
+
+## Le mode Dessin CAO
+
+Pour une pièce hors catalogue, le bouton **Dessin CAO** ouvre un espace de dessin 2D / 3D : ligne, polyligne, rectangle, cercle, arc, texte, cotes, perçages ; déplacer, copier, rotation, échelle, miroir, décaler, ajuster ; accrochage objet, ortho, polaire ; calques. Un calque sans profilé devient une tôle 3D avec ses trous, un calque avec profilé devient des barres dans la liste de débit. Import et export DXF, DXF laser.
+
+## Sur le téléphone
+
+Le même outil s'ouvre dans le navigateur du téléphone : cotes, 3D, contrôles et dossier de fabrication, en une colonne. Pratique pour un premier chiffrage chez le client.
+
+Essai de 14 jours sans carte bancaire, puis tarif de lancement à 19 € par mois. [Ouvrir Ozerlabs CAD](https://cad.ozerlabs.com/)
+`.trim(),
+    },
+    en: {
+      title: 'A guided tour of the Ozerlabs CAD interface: dimensions, 3D, cut list, quote',
+      excerpt:
+        'Where are the dimensions, the 3D, the cut list, the take-off and the fabrication file? A tour of the Ozerlabs CAD screen, area by area, on a computer and then on a phone.',
+      content: `
+Shop software should make sense within minutes. Here is the Ozerlabs CAD screen as it opens on a computer, area by area. The screenshots are on the [Ozerlabs CAD page](/cad).
+
+## Top: the job and the file
+
+The top bar holds the **job menu** (railings, doors and entrances, fences, structures, sheet metal), the status of the **drawing checks**, Undo / Redo, Open, Save, Projects, the language, and the **Fabrication dossier** button that produces the PDF in one click.
+
+## Left: the dimensions
+
+Each dimension has a millimetre field and a slider: width, height, slope angle, bar spacing… **Ready-made models** give you a starting point ("Show all"), and profiles are picked from pictures (for example 12 × 12 solid square bar). When a dimension has a consequence, the panel says so: "total length with base plates 2080 mm — check it for an installation between two walls".
+
+## Middle: the 3D
+
+Rotate the model with the mouse or a finger. Above it are the **3D, Front, Back, Top, Side** views, the **Measure** tool, the **Person** button to test the passage on a staircase, the **dimensions** and **welds** display (one colour per assembly type) and the **Realistic** mode. Clicking a side shows its detailed dimensions.
+
+## Right: four tabs
+
+- **Check**: what is verified, what is missing.
+- **Outputs**: the files to download (PDF, DXF, laser DXF, STL).
+- **Cut list**: mark, part, profile, cut length, quantity — CSV and PDF.
+- **Quantities / Quote**: weight, paint area, bar optimisation with yield, supplier prices and quote estimate.
+
+## Bottom: the command bar
+
+No need to hunt for the right field: type "width 2200", "wider" or "reduce bar gap", then Apply.
+
+## CAD Drawing mode
+
+For a part outside the catalogue, the **CAD Drawing** button opens a 2D / 3D drawing space: line, polyline, rectangle, circle, arc, text, dimensions, hole layouts; move, copy, rotate, scale, mirror, offset, trim; object snap, ortho, polar; layers. A layer without a profile becomes a 3D plate with its holes; a layer with a profile becomes bars in the cut list. DXF import and export, laser DXF.
+
+## On the phone
+
+The same tool opens in the phone's browser: dimensions, 3D, checks and fabrication file, in one column. Handy for a first price at the customer's.
+
+A 14-day trial with no credit card, then a launch price of €19 a month. [Open Ozerlabs CAD](https://cad.ozerlabs.com/)
+`.trim(),
+    },
+    tr: {
+      title: 'Ozerlabs CAD arayüzü adım adım: ölçüler, 3D, kesim listesi, teklif',
+      excerpt:
+        'Ölçüler, 3D, kesim listesi, metraj ve imalat dosyası nerede? Ozerlabs CAD ekranını bölge bölge geziyoruz: önce bilgisayarda, sonra telefonda.',
+      content: `
+Atölye programı birkaç dakikada anlaşılmalı. İşte Ozerlabs CAD'in bilgisayarda açıldığı haliyle ekranı, bölge bölge. Ekran görüntüleri [Ozerlabs CAD sayfasında](/cad).
+
+## Üstte: iş türü ve dosya
+
+Üst çubukta **iş türü menüsü** (korkuluklar, kapılar ve girişler, çitler, yapılar, sac işleri), **çizim kontrollerinin** durumu, Geri al / Yinele, Aç, Kaydet, Projeler, dil seçimi ve tek tıkla PDF üreten **İmalat dosyası** düğmesi bulunur.
+
+## Solda: ölçüler
+
+Her ölçünün bir milimetre kutusu ve bir kaydırıcısı vardır: genişlik, yükseklik, eğim açısı, çubuk boşluğu… **Hazır modeller** başlangıç noktası verir ("Tümünü göster"), profiller resimden seçilir (örneğin 12 × 12 dolu kare). Bir ölçünün sonucu varsa panel söyler: "taban platineleri dahil toplam boy 2080 mm — iki duvar arasına koyacaksanız bu boyu kontrol edin".
+
+## Ortada: 3D
+
+Model fareyle ya da parmakla döner. Üstte **3D, Önden, Arkadan, Üstten, Yandan** görünüşler, **Ölç** aracı, merdivende geçişi denemek için **İnsan** düğmesi, **ölçülendirme** ve **kaynaklar** (her bağlantı türüne bir renk) ve **Gerçekçi** görünüm vardır. Bir kenara tıklayınca o kenarın ayrıntılı ölçüleri çıkar.
+
+## Sağda: dört sekme
+
+- **Kontrol**: neyin denetlendiği, neyin eksik olduğu.
+- **Çıktılar**: indirilecek dosyalar (PDF, DXF, lazer DXF, STL).
+- **Kesim listesi**: poz, parça, profil, kesim boyu, adet — CSV ve PDF.
+- **Metraj / Teklif**: ağırlık, boya yüzeyi, verimle boy profil kesim planı, tedarikçi fiyatları ve teklif özeti.
+
+## Altta: komut çubuğu
+
+Doğru kutuyu aramanız gerekmez: "genişliği 2200 yap", "daha geniş yap" ya da "çubuk boşluğunu azalt" yazıp Uygula'ya basın.
+
+## CAD Çizim modu
+
+Katalog dışı bir parça için **CAD Çizim** düğmesi 2D / 3D çizim alanını açar: çizgi, çoklu çizgi, dikdörtgen, daire, yay, yazı, ölçüler, delik yerleşimi; taşı, kopyala, döndür, ölçekle, aynala, ötele, buda; nesne yakalama, ortho, polar; katmanlar. Profilsiz katman delikleriyle 3D sac olur, profil verilen katman kesim listesine çubuk olarak girer. DXF içe ve dışa aktarma, lazer DXF.
+
+## Telefonda
+
+Aynı araç telefonun tarayıcısında açılır: ölçüler, 3D, kontroller ve imalat dosyası tek sütunda. Müşterinin yanında ilk fiyat için pratik.
+
+Kart gerekmeden 14 gün deneme, sonra ayda 19 € lansman fiyatı. [Ozerlabs CAD'i açın](https://cad.ozerlabs.com/)
+`.trim(),
+    },
+  },
+  {
+    slug: 'liste-de-debit-plan-de-coupe-chutes',
+    date: '2026-12-15',
+    fr: {
+      title: 'Liste de débit et plan de coupe des barres : moins de chutes, un devis plus juste',
+      excerpt:
+        "Combien de barres de 6 m commander pour un garde-corps, et combien de chute ? Exemple chiffré avec la liste de débit et le plan de coupe d'Ozerlabs CAD.",
+      content: `
+Le prix d'un ouvrage se joue souvent sur deux choses qu'on estime à l'œil : le nombre de barres à commander et la chute qui part à la ferraille. Une liste de débit juste et un plan de coupe règlent les deux.
+
+## La liste de débit
+
+Pour chaque pièce : un **repère**, le **profil**, la **longueur de débit** en millimètres et la **quantité**. Exemple réel, un garde-corps droit de 2000 mm × 1000 mm sorti par Ozerlabs CAD :
+
+| Repère | Pièce | Profil | Débit (mm) | Qté |
+|---|---|---|---|---|
+| DK-01 | Montant | 40×40×2 | 950 | 3 |
+| KP-01 | Main courante | 40×40×2 | 2000 | 1 |
+| UL-01 | Lisse haute | 30×30×2 | 940 | 2 |
+| AL-01 | Lisse basse | 30×30×2 | 940 | 2 |
+| DC-01 | Barreau | 12×12 | 750 | 16 |
+| DP-01 | Platine de pied | 120×120×10, 4 × Ø13 | — | 3 |
+
+## Le plan de coupe
+
+Le logiciel range ensuite ces pièces dans des barres du commerce — **6 m par défaut, trait de scie de 3 mm**, deux réglages modifiables — et affiche le **rendement** par profil. Pour ce garde-corps :
+
+- 12×12 : 16 pièces → **3 barres**, rendement 67 % ;
+- 30×30×2 : 4 pièces → **1 barre**, rendement 63 % ;
+- 40×40×2 : 4 pièces → **1 barre**, rendement 81 %.
+
+Soit **5 barres** à commander, **35,1 kg** net et **1,89 m²** à peindre ou galvaniser. Le rendement vous dit tout de suite où part la matière : sur un petit ouvrage, la chute pèse lourd ; sur une série, regrouper les débits la réduit.
+
+## Du métré au devis
+
+Dans l'onglet **Métré / Devis**, vous saisissez votre prix au kilo (ou vos prix par barre), le prix de la peinture au m², le temps de main-d'œuvre et votre taux horaire. L'estimation se calcule ; un poste laissé vide n'entre pas dans le total. Les produits achetés tout faits, le verre et la visserie ne sont pas inclus — ils restent à ajouter.
+
+## Ce que ça change
+
+Quand une cote change — le client veut 2200 mm au lieu de 2000 — la liste de débit, le plan de coupe, le métré et le devis se recalculent avec le modèle 3D. Le chiffrage suit le dessin, au lieu d'être refait à la main.
+
+Essayez sur votre propre ouvrage : 14 jours sans carte bancaire, puis tarif de lancement à 19 € par mois. [Ouvrir Ozerlabs CAD](https://cad.ozerlabs.com/) · [Tout sur Ozerlabs CAD](/cad)
+`.trim(),
+    },
+    en: {
+      title: 'Cut list and bar cutting plan: less offcut waste, a more accurate quote',
+      excerpt:
+        'How many 6 m bars should you order for a railing, and how much will end up as offcuts? A worked example with the Ozerlabs CAD cut list and cutting plan.',
+      content: `
+The price of a job often comes down to two things estimated by eye: the number of bars to order and the offcuts that end up in the scrap bin. A correct cut list and a cutting plan settle both.
+
+## The cut list
+
+For each part: a **mark**, the **profile**, the **cut length** in millimetres and the **quantity**. A real example, a straight 2000 mm × 1000 mm railing from Ozerlabs CAD:
+
+| Mark | Part | Profile | Cut (mm) | Qty |
+|---|---|---|---|---|
+| DK-01 | Post | 40×40×2 | 950 | 3 |
+| KP-01 | Handrail | 40×40×2 | 2000 | 1 |
+| UL-01 | Top rail | 30×30×2 | 940 | 2 |
+| AL-01 | Bottom rail | 30×30×2 | 940 | 2 |
+| DC-01 | Baluster | 12×12 | 750 | 16 |
+| DP-01 | Base plate | 120×120×10, 4 × Ø13 | — | 3 |
+
+## The cutting plan
+
+The software then nests these parts into stock bars — **6 m by default, 3 mm saw kerf**, both adjustable — and shows the **yield** per profile. For this railing:
+
+- 12×12: 16 parts → **3 bars**, 67 % yield;
+- 30×30×2: 4 parts → **1 bar**, 63 % yield;
+- 40×40×2: 4 parts → **1 bar**, 81 % yield.
+
+That is **5 bars** to order, **35.1 kg** net and **1.89 m²** to paint or galvanise. The yield tells you at once where the material goes: on a small job, offcuts weigh heavily; on a series, grouping the cuts reduces them.
+
+## From take-off to quote
+
+In the **Quantities / Quote** tab you enter your price per kilo (or per bar), the paint price per m², the labour time and your hourly rate. The estimate is calculated; a line left empty is not counted. Ready-made purchased products, glass and fasteners are not included — add them yourself.
+
+## What it changes
+
+When a dimension changes — the customer wants 2200 mm instead of 2000 — the cut list, cutting plan, take-off and quote are recalculated with the 3D model. The price follows the drawing instead of being redone by hand.
+
+Try it on your own job: 14 days with no credit card, then a launch price of €19 a month. [Open Ozerlabs CAD](https://cad.ozerlabs.com/) · [All about Ozerlabs CAD](/cad)
+`.trim(),
+    },
+    tr: {
+      title: 'Kesim listesi ve boy profil kesim planı: daha az fire, daha doğru teklif',
+      excerpt:
+        'Bir korkuluk için kaç boy 6 m profil sipariş etmeli, ne kadarı fire olur? Ozerlabs CAD kesim listesi ve kesim planıyla rakamlı örnek.',
+      content: `
+Bir işin fiyatı çoğu zaman göz kararı tahmin edilen iki şeyde belirlenir: sipariş edilecek boy sayısı ve hurdaya giden fire. Doğru bir kesim listesi ve kesim planı ikisini de çözer.
+
+## Kesim listesi
+
+Her parça için: **poz**, **profil**, milimetre cinsinden **kesim boyu** ve **adet**. Gerçek örnek, Ozerlabs CAD'den çıkan 2000 mm × 1000 mm düz korkuluk:
+
+| Poz | Parça | Profil | Kesim (mm) | Adet |
+|---|---|---|---|---|
+| DK-01 | Dikme | 40×40×2 | 950 | 3 |
+| KP-01 | Küpeşte | 40×40×2 | 2000 | 1 |
+| UL-01 | Üst lama | 30×30×2 | 940 | 2 |
+| AL-01 | Alt lama | 30×30×2 | 940 | 2 |
+| DC-01 | Dolgu çubuğu | 12×12 | 750 | 16 |
+| DP-01 | Taban platinesi | 120×120×10, 4 × Ø13 | — | 3 |
+
+## Kesim planı
+
+Program bu parçaları piyasadaki boy profillere yerleştirir — **varsayılan 6 m, testere payı 3 mm**, ikisi de değiştirilebilir — ve her profilin **verimini** gösterir. Bu korkuluk için:
+
+- 12×12: 16 parça → **3 boy**, verim %67;
+- 30×30×2: 4 parça → **1 boy**, verim %63;
+- 40×40×2: 4 parça → **1 boy**, verim %81.
+
+Yani **5 boy** sipariş, **35,1 kg** net ağırlık ve boyanacak ya da galvanizlenecek **1,89 m²** yüzey. Verim, malzemenin nereye gittiğini hemen söyler: küçük işte fire ağır basar; seri işte kesimleri birleştirmek fireyi azaltır.
+
+## Metrajdan teklife
+
+**Metraj / Teklif** sekmesinde kilo fiyatınızı (ya da boy fiyatlarınızı), m² boya fiyatını, işçilik süresini ve saat ücretinizi girersiniz. Tahmin hesaplanır; boş bırakılan kalem toplama girmez. Hazır alınan ürünler, cam ve bağlantı elemanları dahil değildir — onları siz eklersiniz.
+
+## Ne değişir
+
+Bir ölçü değiştiğinde — müşteri 2000 yerine 2200 mm istiyor — kesim listesi, kesim planı, metraj ve teklif 3D modelle birlikte yeniden hesaplanır. Fiyat elle yeniden yapılmaz, çizimi izler.
+
+Kendi işinizde deneyin: kart gerekmeden 14 gün, sonra ayda 19 € lansman fiyatı. [Ozerlabs CAD'i açın](https://cad.ozerlabs.com/) · [Ozerlabs CAD hakkında her şey](/cad)
+`.trim(),
+    },
+  },
   {
     slug: 'perte-au-pli-pli-essai',
     date: '2026-10-25',

@@ -15,6 +15,8 @@ import BlogList from './components/BlogList.jsx'
 import BlogPost from './components/BlogPost.jsx'
 import BendiqPage from './components/BendiqPage.jsx'
 import { BENDIQ_PATH } from './content/bendiqPage.js'
+import CadPage from './components/CadPage.jsx'
+import { CAD_PATH } from './content/cadPage.js'
 import { LEGACY_SLUGS } from './content/redirects.js'
 import { useDocumentMeta } from './hooks/useDocumentMeta.js'
 
@@ -120,6 +122,8 @@ export default function App() {
           <Route path="/blog" element={<BlogList />} />
           {/* BENDIQ'in kendi tanıtım sayfası — yalnız ürünü anlatır. */}
           <Route path={BENDIQ_PATH} element={<BendiqPage />} />
+          {/* Ozerlabs CAD'in tanıtım sayfası (15.12.2026). */}
+          <Route path={CAD_PATH} element={<CadPage />} />
           {/* Adresi değişmiş yazılar yenisine yönlendirilir: paylaşılmış
               bağlantılar ve arama sonuçları kırılmaz. Liste tek kaynaktan
               (src/content/redirects.js) gelir; aynı listeden derleme anında

@@ -14,7 +14,7 @@ export const NAV_ITEMS = [
   { key: 'projects', section: 'projeler' },
   { key: 'services', section: 'hizmetler' },
   { key: 'solutions', section: 'cozumler' },
-  { key: 'metaliq', section: 'metaliq' },
+  { key: 'metaliq', path: '/cad' }, // Ozerlabs CAD tanıtım sayfası (15.12.2026)
   { key: 'about', section: 'hakkimda' },
   { key: 'pricing', section: 'fiyatlandirma' },
   { key: 'blog', path: '/blog' },

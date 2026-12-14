@@ -11,7 +11,7 @@ export const site = {
       "Sitios web, apps iOS/Android y sistemas con IA. Del diseño a la puesta en línea, un solo interlocutor: sin intermediarios ni sorpresas.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "Forma de trabajo",
     services: "Servicios",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "Convertimos una idea en producto y un producto en resultados." },
   metaliq: {
-    eyebrow: "METALIQ · nuestro software para la metalistería",
+    eyebrow: "Ozerlabs CAD · nuestro software para la metalistería",
     title: "No solo una vista 3D: los documentos que van al taller",
-    sub: "El metalista introduce sus medidas. METALIQ modela la obra en 3D y genera la lista de corte, el dossier de fabricación en PDF y los DXF para AutoCAD y el corte láser.",
-    video: "Demostración de METALIQ: barandilla en U con paneles de chapa cortada por láser en vista de 360°, luego barandillas de forja, aluminio y vidrio, puerta, escaparate, valla, valla sobre murete, entreplanta, prueba de paso en la escalera y una pérgola con toldos zip.",
+    sub: "El metalista introduce sus medidas. Ozerlabs CAD modela la obra en 3D y genera la lista de corte, el dossier de fabricación en PDF y los DXF para AutoCAD y el corte láser.",
+    video: "Demostración de Ozerlabs CAD: barandilla en U con paneles de chapa cortada por láser en vista de 360°, luego barandillas de forja, aluminio y vidrio, puerta, escaparate, valla, valla sobre murete, entreplanta, prueba de paso en la escalera y una pérgola con toldos zip.",
     outputsTitle: "Lo que recibe el taller",
     outputs: [
       { icon: "list", title: "Lista de corte", formats: "CSV · PDF", text: "Cada pieza con su posición, perfil, longitud de corte en mm y cantidad. Se indican los acabados de extremo (recto, en ángulo, inglete, boca de pez) y los taladros; las piezas compradas y las soldaduras tienen su propia lista." },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "Ejemplo: barandilla recta de 2000 mm",
-      caption: "Lista de corte generada por METALIQ: piezas a cortar y piezas compradas",
+      caption: "Lista de corte generada por Ozerlabs CAD: piezas a cortar y piezas compradas",
       cols: ["Pos.", "Pieza", "Perfil", "Corte (mm)", "Cant."],
       rows: [
-        ["DK-01", "Montante", "40×40×3", "950", "3"],
-        ["KP-01", "Pasamanos", "40×40×3", "2000", "1"],
+        ["DK-01", "Montante", "40×40×2", "950", "3"],
+        ["KP-01", "Pasamanos", "40×40×2", "2000", "1"],
         ["UL-01", "Travesaño superior", "30×30×2", "940", "2"],
         ["AL-01", "Travesaño inferior", "30×30×2", "940", "2"],
         ["DC-01", "Barrote", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "La misma barandilla de 2800 mm pasa a dos módulos y la lista se recalcula: pasamanos 2 × 1400 mm, 22 barrotes, 4 placas base, cubrejuntas y placa de unión, tornillería M12 (4 tornillos, 4 tuercas, 8 arandelas) y 20 anclajes.",
     },
     model: {
-      title: "Prueba METALIQ en 3D",
-      text: "El visor real de METALIQ con las 11 obras del vídeo. Elige una, gírala, muestra u oculta cotas y soldaduras, cambia a vista frontal o superior y mide. Las barandillas de acero, forja, aluminio y vidrio se fijan de canto al borde del forjado y la valla sobre placas base; la escalera sube un piso (planta baja → primera planta).",
+      title: "Prueba Ozerlabs CAD en 3D",
+      text: "El visor real de Ozerlabs CAD con las 11 obras del vídeo. Elige una, gírala, muestra u oculta cotas y soldaduras, cambia a vista frontal o superior y mide. Las barandillas de acero, forja, aluminio y vidrio se fijan de canto al borde del forjado y la valla sobre placas base; la escalera sube un piso (planta baja → primera planta).",
       note: "Demostración solo para ver: la introducción de medidas y las exportaciones forman parte de la versión completa. La interfaz del visor está en francés.",
-      frameTitle: "Visor 3D de METALIQ",
+      frameTitle: "Visor 3D de Ozerlabs CAD",
     },
     docs: {
       title: "Extractos de los documentos del taller",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "Portada: estado y contenido del dossier", alt: "Portada del dossier de fabricación: estado del dossier, piezas a fabricar y contenido" },
         { key: "platine", caption: "Placa base: taladros acotados en X/Y", alt: "Plano de la placa base 120 × 120 × 10 con cuatro taladros Ø13 y sus posiciones X/Y" },
         { key: "module", caption: "Módulo soldado: posiciones y soldaduras", alt: "Plano del módulo de barandilla soldado, posiciones de las piezas en círculos, cotas 980, 980 y 2080 mm" },
-        { key: "laser", caption: "Corte láser: solo la chapa, 940 × 770 mm", alt: "Chapa SP-01 de la barandilla, 940 × 770 mm, con sus 73 recortes: capas TOLE y TOLE-PERCAGE del DXF de METALIQ" },
+        { key: "laser", caption: "Corte láser: solo la chapa, 940 × 770 mm", alt: "Chapa SP-01 de la barandilla, 940 × 770 mm, con sus 73 recortes: capas TOLE y TOLE-PERCAGE del DXF de Ozerlabs CAD" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "La validación de un ingeniero sigue siendo necesaria: el software no calcula ni la resistencia ni el anclaje.",
       ],
     },
-    cta: "Pedir una demostración",
-    note: "Software con licencia: demostración y precios a petición.",
+    cta: "Descubrir Ozerlabs CAD",
+    note: "Prueba gratuita de 14 días con una cuenta de Google, sin tarjeta. Precio de lanzamiento: 19 € / mes o 190 € / año.",
+    pageNote: "Esta página se muestra en inglés.",
   },
   sectionLabels: { about: "Forma de trabajo", services: "Servicios", projects: "Proyectos", pricing: "Alcance", contact: "Contacto" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novedad, Linux: Snap Store, la misma interfaz que en Windows. Android: Google Play. iPhone y iPad: se abre en Safari en app.ozerlabs.com, sin App Store. Windows: Microsoft Store. Windows y Linux comparten la licencia de ordenador; el móvil tiene la suya.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nueva interfaz de BENDIQ en Windows (vista en inglés): barra de comandos arriba, cotas de un perfil en U a la izquierda, plano técnico acotado en el centro, longitud de corte, peso y los botones DXF, 1:1, PDF e Imprimir a la derecha.", title: "BENDIQ", segments: ["industry"], desc: "Cálculo de plegado para plegadora: desarrollo y deducción de plegado aprendidos de tu propia máquina, plano 2D acotado, 3D con el radio real, la plegadora completa en 4D con simulador de colisiones, DXF para el láser, plantilla 1:1 y PDF. 18 idiomas (27 en ordenador). En Android, iPhone y iPad, Windows y Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SOFTWARE SECTORIAL · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de diseño 3D para metalistería: barandillas, escaleras, puertas y portones, vallas, entreplantas y pérgolas, con lista de corte, DXF y dossier de fabricación.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "SOFTWARE SECTORIAL · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de diseño 3D para metalistería: barandillas, escaleras, puertas y portones, vallas, entreplantas y pérgolas, con lista de corte, DXF y dossier de fabricación.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Facturación electrónica para artesanos y pequeñas empresas: presupuestos, anticipo, factura final y abono, facturas Factur-X validadas según EN 16931, exportación FEC para el contable.", meta: ["2026"] },
     { tag: "WEB DE CLIENTE · WEB", title: "HD Auto", segments: ["local"], desc: "Sitio de presentación para un taller de automóviles, con sus servicios y reserva de cita.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "WEB DE CLIENTE · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Sitio de presentación trilingüe para una pastelería oriental artesanal, con galería de creaciones y zona de administración.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

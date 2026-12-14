@@ -11,7 +11,7 @@ export const translations = {
         'Sites web, applications iOS/Android et systèmes assistés par IA. De la conception à la mise en ligne, un seul interlocuteur — sans intermédiaire, sans mauvaise surprise.',
     },
     nav: {
-      metaliq: 'METALIQ',
+      metaliq: 'CAD',
       bendiq: 'BENDIQ',
       about: 'Méthode',
       services: 'Services',
@@ -74,10 +74,10 @@ export const translations = {
     },
     banner: { tagline: "On transforme une idée en produit, et un produit en résultat." },
     metaliq: {
-      eyebrow: 'METALIQ · notre logiciel de métallerie',
+      eyebrow: 'Ozerlabs CAD · notre logiciel de métallerie',
       title: 'Pas une simple vue 3D : les documents pour fabriquer',
-      sub: "Le métallier saisit ses cotes. METALIQ modélise l'ouvrage en 3D, puis sort la liste de débit, le dossier de fabrication PDF et les fichiers DXF pour AutoCAD et la découpe laser.",
-      video: "Démonstration de METALIQ : garde-corps en U à panneaux de tôle découpée au laser, vu sur 360°, puis garde-corps fer forgé, aluminium et verre, porte, devanture, clôture, grille sur muret, mezzanine, essai de circulation dans l'escalier et pergola fermée par des stores zip.",
+      sub: "Le métallier saisit ses cotes. Ozerlabs CAD modélise l'ouvrage en 3D, puis sort la liste de débit, le dossier de fabrication PDF et les fichiers DXF pour AutoCAD et la découpe laser.",
+      video: "Démonstration de Ozerlabs CAD : garde-corps en U à panneaux de tôle découpée au laser, vu sur 360°, puis garde-corps fer forgé, aluminium et verre, porte, devanture, clôture, grille sur muret, mezzanine, essai de circulation dans l'escalier et pergola fermée par des stores zip.",
       outputsTitle: "Ce que l'atelier reçoit",
       outputs: [
         { icon: 'list', title: 'Liste de débit', formats: 'CSV · PDF', text: "Chaque pièce avec son repère, son profil, sa longueur de débit en mm et sa quantité. Coupes d'extrémité (droite, biais, onglet, gueule de loup) et perçages indiqués ; achats et soudures ont leur propre liste." },
@@ -86,11 +86,11 @@ export const translations = {
       ],
       example: {
         title: 'Exemple : garde-corps droit de 2000 mm',
-        caption: 'Liste de débit sortie par METALIQ — pièces débitées et achats',
+        caption: 'Liste de débit sortie par Ozerlabs CAD — pièces débitées et achats',
         cols: ['Repère', 'Pièce', 'Profil', 'Débit (mm)', 'Qté'],
         rows: [
-          ['DK-01', 'Montant', '40×40×3', '950', '3'],
-          ['KP-01', 'Main courante', '40×40×3', '2000', '1'],
+          ['DK-01', 'Montant', '40×40×2', '950', '3'],
+          ['KP-01', 'Main courante', '40×40×2', '2000', '1'],
           ['UL-01', 'Lisse haute', '30×30×2', '940', '2'],
           ['AL-01', 'Lisse basse', '30×30×2', '940', '2'],
           ['DC-01', 'Barreau', '12×12', '750', '16'],
@@ -100,10 +100,10 @@ export const translations = {
         note: 'Le même garde-corps à 2800 mm passe à deux modules et la liste se recalcule : main courante 2 × 1400 mm, 22 barreaux, 4 platines, lames et platine de jonction, boulonnerie M12 (4 vis, 4 écrous, 8 rondelles) et 20 ancrages.',
       },
       model: {
-        title: 'Manipulez METALIQ en 3D',
-        text: "Le vrai visualiseur de METALIQ, avec les 11 ouvrages de la vidéo. Choisissez un ouvrage, faites-le pivoter, affichez ou masquez les cotes et les soudures, passez en vue de face ou de dessus, mesurez. Les garde-corps acier, fer forgé, aluminium et verre sont fixés en nez de dalle, la clôture sur platines ; l'escalier monte d'un étage (rez-de-chaussée → étage).",
+        title: 'Manipulez Ozerlabs CAD en 3D',
+        text: "Le vrai visualiseur de Ozerlabs CAD, avec les 11 ouvrages de la vidéo. Choisissez un ouvrage, faites-le pivoter, affichez ou masquez les cotes et les soudures, passez en vue de face ou de dessus, mesurez. Les garde-corps acier, fer forgé, aluminium et verre sont fixés en nez de dalle, la clôture sur platines ; l'escalier monte d'un étage (rez-de-chaussée → étage).",
         note: 'Démonstration en lecture seule : la saisie des cotes et les exports sont réservés à la version complète.',
-        frameTitle: 'Visualiseur 3D METALIQ',
+        frameTitle: 'Visualiseur 3D Ozerlabs CAD',
       },
       docs: {
         title: "Extraits des documents d'atelier",
@@ -112,7 +112,7 @@ export const translations = {
           { key: 'dossier', caption: 'Couverture : état du dossier et sommaire', alt: 'Page de couverture du dossier de fabrication : état du dossier, pièces à fabriquer et sommaire' },
           { key: 'platine', caption: 'Platine : trous cotés en X/Y', alt: 'Plan de la platine de pied 120 × 120 × 10 avec quatre trous Ø13 et leurs cotes X/Y' },
           { key: 'module', caption: 'Module soudé : repères et soudures', alt: 'Plan du module de garde-corps soudé, repères dans des bulles, cotes 980, 980 et 2080 mm' },
-          { key: 'laser', caption: 'Découpe laser : la tôle seule, 940 × 770 mm', alt: 'Tôle SP-01 du garde-corps, 940 × 770 mm, avec ses 73 découpes : calques TOLE et TOLE-PERCAGE du DXF de METALIQ' },
+          { key: 'laser', caption: 'Découpe laser : la tôle seule, 940 × 770 mm', alt: 'Tôle SP-01 du garde-corps, 940 × 770 mm, avec ses 73 découpes : calques TOLE et TOLE-PERCAGE du DXF de Ozerlabs CAD' },
         ],
       },
       types: {
@@ -128,8 +128,9 @@ export const translations = {
           "La validation d'un ingénieur reste requise : le logiciel ne calcule ni la résistance ni les ancrages.",
         ],
       },
-      cta: 'Demander une démo',
-      note: 'Logiciel sous licence — démonstration et tarif sur demande.',
+      cta: 'Découvrir Ozerlabs CAD',
+      note: 'Essai gratuit 14 jours avec un compte Google, sans carte bancaire. Tarif de lancement : 19 € / mois ou 190 € / an.',
+      pageNote: '',
     },
     sectionLabels: { about: 'Méthode', services: 'Services', projects: 'Projets', pricing: 'Périmètre', contact: 'Contact' },
     sections: {
@@ -184,7 +185,7 @@ export const translations = {
     },
     projects: [
       { tag: 'ANDROID · IOS · WINDOWS · LINUX', logo: '/bendiq-logo.webp', cover: '/bendiq-kapak.webp', screen: '/bendiq-4d-pres.webp', platformNote: "Nouveau, Linux : Snap Store, même interface que Windows. Android : Google Play. iPhone et iPad : s'ouvre dans Safari sur app.ozerlabs.com, sans App Store. Windows : Microsoft Store. Windows et Linux partagent la licence ordinateur ; le téléphone a la sienne.", platformShot: '/bendiq/fr/win.webp', platformShotAlt: "Nouvelle interface de BENDIQ sur Windows : barre de commandes en haut, cotes d'un profil en U à gauche, plan technique coté au centre, longueur de coupe, poids et boutons DXF, 1:1, PDF et Imprimer à droite.", title: 'BENDIQ', segments: ['industry'], desc: "Calcul de pliage pour presse plieuse : développé et perte au pli apprise de votre machine, plan 2D coté, 3D au vrai rayon, la presse plieuse complète en 4D avec simulateur de collision, DXF pour le laser, gabarit 1:1 et PDF. 18 langues (27 sur ordinateur). Sur Android, iPhone et iPad, Windows et Linux.", meta: ['2026'], path: '/bendiq' },
-      { tag: 'LOGICIEL MÉTIER · WEB', title: 'METALIQ', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: 'Logiciel de conception 3D pour la métallerie : garde-corps, escaliers, portes et portails, clôtures, mezzanines et pergolas, avec liste de débit, DXF et dossier de fabrication.', meta: ['2026'], anchor: 'metaliq' },
+      { tag: 'LOGICIEL MÉTIER · WEB', title: 'Ozerlabs CAD', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: 'Logiciel de conception 3D pour la métallerie : garde-corps, escaliers, portes et portails, clôtures, mezzanines et pergolas, avec liste de débit, DXF et dossier de fabrication.', meta: ['2026'], path: '/cad' },
       { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: "Facturation électronique pour artisans et TPE : devis, acompte, solde et avoir, factures Factur-X vérifiées selon la norme EN 16931, export FEC pour le comptable.", meta: ['2026'] },
       { tag: 'SITE CLIENT · WEB', title: 'HD Auto', segments: ['local'], desc: 'Site vitrine pour un garage automobile, avec présentation des services et prise de rendez-vous.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
       { tag: 'SITE CLIENT · WEB', title: 'Maison Fairouz', segments: ['local'], desc: "Site vitrine trilingue pour une pâtisserie orientale artisanale, avec galerie de créations et espace admin.", meta: ['2026'], logo: '/brand/maison-fairouz.webp', url: 'https://maisonfairouz.com' },
@@ -226,7 +227,7 @@ export const translations = {
         'Websites, iOS/Android apps and AI-assisted systems. From design to launch, a single point of contact — no middlemen, no surprise invoices.',
     },
     nav: {
-      metaliq: 'METALIQ',
+      metaliq: 'CAD',
       bendiq: 'BENDIQ',
       about: 'How we work',
       services: 'Services',
@@ -289,10 +290,10 @@ export const translations = {
     },
     banner: { tagline: 'We turn an idea into a product, and a product into results.' },
     metaliq: {
-      eyebrow: 'METALIQ · our metalwork software',
+      eyebrow: 'Ozerlabs CAD · our metalwork software',
       title: 'Not just a 3D view: the documents to build it',
-      sub: 'The fabricator enters the dimensions. METALIQ models the job in 3D, then outputs the cut list, a PDF fabrication file and DXF files for AutoCAD and laser cutting.',
-      video: 'METALIQ demo: U-shaped railing with laser-cut sheet panels shown through 360°, then wrought-iron, aluminium and glass railings, door, shopfront, fence, fence on a low wall, mezzanine, walk test on the staircase and a pergola closed with zip screens.',
+      sub: 'The fabricator enters the dimensions. Ozerlabs CAD models the job in 3D, then outputs the cut list, a PDF fabrication file and DXF files for AutoCAD and laser cutting.',
+      video: 'Ozerlabs CAD demo: U-shaped railing with laser-cut sheet panels shown through 360°, then wrought-iron, aluminium and glass railings, door, shopfront, fence, fence on a low wall, mezzanine, walk test on the staircase and a pergola closed with zip screens.',
       outputsTitle: 'What the workshop gets',
       outputs: [
         { icon: 'list', title: 'Cut list', formats: 'CSV · PDF', text: 'Every part with its mark, profile, cut length in mm and quantity. End cuts (square, bevel, mitre, fish-mouth) and holes are listed; purchased parts and welds have their own list.' },
@@ -301,11 +302,11 @@ export const translations = {
       ],
       example: {
         title: 'Example: 2000 mm straight railing',
-        caption: 'Cut list produced by METALIQ — cut parts and purchased items',
+        caption: 'Cut list produced by Ozerlabs CAD — cut parts and purchased items',
         cols: ['Mark', 'Part', 'Profile', 'Cut (mm)', 'Qty'],
         rows: [
-          ['DK-01', 'Post', '40×40×3', '950', '3'],
-          ['KP-01', 'Handrail', '40×40×3', '2000', '1'],
+          ['DK-01', 'Post', '40×40×2', '950', '3'],
+          ['KP-01', 'Handrail', '40×40×2', '2000', '1'],
           ['UL-01', 'Top rail', '30×30×2', '940', '2'],
           ['AL-01', 'Bottom rail', '30×30×2', '940', '2'],
           ['DC-01', 'Baluster', '12×12', '750', '16'],
@@ -315,10 +316,10 @@ export const translations = {
         note: 'The same railing at 2800 mm becomes two modules and the list recalculates: handrail 2 × 1400 mm, 22 balusters, 4 base plates, joint flats and joint plate, M12 bolting (4 bolts, 4 nuts, 8 washers) and 20 anchors.',
       },
       model: {
-        title: 'Try METALIQ in 3D',
-        text: 'The real METALIQ viewer, with the 11 jobs from the video. Pick one, rotate it, show or hide dimensions and welds, switch to front or top view, measure. The steel, wrought-iron, aluminium and glass railings are fixed to the slab edge, the fence on base plates; the staircase goes up one storey (ground floor to first floor).',
+        title: 'Try Ozerlabs CAD in 3D',
+        text: 'The real Ozerlabs CAD viewer, with the 11 jobs from the video. Pick one, rotate it, show or hide dimensions and welds, switch to front or top view, measure. The steel, wrought-iron, aluminium and glass railings are fixed to the slab edge, the fence on base plates; the staircase goes up one storey (ground floor to first floor).',
         note: 'Read-only demo: entering dimensions and exports are for the full version. The viewer interface is in French.',
-        frameTitle: 'METALIQ 3D viewer',
+        frameTitle: 'Ozerlabs CAD 3D viewer',
       },
       docs: {
         title: 'From the workshop documents',
@@ -327,7 +328,7 @@ export const translations = {
           { key: 'dossier', caption: 'Cover: file status and contents', alt: 'Cover page of the fabrication file: file status, parts to make and contents' },
           { key: 'platine', caption: 'Base plate: holes dimensioned in X/Y', alt: 'Drawing of the 120 × 120 × 10 base plate with four Ø13 holes and their X/Y positions' },
           { key: 'module', caption: 'Welded module: marks and welds', alt: 'Drawing of the welded railing module, part marks in balloons, dimensions 980, 980 and 2080 mm' },
-          { key: 'laser', caption: 'Laser cutting: the sheet only, 940 × 770 mm', alt: 'Railing sheet SP-01, 940 × 770 mm, with its 73 cut-outs: TOLE and TOLE-PERCAGE layers of the METALIQ DXF' },
+          { key: 'laser', caption: 'Laser cutting: the sheet only, 940 × 770 mm', alt: 'Railing sheet SP-01, 940 × 770 mm, with its 73 cut-outs: TOLE and TOLE-PERCAGE layers of the Ozerlabs CAD DXF' },
         ],
       },
       types: {
@@ -343,8 +344,9 @@ export const translations = {
           "An engineer's sign-off is still required: the software does not calculate strength or anchors.",
         ],
       },
-      cta: 'Request a demo',
-      note: 'Licensed software — demo and pricing on request.',
+      cta: 'Discover Ozerlabs CAD',
+      note: 'Free 14-day trial with a Google account, no credit card. Launch price: €19 / month or €190 / year.',
+      pageNote: '',
     },
     sectionLabels: { about: 'How we work', services: 'Services', projects: 'Projects', pricing: 'Scope', contact: 'Contact' },
     sections: {
@@ -399,7 +401,7 @@ export const translations = {
     },
     projects: [
       { tag: 'ANDROID · IOS · WINDOWS · LINUX', logo: '/bendiq-logo.webp', cover: '/bendiq-kapak.webp', screen: '/bendiq-4d-pres.webp', platformNote: "New, Linux: Snap Store, same interface as Windows. Android: Google Play. iPhone and iPad: opens in Safari at app.ozerlabs.com, no App Store. Windows: Microsoft Store. Windows and Linux share the computer licence; the phone has its own.", platformShot: '/bendiq/en/win.webp', platformShotAlt: "New BENDIQ interface on Windows: command bar at the top, U-profile dimensions on the left, dimensioned technical drawing in the middle, flat length, weight and DXF, 1:1, PDF and Print buttons on the right.", title: 'BENDIQ', segments: ['industry'], desc: 'Bending calculator for press brakes: flat pattern and bend deduction learned from your own machine, dimensioned 2D drawing, 3D at the real radius, the full press brake in 4D with a collision simulator, DXF for the laser, 1:1 template and PDF. 18 languages (27 on computer). On Android, iPhone and iPad, Windows and Linux.', meta: ['2026'], path: '/bendiq' },
-      { tag: 'BUSINESS SOFTWARE · WEB', title: 'METALIQ', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: '3D design software for metal fabricators: railings, staircases, doors and gates, fences, mezzanines and pergolas, with cut list, DXF and fabrication file.', meta: ['2026'], anchor: 'metaliq' },
+      { tag: 'BUSINESS SOFTWARE · WEB', title: 'Ozerlabs CAD', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: '3D design software for metal fabricators: railings, staircases, doors and gates, fences, mezzanines and pergolas, with cut list, DXF and fabrication file.', meta: ['2026'], path: '/cad' },
       { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: 'E-invoicing for tradespeople and small businesses: quotes, deposits, balance and credit notes, Factur-X invoices checked against EN 16931, and an FEC export for the accountant.', meta: ['2026'] },
       { tag: 'CLIENT SITE · WEB', title: 'HD Auto', segments: ['local'], desc: 'Showcase site for an auto garage, with service highlights and appointment booking.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
       { tag: 'CLIENT SITE · WEB', title: 'Maison Fairouz', segments: ['local'], desc: 'Trilingual showcase site for an artisan oriental pastry shop, with a creations gallery and admin panel.', meta: ['2026'], logo: '/brand/maison-fairouz.webp', url: 'https://maisonfairouz.com' },
@@ -441,7 +443,7 @@ export const translations = {
         'Web sitesi, iOS/Android uygulaması ve yapay zekâ destekli sistemler. Tasarımdan yayına kadar tek elden — aracı yok, sürpriz maliyet yok.',
     },
     nav: {
-      metaliq: 'METALIQ',
+      metaliq: 'CAD',
       bendiq: 'BENDIQ',
       about: 'Çalışma biçimi',
       services: 'Hizmetler',
@@ -504,10 +506,10 @@ export const translations = {
     },
     banner: { tagline: 'Fikri ürüne, ürünü sonuca çeviriyoruz.' },
     metaliq: {
-      eyebrow: 'METALIQ · metal imalat yazılımımız',
+      eyebrow: 'Ozerlabs CAD · metal imalat yazılımımız',
       title: 'Basit bir 3D görsel değil: imalat için belgeler',
-      sub: 'Usta ölçüleri girer. METALIQ işi 3D modeller; ardından kesim listesini, PDF imalat dosyasını ve AutoCAD ile lazer kesim için DXF dosyalarını çıkarır.',
-      video: "METALIQ tanıtımı: lazer kesim sac panelli U korkuluk 360° döner; ardından ferforje, alüminyum ve cam korkuluk, kapı, camekân, çit, duvar üstü çit, asma kat, merdivende yürüme testi ve zip perdeyle kapanan pergola.",
+      sub: 'Usta ölçüleri girer. Ozerlabs CAD işi 3D modeller; ardından kesim listesini, PDF imalat dosyasını ve AutoCAD ile lazer kesim için DXF dosyalarını çıkarır.',
+      video: "Ozerlabs CAD tanıtımı: lazer kesim sac panelli U korkuluk 360° döner; ardından ferforje, alüminyum ve cam korkuluk, kapı, camekân, çit, duvar üstü çit, asma kat, merdivende yürüme testi ve zip perdeyle kapanan pergola.",
       outputsTitle: 'Atölyeye giden belgeler',
       outputs: [
         { icon: 'list', title: 'Kesim listesi', formats: 'CSV · PDF', text: 'Her parça poz numarası, profili, mm cinsinden kesim boyu ve adediyle. Uç kesimleri (düz, açılı, gönye, balık ağzı) ve delikler yazılır; satın alınacaklar ve kaynaklar ayrı listede.' },
@@ -516,11 +518,11 @@ export const translations = {
       ],
       example: {
         title: 'Örnek: 2000 mm düz korkuluk',
-        caption: "METALIQ'in çıkardığı kesim listesi — kesilecek parçalar ve satın alınacaklar",
+        caption: "Ozerlabs CAD'in çıkardığı kesim listesi — kesilecek parçalar ve satın alınacaklar",
         cols: ['Poz', 'Parça', 'Profil', 'Kesim (mm)', 'Adet'],
         rows: [
-          ['DK-01', 'Dikme', '40×40×3', '950', '3'],
-          ['KP-01', 'Küpeşte', '40×40×3', '2000', '1'],
+          ['DK-01', 'Dikme', '40×40×2', '950', '3'],
+          ['KP-01', 'Küpeşte', '40×40×2', '2000', '1'],
           ['UL-01', 'Üst lama', '30×30×2', '940', '2'],
           ['AL-01', 'Alt lama', '30×30×2', '940', '2'],
           ['DC-01', 'Dolgu çubuğu', '12×12', '750', '16'],
@@ -530,10 +532,10 @@ export const translations = {
         note: "Aynı korkuluk 2800 mm'de iki modüle ayrılır ve liste yeniden hesaplanır: küpeşte 2 × 1400 mm, 22 dolgu çubuğu, 4 platine, birleşim lamaları ve platinesi, M12 bağlantı (4 cıvata, 4 somun, 8 pul) ve 20 ankraj.",
       },
       model: {
-        title: "METALIQ'i 3D'de deneyin",
-        text: "METALIQ'in gerçek görüntüleyicisi, videodaki 11 iş türüyle. Birini seçin, döndürün, ölçüleri ve kaynakları açıp kapatın, önden ya da üstten bakın, ölçün. Çelik, ferforje, alüminyum ve cam korkuluklar döşeme alnına, çit platinelere bağlı; merdiven tek kat çıkar (zemin → 1. kat).",
+        title: "Ozerlabs CAD'i 3D'de deneyin",
+        text: "Ozerlabs CAD'in gerçek görüntüleyicisi, videodaki 11 iş türüyle. Birini seçin, döndürün, ölçüleri ve kaynakları açıp kapatın, önden ya da üstten bakın, ölçün. Çelik, ferforje, alüminyum ve cam korkuluklar döşeme alnına, çit platinelere bağlı; merdiven tek kat çıkar (zemin → 1. kat).",
         note: 'Salt görüntüleme demosu: ölçü girişi ve dışa aktarım tam sürümde. Görüntüleyicinin dili Fransızca.',
-        frameTitle: 'METALIQ 3D görüntüleyici',
+        frameTitle: 'Ozerlabs CAD 3D görüntüleyici',
       },
       docs: {
         title: 'Atölye belgelerinden örnekler',
@@ -542,7 +544,7 @@ export const translations = {
           { key: 'dossier', caption: 'Kapak: dosya durumu ve içindekiler', alt: 'İmalat dosyasının kapak sayfası: dosya durumu, imal edilecek parçalar ve içindekiler' },
           { key: 'platine', caption: 'Platine: delikler X/Y ölçülü', alt: '120 × 120 × 10 dikme platinesi çizimi, dört Ø13 delik ve X/Y ölçüleri' },
           { key: 'module', caption: 'Kaynaklı modül: pozlar ve kaynaklar', alt: 'Kaynaklı korkuluk modülü çizimi, balonlarda poz numaraları, 980, 980 ve 2080 mm ölçüleri' },
-          { key: 'laser', caption: 'Lazer kesim: yalnız sac, 940 × 770 mm', alt: 'Korkuluğun SP-01 sacı, 940 × 770 mm, 73 kesimle: METALIQ DXF\'inin TOLE ve TOLE-PERCAGE katmanları' },
+          { key: 'laser', caption: 'Lazer kesim: yalnız sac, 940 × 770 mm', alt: 'Korkuluğun SP-01 sacı, 940 × 770 mm, 73 kesimle: Ozerlabs CAD DXF\'inin TOLE ve TOLE-PERCAGE katmanları' },
         ],
       },
       types: {
@@ -558,8 +560,9 @@ export const translations = {
           'Mühendis onayı yine gerekir: yazılım dayanım ve ankraj hesabı yapmaz.',
         ],
       },
-      cta: 'Demo iste',
-      note: 'Lisanslı yazılım — demo ve fiyat için yazın.',
+      cta: 'Ozerlabs CAD\'i keşfedin',
+      note: 'Google hesabıyla 14 gün ücretsiz deneme, kart gerekmez. Lansman fiyatı: ayda 19 € ya da yılda 190 €.',
+      pageNote: '',
     },
     sectionLabels: { about: 'Çalışma biçimi', services: 'Hizmetler', projects: 'Projeler', pricing: 'Kapsam', contact: 'İletişim' },
     sections: {
@@ -614,7 +617,7 @@ export const translations = {
     },
     projects: [
       { tag: 'ANDROID · IOS · WINDOWS · LINUX', logo: '/bendiq-logo.webp', cover: '/bendiq-kapak.webp', screen: '/bendiq-4d-pres.webp', platformNote: "Yeni, Linux: Snap Store, Windows ile aynı arayüz. Android: Google Play. iPhone ve iPad: App Store gerekmeden Safari'de app.ozerlabs.com adresinde açılır. Windows: Microsoft Store. Windows ve Linux bilgisayar lisansını paylaşır; telefonun lisansı ayrıdır.", platformShot: '/bendiq/tr/win.webp', platformShotAlt: "Windows'ta BENDIQ'in yeni arayüzü: üstte komut çubuğu, solda U profilin ölçüleri, ortada ölçülü teknik resim, sağda kesim boyu, ağırlık ve DXF, 1:1, PDF, Yazdır düğmeleri.", title: 'BENDIQ', segments: ['industry'], desc: "Abkant pres için büküm hesabı: makinenizden öğrenilen büküm payı ve açınım, ölçülendirilmiş 2D çizim, gerçek radüslü 3D, çarpışma simülatörüyle abkantın tamamı 4D'de, lazer için DXF, 1:1 şablon ve PDF. 18 dil (bilgisayarda 27). Android, iPhone ve iPad, Windows ve Linux'ta.", meta: ['2026'], path: '/bendiq' },
-      { tag: 'İŞ YAZILIMI · WEB', title: 'METALIQ', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: 'Metal imalatçıları için 3D tasarım yazılımı: korkuluk, merdiven, kapı ve bahçe kapısı, çit, asma kat ve pergola; kesim listesi, DXF ve imalat dosyası.', meta: ['2026'], anchor: 'metaliq' },
+      { tag: 'İŞ YAZILIMI · WEB', title: 'Ozerlabs CAD', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: 'Metal imalatçıları için 3D tasarım yazılımı: korkuluk, merdiven, kapı ve bahçe kapısı, çit, asma kat ve pergola; kesim listesi, DXF ve imalat dosyası.', meta: ['2026'], path: '/cad' },
       { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: 'Zanaatkâr ve küçük işletmeler için e-fatura: teklif, avans, bakiye ve iade faturası; EN 16931 kurallarıyla denetlenen Factur-X faturaları ve muhasebeci için FEC dışa aktarımı.', meta: ['2026'] },
       { tag: 'MÜŞTERİ · WEB', title: 'HD Auto', segments: ['local'], desc: 'Oto tamir ve bakım servisi için hizmet tanıtımı ve randevu alma özellikli tanıtım sitesi.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
       { tag: 'MÜŞTERİ · WEB', title: 'Maison Fairouz', segments: ['local'], desc: 'Doğu pastacılığı için üç dilli (FR/TR/AR) tanıtım sitesi, ürün galerisi ve admin paneliyle.', meta: ['2026'], logo: '/brand/maison-fairouz.webp', url: 'https://maisonfairouz.com' },

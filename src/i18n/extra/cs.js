@@ -11,7 +11,7 @@ export const site = {
       "Webové stránky, aplikace pro iOS/Android a systémy s AI. Od návrhu po spuštění jeden kontakt: bez prostředníků a bez překvapení.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "Jak pracuji",
     services: "Služby",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "Z nápadu děláme produkt a z produktu výsledky." },
   metaliq: {
-    eyebrow: "METALIQ · náš software pro zámečnictví",
+    eyebrow: "Ozerlabs CAD · náš software pro zámečnictví",
     title: "Nejen 3D pohled: dokumenty, které jdou do dílny",
-    sub: "Zámečník zadá své rozměry. METALIQ vymodeluje dílo ve 3D a vytvoří řezný seznam, výrobní dokumentaci v PDF a soubory DXF pro AutoCAD a laserové řezání.",
-    video: "Ukázka METALIQ: zábradlí do U s panely z laserem řezaného plechu v pohledu 360°, pak kované, hliníkové a skleněné zábradlí, dveře, výloha, plot, plot na podezdívce, mezipatro, test chůze po schodišti a pergola se screenovými roletami zip.",
+    sub: "Zámečník zadá své rozměry. Ozerlabs CAD vymodeluje dílo ve 3D a vytvoří řezný seznam, výrobní dokumentaci v PDF a soubory DXF pro AutoCAD a laserové řezání.",
+    video: "Ukázka Ozerlabs CAD: zábradlí do U s panely z laserem řezaného plechu v pohledu 360°, pak kované, hliníkové a skleněné zábradlí, dveře, výloha, plot, plot na podezdívce, mezipatro, test chůze po schodišti a pergola se screenovými roletami zip.",
     outputsTitle: "Co dostane dílna",
     outputs: [
       { icon: "list", title: "Řezný seznam", formats: "CSV · PDF", text: "Každý díl s pozicí, profilem, řeznou délkou v mm a počtem kusů. Uvedeny jsou úpravy konců (rovný, šikmý, na pokos, výřez pro trubku) a otvory; nakupované díly a svary mají vlastní seznam." },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "Příklad: rovné zábradlí 2000 mm",
-      caption: "Řezný seznam vytvořený v METALIQ: díly k řezání a nakupované díly",
+      caption: "Řezný seznam vytvořený v Ozerlabs CAD: díly k řezání a nakupované díly",
       cols: ["Poz.", "Díl", "Profil", "Řez (mm)", "Ks"],
       rows: [
-        ["DK-01", "Sloupek", "40×40×3", "950", "3"],
-        ["KP-01", "Madlo", "40×40×3", "2000", "1"],
+        ["DK-01", "Sloupek", "40×40×2", "950", "3"],
+        ["KP-01", "Madlo", "40×40×2", "2000", "1"],
         ["UL-01", "Horní příčník", "30×30×2", "940", "2"],
         ["AL-01", "Dolní příčník", "30×30×2", "940", "2"],
         ["DC-01", "Tyč", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "Totéž zábradlí v délce 2800 mm se rozdělí na dva moduly a seznam se přepočítá: madlo 2 × 1400 mm, 22 tyčí, 4 patní desky, spojky a spojovací deska, spojovací materiál M12 (4 šrouby, 4 matice, 8 podložek) a 20 kotev.",
     },
     model: {
-      title: "Vyzkoušejte METALIQ ve 3D",
-      text: "Skutečný prohlížeč METALIQ s 11 díly z videa. Vyberte si jeden, otáčejte jím, zobrazte nebo skryjte kóty a svary, přepněte na pohled zepředu nebo shora a měřte. Ocelové, kované, hliníkové a skleněné zábradlí je kotveno čelně do hrany stropní desky, plot na patních deskách; schodiště vede o patro výš (přízemí → patro).",
+      title: "Vyzkoušejte Ozerlabs CAD ve 3D",
+      text: "Skutečný prohlížeč Ozerlabs CAD s 11 díly z videa. Vyberte si jeden, otáčejte jím, zobrazte nebo skryjte kóty a svary, přepněte na pohled zepředu nebo shora a měřte. Ocelové, kované, hliníkové a skleněné zábradlí je kotveno čelně do hrany stropní desky, plot na patních deskách; schodiště vede o patro výš (přízemí → patro).",
       note: "Ukázka jen k prohlížení: zadávání rozměrů a exporty patří k plné verzi. Rozhraní prohlížeče je ve francouzštině.",
-      frameTitle: "3D prohlížeč METALIQ",
+      frameTitle: "3D prohlížeč Ozerlabs CAD",
     },
     docs: {
       title: "Ukázky z dílenských dokumentů",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "Titulní list: stav a obsah dokumentace", alt: "Titulní list výrobní dokumentace: stav dokumentace, díly k výrobě a obsah" },
         { key: "platine", caption: "Patní deska: otvory okótované v X/Y", alt: "Výkres patní desky 120 × 120 × 10 se čtyřmi otvory Ø13 a jejich polohami X/Y" },
         { key: "module", caption: "Svařovaný modul: pozice a svary", alt: "Výkres svařovaného modulu zábradlí, pozice dílů v kroužcích, kóty 980, 980 a 2080 mm" },
-        { key: "laser", caption: "Laserové řezání: jen plech, 940 × 770 mm", alt: "Plech SP-01 zábradlí, 940 × 770 mm, s jeho 73 výřezy: hladiny TOLE a TOLE-PERCAGE z DXF METALIQ" },
+        { key: "laser", caption: "Laserové řezání: jen plech, 940 × 770 mm", alt: "Plech SP-01 zábradlí, 940 × 770 mm, s jeho 73 výřezy: hladiny TOLE a TOLE-PERCAGE z DXF Ozerlabs CAD" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "Schválení inženýrem zůstává nutné: software nepočítá pevnost ani kotvení.",
       ],
     },
-    cta: "Požádat o ukázku",
-    note: "Licencovaný software: ukázka a ceny na vyžádání.",
+    cta: "Poznejte Ozerlabs CAD",
+    note: "Zkušební verze zdarma na 14 dní s účtem Google, bez platební karty. Zaváděcí cena: 19 € měsíčně nebo 190 € ročně.",
+    pageNote: "Tato stránka se zobrazuje v angličtině.",
   },
   sectionLabels: { about: "Jak pracuji", services: "Služby", projects: "Projekty", pricing: "Rozsah", contact: "Kontakt" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novinka, Linux: Snap Store, stejné rozhraní jako ve Windows. Android: Google Play. iPhone a iPad: otevírá se v Safari na adrese app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows a Linux sdílejí počítačovou licenci; telefon má vlastní.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nové rozhraní BENDIQ ve Windows (anglické zobrazení): panel příkazů nahoře, kóty profilu U vlevo, okótovaný technický výkres uprostřed, řezná délka, hmotnost a tlačítka DXF, 1:1, PDF a Tisk vpravo.", title: "BENDIQ", segments: ["industry"], desc: "Výpočet ohybu pro ohraňovací lis: rozvin a ohybový úbytek naučené z vašeho vlastního stroje, okótovaný 2D výkres, 3D se skutečným poloměrem, celý ohraňovací lis ve 4D se simulátorem kolizí, DXF pro laser, šablona 1:1 a PDF. 18 jazyků (27 na počítači). Pro Android, iPhone a iPad, Windows a Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "OBOROVÝ SOFTWARE · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software pro 3D návrh v zámečnictví: zábradlí, schodiště, dveře a brány, ploty, mezipatra a pergoly, s řezným seznamem, DXF a výrobní dokumentací.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "OBOROVÝ SOFTWARE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software pro 3D návrh v zámečnictví: zábradlí, schodiště, dveře a brány, ploty, mezipatra a pergoly, s řezným seznamem, DXF a výrobní dokumentací.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Elektronická fakturace pro řemeslníky a malé firmy: nabídky, záloha, konečná faktura a dobropis, faktury Factur-X ověřené podle EN 16931, export FEC pro účetní.", meta: ["2026"] },
     { tag: "WEB KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Prezentační web autoservisu s představením služeb a objednáním termínu.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "WEB KLIENTA · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Trojjazyčný prezentační web řemeslné orientální cukrárny s galerií výrobků a administrací.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

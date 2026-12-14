@@ -100,6 +100,16 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
   popülerlik iddiası inandırıcı değil (`Pricing.jsx`).
 - Projeler ızgarası hiyerarşik: kendi ürünümüz büyük, müşteri işleri kompakt.
 
+**15.12.2026 — ürün canlı ve satışta: Ozerlabs CAD (kullanıcı: "CAD'in tanıtımını ozerlabs.com'da yap, yayınla").**
+Ad METALIQ değil **Ozerlabs CAD** (16.11 kararı; 18 dilde değiştirildi). Kendi sayfası **`/cad`**
+(`CadPage.jsx`, metin + doğrulama notları `src/content/cadPage.js`, kareler `public/cad/<dil>/`,
+prerender 12. denetim). Birincil eylem `cad.ozerlabs.com` (14 gün kartsız deneme), ikincil Microsoft
+Store. Ana sayfa bölümünün tek eylemi ve proje kartı artık `/cad`'e gider, menüde "CAD".
+Fiyat **lansman fiyatı** (19 € / ay, 190 € / yıl; kullanıcı: "yalnız lansmana özel olduğunu vurgula") —
+bitiş tarihi / sayaç yazılmaz. Autodesk karşılaştırması kaynak + tarihle (autodesk.com/fr, 15.12.2026);
+fiyat değişirse cadPage.js + blog yazısı birlikte güncellenir. Aşağıdaki "canlı adrese bağlanmaz"
+maddesi bu tarihten beri TARİHÇEDİR (3D vitrin iframe'i hâlâ salt görüntüleme).
+
 **Bağlantısız ürün — ana sayfa bölümü `#metaliq` (2026-10-07, kullanıcı kararı)**
 - Ücretli verilecek ürün (**METALIQ**, eski adı "CIMS CAD") canlı adrese
   **bağlanmaz**. Tanıtım ayrı bölümdür (`Metaliq.jsx`, `data-surface="raise"`);

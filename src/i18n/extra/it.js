@@ -11,7 +11,7 @@ export const site = {
       "Siti web, app iOS/Android e sistemi con IA. Dal progetto alla messa online, un solo interlocutore: niente intermediari, niente sorprese.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "Come lavoro",
     services: "Servizi",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "Trasformiamo un'idea in prodotto e un prodotto in risultati." },
   metaliq: {
-    eyebrow: "METALIQ · il nostro software per la carpenteria metallica",
+    eyebrow: "Ozerlabs CAD · il nostro software per la carpenteria metallica",
     title: "Non solo una vista 3D: i documenti che vanno in officina",
-    sub: "Il carpentiere inserisce le sue misure. METALIQ modella l'opera in 3D e genera la distinta di taglio, il fascicolo di produzione in PDF e i DXF per AutoCAD e il taglio laser.",
-    video: "Dimostrazione di METALIQ: parapetto a U con pannelli in lamiera tagliata al laser in vista a 360°, poi parapetti in ferro battuto, alluminio e vetro, porta, vetrina, recinzione, recinzione su muretto, soppalco, prova di percorrenza sulla scala e una pergola con tende zip.",
+    sub: "Il carpentiere inserisce le sue misure. Ozerlabs CAD modella l'opera in 3D e genera la distinta di taglio, il fascicolo di produzione in PDF e i DXF per AutoCAD e il taglio laser.",
+    video: "Dimostrazione di Ozerlabs CAD: parapetto a U con pannelli in lamiera tagliata al laser in vista a 360°, poi parapetti in ferro battuto, alluminio e vetro, porta, vetrina, recinzione, recinzione su muretto, soppalco, prova di percorrenza sulla scala e una pergola con tende zip.",
     outputsTitle: "Cosa riceve l'officina",
     outputs: [
       { icon: "list", title: "Distinta di taglio", formats: "CSV · PDF", text: "Ogni pezzo con posizione, profilo, lunghezza di taglio in mm e quantità. Sono indicate le lavorazioni di testa (dritta, inclinata, a 45°, a bocca di lupo) e le forature; i pezzi acquistati e le saldature hanno una lista propria." },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "Esempio: parapetto diritto da 2000 mm",
-      caption: "Distinta di taglio generata da METALIQ: pezzi da tagliare e pezzi acquistati",
+      caption: "Distinta di taglio generata da Ozerlabs CAD: pezzi da tagliare e pezzi acquistati",
       cols: ["Pos.", "Pezzo", "Profilo", "Taglio (mm)", "Q.tà"],
       rows: [
-        ["DK-01", "Montante", "40×40×3", "950", "3"],
-        ["KP-01", "Corrimano", "40×40×3", "2000", "1"],
+        ["DK-01", "Montante", "40×40×2", "950", "3"],
+        ["KP-01", "Corrimano", "40×40×2", "2000", "1"],
         ["UL-01", "Traverso superiore", "30×30×2", "940", "2"],
         ["AL-01", "Traverso inferiore", "30×30×2", "940", "2"],
         ["DC-01", "Barra", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "Lo stesso parapetto da 2800 mm diventa due moduli e la distinta viene ricalcolata: corrimano 2 × 1400 mm, 22 barre, 4 piastre di base, coprigiunti e piastra di giunzione, bulloneria M12 (4 viti, 4 dadi, 8 rondelle) e 20 ancoranti.",
     },
     model: {
-      title: "Prova METALIQ in 3D",
-      text: "Il vero visualizzatore di METALIQ con le 11 opere del video. Scegline una, ruotala, mostra o nascondi quote e saldature, passa alla vista frontale o dall'alto e misura. I parapetti in acciaio, ferro battuto, alluminio e vetro sono fissati in testa al bordo del solaio, la recinzione su piastre di base; la scala sale di un piano (piano terra → primo piano).",
+      title: "Prova Ozerlabs CAD in 3D",
+      text: "Il vero visualizzatore di Ozerlabs CAD con le 11 opere del video. Scegline una, ruotala, mostra o nascondi quote e saldature, passa alla vista frontale o dall'alto e misura. I parapetti in acciaio, ferro battuto, alluminio e vetro sono fissati in testa al bordo del solaio, la recinzione su piastre di base; la scala sale di un piano (piano terra → primo piano).",
       note: "Demo solo da guardare: l'inserimento delle misure e le esportazioni fanno parte della versione completa. L'interfaccia del visualizzatore è in francese.",
-      frameTitle: "Visualizzatore 3D di METALIQ",
+      frameTitle: "Visualizzatore 3D di Ozerlabs CAD",
     },
     docs: {
       title: "Estratti dai documenti d'officina",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "Copertina: stato e contenuto del fascicolo", alt: "Copertina del fascicolo di produzione: stato del fascicolo, pezzi da produrre e contenuto" },
         { key: "platine", caption: "Piastra di base: fori quotati in X/Y", alt: "Disegno della piastra di base 120 × 120 × 10 con quattro fori Ø13 e le loro posizioni X/Y" },
         { key: "module", caption: "Modulo saldato: posizioni e saldature", alt: "Disegno del modulo di parapetto saldato, posizioni dei pezzi nei cerchi, quote 980, 980 e 2080 mm" },
-        { key: "laser", caption: "Taglio laser: solo la lamiera, 940 × 770 mm", alt: "Lamiera SP-01 del parapetto, 940 × 770 mm, con i suoi 73 ritagli: layer TOLE e TOLE-PERCAGE del DXF di METALIQ" },
+        { key: "laser", caption: "Taglio laser: solo la lamiera, 940 × 770 mm", alt: "Lamiera SP-01 del parapetto, 940 × 770 mm, con i suoi 73 ritagli: layer TOLE e TOLE-PERCAGE del DXF di Ozerlabs CAD" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "La validazione di un ingegnere resta necessaria: il software non calcola né la resistenza né l'ancoraggio.",
       ],
     },
-    cta: "Richiedi una demo",
-    note: "Software con licenza: demo e prezzi su richiesta.",
+    cta: "Scopri Ozerlabs CAD",
+    note: "Prova gratuita di 14 giorni con un account Google, senza carta di credito. Prezzo di lancio: 19 € / mese o 190 € / anno.",
+    pageNote: "Questa pagina è mostrata in inglese.",
   },
   sectionLabels: { about: "Come lavoro", services: "Servizi", projects: "Progetti", pricing: "Perimetro", contact: "Contatti" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novità, Linux: Snap Store, stessa interfaccia di Windows. Android: Google Play. iPhone e iPad: si apre in Safari su app.ozerlabs.com, senza App Store. Windows: Microsoft Store. Windows e Linux condividono la licenza computer; il telefono ha la sua.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nuova interfaccia di BENDIQ su Windows (vista in inglese): barra dei comandi in alto, quote di un profilo a U a sinistra, disegno tecnico quotato al centro, lunghezza di taglio, peso e i pulsanti DXF, 1:1, PDF e Stampa a destra.", title: "BENDIQ", segments: ["industry"], desc: "Calcolo di piegatura per pressa piegatrice: sviluppo e deduzione di piega appresi dalla tua macchina, disegno 2D quotato, 3D con il raggio reale, la pressa piegatrice completa in 4D con simulatore di collisioni, DXF per il laser, dima 1:1 e PDF. 18 lingue (27 su computer). Su Android, iPhone e iPad, Windows e Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SOFTWARE DI SETTORE · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software di progettazione 3D per la carpenteria metallica: parapetti, scale, porte e cancelli, recinzioni, soppalchi e pergole, con distinta di taglio, DXF e fascicolo di produzione.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "SOFTWARE DI SETTORE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software di progettazione 3D per la carpenteria metallica: parapetti, scale, porte e cancelli, recinzioni, soppalchi e pergole, con distinta di taglio, DXF e fascicolo di produzione.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Fatturazione elettronica per artigiani e piccole imprese: preventivi, acconto, saldo e nota di credito, fatture Factur-X validate secondo EN 16931, esportazione FEC per il commercialista.", meta: ["2026"] },
     { tag: "SITO CLIENTE · WEB", title: "HD Auto", segments: ["local"], desc: "Sito vetrina per un'officina auto, con presentazione dei servizi e prenotazione degli appuntamenti.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITO CLIENTE · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Sito vetrina trilingue per una pasticceria orientale artigianale, con galleria delle creazioni e area di amministrazione.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

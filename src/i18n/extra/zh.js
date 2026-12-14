@@ -10,7 +10,7 @@ export const site = {
       "网站、iOS/Android 应用和 AI 辅助系统。从设计到上线只有一位对接人：没有中间商，没有意外。",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "工作方式",
     services: "服务",
@@ -73,10 +73,10 @@ export const site = {
   },
   banner: { tagline: "把想法变成产品，把产品变成成果。" },
   metaliq: {
-    eyebrow: "METALIQ · 我们的金属制品软件",
+    eyebrow: "Ozerlabs CAD · 我们的金属制品软件",
     title: "不只是 3D 视图：直接送到车间的图纸文件",
-    sub: "金属加工师傅输入尺寸，METALIQ 生成 3D 模型，并输出下料清单、PDF 生产文件包，以及用于 AutoCAD 和激光切割的 DXF。",
-    video: "METALIQ 演示：U 形栏杆配激光切割钢板面板，360° 旋转展示；随后是铁艺、铝合金和玻璃栏杆，门，店面橱窗，围栏，矮墙上的围栏，夹层平台，楼梯踏步测试，以及带 zip 卷帘的凉棚。",
+    sub: "金属加工师傅输入尺寸，Ozerlabs CAD 生成 3D 模型，并输出下料清单、PDF 生产文件包，以及用于 AutoCAD 和激光切割的 DXF。",
+    video: "Ozerlabs CAD 演示：U 形栏杆配激光切割钢板面板，360° 旋转展示；随后是铁艺、铝合金和玻璃栏杆，门，店面橱窗，围栏，矮墙上的围栏，夹层平台，楼梯踏步测试，以及带 zip 卷帘的凉棚。",
     outputsTitle: "车间拿到什么",
     outputs: [
       { icon: "list", title: "下料清单", formats: "CSV · PDF", text: "每个零件都有件号、型材、以 mm 计的下料长度和数量。端部加工（直切、斜切、45° 斜接、鱼口）和孔位都已标出；外购件和焊缝另有清单。" },
@@ -85,11 +85,11 @@ export const site = {
     ],
     example: {
       title: "示例：2000 mm 直线栏杆",
-      caption: "METALIQ 生成的下料清单：下料件与外购件",
+      caption: "Ozerlabs CAD 生成的下料清单：下料件与外购件",
       cols: ["件号", "零件", "型材", "下料 (mm)", "数量"],
       rows: [
-        ["DK-01", "立柱", "40×40×3", "950", "3"],
-        ["KP-01", "扶手", "40×40×3", "2000", "1"],
+        ["DK-01", "立柱", "40×40×2", "950", "3"],
+        ["KP-01", "扶手", "40×40×2", "2000", "1"],
         ["UL-01", "上横杆", "30×30×2", "940", "2"],
         ["AL-01", "下横杆", "30×30×2", "940", "2"],
         ["DC-01", "栏杆条", "12×12", "750", "16"],
@@ -99,10 +99,10 @@ export const site = {
       note: "同样的栏杆做到 2800 mm 时会分成两个模块，清单随之重算：扶手 2 × 1400 mm、22 根栏杆条、4 块底板、拼接板和连接板、M12 紧固件（4 颗螺栓、4 个螺母、8 个垫圈）以及 20 个锚栓。",
     },
     model: {
-      title: "在 3D 中试用 METALIQ",
-      text: "这是 METALIQ 真正的查看器，内含视频中的 11 种作品。选一个，旋转它，显示或隐藏尺寸和焊缝，切换到正视或俯视，并进行测量。钢、铁艺、铝合金和玻璃栏杆侧装在楼板边缘，围栏安装在底板上；楼梯上升一层（一楼 → 二楼）。",
+      title: "在 3D 中试用 Ozerlabs CAD",
+      text: "这是 Ozerlabs CAD 真正的查看器，内含视频中的 11 种作品。选一个，旋转它，显示或隐藏尺寸和焊缝，切换到正视或俯视，并进行测量。钢、铁艺、铝合金和玻璃栏杆侧装在楼板边缘，围栏安装在底板上；楼梯上升一层（一楼 → 二楼）。",
       note: "演示仅供查看：输入尺寸和导出属于完整版功能。查看器界面为法语。",
-      frameTitle: "METALIQ 3D 查看器",
+      frameTitle: "Ozerlabs CAD 3D 查看器",
     },
     docs: {
       title: "车间文件摘录",
@@ -111,7 +111,7 @@ export const site = {
         { key: "dossier", caption: "封面：文件包状态与内容", alt: "生产文件包封面：文件包状态、待制作零件和内容" },
         { key: "platine", caption: "底板：X/Y 方向标注孔位", alt: "120 × 120 × 10 底板图，四个 Ø13 孔及其 X/Y 位置" },
         { key: "module", caption: "焊接模块：件号与焊缝", alt: "焊接栏杆模块图，件号标在圆圈中，尺寸 980、980 和 2080 mm" },
-        { key: "laser", caption: "激光切割：只有钢板，940 × 770 mm", alt: "栏杆钢板 SP-01，940 × 770 mm，共 73 处镂空：METALIQ DXF 的 TOLE 和 TOLE-PERCAGE 图层" },
+        { key: "laser", caption: "激光切割：只有钢板，940 × 770 mm", alt: "栏杆钢板 SP-01，940 × 770 mm，共 73 处镂空：Ozerlabs CAD DXF 的 TOLE 和 TOLE-PERCAGE 图层" },
       ],
     },
     types: {
@@ -127,8 +127,9 @@ export const site = {
         "仍需工程师审核：软件不计算强度，也不计算锚固。",
       ],
     },
-    cta: "申请演示",
-    note: "授权软件：演示和价格请咨询。",
+    cta: "了解 Ozerlabs CAD",
+    note: "使用 Google 账号免费试用 14 天，无需信用卡。上市价：每月 19 € 或每年 190 €。",
+    pageNote: "本页以英文显示。",
   },
   sectionLabels: { about: "工作方式", services: "服务", projects: "项目", pricing: "范围", contact: "联系" },
   sections: {
@@ -183,7 +184,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新，Linux：Snap Store，与 Windows 界面相同。Android：Google Play。iPhone 和 iPad：在 Safari 中打开 app.ozerlabs.com，无需 App Store。Windows：Microsoft Store。Windows 和 Linux 共用电脑许可；手机另有许可。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 上的 BENDIQ 新界面（英文显示）：顶部为命令栏，左侧为 U 型材尺寸，中间为带尺寸的技术图纸，右侧为下料长度、重量以及 DXF、1:1、PDF 和打印按钮。", title: "BENDIQ", segments: ["industry"], desc: "折弯机折弯计算：从你自己的机床学到的展开长度和折弯扣除，带尺寸的 2D 图，按真实半径显示的 3D，带碰撞模拟的整台折弯机 4D，用于激光的 DXF，1:1 样板和 PDF。18 种语言（电脑版 27 种）。支持 Android、iPhone 和 iPad、Windows 和 Linux。", meta: ["2026"], path: "/bendiq" },
-    { tag: "行业软件 · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "面向金属制品的 3D 设计软件：栏杆、楼梯、门和大门、围栏、夹层平台和凉棚，附带下料清单、DXF 和生产文件包。", meta: ["2026"], anchor: "metaliq" },
+    { tag: "行业软件 · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "面向金属制品的 3D 设计软件：栏杆、楼梯、门和大门、围栏、夹层平台和凉棚，附带下料清单、DXF 和生产文件包。", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "面向手工业者和小企业的电子发票：报价、预付款、尾款发票和红字发票，按 EN 16931 校验的 Factur-X 发票，为会计导出 FEC。", meta: ["2026"] },
     { tag: "客户网站 · WEB", title: "HD Auto", segments: ["local"], desc: "汽车修理厂的展示网站，介绍服务项目并支持预约。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "客户网站 · WEB", title: "Maison Fairouz", segments: ["local"], desc: "一家手工东方甜点店的三语展示网站，带作品图库和管理后台。", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

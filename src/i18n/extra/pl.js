@@ -11,7 +11,7 @@ export const site = {
       "Strony internetowe, aplikacje iOS/Android i systemy wspierane przez AI. Od projektu do publikacji jedna osoba kontaktowa: bez pośredników i bez niespodzianek.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "Jak pracuję",
     services: "Usługi",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "Zamieniamy pomysł w produkt, a produkt w wyniki." },
   metaliq: {
-    eyebrow: "METALIQ · nasze oprogramowanie dla ślusarstwa",
+    eyebrow: "Ozerlabs CAD · nasze oprogramowanie dla ślusarstwa",
     title: "Nie tylko widok 3D: dokumenty, które trafiają do warsztatu",
-    sub: "Ślusarz wpisuje swoje wymiary. METALIQ modeluje konstrukcję w 3D i tworzy listę cięcia, teczkę produkcyjną w PDF oraz pliki DXF dla AutoCAD i cięcia laserowego.",
-    video: "Demonstracja METALIQ: balustrada w kształcie U z panelami z blachy ciętej laserowo w widoku 360°, potem balustrady kute, aluminiowe i szklane, drzwi, witryna, ogrodzenie, ogrodzenie na murku, antresola, test przejścia po schodach i pergola z roletami zip.",
+    sub: "Ślusarz wpisuje swoje wymiary. Ozerlabs CAD modeluje konstrukcję w 3D i tworzy listę cięcia, teczkę produkcyjną w PDF oraz pliki DXF dla AutoCAD i cięcia laserowego.",
+    video: "Demonstracja Ozerlabs CAD: balustrada w kształcie U z panelami z blachy ciętej laserowo w widoku 360°, potem balustrady kute, aluminiowe i szklane, drzwi, witryna, ogrodzenie, ogrodzenie na murku, antresola, test przejścia po schodach i pergola z roletami zip.",
     outputsTitle: "Co dostaje warsztat",
     outputs: [
       { icon: "list", title: "Lista cięcia", formats: "CSV · PDF", text: "Każdy element z pozycją, profilem, długością cięcia w mm i ilością. Podane są obróbki końców (proste, skośne, na uciosie, wycięcie siodłowe) i otwory; części kupowane i spoiny mają osobną listę." },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "Przykład: prosta balustrada 2000 mm",
-      caption: "Lista cięcia wygenerowana przez METALIQ: elementy do cięcia i części kupowane",
+      caption: "Lista cięcia wygenerowana przez Ozerlabs CAD: elementy do cięcia i części kupowane",
       cols: ["Poz.", "Element", "Profil", "Cięcie (mm)", "Szt."],
       rows: [
-        ["DK-01", "Słupek", "40×40×3", "950", "3"],
-        ["KP-01", "Pochwyt", "40×40×3", "2000", "1"],
+        ["DK-01", "Słupek", "40×40×2", "950", "3"],
+        ["KP-01", "Pochwyt", "40×40×2", "2000", "1"],
         ["UL-01", "Poprzeczka górna", "30×30×2", "940", "2"],
         ["AL-01", "Poprzeczka dolna", "30×30×2", "940", "2"],
         ["DC-01", "Pręt", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "Ta sama balustrada o długości 2800 mm dzieli się na dwa moduły, a lista jest przeliczana: pochwyt 2 × 1400 mm, 22 pręty, 4 płyty podstawy, nakładki i płyta łącząca, złącza M12 (4 śruby, 4 nakrętki, 8 podkładek) i 20 kotew.",
     },
     model: {
-      title: "Wypróbuj METALIQ w 3D",
-      text: "Prawdziwa przeglądarka METALIQ z 11 konstrukcjami z filmu. Wybierz jedną, obracaj ją, pokaż lub ukryj wymiary i spoiny, przełącz na widok z przodu lub z góry i mierz. Balustrady stalowe, kute, aluminiowe i szklane są mocowane czołowo do krawędzi stropu, ogrodzenie na płytach podstawy; schody prowadzą o jedno piętro w górę (parter → piętro).",
+      title: "Wypróbuj Ozerlabs CAD w 3D",
+      text: "Prawdziwa przeglądarka Ozerlabs CAD z 11 konstrukcjami z filmu. Wybierz jedną, obracaj ją, pokaż lub ukryj wymiary i spoiny, przełącz na widok z przodu lub z góry i mierz. Balustrady stalowe, kute, aluminiowe i szklane są mocowane czołowo do krawędzi stropu, ogrodzenie na płytach podstawy; schody prowadzą o jedno piętro w górę (parter → piętro).",
       note: "Wersja demonstracyjna tylko do oglądania: wpisywanie wymiarów i eksporty należą do pełnej wersji. Interfejs przeglądarki jest po francusku.",
-      frameTitle: "Przeglądarka 3D METALIQ",
+      frameTitle: "Przeglądarka 3D Ozerlabs CAD",
     },
     docs: {
       title: "Fragmenty dokumentów warsztatowych",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "Strona tytułowa: status i zawartość teczki", alt: "Strona tytułowa teczki produkcyjnej: status teczki, elementy do wykonania i zawartość" },
         { key: "platine", caption: "Płyta podstawy: otwory zwymiarowane w X/Y", alt: "Rysunek płyty podstawy 120 × 120 × 10 z czterema otworami Ø13 i ich pozycjami X/Y" },
         { key: "module", caption: "Moduł spawany: pozycje i spoiny", alt: "Rysunek spawanego modułu balustrady, pozycje elementów w kółkach, wymiary 980, 980 i 2080 mm" },
-        { key: "laser", caption: "Cięcie laserowe: tylko blacha, 940 × 770 mm", alt: "Blacha SP-01 balustrady, 940 × 770 mm, z 73 wycięciami: warstwy TOLE i TOLE-PERCAGE pliku DXF z METALIQ" },
+        { key: "laser", caption: "Cięcie laserowe: tylko blacha, 940 × 770 mm", alt: "Blacha SP-01 balustrady, 940 × 770 mm, z 73 wycięciami: warstwy TOLE i TOLE-PERCAGE pliku DXF z Ozerlabs CAD" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "Zatwierdzenie przez inżyniera nadal jest konieczne: program nie liczy ani wytrzymałości, ani kotwienia.",
       ],
     },
-    cta: "Poproś o demonstrację",
-    note: "Oprogramowanie licencjonowane: demonstracja i ceny na zapytanie.",
+    cta: "Poznaj Ozerlabs CAD",
+    note: "14 dni za darmo z kontem Google, bez karty płatniczej. Cena na start: 19 € / miesiąc lub 190 € / rok.",
+    pageNote: "Ta strona jest wyświetlana po angielsku.",
   },
   sectionLabels: { about: "Jak pracuję", services: "Usługi", projects: "Projekty", pricing: "Zakres", contact: "Kontakt" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Nowość, Linux: Snap Store, ten sam interfejs co w Windows. Android: Google Play. iPhone i iPad: otwiera się w Safari pod adresem app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows i Linux dzielą licencję komputerową; telefon ma własną.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nowy interfejs BENDIQ w Windows (widok angielski): pasek poleceń u góry, wymiary profilu U po lewej, zwymiarowany rysunek techniczny pośrodku, długość cięcia, masa i przyciski DXF, 1:1, PDF i Drukuj po prawej.", title: "BENDIQ", segments: ["industry"], desc: "Obliczenia gięcia dla prasy krawędziowej: rozwinięcie i odliczenie gięcia wyuczone z Twojej maszyny, zwymiarowany rysunek 2D, 3D z prawdziwym promieniem, cała prasa krawędziowa w 4D z symulatorem kolizji, DXF dla lasera, szablon 1:1 i PDF. 18 języków (27 na komputerze). Na Androidzie, iPhonie i iPadzie, Windows i Linuksie.", meta: ["2026"], path: "/bendiq" },
-    { tag: "OPROGRAMOWANIE BRANŻOWE · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Oprogramowanie do projektowania 3D dla ślusarstwa: balustrady, schody, drzwi i bramy, ogrodzenia, antresole i pergole, z listą cięcia, DXF i teczką produkcyjną.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "OPROGRAMOWANIE BRANŻOWE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Oprogramowanie do projektowania 3D dla ślusarstwa: balustrady, schody, drzwi i bramy, ogrodzenia, antresole i pergole, z listą cięcia, DXF i teczką produkcyjną.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "E-faktury dla rzemieślników i małych firm: oferty, zaliczka, faktura końcowa i korekta, faktury Factur-X sprawdzane według EN 16931, eksport FEC dla księgowego.", meta: ["2026"] },
     { tag: "STRONA KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Strona wizytówka warsztatu samochodowego z prezentacją usług i rezerwacją terminów.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "STRONA KLIENTA · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Trzyjęzyczna strona wizytówka rzemieślniczej cukierni orientalnej, z galerią wyrobów i panelem administracyjnym.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

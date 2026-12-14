@@ -282,7 +282,9 @@ export default function Metaliq() {
           </Reveal>
 
           <Reveal className="metaliq__cta" delay={90}>
-            <Link to={{ pathname: '/', hash: '#iletisim' }} className="btn btn--primary btn--full">
+            {/* 15.12.2026: ürün canlı ve satışta (Ozerlabs CAD, cad.ozerlabs.com) —
+                bölümün tek eylemi artık demo talebi değil, ürünün kendi sayfası /cad. */}
+            <Link to="/cad" className="btn btn--primary btn--full">
               {m.cta}
               <Icon name="arrow-right" size={16} className="btn__icon" />
             </Link>

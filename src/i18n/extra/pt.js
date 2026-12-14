@@ -11,7 +11,7 @@ export const site = {
       "Sites, apps iOS/Android e sistemas com IA. Do design à publicação, um único interlocutor: sem intermediários, sem surpresas.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "Como trabalho",
     services: "Serviços",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "Transformamos uma ideia em produto e um produto em resultados." },
   metaliq: {
-    eyebrow: "METALIQ · nosso software para serralheria",
+    eyebrow: "Ozerlabs CAD · nosso software para serralheria",
     title: "Não só uma vista 3D: os documentos que vão para a oficina",
-    sub: "O serralheiro digita suas medidas. O METALIQ modela a obra em 3D e gera a lista de corte, o dossiê de fabricação em PDF e os DXF para o AutoCAD e o corte a laser.",
-    video: "Demonstração do METALIQ: guarda-corpo em U com painéis de chapa cortada a laser em vista 360°, depois guarda-corpos de ferro forjado, alumínio e vidro, porta, fachada de loja, cerca, cerca sobre mureta, mezanino, teste de passo na escada e um pergolado com toldos zip.",
+    sub: "O serralheiro digita suas medidas. O Ozerlabs CAD modela a obra em 3D e gera a lista de corte, o dossiê de fabricação em PDF e os DXF para o AutoCAD e o corte a laser.",
+    video: "Demonstração do Ozerlabs CAD: guarda-corpo em U com painéis de chapa cortada a laser em vista 360°, depois guarda-corpos de ferro forjado, alumínio e vidro, porta, fachada de loja, cerca, cerca sobre mureta, mezanino, teste de passo na escada e um pergolado com toldos zip.",
     outputsTitle: "O que a oficina recebe",
     outputs: [
       { icon: "list", title: "Lista de corte", formats: "CSV · PDF", text: "Cada peça com posição, perfil, comprimento de corte em mm e quantidade. Os acabamentos de ponta (reto, inclinado, meia-esquadria, boca de lobo) e as furações são indicados; as peças compradas e as soldas têm lista própria." },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "Exemplo: guarda-corpo reto de 2000 mm",
-      caption: "Lista de corte gerada pelo METALIQ: peças a cortar e peças compradas",
+      caption: "Lista de corte gerada pelo Ozerlabs CAD: peças a cortar e peças compradas",
       cols: ["Pos.", "Peça", "Perfil", "Corte (mm)", "Qtd."],
       rows: [
-        ["DK-01", "Montante", "40×40×3", "950", "3"],
-        ["KP-01", "Corrimão", "40×40×3", "2000", "1"],
+        ["DK-01", "Montante", "40×40×2", "950", "3"],
+        ["KP-01", "Corrimão", "40×40×2", "2000", "1"],
         ["UL-01", "Travessa superior", "30×30×2", "940", "2"],
         ["AL-01", "Travessa inferior", "30×30×2", "940", "2"],
         ["DC-01", "Barra", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "O mesmo guarda-corpo com 2800 mm vira dois módulos e a lista é recalculada: corrimão 2 × 1400 mm, 22 barras, 4 placas de base, talas e chapa de emenda, parafusaria M12 (4 parafusos, 4 porcas, 8 arruelas) e 20 chumbadores.",
     },
     model: {
-      title: "Experimente o METALIQ em 3D",
-      text: "O visualizador real do METALIQ com as 11 obras do vídeo. Escolha uma, gire, mostre ou oculte cotas e soldas, passe para a vista frontal ou superior e meça. Os guarda-corpos de aço, ferro forjado, alumínio e vidro são fixados de topo na borda da laje, a cerca sobre placas de base; a escada sobe um andar (térreo → primeiro andar).",
+      title: "Experimente o Ozerlabs CAD em 3D",
+      text: "O visualizador real do Ozerlabs CAD com as 11 obras do vídeo. Escolha uma, gire, mostre ou oculte cotas e soldas, passe para a vista frontal ou superior e meça. Os guarda-corpos de aço, ferro forjado, alumínio e vidro são fixados de topo na borda da laje, a cerca sobre placas de base; a escada sobe um andar (térreo → primeiro andar).",
       note: "Demonstração só para ver: a entrada de medidas e as exportações fazem parte da versão completa. A interface do visualizador está em francês.",
-      frameTitle: "Visualizador 3D do METALIQ",
+      frameTitle: "Visualizador 3D do Ozerlabs CAD",
     },
     docs: {
       title: "Trechos dos documentos da oficina",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "Capa: situação e conteúdo do dossiê", alt: "Capa do dossiê de fabricação: situação do dossiê, peças a fabricar e conteúdo" },
         { key: "platine", caption: "Placa de base: furos cotados em X/Y", alt: "Desenho da placa de base 120 × 120 × 10 com quatro furos Ø13 e suas posições X/Y" },
         { key: "module", caption: "Módulo soldado: posições e soldas", alt: "Desenho do módulo de guarda-corpo soldado, posições das peças em círculos, cotas 980, 980 e 2080 mm" },
-        { key: "laser", caption: "Corte a laser: só a chapa, 940 × 770 mm", alt: "Chapa SP-01 do guarda-corpo, 940 × 770 mm, com seus 73 recortes: camadas TOLE e TOLE-PERCAGE do DXF do METALIQ" },
+        { key: "laser", caption: "Corte a laser: só a chapa, 940 × 770 mm", alt: "Chapa SP-01 do guarda-corpo, 940 × 770 mm, com seus 73 recortes: camadas TOLE e TOLE-PERCAGE do DXF do Ozerlabs CAD" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "A validação de um engenheiro continua necessária: o software não calcula nem a resistência nem a ancoragem.",
       ],
     },
-    cta: "Pedir uma demonstração",
-    note: "Software licenciado: demonstração e preços sob consulta.",
+    cta: "Conhecer o Ozerlabs CAD",
+    note: "Teste grátis de 14 dias com uma conta Google, sem cartão de crédito. Preço de lançamento: 19 € / mês ou 190 € / ano.",
+    pageNote: "Esta página é exibida em inglês.",
   },
   sectionLabels: { about: "Como trabalho", services: "Serviços", projects: "Projetos", pricing: "Escopo", contact: "Contato" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novidade, Linux: Snap Store, mesma interface do Windows. Android: Google Play. iPhone e iPad: abre no Safari em app.ozerlabs.com, sem App Store. Windows: Microsoft Store. Windows e Linux compartilham a licença de computador; o celular tem a sua.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nova interface do BENDIQ no Windows (tela em inglês): barra de comandos no topo, cotas de um perfil U à esquerda, desenho técnico cotado no centro, comprimento de corte, peso e os botões DXF, 1:1, PDF e Imprimir à direita.", title: "BENDIQ", segments: ["industry"], desc: "Cálculo de dobra para dobradeira: planificação e dedução de dobra aprendidas da sua própria máquina, desenho 2D cotado, 3D com o raio real, a dobradeira completa em 4D com simulador de colisão, DXF para o laser, gabarito 1:1 e PDF. 18 idiomas (27 no computador). No Android, iPhone e iPad, Windows e Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SOFTWARE SETORIAL · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de projeto 3D para serralheria: guarda-corpos, escadas, portas e portões, cercas, mezaninos e pergolados, com lista de corte, DXF e dossiê de fabricação.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "SOFTWARE SETORIAL · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de projeto 3D para serralheria: guarda-corpos, escadas, portas e portões, cercas, mezaninos e pergolados, com lista de corte, DXF e dossiê de fabricação.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Faturamento eletrônico para artesãos e pequenas empresas: orçamentos, sinal, fatura final e nota de crédito, faturas Factur-X validadas segundo a EN 16931, exportação FEC para o contador.", meta: ["2026"] },
     { tag: "SITE DE CLIENTE · WEB", title: "HD Auto", segments: ["local"], desc: "Site institucional para uma oficina mecânica, com apresentação dos serviços e agendamento.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITE DE CLIENTE · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Site institucional trilíngue para uma confeitaria oriental artesanal, com galeria de criações e área administrativa.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

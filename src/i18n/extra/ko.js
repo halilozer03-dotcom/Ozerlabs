@@ -11,7 +11,7 @@ export const site = {
       "웹사이트, iOS/Android 앱, AI 기반 시스템. 설계부터 출시까지 담당자는 한 명: 중개자도, 예상 밖의 일도 없습니다.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "일하는 방식",
     services: "서비스",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "아이디어를 제품으로, 제품을 성과로." },
   metaliq: {
-    eyebrow: "METALIQ · 금속 가공을 위한 자체 소프트웨어",
+    eyebrow: "Ozerlabs CAD · 금속 가공을 위한 자체 소프트웨어",
     title: "3D 화면만이 아닙니다: 작업장으로 가는 도면과 문서",
-    sub: "제작자가 치수를 입력하면 METALIQ가 3D로 모델링하고 절단 목록, PDF 제작 도면 묶음, AutoCAD와 레이저 절단용 DXF를 만듭니다.",
-    video: "METALIQ 데모: 레이저 절단 강판 패널이 달린 U자형 난간을 360°로 보여 주고, 이어서 단조·알루미늄·유리 난간, 문, 상점 전면, 울타리, 낮은 담장 위 울타리, 중이층, 계단 보행 테스트, zip 스크린이 있는 퍼걸러.",
+    sub: "제작자가 치수를 입력하면 Ozerlabs CAD가 3D로 모델링하고 절단 목록, PDF 제작 도면 묶음, AutoCAD와 레이저 절단용 DXF를 만듭니다.",
+    video: "Ozerlabs CAD 데모: 레이저 절단 강판 패널이 달린 U자형 난간을 360°로 보여 주고, 이어서 단조·알루미늄·유리 난간, 문, 상점 전면, 울타리, 낮은 담장 위 울타리, 중이층, 계단 보행 테스트, zip 스크린이 있는 퍼걸러.",
     outputsTitle: "작업장이 받는 것",
     outputs: [
       { icon: "list", title: "절단 목록", formats: "CSV · PDF", text: "부품마다 번호, 형강, mm 단위 절단 길이, 수량. 끝단 가공(직각, 경사, 연귀, 파이프 접합용 따내기)과 구멍을 표시하고, 구매품과 용접은 별도 목록으로 정리합니다." },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "예시: 2000 mm 일자 난간",
-      caption: "METALIQ가 만든 절단 목록: 절단 부품과 구매품",
+      caption: "Ozerlabs CAD가 만든 절단 목록: 절단 부품과 구매품",
       cols: ["번호", "부품", "형강", "절단 (mm)", "수량"],
       rows: [
-        ["DK-01", "기둥", "40×40×3", "950", "3"],
-        ["KP-01", "손잡이", "40×40×3", "2000", "1"],
+        ["DK-01", "기둥", "40×40×2", "950", "3"],
+        ["KP-01", "손잡이", "40×40×2", "2000", "1"],
         ["UL-01", "상부 가로대", "30×30×2", "940", "2"],
         ["AL-01", "하부 가로대", "30×30×2", "940", "2"],
         ["DC-01", "난간살", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "같은 난간을 2800 mm로 하면 두 모듈로 나뉘고 목록이 다시 계산됩니다: 손잡이 2 × 1400 mm, 난간살 22개, 베이스 플레이트 4개, 이음판과 연결판, M12 체결류(볼트 4, 너트 4, 와셔 8), 앵커 20개.",
     },
     model: {
-      title: "METALIQ를 3D로 체험하기",
-      text: "영상 속 11가지 작품이 담긴 실제 METALIQ 뷰어입니다. 하나를 골라 회전하고, 치수와 용접을 켜고 끄고, 정면도나 평면도로 바꿔 측정해 보세요. 강철·단조·알루미늄·유리 난간은 슬래브 끝에 측면 고정, 울타리는 베이스 플레이트 위에 설치되며, 계단은 한 층을 올라갑니다(1층 → 2층).",
+      title: "Ozerlabs CAD를 3D로 체험하기",
+      text: "영상 속 11가지 작품이 담긴 실제 Ozerlabs CAD 뷰어입니다. 하나를 골라 회전하고, 치수와 용접을 켜고 끄고, 정면도나 평면도로 바꿔 측정해 보세요. 강철·단조·알루미늄·유리 난간은 슬래브 끝에 측면 고정, 울타리는 베이스 플레이트 위에 설치되며, 계단은 한 층을 올라갑니다(1층 → 2층).",
       note: "보기 전용 데모입니다. 치수 입력과 내보내기는 정식 버전 기능입니다. 뷰어 화면은 프랑스어입니다.",
-      frameTitle: "METALIQ 3D 뷰어",
+      frameTitle: "Ozerlabs CAD 3D 뷰어",
     },
     docs: {
       title: "작업장 문서 발췌",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "표지: 상태와 구성", alt: "제작 도면 묶음 표지: 문서 상태, 제작할 부품, 구성" },
         { key: "platine", caption: "베이스 플레이트: X/Y 구멍 치수", alt: "120 × 120 × 10 베이스 플레이트 도면, Ø13 구멍 4개와 X/Y 위치" },
         { key: "module", caption: "용접 모듈: 번호와 용접", alt: "용접한 난간 모듈 도면, 원 안의 부품 번호, 치수 980, 980, 2080 mm" },
-        { key: "laser", caption: "레이저 절단: 강판만, 940 × 770 mm", alt: "난간 강판 SP-01, 940 × 770 mm, 따낸 부분 73곳: METALIQ DXF의 TOLE·TOLE-PERCAGE 레이어" },
+        { key: "laser", caption: "레이저 절단: 강판만, 940 × 770 mm", alt: "난간 강판 SP-01, 940 × 770 mm, 따낸 부분 73곳: Ozerlabs CAD DXF의 TOLE·TOLE-PERCAGE 레이어" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "엔지니어 검토는 여전히 필요합니다. 이 소프트웨어는 강도나 앵커를 계산하지 않습니다.",
       ],
     },
-    cta: "데모 요청",
-    note: "라이선스 소프트웨어: 데모와 가격은 문의해 주세요.",
+    cta: "Ozerlabs CAD 알아보기",
+    note: "Google 계정으로 14일 무료 체험, 카드 불필요. 출시 기념 가격: 월 19 € 또는 연 190 €.",
+    pageNote: "이 페이지는 영어로 표시됩니다.",
   },
   sectionLabels: { about: "일하는 방식", services: "서비스", projects: "프로젝트", pricing: "범위", contact: "문의" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "신규, Linux: Snap Store, Windows와 같은 화면. Android: Google Play. iPhone과 iPad: App Store 없이 Safari에서 app.ozerlabs.com으로 엽니다. Windows: Microsoft Store. Windows와 Linux는 컴퓨터 라이선스를 공유하고, 휴대폰은 별도 라이선스입니다.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows용 BENDIQ 새 화면(영어 표시): 위쪽 명령 막대, 왼쪽 U형강 치수, 가운데 치수가 들어간 기술 도면, 오른쪽 절단 길이·무게와 DXF, 1:1, PDF, 인쇄 버튼.", title: "BENDIQ", segments: ["industry"], desc: "프레스 브레이크 굽힘 계산: 내 기계에서 배운 전개 길이와 굽힘 공제값, 치수가 들어간 2D 도면, 실제 반경으로 그린 3D, 충돌 시뮬레이터가 있는 프레스 브레이크 전체 4D, 레이저용 DXF, 1:1 형판, PDF. 18개 언어(컴퓨터는 27개). Android, iPhone·iPad, Windows, Linux 지원.", meta: ["2026"], path: "/bendiq" },
-    { tag: "업종 전문 소프트웨어 · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "금속 가공용 3D 설계 소프트웨어: 난간, 계단, 문과 대문, 울타리, 중이층, 퍼걸러. 절단 목록, DXF, 제작 도면 묶음 포함.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "업종 전문 소프트웨어 · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "금속 가공용 3D 설계 소프트웨어: 난간, 계단, 문과 대문, 울타리, 중이층, 퍼걸러. 절단 목록, DXF, 제작 도면 묶음 포함.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "장인과 소규모 사업자를 위한 전자 청구서: 견적, 선금, 최종 청구서와 대변 전표, EN 16931로 검증한 Factur-X 청구서, 회계사용 FEC 내보내기.", meta: ["2026"] },
     { tag: "고객 사이트 · WEB", title: "HD Auto", segments: ["local"], desc: "자동차 정비소 소개 사이트. 서비스 소개와 방문 예약.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "고객 사이트 · WEB", title: "Maison Fairouz", segments: ["local"], desc: "수제 중동 과자점의 3개 언어 소개 사이트. 작품 갤러리와 관리 화면 포함.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

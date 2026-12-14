@@ -11,7 +11,7 @@ export const site = {
       "Webサイト、iOS/Androidアプリ、AIを活用したシステム。設計から公開まで窓口はひとり。仲介なし、想定外もなし。",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "進め方",
     services: "サービス",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "アイデアをプロダクトに、プロダクトを成果に。" },
   metaliq: {
-    eyebrow: "METALIQ · 金物・鉄工向けの自社ソフトウェア",
+    eyebrow: "Ozerlabs CAD · 金物・鉄工向けの自社ソフトウェア",
     title: "3D 表示だけではありません。工場に渡す書類まで",
-    sub: "職人が寸法を入力すると、METALIQ が 3D でモデル化し、切断リスト、PDF の製作図一式、AutoCAD とレーザー切断用の DXF を出力します。",
-    video: "METALIQ のデモ：レーザー切断の鋼板パネル付き U 字手すりを 360° で表示し、続いてロートアイアン・アルミ・ガラスの手すり、扉、店舗ファサード、フェンス、腰壁上のフェンス、中二階、階段の昇降テスト、zip スクリーン付きパーゴラ。",
+    sub: "職人が寸法を入力すると、Ozerlabs CAD が 3D でモデル化し、切断リスト、PDF の製作図一式、AutoCAD とレーザー切断用の DXF を出力します。",
+    video: "Ozerlabs CAD のデモ：レーザー切断の鋼板パネル付き U 字手すりを 360° で表示し、続いてロートアイアン・アルミ・ガラスの手すり、扉、店舗ファサード、フェンス、腰壁上のフェンス、中二階、階段の昇降テスト、zip スクリーン付きパーゴラ。",
     outputsTitle: "工場が受け取るもの",
     outputs: [
       { icon: "list", title: "切断リスト", formats: "CSV · PDF", text: "部品ごとに番号、形材、mm 単位の切断長、数量。端部加工（直角、斜め、留め、パイプ用の切り欠き）と穴も記載。購入品と溶接は別リストです。" },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "例：2000 mm の直線手すり",
-      caption: "METALIQ が作成した切断リスト：切断部品と購入品",
+      caption: "Ozerlabs CAD が作成した切断リスト：切断部品と購入品",
       cols: ["番号", "部品", "形材", "切断 (mm)", "数量"],
       rows: [
-        ["DK-01", "支柱", "40×40×3", "950", "3"],
-        ["KP-01", "笠木", "40×40×3", "2000", "1"],
+        ["DK-01", "支柱", "40×40×2", "950", "3"],
+        ["KP-01", "笠木", "40×40×2", "2000", "1"],
         ["UL-01", "上横桟", "30×30×2", "940", "2"],
         ["AL-01", "下横桟", "30×30×2", "940", "2"],
         ["DC-01", "格子", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "同じ手すりを 2800 mm にすると2ユニットに分かれ、リストが再計算されます：笠木 2 × 1400 mm、格子 22 本、ベースプレート 4 枚、継手プレートと連結プレート、M12 ボルト類（ボルト 4、ナット 4、ワッシャー 8）、アンカー 20 本。",
     },
     model: {
-      title: "METALIQ を 3D で試す",
-      text: "動画の 11 作品を収めた METALIQ 本物のビューアーです。1つ選んで回転し、寸法や溶接の表示を切り替え、正面図や平面図にして測ってみてください。鋼・ロートアイアン・アルミ・ガラスの手すりはスラブ端に側面固定、フェンスはベースプレート上。階段は1階分上がります（1階 → 2階）。",
+      title: "Ozerlabs CAD を 3D で試す",
+      text: "動画の 11 作品を収めた Ozerlabs CAD 本物のビューアーです。1つ選んで回転し、寸法や溶接の表示を切り替え、正面図や平面図にして測ってみてください。鋼・ロートアイアン・アルミ・ガラスの手すりはスラブ端に側面固定、フェンスはベースプレート上。階段は1階分上がります（1階 → 2階）。",
       note: "閲覧専用のデモです。寸法入力と書き出しは製品版の機能です。ビューアーの画面はフランス語です。",
-      frameTitle: "METALIQ 3D ビューアー",
+      frameTitle: "Ozerlabs CAD 3D ビューアー",
     },
     docs: {
       title: "工場向け書類の抜粋",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "表紙：状態と内容", alt: "製作図一式の表紙：書類の状態、製作する部品、内容" },
         { key: "platine", caption: "ベースプレート：X/Y の穴寸法", alt: "120 × 120 × 10 のベースプレート図、Ø13 の穴 4 つとその X/Y 位置" },
         { key: "module", caption: "溶接ユニット：番号と溶接", alt: "溶接した手すりユニットの図、丸囲みの部品番号、寸法 980・980・2080 mm" },
-        { key: "laser", caption: "レーザー切断：鋼板のみ、940 × 770 mm", alt: "手すりの鋼板 SP-01、940 × 770 mm、73 か所の抜き：METALIQ の DXF の TOLE と TOLE-PERCAGE レイヤー" },
+        { key: "laser", caption: "レーザー切断：鋼板のみ、940 × 770 mm", alt: "手すりの鋼板 SP-01、940 × 770 mm、73 か所の抜き：Ozerlabs CAD の DXF の TOLE と TOLE-PERCAGE レイヤー" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "技術者の承認は引き続き必要です。ソフトは強度もアンカーも計算しません。",
       ],
     },
-    cta: "デモを依頼",
-    note: "ライセンス制ソフトウェア：デモと価格はお問い合わせください。",
+    cta: "Ozerlabs CAD を見る",
+    note: "Google アカウントで 14 日間無料、クレジットカード不要。発売記念価格：月 19 € または年 190 €。",
+    pageNote: "このページは英語で表示されます。",
   },
   sectionLabels: { about: "進め方", services: "サービス", projects: "実績", pricing: "範囲", contact: "お問い合わせ" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新着、Linux：Snap Store、Windows と同じ画面。Android：Google Play。iPhone と iPad：App Store を使わず、Safari で app.ozerlabs.com を開きます。Windows：Microsoft Store。Windows と Linux はパソコン用ライセンスを共有し、スマホは別ライセンスです。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 版 BENDIQ の新しい画面（英語表示）：上にコマンドバー、左に U 形材の寸法、中央に寸法入りの技術図面、右に切断長・重量と DXF・1:1・PDF・印刷ボタン。", title: "BENDIQ", segments: ["industry"], desc: "プレスブレーキの曲げ計算：自社の機械から学習した展開長と曲げ減算値、寸法入り 2D 図、実際の R で描く 3D、衝突シミュレーター付きでプレスブレーキ全体を表示する 4D、レーザー用 DXF、1:1 型紙、PDF。18 言語（パソコン版は 27）。Android、iPhone・iPad、Windows、Linux に対応。", meta: ["2026"], path: "/bendiq" },
-    { tag: "業界向けソフト · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "金物・鉄工向け 3D 設計ソフト：手すり、階段、扉と門扉、フェンス、中二階、パーゴラ。切断リスト、DXF、製作図一式付き。", meta: ["2026"], anchor: "metaliq" },
+    { tag: "業界向けソフト · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "金物・鉄工向け 3D 設計ソフト：手すり、階段、扉と門扉、フェンス、中二階、パーゴラ。切断リスト、DXF、製作図一式付き。", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "職人と小規模事業者向けの電子請求書：見積もり、前受金、最終請求書、赤伝、EN 16931 で検証した Factur-X 請求書、会計士向け FEC 出力。", meta: ["2026"] },
     { tag: "クライアントサイト · WEB", title: "HD Auto", segments: ["local"], desc: "自動車整備工場の紹介サイト。サービス紹介と来店予約。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "クライアントサイト · WEB", title: "Maison Fairouz", segments: ["local"], desc: "手作りの中東菓子店の3言語紹介サイト。作品ギャラリーと管理画面付き。", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

@@ -11,7 +11,7 @@ export const site = {
       "Site-uri web, aplicații iOS/Android și sisteme cu IA. De la proiect la lansare, un singur interlocutor: fără intermediari, fără surprize.",
   },
   nav: {
-    metaliq: "METALIQ",
+    metaliq: "CAD",
     bendiq: "BENDIQ",
     about: "Cum lucrez",
     services: "Servicii",
@@ -74,10 +74,10 @@ export const site = {
   },
   banner: { tagline: "Transformăm o idee în produs și un produs în rezultate." },
   metaliq: {
-    eyebrow: "METALIQ · software-ul nostru pentru confecții metalice",
+    eyebrow: "Ozerlabs CAD · software-ul nostru pentru confecții metalice",
     title: "Nu doar o vedere 3D: documentele care ajung în atelier",
-    sub: "Lăcătușul introduce cotele. METALIQ modelează lucrarea în 3D și generează lista de debitare, dosarul de execuție în PDF și fișierele DXF pentru AutoCAD și debitarea cu laser.",
-    video: "Demonstrație METALIQ: balustradă în U cu panouri din tablă tăiată cu laser în vedere 360°, apoi balustrade din fier forjat, aluminiu și sticlă, ușă, vitrină, gard, gard pe soclu, mezanin, test de urcare pe scară și o pergolă cu rulouri zip.",
+    sub: "Lăcătușul introduce cotele. Ozerlabs CAD modelează lucrarea în 3D și generează lista de debitare, dosarul de execuție în PDF și fișierele DXF pentru AutoCAD și debitarea cu laser.",
+    video: "Demonstrație Ozerlabs CAD: balustradă în U cu panouri din tablă tăiată cu laser în vedere 360°, apoi balustrade din fier forjat, aluminiu și sticlă, ușă, vitrină, gard, gard pe soclu, mezanin, test de urcare pe scară și o pergolă cu rulouri zip.",
     outputsTitle: "Ce primește atelierul",
     outputs: [
       { icon: "list", title: "Listă de debitare", formats: "CSV · PDF", text: "Fiecare piesă cu poziție, profil, lungime de debitare în mm și cantitate. Sunt indicate prelucrările capetelor (drept, înclinat, la 45°, gură de pește) și găurile; piesele cumpărate și sudurile au lista lor." },
@@ -86,11 +86,11 @@ export const site = {
     ],
     example: {
       title: "Exemplu: balustradă dreaptă de 2000 mm",
-      caption: "Listă de debitare generată de METALIQ: piese de debitat și piese cumpărate",
+      caption: "Listă de debitare generată de Ozerlabs CAD: piese de debitat și piese cumpărate",
       cols: ["Poz.", "Piesă", "Profil", "Debitare (mm)", "Buc."],
       rows: [
-        ["DK-01", "Montant", "40×40×3", "950", "3"],
-        ["KP-01", "Mână curentă", "40×40×3", "2000", "1"],
+        ["DK-01", "Montant", "40×40×2", "950", "3"],
+        ["KP-01", "Mână curentă", "40×40×2", "2000", "1"],
         ["UL-01", "Traversă superioară", "30×30×2", "940", "2"],
         ["AL-01", "Traversă inferioară", "30×30×2", "940", "2"],
         ["DC-01", "Bară", "12×12", "750", "16"],
@@ -100,10 +100,10 @@ export const site = {
       note: "Aceeași balustradă de 2800 mm devine două module și lista se recalculează: mână curentă 2 × 1400 mm, 22 de bare, 4 plăci de bază, eclise și placă de îmbinare, șuruburi M12 (4 șuruburi, 4 piulițe, 8 șaibe) și 20 de ancore.",
     },
     model: {
-      title: "Încearcă METALIQ în 3D",
-      text: "Vizualizatorul real METALIQ cu cele 11 lucrări din video. Alege una, rotește-o, afișează sau ascunde cotele și sudurile, treci la vederea din față sau de sus și măsoară. Balustradele din oțel, fier forjat, aluminiu și sticlă sunt prinse frontal pe marginea planșeului, gardul pe plăci de bază; scara urcă un etaj (parter → etaj).",
+      title: "Încearcă Ozerlabs CAD în 3D",
+      text: "Vizualizatorul real Ozerlabs CAD cu cele 11 lucrări din video. Alege una, rotește-o, afișează sau ascunde cotele și sudurile, treci la vederea din față sau de sus și măsoară. Balustradele din oțel, fier forjat, aluminiu și sticlă sunt prinse frontal pe marginea planșeului, gardul pe plăci de bază; scara urcă un etaj (parter → etaj).",
       note: "Demonstrație doar pentru vizualizare: introducerea cotelor și exporturile fac parte din versiunea completă. Interfața vizualizatorului este în franceză.",
-      frameTitle: "Vizualizator 3D METALIQ",
+      frameTitle: "Vizualizator 3D Ozerlabs CAD",
     },
     docs: {
       title: "Extrase din documentele de atelier",
@@ -112,7 +112,7 @@ export const site = {
         { key: "dossier", caption: "Copertă: stadiul și conținutul dosarului", alt: "Coperta dosarului de execuție: stadiul dosarului, piesele de fabricat și conținutul" },
         { key: "platine", caption: "Placă de bază: găuri cotate în X/Y", alt: "Desenul plăcii de bază 120 × 120 × 10 cu patru găuri Ø13 și pozițiile lor X/Y" },
         { key: "module", caption: "Modul sudat: poziții și suduri", alt: "Desenul modulului de balustradă sudat, pozițiile pieselor în cercuri, cote 980, 980 și 2080 mm" },
-        { key: "laser", caption: "Debitare laser: doar tabla, 940 × 770 mm", alt: "Tabla SP-01 a balustradei, 940 × 770 mm, cu cele 73 de decupări: straturile TOLE și TOLE-PERCAGE din DXF-ul METALIQ" },
+        { key: "laser", caption: "Debitare laser: doar tabla, 940 × 770 mm", alt: "Tabla SP-01 a balustradei, 940 × 770 mm, cu cele 73 de decupări: straturile TOLE și TOLE-PERCAGE din DXF-ul Ozerlabs CAD" },
       ],
     },
     types: {
@@ -128,8 +128,9 @@ export const site = {
         "Validarea unui inginer rămâne necesară: software-ul nu calculează nici rezistența, nici ancorarea.",
       ],
     },
-    cta: "Cere o demonstrație",
-    note: "Software licențiat: demonstrație și prețuri la cerere.",
+    cta: "Descoperă Ozerlabs CAD",
+    note: "Probă gratuită de 14 zile cu un cont Google, fără card bancar. Preț de lansare: 19 € / lună sau 190 € / an.",
+    pageNote: "Această pagină este afișată în engleză.",
   },
   sectionLabels: { about: "Cum lucrez", services: "Servicii", projects: "Proiecte", pricing: "Perimetru", contact: "Contact" },
   sections: {
@@ -184,7 +185,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Nou, Linux: Snap Store, aceeași interfață ca pe Windows. Android: Google Play. iPhone și iPad: se deschide în Safari la app.ozerlabs.com, fără App Store. Windows: Microsoft Store. Windows și Linux împart licența de calculator; telefonul o are pe a lui.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Noua interfață BENDIQ pe Windows (afișare în engleză): bara de comenzi sus, cotele unui profil U în stânga, desenul tehnic cotat în centru, lungimea de debitare, masa și butoanele DXF, 1:1, PDF și Tipărire în dreapta.", title: "BENDIQ", segments: ["industry"], desc: "Calcul de îndoire pentru presa de îndoit: desfășurata și deducția de îndoire învățate de la propria mașină, desen 2D cotat, 3D cu raza reală, presa de îndoit completă în 4D cu simulator de coliziuni, DXF pentru laser, șablon 1:1 și PDF. 18 limbi (27 pe calculator). Pe Android, iPhone și iPad, Windows și Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SOFTWARE DE NIȘĂ · WEB", title: "METALIQ", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de proiectare 3D pentru confecții metalice: balustrade, scări, uși și porți, garduri, mezanine și pergole, cu listă de debitare, DXF și dosar de execuție.", meta: ["2026"], anchor: "metaliq" },
+    { tag: "SOFTWARE DE NIȘĂ · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de proiectare 3D pentru confecții metalice: balustrade, scări, uși și porți, garduri, mezanine și pergole, cu listă de debitare, DXF și dosar de execuție.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Facturare electronică pentru meșteșugari și firme mici: oferte, avans, factură finală și stornare, facturi Factur-X validate conform EN 16931, export FEC pentru contabil.", meta: ["2026"] },
     { tag: "SITE DE CLIENT · WEB", title: "HD Auto", segments: ["local"], desc: "Site de prezentare pentru un service auto, cu serviciile oferite și programare online.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITE DE CLIENT · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Site de prezentare în trei limbi pentru o cofetărie orientală artizanală, cu galerie de creații și zonă de administrare.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
