@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Accedi con Google"
+        ],
+        "Accedi con Google. In modalità gratuita puoi regolare la larghezza e l’altezza del balcone e visualizzarlo in 3D. La prova di 14 giorni non richiede una carta. La modalità gratuita e la prova condividono un limite per account di 3 DXF, 3 PDF, 3 distinte di taglio (CSV e PDF in totale) e 3 preventivi. L’abbonamento elimina questi limiti."
+      ],
+      [
+        [
+          "Prova gratis per 14 giorni senza carta"
+        ],
+        "Una prova di 14 giorni per account Google. Solo ringhiera del balcone e misure di base. PDF con filigrana."
+      ],
+      [
+        [
           "Prodotti",
           "Parapetto per balcone"
         ],
@@ -955,6 +967,15 @@
           "Protezione dei bordi del soppalco e misure del parapetto (misure: NF P01-012, 07/1988)"
         ],
         "Abilitare le ringhiere anteriori e laterali separatamente. Inserisci l'altezza. Leggere i bordi aperti e non verificati in Verifiche. Le colonne da sole non confermano la protezione dei bordi."
+      ],
+      [
+        [
+          "Ancorato al muro (senza pilastri posteriori)",
+          "Auto · 3–5 m",
+          "Aggiungi pilastro",
+          "Interasse anteriore"
+        ],
+        "3000 × 2000 mm · Interasse anteriore 2600 mm · KL-01 × 2 → Aggiungi pilastro → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Rifare"
         ],
         "E o Del cancella la selezione. Ctrl+Z annulla e Ctrl+Y ripristina. Controlla i blocchi dei livelli se la selezione fallisce. Ricontrollare le dimensioni dopo aver spostato un grip."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Seleziona una polilinea chiusa o un cerchio per misurare l’area."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Parti da un esagono. La serie comprende l’originale. Salva una copia prima di esploderlo. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Seleziona l’estremità da estendere. Inserisci il raggio di raccordo o la distanza dello smusso. Scegli il lato da mantenere su ogni linea."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Prova",
           "Con licenza"
         ],
-        "Il badge della licenza apre i dettagli della licenza. L'uso gratuito copre la progettazione su schermo e i PDF con filigrana. Il salvataggio, l'apertura di progetti e DXF, CSV o STL richiedono una prova o una licenza."
+        "Solo ringhiera del balcone e misure di base. PDF con filigrana. Versione gratuita e prova condividono 3 DXF, 3 PDF, 3 liste di taglio e 3 preventivi per account Google. Solo ringhiera del balcone e misure di base. PDF con filigrana."
       ],
       [
         [

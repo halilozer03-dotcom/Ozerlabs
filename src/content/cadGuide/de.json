@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Mit Google anmelden"
+        ],
+        "Melden Sie sich mit Google an. Im kostenlosen Modus können Sie Breite und Höhe des Balkons ändern und ihn in 3D ansehen. Für den 14-tägigen Test ist keine Zahlungskarte nötig. Kostenloser Modus und Test teilen sich pro Konto ein Kontingent von 3 DXF-Dateien, 3 PDFs, 3 Zuschnittlisten (CSV und PDF zusammen) und 3 Angeboten. Mit einem Abo entfallen diese Grenzen."
+      ],
+      [
+        [
+          "14 Tage kostenlos testen, ohne Karte"
+        ],
+        "14 Tage mit Google testen, einmal je Konto. Kostenlos nur Balkongeländer und Grundmaße. PDF mit Wasserzeichen."
+      ],
+      [
+        [
           "Produkte",
           "Balkongeländer"
         ],
@@ -955,6 +967,15 @@
           "Absturzsicherung der Zwischendecke und Geländermaße (Maße: NF P01-012, 07/1988)"
         ],
         "Vorder- und Seitengeländer separat aktivieren. Höhe eingeben. Lesen Sie offene und ungeprüfte Kanten unter Prüfungen. Säulen allein bestätigen keinen Kantenschutz."
+      ],
+      [
+        [
+          "An der Wand verankert (keine hinteren Stützen)",
+          "Auto · 3–5 m",
+          "Stütze hinzufügen",
+          "Achsabstand vorne"
+        ],
+        "3000 × 2000 mm · Achsabstand vorne 2600 mm · KL-01 × 2 → Stütze hinzufügen → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Wiederholen"
         ],
         "E oder Entf löscht die Auswahl. Ctrl+Z macht den Vorgang rückgängig und Ctrl+Y stellt ihn wieder her. Überprüfen Sie die Ebenensperren, wenn die Auswahl fehlschlägt. Überprüfen Sie die Abmessungen erneut, nachdem Sie einen Griff verschoben haben."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Wählen Sie für die Fläche eine geschlossene Polylinie oder einen Kreis."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Beginnen Sie mit einem Sechseck. Die Anordnung enthält das Original. Speichern Sie vor dem Auflösen eine Kopie. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Klicken Sie auf das zu verlängernde Ende. Geben Sie den Radius oder das Fasenmaß ein. Wählen Sie an beiden Linien die Seite, die bleiben soll."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Testversion",
           "Lizenziert"
         ],
-        "Das Lizenzabzeichen öffnet Lizenzdetails. Die kostenlose Nutzung umfasst Bildschirmdesign und mit Wasserzeichen versehene PDFs. Für das Speichern, Öffnen von Projekten und DXF, CSV oder STL ist eine Testversion oder Lizenz erforderlich."
+        "Kostenlos nur Balkongeländer und Grundmaße. PDF mit Wasserzeichen. Kostenlose Version und Test teilen je Google-Konto 3 DXF, 3 PDF, 3 Zuschnittlisten und 3 Angebote. Kostenlos nur Balkongeländer und Grundmaße. PDF mit Wasserzeichen."
       ],
       [
         [

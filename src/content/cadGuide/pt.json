@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Entre com o Google"
+        ],
+        "Inicie sessão com o Google. No modo gratuito, ajuste a largura e a altura da varanda e veja o modelo em 3D. A avaliação de 14 dias dispensa cartão. O modo gratuito e a avaliação partilham um limite por conta de 3 DXF, 3 PDF, 3 listas de corte (CSV e PDF no total) e 3 orçamentos. A subscrição elimina estes limites."
+      ],
+      [
+        [
+          "Teste grátis de 14 dias sem cartão"
+        ],
+        "Uma avaliação de 14 dias por conta Google. Somente guarda-corpo de varanda e medidas básicas. PDF com marca d’água."
+      ],
+      [
+        [
           "Produtos",
           "Guarda-corpo de varanda"
         ],
@@ -955,6 +967,15 @@
           "Proteção de bordos do mezanino e medidas da guarda (medidas: NF P01-012, 07/1988)"
         ],
         "Ative as grades frontais e laterais separadamente. Insira a altura. Leia arestas abertas e não verificadas em Verificações. As colunas por si só não confirmam a proteção das bordas."
+      ],
+      [
+        [
+          "Ancorado à parede (sem pilares traseiros)",
+          "Auto · 3–5 m",
+          "Adicionar pilar",
+          "Distância frontal"
+        ],
+        "3000 × 2000 mm · Distância frontal 2600 mm · KL-01 × 2 → Adicionar pilar → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Refazer"
         ],
         "E ou Del apaga a seleção. Ctrl+Z desfaz e Ctrl+Y restaura. Verifique os bloqueios de camada se a seleção falhar. Verifique novamente as dimensões após mover uma alça."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Selecione uma polilinha fechada ou um círculo para medir a área."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Comece com um hexágono. A matriz inclui o original. Guarde uma cópia antes de o decompor. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Clique na extremidade a prolongar. Introduza o raio de concordância ou a distância do chanfro. Selecione a parte a manter em cada linha."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Avaliação",
           "Licenciado"
         ],
-        "O crachá de licença abre os detalhes da licença. O uso gratuito abrange design na tela e PDFs com marca d'água. Salvar, abrir projetos e DXF, CSV ou STL requerem uma avaliação ou licença."
+        "Somente guarda-corpo de varanda e medidas básicas. PDF com marca d’água. O modo gratuito e o teste compartilham 3 DXF, 3 PDF, 3 listas de corte e 3 orçamentos por conta Google. Somente guarda-corpo de varanda e medidas básicas. PDF com marca d’água."
       ],
       [
         [

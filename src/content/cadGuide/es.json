@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Accede con Google"
+        ],
+        "Inicia sesión con Google. En el modo gratuito puedes ajustar el ancho y la altura del balcón y verlo en 3D. La prueba de 14 días no requiere tarjeta. El modo gratuito y la prueba comparten un límite total por cuenta de 3 DXF, 3 PDF, 3 listas de corte (CSV y PDF en conjunto) y 3 presupuestos. La suscripción elimina estos límites."
+      ],
+      [
+        [
+          "Prueba gratis de 14 días sin tarjeta"
+        ],
+        "Una prueba de 14 días por cuenta de Google. Solo barandilla de balcón y medidas básicas. PDF con marca de agua."
+      ],
+      [
+        [
           "Productos",
           "Barandilla de balcón"
         ],
@@ -955,6 +967,15 @@
           "Protección de bordes del altillo y medidas de barandilla (medidas: NF P01-012, 07/1988)"
         ],
         "Habilitar barandillas frontales y laterales por separado. Introduzca la altura. Lea los bordes abiertos y no verificados en Verificaciones. Las columnas por sí solas no confirman la protección de los bordes."
+      ],
+      [
+        [
+          "Anclado al muro (sin pilares traseros)",
+          "Auto · 3–5 m",
+          "Añadir pilar",
+          "Separación frontal"
+        ],
+        "3000 × 2000 mm · Separación frontal 2600 mm · KL-01 × 2 → Añadir pilar → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Rehacer"
         ],
         "E o Del borran la selección. Ctrl+Z deshace y Ctrl+Y restaura. Verifique los bloqueos de capa si la selección falla. Vuelva a comprobar las dimensiones después de mover un agarre."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Selecciona una polilínea cerrada o un círculo para medir el área."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Empieza con un hexágono. La matriz incluye el original. Guarda una copia antes de descomponerlo. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Pulsa el extremo que quieras alargar. Indica el radio del empalme o la distancia del chaflán. Selecciona la parte que quieras conservar de cada línea."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Prueba",
           "Con licencia"
         ],
-        "La insignia de licencia abre los detalles de la licencia. El uso gratuito cubre el diseño en pantalla y los archivos PDF con marcas de agua. Guardar, abrir proyectos y DXF, CSV o STL requieren una prueba o licencia."
+        "Solo barandilla de balcón y medidas básicas. PDF con marca de agua. La versión gratuita y la prueba comparten 3 DXF, 3 PDF, 3 listas de corte y 3 presupuestos por cuenta de Google. Solo barandilla de balcón y medidas básicas. PDF con marca de agua."
       ],
       [
         [

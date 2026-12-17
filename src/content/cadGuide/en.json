@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Sign in with Google"
+        ],
+        "Sign in with Google. In free mode, adjust the balcony width and height and inspect it in 3D. The 14-day trial requires no card. Free mode and the trial share a total allowance per account of 3 DXF files, 3 PDFs, 3 cut lists (CSV and PDF combined) and 3 quotes. A subscription removes these limits."
+      ],
+      [
+        [
+          "Try it free for 14 days — no card needed"
+        ],
+        "One 14-day trial per Google account. No card required. Export limits do not reset. Saving the project needs a subscription (or the free trial)."
+      ],
+      [
+        [
           "Products",
           "Balcony Railing"
         ],
@@ -955,6 +967,15 @@
           "Mezzanine edge protection and railing dimensions (dimensions: NF P01-012, 07/1988)"
         ],
         "Enable front and side railings separately. Enter height. Read open and unverified edges under Checks. Columns alone do not confirm edge protection."
+      ],
+      [
+        [
+          "Anchored to wall (no rear columns)",
+          "Auto · 3–5 m",
+          "Add post",
+          "Front spacing"
+        ],
+        "3000 × 2000 mm · Front spacing 2600 mm · KL-01 × 2 → Add post → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Redo"
         ],
         "E or Del erases the selection. Ctrl+Z undoes and Ctrl+Y restores. Check layer locks if selection fails. Recheck dimensions after moving a grip."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Select a closed outline or circle to measure its area."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Start with one hexagon. The array includes the original. Save a copy before exploding it. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Click the end to extend. For a fillet enter the radius, for a chamfer enter the distance. Pick the side to keep on each line."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Trial",
           "Licensed"
         ],
-        "The licence badge opens licence details. Free use covers on-screen design and watermarked PDFs. Saving, opening projects and DXF, CSV or STL require a trial or licence."
+        "Free mode includes balcony railings and basic dimensions only. PDFs are watermarked. Free mode and trial share 3 DXFs, 3 PDFs, 3 cut lists and 3 quotes per Google account. Saving the project needs a subscription (or the free trial)."
       ],
       [
         [

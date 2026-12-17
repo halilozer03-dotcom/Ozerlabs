@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Google ile giriş yapın"
+        ],
+        "Google ile giriş yapın. Ücretsiz modda balkon genişliğini ve yüksekliğini değiştirip modeli 3B inceleyebilirsiniz. 14 günlük deneme kart gerektirmez. Ücretsiz mod ve deneme aynı kotayı paylaşır. Hesap başına 3 DXF, 3 PDF, 3 kesim listesi (CSV ve PDF birlikte) ve 3 teklif alabilirsiniz. Abonelikte bu sınırlar kalkar."
+      ],
+      [
+        [
+          "14 gün ücretsiz deneyin — kart gerekmez"
+        ],
+        "Google hesabı başına bir kez, 14 gün. Kart gerekmez. Çıktı hakları yenilenmez. Projeyi kaydetmek abonelik (ya da ücretsiz deneme) gerektirir."
+      ],
+      [
+        [
           "Ürünler",
           "Balkon Demiri / Korkuluk"
         ],
@@ -955,6 +967,15 @@
           "Asma kat kenar koruması ve korkuluk ölçüleri (ölçüler: NF P01-012, 07/1988)"
         ],
         "Ön ve yan korkulukları ayrı açın. Koruma yüksekliğini girin. Kontrol’de açık ve doğrulanmamış kenarları okuyun. Kolon varlığı kenar korumasını doğrulamaz."
+      ],
+      [
+        [
+          "Duvara ankrajlı (arka kolon yok)",
+          "Otomatik · 3–5 m",
+          "Ayak ekle",
+          "Ön aks aralığı"
+        ],
+        "3000 × 2000 mm örneğinde arka tarafı duvara ankrajlı seçin. Otomatik ayarda KL-01 satırında 2 kolon ve ekranda 2600 mm ön aks aralığı görürsünüz. Ayak ekle ile 3 kolona geçin. Otomatik ayara dönüp arka kolon sırasını açınca toplam 4 kolon çıkar. Bu karşılaştırma kapasite hesabı sağlamaz."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Yinele"
         ],
         "E veya Del seçimi siler. Ctrl+Z geri alır, Ctrl+Y geri alınanı uygular. Nesne seçilemiyorsa katman kilidine bakın. Tutamacı taşıdıktan sonra ölçüleri kontrol edin."
+      ],
+      [
+        [
+          "Çokgen (POL)",
+          "Alan (AA)"
+        ],
+        "Boş çizimde POL yazın. Her değerden sonra Enter’a basarak 6, ardından 0,0 ve 100 girin. AA ile altıgenin çevresine tıklayın. Kapalı çoklu çizgi veya daire seçin."
+      ],
+      [
+        [
+          "Dizile (AR)",
+          "Parçala (X)"
+        ],
+        "Yalnız altıgenin bulunduğu çizimde AR yazın. ALL ile tümünü seçin, iki kez Enter’a basın. Sırayla 3 sütun, 2 satır, 220 mm yatay ve 240 mm düşey aralık girin. İlk şekil dahil 6 altıgen oluşur. X ile parçalamadan önce bir kopya kaydedin."
+      ],
+      [
+        [
+          "Uzat (EX)",
+          "Yuvarla (F)",
+          "Pah kır (CHA)"
+        ],
+        "EX ile uzatılacak çizgi ucuna tıklayın. F için köşe yarıçapını, CHA için iki kenardaki eşit pah mesafesini girin. İki çizginin de kalacak tarafını seçin. Yanlış uç değişirse Ctrl+Z ile geri alın."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Deneme",
           "Lisanslı"
         ],
-        "Üstteki durum düğmesi lisans penceresini açar. Ücretsiz sürümde tasarım yapabilir ve filigranlı PDF alabilirsiniz. Dosya kaydı, açma ve DXF, CSV, STL için deneme veya lisans gerekir."
+        "Ücretsiz modda yalnız balkon korkuluğu ve temel ölçüler açık. PDF’ler filigranlı. Ücretsiz mod ve deneme aynı hakları paylaşır. Google hesabı başına 3 DXF, 3 PDF, 3 kesim listesi ve 3 teklif. Projeyi kaydetmek abonelik (ya da ücretsiz deneme) gerektirir."
       ],
       [
         [

@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Zaloguj się przez Google"
+        ],
+        "Zaloguj się przez Google. W trybie bezpłatnym możesz zmieniać szerokość i wysokość balkonu oraz oglądać go w 3D. Test przez 14 dni nie wymaga karty. Tryb bezpłatny i okres próbny mają wspólny limit na konto — 3 pliki DXF, 3 pliki PDF, 3 listy cięć (CSV i PDF łącznie) i 3 oferty. Subskrypcja znosi te limity."
+      ],
+      [
+        [
+          "14 dni bezpłatnie bez karty"
+        ],
+        "Jeden okres próbny 14 dni na konto Google. Tylko balustrada balkonowa i podstawowe wymiary. PDF ze znakiem wodnym."
+      ],
+      [
+        [
           "Produkty",
           "Balustrada balkonowa"
         ],
@@ -955,6 +967,15 @@
           "Zabezpieczenie krawędzi antresoli i wymiary balustrady (wymiary: NF P01-012, 07/1988)"
         ],
         "Włącz oddzielnie poręcze przednie i boczne. Podaj wysokość. Przeczytaj otwarte i niezweryfikowane krawędzie w obszarze Kontrole. Same kolumny nie potwierdzają zabezpieczenia krawędzi."
+      ],
+      [
+        [
+          "Zakotwiona w ścianie (bez tylnych słupów)",
+          "Auto · 3–5 m",
+          "Dodaj słup",
+          "Rozstaw z przodu"
+        ],
+        "3000 × 2000 mm · Rozstaw z przodu 2600 mm · KL-01 × 2 → Dodaj słup → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Powtórz"
         ],
         "E lub Del usuwa zaznaczenie. Ctrl+Z cofa, a Ctrl+Y przywraca. Sprawdź blokady warstw, jeśli wybór się nie powiedzie. Sprawdź ponownie wymiary po przesunięciu uchwytu."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Wybierz zamkniętą polilinię lub okrąg, aby zmierzyć pole."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Zacznij od jednego sześciokąta. Szyk zawiera oryginał. Zapisz kopię przed rozbiciem. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Kliknij koniec do wydłużenia. Podaj promień zaokrąglenia lub odległość fazowania. Na każdej linii wskaż część do zachowania."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Wersja próbna",
           "Licencja aktywna"
         ],
-        "Plakietka licencji otwiera szczegóły licencji. Bezpłatne korzystanie obejmuje projekty na ekranie i pliki PDF ze znakiem wodnym. Zapisywanie, otwieranie projektów oraz DXF, CSV lub STL wymagają wersji próbnej lub licencji."
+        "Tylko balustrada balkonowa i podstawowe wymiary. PDF ze znakiem wodnym. Wersje darmowa i próbna mają wspólny limit na konto Google. 3 DXF, 3 PDF, 3 listy cięcia i 3 oferty. Tylko balustrada balkonowa i podstawowe wymiary. PDF ze znakiem wodnym."
       ],
       [
         [

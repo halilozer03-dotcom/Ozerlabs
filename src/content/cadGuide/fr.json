@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Connectez-vous avec Google"
+        ],
+        "Connectez-vous avec Google. En mode gratuit, réglez la largeur et la hauteur du balcon et examinez le modèle en 3D. L’essai de 14 jours est sans carte bancaire. Le mode gratuit et l’essai partagent un quota par compte de 3 DXF, 3 PDF, 3 listes de débit (CSV et PDF confondus) et 3 devis. L’abonnement lève ces limites."
+      ],
+      [
+        [
+          "Essayez 14 jours gratuitement — sans carte bancaire"
+        ],
+        "Un essai de 14 jours par compte Google. Sans carte. Les quotas restent inchangés. Enregistrer le projet nécessite un abonnement (ou l'essai gratuit)."
+      ],
+      [
+        [
           "Produits",
           "Garde-corps / Balcon"
         ],
@@ -955,6 +967,15 @@
           "Mezzanine : protection des bords et dimensions du garde-corps (dimensions : NF P01-012, 07/1988)"
         ],
         "Activez séparément les garde-corps avant et latéraux. Saisissez leur hauteur. Consultez les rives ouvertes ou non vérifiées. La présence de poteaux ne valide pas la protection."
+      ],
+      [
+        [
+          "Ancré au mur (sans poteaux arrière)",
+          "Auto · 3–5 m",
+          "Ajouter un poteau",
+          "Entraxe avant"
+        ],
+        "3000 × 2000 mm · Entraxe avant 2600 mm · KL-01 × 2 → Ajouter un poteau → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Rétablir"
         ],
         "E ou Suppr efface la sélection. Ctrl+Z annule et Ctrl+Y rétablit. Vérifiez le verrouillage du calque en cas de problème. Contrôlez les cotes après déplacement d’une poignée."
+      ],
+      [
+        [
+          "Polygone (POL)",
+          "Aire (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Sélectionnez un contour fermé ou un cercle pour mesurer sa surface."
+      ],
+      [
+        [
+          "Réseau (AR)",
+          "Décomposer (X)"
+        ],
+        "Partez d’un seul hexagone. Le réseau inclut l’original. Enregistrez une copie avant de le décomposer. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Prolonger (EX)",
+          "Raccord (F)",
+          "Chanfrein (CHA)"
+        ],
+        "Cliquez sur l’extrémité à prolonger. Saisissez le rayon du raccord ou la distance du chanfrein. Sur chaque ligne, cliquez du côté à conserver."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Essai",
           "Licence active"
         ],
-        "Le badge ouvre les informations de licence. Conception à l’écran et PDF filigrané sont gratuits. Sauvegarde, ouverture de projet et DXF, CSV ou STL demandent un essai ou une licence."
+        "Version gratuite limitée au garde-corps de balcon et aux dimensions de base. PDF avec filigrane. Version gratuite et essai partagent les mêmes quotas par compte Google. 3 DXF, 3 PDF, 3 listes de débit et 3 devis. Enregistrer le projet nécessite un abonnement (ou l'essai gratuit)."
       ],
       [
         [

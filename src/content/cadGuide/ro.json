@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Conectează-te cu Google"
+        ],
+        "Conectează-te cu Google. În modul gratuit poți regla lățimea și înălțimea balconului și îl poți vedea în 3D. Perioada de probă de 14 zile nu necesită card. Modul gratuit și perioada de probă au o limită comună pe cont de 3 fișiere DXF, 3 PDF-uri, 3 liste de debitare (CSV și PDF la un loc) și 3 oferte. Abonamentul elimină aceste limite."
+      ],
+      [
+        [
+          "14 zile gratuite fără card"
+        ],
+        "O probă de 14 zile per cont Google. Doar balustradă de balcon și dimensiuni de bază. PDF cu filigran."
+      ],
+      [
+        [
           "Produse",
           "Balustradă de balcon"
         ],
@@ -955,6 +967,15 @@
           "Protecția marginilor mezaninului și dimensiunile balustradei (dimensiuni: NF P01-012, 07/1988)"
         ],
         "Activați separat balustradele frontale și laterale. Introduceți înălțimea. Citiți marginile deschise și neverificate sub Verificări. Coloanele singure nu confirmă protecția marginilor."
+      ],
+      [
+        [
+          "Ancorat în perete (fără stâlpi în spate)",
+          "Auto · 3–5 m",
+          "Adaugă stâlp",
+          "Distanța frontală"
+        ],
+        "3000 × 2000 mm · Distanța frontală 2600 mm · KL-01 × 2 → Adaugă stâlp → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Reface"
         ],
         "E sau Del șterg selecția. Ctrl+Z anulează și Ctrl+Y restabilește. Verificați blocarea stratului dacă selecția eșuează. Verificați din nou dimensiunile după mutarea unui mâner."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Selectează o polilinie închisă sau un cerc pentru a măsura aria."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Începe cu un hexagon. Matricea include originalul. Salvează o copie înainte de descompunere. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Apasă pe capătul de prelungit. Introdu raza de racordare sau distanța de teșire. Alege partea de păstrat pe fiecare linie."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Probă",
           "Licențiat"
         ],
-        "Insigna de licență deschide detaliile licenței. Utilizarea gratuită acoperă designul pe ecran și PDF-urile cu filigran. Salvarea, deschiderea proiectelor și DXF, CSV sau STL necesită o probă sau o licență."
+        "Doar balustradă de balcon și dimensiuni de bază. PDF cu filigran. Versiunea gratuită și proba împart 3 DXF, 3 PDF, 3 liste de debitare și 3 oferte pe cont Google. Doar balustradă de balcon și dimensiuni de bază. PDF cu filigran."
       ],
       [
         [

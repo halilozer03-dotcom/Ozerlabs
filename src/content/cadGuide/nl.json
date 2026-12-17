@@ -6,6 +6,18 @@
     "steps": [
       [
         [
+          "Meld je aan met Google"
+        ],
+        "Log in met Google. In de gratis modus kunt u de breedte en hoogte van het balkon aanpassen en het in 3D bekijken. Probeer 14 dagen zonder betaalkaart. De gratis modus en de proefperiode delen per account een limiet van 3 DXF-bestanden, 3 pdf’s, 3 zaaglijsten (CSV en PDF samen) en 3 offertes. Met een abonnement vervallen deze limieten."
+      ],
+      [
+        [
+          "14 dagen gratis zonder betaalkaart"
+        ],
+        "Eén proefperiode van 14 dagen per Google-account. Alleen balkonhek en basismaten. PDF met watermerk."
+      ],
+      [
+        [
           "Producten",
           "Balkonbalustrade"
         ],
@@ -955,6 +967,15 @@
           "Randbeveiliging entresol en leuningmaten (maten: NF P01-012, 07/1988)"
         ],
         "Schakel voor- en zijleuningen afzonderlijk in. Hoogte invoeren. Lees open en niet-geverifieerde randen onder Controles. Kolommen alleen bevestigen de randbescherming niet."
+      ],
+      [
+        [
+          "In de muur verankerd (geen achterkolommen)",
+          "Auto · 3–5 m",
+          "Kolom toevoegen",
+          "Hartafstand voor"
+        ],
+        "3000 × 2000 mm · Hartafstand voor 2600 mm · KL-01 × 2 → Kolom toevoegen → KL-01 × 3. Auto · 3–5 m → KL-01 × 2."
       ]
     ]
   },
@@ -1793,6 +1814,28 @@
           "Opnieuw uitvoeren"
         ],
         "E of Del wist de selectie. Ctrl+Z maakt het ongedaan en Ctrl+Y herstelt. Controleer laagvergrendelingen als selectie mislukt. Controleer de afmetingen opnieuw nadat u een handgreep hebt verplaatst."
+      ],
+      [
+        [
+          "Polygon (POL)",
+          "Area (AA)"
+        ],
+        "POL ↵ 6 ↵ 0,0 ↵ 100 ↵ · AA ↵ Kies een gesloten polylijn of cirkel om de oppervlakte te meten."
+      ],
+      [
+        [
+          "Array (AR)",
+          "Explode (X)"
+        ],
+        "Begin met één zeshoek. Het patroon bevat het origineel. Sla een kopie op voordat u het object opsplitst. AR ↵ ALL ↵ ↵ 3 ↵ 2 ↵ 220 ↵ 240 ↵ · 3 × 2 = 6."
+      ],
+      [
+        [
+          "Extend (EX)",
+          "Fillet (F)",
+          "Chamfer (CHA)"
+        ],
+        "Klik op het te verlengen uiteinde. Voer de straal of afschuinafstand in. Kies op elke lijn het deel dat u wilt behouden."
       ]
     ]
   },
@@ -1986,7 +2029,7 @@
           "Proefversie",
           "Licentie actief"
         ],
-        "De licentiebadge opent licentiegegevens. Gratis gebruik van covers op het schermontwerp en PDF's met watermerk. Voor het opslaan, openen van projecten en DXF, CSV of STL is een proefversie of licentie vereist."
+        "Alleen balkonhek en basismaten. PDF met watermerk. Gratis versie en proefperiode delen per Google-account 3 DXF, 3 PDF, 3 zaaglijsten en 3 offertes. Alleen balkonhek en basismaten. PDF met watermerk."
       ],
       [
         [
