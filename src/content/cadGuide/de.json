@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "start",
+    "group": "Erste Schritte",
+    "title": "Erstellen Sie Ihr erstes Projekt",
+    "steps": [
+      [
+        [
+          "Produkte",
+          "Balkongeländer"
+        ],
+        "Klicken Sie auf ▾ neben dem Produktnamen. Wählen Sie in der Geländergruppe ein Balkongeländer. Klicken Sie außerhalb oder drücken Sie Esc, um das Menü zu schließen."
+      ],
+      [
+        [
+          "Maße eingeben",
+          "Breite (Außenseiten der Pfosten)"
+        ],
+        "Wählen Sie Dimensionen eingeben, um das erste Feld zu fokussieren. Geben Sie im Geradeauslauf 2400 ein und verlassen Sie das Feld. Damit werden 2,4 Meter in Millimetern eingestellt. Überprüfen Sie die Außenflächen der Endpfosten in der Vorderansicht."
+      ],
+      [
+        [
+          "Prüfung",
+          "Ausgaben"
+        ],
+        "Drücken Sie auf die Statusplakette. Überprüfen Sie Warnungen und vervollständigen Sie fehlende Daten. „Ausgaben“ enthält das Fertigungspaket und die für dieses Modell verfügbaren Exporte."
+      ],
+      [
+        [
+          "zuschnittliste",
+          "Mengen / Angebot"
+        ],
+        "Überprüfen Sie die Stücklängen und -anzahlen und vergleichen Sie dann den Lagerbedarf und die Kosten. Überprüfen Sie die Preise, bevor Sie ein Kundenangebot erstellen."
+      ],
+      [
+        [
+          "Schließen",
+          "Sprache"
+        ],
+        "× lehnt den Einführungstipp ab. Die Sprachliste ändert die Benutzeroberfläche. Überprüfen Sie die Sprachen des Angebots und des Fertigungsdokuments separat."
+      ]
+    ],
+    "image": "main"
+  },
+  {
+    "id": "mobile",
+    "group": "Erste Schritte",
+    "title": "Wo sind die Tabs auf einem Telefon?",
+    "steps": [
+      [
+        [
+          "Produkte",
+          "CAD"
+        ],
+        "Tippen Sie auf den Produktnamen unter dem Modell. Wählen Sie den Job aus. Das Biegen von Blechen gehört zur letzten Gruppe und das freie Zeichnen erfolgt unter CAD. Verwenden Sie „Vollbild“, um das Modell zu vergrößern."
+      ],
+      [
+        [
+          "Fertigungsunterlagen",
+          "Angebot erstellen"
+        ],
+        "Tippen Sie auf den Status, um die Checkliste anzuzeigen. Öffnen Sie „Angebot erstellen“, um den Kunden und den Preis einzugeben. Der Download bleibt unten. Weitere Tools zeigen Projekt- und Ansichtssteuerelemente an."
+      ],
+      [
+        [
+          "Prüfung",
+          "Ausgaben",
+          "zuschnittliste",
+          "Mengen / Angebot"
+        ],
+        "Fokussieren Sie auf dem Desktop eine Registerkarte im rechten Bereich. Bewegen Sie sich mit den Pfeiltasten nach links und rechts. Home wählt die erste Registerkarte und Ende die letzte aus."
+      ]
+    ],
+    "image": "mobile"
+  },
+  {
+    "id": "project",
+    "group": "Erste Schritte",
+    "title": "Öffnen, Speichern und Rückgängigmachen",
+    "steps": [
+      [
+        [
+          "Weitere Werkzeuge",
+          "Speichern",
+          "Öffnen"
+        ],
+        "Öffnen Sie zuerst Weitere Tools. Ctrl+S speichert das Produktprojekt als .cims.json. Ctrl+O öffnet es. Wenn Standardwerte ersetzt wurden, vergleichen Sie die genannten Felder mit Ihren Messungen."
+      ],
+      [
+        [
+          "Projekte",
+          "Diesen Auftrag in der Liste speichern",
+          "Auftrag in der Liste aktualisieren"
+        ],
+        "Die Liste gehört zu diesem Browser. Fügen Sie einen Eintrag hinzu oder öffnen Sie einen und aktualisieren Sie ihn. Übertragen Sie eine separate Datei, um auf einem anderen Gerät fortzufahren. In einer Datei speichern, wenn die Browserspeicherung fehlschlägt."
+      ],
+      [
+        [
+          "Aus der Liste löschen",
+          "Auf Standard"
+        ],
+        "Löschen entfernt einen lokalen Eintrag nach Bestätigung. Beim Zurücksetzen werden die Abmessungen und Herstellungsdaten des aktiven Produkts wiederhergestellt. Speichern Sie zunächst eine separate Kopie."
+      ],
+      [
+        [
+          "Rückgängig (Ctrl+Z)",
+          "Wiederholen (Ctrl+Y)"
+        ],
+        "Machen Sie die letzte Bearbeitung rückgängig oder stellen Sie einen rückgängig gemachten Schritt wieder her. Ein abgeblendeter Pfeil bedeutet, dass in dieser Richtung kein Schritt mehr vorhanden ist."
+      ]
+    ]
+  },
+  {
+    "id": "settings",
+    "group": "Erste Schritte",
+    "title": "Abmessungen, Voreinstellungen und Farben",
+    "steps": [
+      [
+        [
+          "Erweiterte Einstellungen",
+          "Modell (fertiges Design)",
+          "Alle anzeigen",
+          "Ausblenden"
+        ],
+        "Erweitern Sie die erweiterten Felder. „Alle anzeigen“ öffnet die Voreinstellungsliste und „Ausblenden“ blendet sie aus. Für einige Bereiche ist zunächst ein bestimmtes Material, eine bestimmte Montage oder eine bestimmte Füllung erforderlich."
+      ],
+      [
+        [
+          "Dieses wählen",
+          "Gewählt",
+          "Schließen"
+        ],
+        "Klicken Sie auf ein Bild, um es zu vergrößern. Klicken Sie auf den Namen oder bestätigen Sie in der Vorschau, um die Einstellungen zu übernehmen. Überprüfen Sie die Auswahlmarkierung und die geänderten Abmessungen. Schließen beendet die Vorschau."
+      ],
+      [
+        [
+          "Weitere Werkzeuge",
+          "Befehl:",
+          "Anwenden"
+        ],
+        "Öffnen Sie zuerst Weitere Tools. Versuchen Sie es mit „Breite 2200“ und bewerben Sie sich. Lesen Sie den akzeptierten Wert zurück. Wenn die Bearbeitung nicht möglich ist, wählen Sie zuerst das entsprechende Modell aus. Blechbiegen und CAD-Zeichnen verfügen über eigene Befehle."
+      ],
+      [
+        [
+          "Quadratrohr",
+          "Rechteckrohr",
+          "Flachstahl",
+          "Rundrohr",
+          "Formprofil",
+          "Wandstärke (mm)"
+        ],
+        "Wählen Sie die Abschnittsfamilie und dann deren äußere Größe. Bei 40×20×2 Hohlprofilen beträgt die Wandstärke 2 mm. Überprüfen Sie, wie Breite und Tiefe auf dem Bildschirm ausgerichtet sind."
+      ],
+      [
+        [
+          "Oberfläche",
+          "Wählen Sie aus der RAL-Karte",
+          "Alle",
+          "Anwenden"
+        ],
+        "Wählen Sie ein Farbfeld oder filtern Sie das Diagramm nach Farbfamilie. Alles löscht den Filter. Versuchen Sie es mit 7016 oder #383d42 im Codefeld. Auftragen und den Farbton prüfen. Die Bildschirmfarben sind ungefähre Angaben."
+      ],
+      [
+        [
+          "Farbe Stufe / Gitterrost",
+          "Farbe Dachpaneel"
+        ],
+        "Stellen Sie die Farben für Treppengitter oder Pergola-Sandwichpaneele unabhängig vom Rahmen ein. Dokumentieren Sie die tatsächliche Fertigstellung separat."
+      ]
+    ],
+    "image": "types"
+  },
+  {
+    "id": "view",
+    "group": "Erste Schritte",
+    "title": "3D-Navigation und Punkt-zu-Punkt-Messung",
+    "steps": [
+      [
+        [
+          "3D",
+          "vorderansicht",
+          "Hinten",
+          "Oben",
+          "Seite"
+        ],
+        "Ziehen Sie in 3D in die Umlaufbahn. Überprüfen Sie die Symmetrie von vorne und hinten, die Anordnung von oben und den Vorsprung bzw. die Neigung von der Seite. Zoomen Sie mit dem Rad oder drücken Sie."
+      ],
+      [
+        [
+          "⤢ Einpassen",
+          "⛶ Vollbild",
+          "Schließen",
+          "Erneut versuchen"
+        ],
+        "Passen Sie das Modell an oder doppelklicken Sie, um es einzurahmen. „Vollbild“ vergrößert die Ansicht und „Schließen“ stellt das Panel wieder her. Bei „Wiederholen“ wird eine fehlgeschlagene Ansicht neu geladen."
+      ],
+      [
+        [
+          "Bemaßung",
+          "Schweißnähte",
+          "Realistisch"
+        ],
+        "Bemaßungen aktivieren. Klicken Sie auf ein unterstütztes Teil, um es zu prüfen, und klicken Sie erneut, um es zu verwerfen. Schweißnähte zeigt Nähte an. Im realistischen Modus werden Umrisse und das Bodengitter ausgeblendet."
+      ],
+      [
+        [
+          "📏 Messen"
+        ],
+        "Achten Sie auf die Fangmarkierung für Ecke □, Mittelpunkt △, Kante ⧖ oder Fläche ×. Klicken Sie auf zwei Punkte. Esc löscht den Messwert. Klicken Sie erneut, um von vorne zu beginnen. Schalten Sie „Messen“ aus, um „Normal“ auszuwählen."
+      ]
+    ]
+  },
+  {
+    "id": "stairs",
+    "group": "Häufige Fragen",
+    "title": "Wie baue ich eine Treppe?",
+    "steps": [
+      [
+        [
+          "Produkte",
+          "Tragwerke",
+          "Treppe"
+        ],
+        "Öffnen Sie das Produktmenü und wählen Sie unter Strukturen die Option Treppe aus. Für ein schräges Geländer allein nutzen Sie das Balkongeländer-Gefällefeld."
+      ],
+      [
+        [
+          "Geschosshöhe (gesamt)",
+          "Max. Steigungshöhe"
+        ],
+        "Geben Sie in den linken Einstellungen die Boden-zu-Boden-Steigung und die maximale Steighöhe ein. Im App-Beispiel ergeben 3432 mm und 156 mm 22 Steigungen. Ein Riser ist eine vertikale Erhöhung."
+      ],
+      [
+        [
+          "Auftrittstiefe",
+          "Lichte Laufbreite (zwischen Wangen)"
+        ],
+        "In diesem Beispiel beträgt der horizontale Abstand 280 und die lichte Breite zwischen den Wangen 1500 mm. Lesen Sie den tatsächlichen Anstieg in der Zusammenfassung. Ersetzen Sie diese Demonstrationswerte durch Ihre Messungen."
+      ],
+      [
+        [
+          "U-Wende mit Zwischenpodest (2 Läufe)",
+          "Drehrichtung (beim Aufgang vom unteren Lauf)",
+          "Steigungen unterer Lauf"
+        ],
+        "Für eine gerade Treppe deaktivieren Sie die U-Form. Bei zwei Läufen wählen Sie die Wenderichtung in Aufstiegsrichtung. Bei 22 Steigungen entfallen 11 auf jeden Lauf. Unten ergeben 10 Auftritte × 280 mm eine Lauflänge von 2800 mm."
+      ],
+      [
+        [
+          "Tiefe Zwischenpodest",
+          "Abstand zwischen Läufen (Auge)"
+        ],
+        "Das Beispiel verwendet eine Landetiefe von 1450 mm und einen Abstand von 130 mm zwischen den Treppenlauf. Der innere Schienenabschnitt kann den Mindestspalt verändern. Verlassen Sie das Feld und überprüfen Sie den akzeptierten Wert."
+      ],
+      [
+        [
+          "Austrittsplattform oben (1. OG)",
+          "Plattformtiefe (in Laufrichtung)",
+          "Plattformbreite",
+          "Gebäudetür / Ausgangskante"
+        ],
+        "Aktivieren Sie bei Bedarf die obere Plattform. Geben Sie die Tiefe entlang des Laufs ein, legen Sie die Breite fest und wählen Sie die zur Tür gerichtete Ausgangskante aus. Überprüfen Sie die Öffnung im Grundriss."
+      ],
+      [
+        [
+          "Höhe Wangenblech",
+          "Stufen- / Rostdicke",
+          "Stützenprofil (quadratisch)"
+        ],
+        "Stellen Sie die Stringertiefe, die Profildicke und den Struktursäulenabschnitt separat ein. Bei der Säulenauswahl bleiben die Geländerpfosten unverändert."
+      ],
+      [
+        [
+          "Geländerhöhe",
+          "Geländerpfostenprofil",
+          "Geländerpfostenabstand (max.)",
+          "Geländer-Stababstand (max.)"
+        ],
+        "Stellen Sie die Schutzhöhe, den Pfostenabschnitt, den maximalen Pfostenabstand und den Füllabstand ein. Erweitern Sie die erweiterten Einstellungen für den Abstand. Aktivieren Sie das Kästchen „Geländer“. Fahren Sie mit dem Gehtest und der Überprüfung fehlender Materialien fort."
+      ],
+      [
+        [
+          "Prüfung",
+          "Geländer",
+          "zuschnittliste",
+          "Vollständige Unterlagen"
+        ],
+        "Fertigstellen in der Draufsicht. Überprüfen Sie, ob sich der Treppenabsatz in die richtige Richtung dreht und alle Abschnittsfelder angekreuzt sind. Vergleichen Sie die Treppenlauf-, Lande- und Schutzcodes in der Zuschnittsliste mit dem vollständigen Fertigungspaket."
+      ]
+    ],
+    "image": "guide-stairs"
+  },
+  {
+    "id": "posts",
+    "group": "Häufige Fragen",
+    "title": "Wo sind die Balkongeländerpfosten?",
+    "steps": [
+      [
+        [
+          "Geländer",
+          "Balkongeländer",
+          "Maße eingeben"
+        ],
+        "Wählen Sie im Produktmenü Balkongeländer aus. Durch Eingabe der Maße gelangen Sie zur Breite."
+      ],
+      [
+        [
+          "Pfosten einstellen",
+          "Pfostenprofil"
+        ],
+        "Wählen Sie Beitragseinstellungen aus, um zur Profilliste zu gelangen. Wählen Sie ein Vierkant- oder Rechteckrohr, eine Flachstange oder ein Rundrohr. Auf dem Desktop können Sie auch auf einen Beitrag im Modell klicken."
+      ],
+      [
+        [
+          "Wandstärke (mm)",
+          "Handlaufprofil",
+          "Füllstabprofil"
+        ],
+        "Versuchen Sie es mit einem 40×40-Hohlprofil. Geben Sie die tatsächliche Wandstärke ein, sofern angeboten. Massive Wohnungen benötigen keinen Wandwert. Der Handlauf verläuft über die Oberseite und Füllstäbe füllen den Raum zwischen den Pfosten."
+      ],
+      [
+        [
+          "Pfostenabstand (max.)",
+          "Stababstand lichte Weite (max.)"
+        ],
+        "Geben Sie den maximalen Abstand anstelle einer Beitragsanzahl ein. Versuchen Sie es mit einer Länge von 3000 mm und einem maximalen Abstand von 1200 mm. Reduzieren Sie es, während Sie die Länge beibehalten, und überprüfen Sie die Achsen in der Vorderansicht. Modulgrenzen können Beiträge hinzufügen. Der Balkenabstand passt die Füllung an."
+      ],
+      [
+        [
+          "zuschnittliste",
+          "Profil",
+          "Stk."
+        ],
+        "Überprüfen Sie die Abschnitte und Zählungen in den Pfostenzeilen. Vergleichen Sie auch die Ausrichtung. Beispielsweise haben 40×20 und 20×40 unterschiedliche Möglichkeiten. Wenn ein Abschnitt fehlt, vermeiden Sie die Ausgabe einer Beinahe-Übereinstimmung zur Herstellung."
+      ],
+      [
+        [
+          "Gespeichertes Projekt (alt)",
+          "Geländerpfostenprofil",
+          "Glaspfosten (Edelstahlrohr)"
+        ],
+        "Ein Legacy-Abschnitt wird möglicherweise nur beim Öffnen einer älteren Datei angezeigt. Speichern Sie vor dem Wechsel eine Kopie, wenn der Abschnitt in der aktuellen Liste fehlt. Wählen Sie für Glas das Pfostensystem. Achten Sie bei Treppen auf Schutzpfosten."
+      ]
+    ],
+    "image": "guide-posts"
+  },
+  {
+    "id": "ferforje",
+    "group": "Häufige Fragen",
+    "title": "Wie wähle ich schmiedeeiserne Pfosten und Motive aus?",
+    "steps": [
+      [
+        [
+          "Schmiedeeisernes Geländer",
+          "Modell (fertiges Design)",
+          "Montiert auf"
+        ],
+        "Öffnen Sie die Geländergruppe und wählen Sie Schmiedeeisen aus. Wählen Sie eine Voreinstellung und überprüfen Sie die Bodenplatte oder die niedrige Wandhalterung. Überprüfen Sie die Neigung für ein Treppengeländer. Überprüfen Sie die Abschnitte, nachdem Sie die Voreinstellungen geändert haben."
+      ],
+      [
+        [
+          "Pfosten einstellen",
+          "Pfostenprofil",
+          "Pfostenabstand (max.)"
+        ],
+        "Öffnen Sie die Post-Einstellungen, wählen Sie den Abschnitt aus und legen Sie den maximalen Abstand fest. Überprüfen Sie die Rohrausrichtung und Wandstärke und überprüfen Sie dann die Pfostenreihe in der Zuschnittsliste."
+      ],
+      [
+        [
+          "Schmiedeeiserner Zierstab",
+          "Wie gespeichert (Anzahl pro Schacht)",
+          "Dekorstabdichte (Ornamente pro m²)"
+        ],
+        "Wählen Sie einen dekorierten Balken und die verfügbare Zählmethode. In älteren Dateien wiederholen sich die Zählungen pro Bucht zwischen den Beiträgen. Flächenbezogene Zählungen variieren je nach Oberfläche. Rezensionsverteilung von vorne."
+      ],
+      [
+        [
+          "Kugelaufsatz (End- und Eckpfosten)",
+          "Keiner",
+          "Steckkugel (Déco Fer Forgé, geschweißt)"
+        ],
+        "Schalten Sie den Kugelabschluss um. Es sitzt an einem Ende über dem Handlauf und an einer Ecke am Pfosten."
+      ],
+      [
+        [
+          "Schmiedeeisernes Zwischenornament (zwischen zwei Stäben)",
+          "Zwischenornamente je Feld",
+          "Schmiedeeiserner Fries (unter dem Obergurt)"
+        ],
+        "Zwischenmotiv, Zählwerk und Oberfries getrennt festlegen. Wenn S mit einem Frieze-Trigger-Entwurfsstatus scrollt, lesen Sie die Öffnungswarnung unter Schecks. Ändern Sie das Motiv und prüfen Sie es erneut."
+      ],
+      [
+        [
+          "Treppenabgang — Doppelherz-Volutenstab",
+          "Balkongeländer — S-Volute + Fries",
+          "Balkongeländer — ein gerader, ein Wellenstab",
+          "Balkongeländer — zwei gerade, ein Wellenstab",
+          "Balkongeländer — S-Volutenstab",
+          "Mauerkrone — Vasenstab"
+        ],
+        "Die Treppenvoreinstellung zeigt ein Gefälle, das S-Muster einen Fries, die beiden Wellenmuster verschiedene gerade Balkenwiederholungen, die große Schriftrolle ein Erkermotiv und die Vase eine Wandstütze. Überprüfen Sie Wand und Neigung nach jeder Voreinstellung erneut."
+      ]
+    ]
+  },
+  {
+    "id": "missing",
+    "group": "Häufige Fragen",
+    "title": "Fehlen Materialien oder Teile?",
+    "steps": [
+      [
+        [
+          "Prüfung",
+          "Zu behebende Probleme",
+          "Fehlende Daten"
+        ],
+        "Verwenden Sie das Statusabzeichen, um Schecks zu öffnen. Überprüfen Sie zuerst Korrekturen und dann fehlende Informationen. Notieren Sie sich den Teilenamen und die Abmessung. Wenn das Modell fehlschlägt, bleiben einige Ausgaben deaktiviert, bis Sie die Eingabe korrigieren."
+      ],
+      [
+        [
+          "Wandstärken",
+          "Hergestellte Wandstärken (EN 10219):"
+        ],
+        "Wenn dieses Feld angezeigt wird, überprüfen Sie Hohlprofilwände. Klicken Sie auf eine aufgelistete Stahldicke. Durch erneutes Klicken wird die explizite Auswahl gelöscht. Überprüfen Sie die vorgeschlagene Standardeinstellung in einem leeren Feld. Ungültige Einträge können rückgängig gemacht werden."
+      ],
+      [
+        [
+          "zuschnittliste",
+          "Zuschnitt- / Fertigungsteile",
+          "Kaufteile / Bestellung",
+          "Schweißnahtliste"
+        ],
+        "Überprüfen Sie geschnittene Teile, gekaufte Artikel und den Schweißplan, sofern vorhanden. Vergleichen Sie Markierungen oder Codes, Standorte, Mengen und Bestellstatus. Kehren Sie wegen fehlender Auswahl oder nicht bestätigter Längen zu den Produkteinstellungen zurück."
+      ],
+      [
+        [
+          "… Artikel nicht enthalten",
+          "Angebotsübersicht",
+          "Einkauf"
+        ],
+        "Vergleichen Sie ausgeschlossene Artikel mit dem Einkaufspaket. Glas, Beschläge und Zukaufprodukte kosten immer noch Geld. Fügen Sie fehlende Preise als Angebotszeilen hinzu. Zählen Sie den verfügbaren Bestand separat. Die App führt keine Bestandsaufnahme durch."
+      ],
+      [
+        [
+          "Softwareprüfungen bestanden",
+          "Über",
+          "Nicht geprüft"
+        ],
+        "Erweitern Sie bestandene Schecks. Lesen Sie nicht markierte Elemente unter „Info“. Für fehlende Treppenteile kreuzen Sie auch die Abschnittsfelder an. Vergleichen Sie Dokument-ID und Revision. Vereinbaren Sie vor der Fertigung eine professionelle Prüfung."
+      ]
+    ]
+  },
+  {
+    "id": "slope",
+    "group": "Geländer- und Glasprojekte",
+    "title": "Wie baue ich ein abgewinkeltes Balkongeländer?",
+    "steps": [
+      [
+        [
+          "Balkongeländer",
+          "Grundrissform"
+        ],
+        "Identifizieren Sie die Ansicht, die den Winkel anzeigt. Verwenden Sie „Gerade“ für eine ansteigende Strecke, „L“ oder „U“ für eine ebene Geländerkurve im Grundriss und „Benutzerdefiniert“ für kombinierte Steigungen."
+      ],
+      [
+        [
+          "Gerade",
+          "Neigungswinkel (Treppe, +/− Richtung)",
+          "Horizontale Lauflänge (Stufenvorderkante: unterer Boden bis Podestkante)"
+        ],
+        "Wählen Sie „Gerade“ und geben Sie eine Neigung von 32° ein. Das Breitenfeld wird horizontal verlaufend. Geben Sie 3000 ein. Versuchen Sie es mit einer Höhe von 1000 mm. Messen Sie horizontal vom unteren Stockwerk bis zur Treppenabsatzkante. Halten Sie die Schnittlänge des geneigten Handlaufs getrennt."
+      ],
+      [
+        [
+          "vorderansicht",
+          "Höhe",
+          "Bemaßung"
+        ],
+        "Untersuchen Sie den Anstieg in der Vorderansicht. Versuchen Sie es mit −32 für die entgegengesetzte Richtung. Gerade Läufe akzeptieren ±45°. Bei einer Neigung von Null überspannt die Breite wieder die äußeren Pfostenflächen. Stellen Sie die Höhe ein und überprüfen Sie die Maßbezugsebene."
+      ],
+      [
+        [
+          "L (eine Ecke)",
+          "Breite (Außenseiten der Pfosten)",
+          "Letzte Seite (außen bis außen)",
+          "Eckrichtung"
+        ],
+        "Geben Sie für eine Ebene L eine Breite von 3000 und eine letzte Seite von 1200 ein. Wählen Sie rechts oder links. Überprüfen Sie die 90°-Ecke und die Händigkeit von oben. Das Neigungsfeld verschwindet in diesem Modus."
+      ],
+      [
+        [
+          "U (zwei Ecken)",
+          "Erste Seite (außen bis außen)",
+          "Breite (Außenseiten der Pfosten)",
+          "Letzte Seite (außen bis außen)"
+        ],
+        "Geben Sie für ein U 2000, 4000, 2000 der Reihe nach ein. Die erste und die letzte Seite bilden die Renditen. Außenmaße im Plan prüfen. Überprüfen Sie bei einem geraden Modell zwischen Wänden auch den Überstand der Grundplatte."
+      ],
+      [
+        [
+          "Freier Grundriss",
+          "Grundriss (mm, R/L Abbiegung, @Winkel Neigung)"
+        ],
+        "2000 R 4000 R 2000 ergibt zwei Rechtskurven. 3000@32 L 1200 L 3000@32 verbindet zwei Pisten mit einem ebenen Podest. Bei geneigten Plänen gelten die Längen von Achse zu Achse, und die Laufseite befindet sich beim Vorrücken rechts."
+      ],
+      [
+        [
+          "Grundriss (mm, R/L Abbiegung, @Winkel Neigung)",
+          "Oben"
+        ],
+        "R und L drehen sich im Grundriss um 90°. @32 gibt die vertikale Neigung an und kann keine 32°-Planecke erstellen. Beginnen und enden Sie mit einer Länge. Legen Sie einen Abstand von 300–20.000 mm zwischen den Windungen ein. Beheben Sie Eingabefehler, bevor Sie sich auf die Ansicht verlassen."
+      ],
+      [
+        [
+          "Fußplattenanschluss",
+          "Form Fußflansch",
+          "Modulstoß-Flachstahl"
+        ],
+        "Wählen Sie die Montageposition. Stellen Sie, sofern verfügbar, die Form der Grundplatte und die Fuge flach ein. Überprüfen Sie den Pfostenabstand in den erweiterten Einstellungen. Überprüfen Sie die Pfosten, die jeder Ecke im Modell am nächsten liegen."
+      ],
+      [
+        [
+          "Handlaufprofil",
+          "Handlauflage (Rechteckprofil)",
+          "Handlaufposition (zum Pfosten)"
+        ],
+        "Wählen Sie den Handlaufabschnitt. Vergleichen Sie flache und aufrechte rechteckige Abschnitte. Die Ausrichtung wird angezeigt, wenn die Tiefe von Handlauf und Pfosten unterschiedlich ist. Überprüfen Sie die Innenkante von oben."
+      ],
+      [
+        [
+          "Details zur Eck-/Bodenübergangsverbindung",
+          "CSV herunterladen (gemeinsame Details)",
+          "DXF (Verbindungsdetailzeichnung) herunterladen"
+        ],
+        "Überprüfen Sie unter „Ausgaben“ die Verbindungsdetails. Vergleichen Sie eingehende und ausgehende Neigungen, Eckelemente und Endschnitte mit Teilmarkierungen. CSV liefert die Tabelle und DXF die Zeichnung. Beheben Sie Prüfwarnungen und speichern Sie die Revision."
+      ],
+      [
+        [
+          "Fußplattenanschluss",
+          "Aufgesetzt (auf der Decke)",
+          "Seitlich (Deckenstirn / Wange)",
+          "Einbetoniert"
+        ],
+        "Achten Sie bei der oberen Montage auf die Platte und bei der seitlichen Montage auf den Rand. Bei der Einbettung unterscheiden Sie freiliegende und verdeckte Längen. Notieren Sie beim Vergleich von plattierten und eingebetteten Schnitten die Montageart."
+      ]
+    ],
+    "image": "guide-slope"
+  },
+  {
+    "id": "well",
+    "group": "Geländer- und Glasprojekte",
+    "title": "Ein Geländer über mehrere Stockwerke",
+    "steps": [
+      [
+        [
+          "Mehrgeschossiges Treppenauge",
+          "Verbundene Geschosse (inkl. EG)",
+          "Geschosshöhe"
+        ],
+        "Wählen Sie den mehrgeschossigen Grundriss mit Geländer. Geben Sie 3 Ebenen und 2800 mm ein. Dabei zählt das Erdgeschoss, wodurch zwei Geschossübergänge entstehen. Verwenden Sie „Treppe“ für die gesamte tragende Treppe."
+      ],
+      [
+        [
+          "Steigung",
+          "Auftritt",
+          "Breite Treppenauge"
+        ],
+        "Versuchen Sie es mit einer Steigung von 175 mm, einer Steigung von 280 mm und einer Schachtbreite von 1000 mm. Vergleichen Sie in der Zusammenfassung den tatsächlichen Anstieg, die Schritte pro Treppenlauf, den Winkel und die Länge. Überprüfen Sie Ecken und Absätze von vorne und oben."
+      ]
+    ]
+  },
+  {
+    "id": "aluminium",
+    "group": "Geländer- und Glasprojekte",
+    "title": "Geländer und Füllung aus Aluminium",
+    "steps": [
+      [
+        [
+          "Aluminiumgeländer",
+          "Modell (fertiges Design)",
+          "Grundrissform"
+        ],
+        "Erstellen Sie einen geraden Lauf von 2400 mm unter Aluminium. Vergleichen Sie zwei Voreinstellungen mit der gleichen Länge. Die Beitragsliste bietet Aluminiumprofile speziell für dieses Produkt."
+      ],
+      [
+        [
+          "Fußplattenanschluss",
+          "Handlaufprofil",
+          "Füllstabprofil"
+        ],
+        "Montage, Handlauf und Füllung einstellen. Horizontale Stangen oder Kabel können die Vollblechoption verbergen. Überprüfen Sie die Füllungsrichtung in der Ansicht und die Abschnitte in der Zuschnittsliste."
+      ],
+      [
+        [
+          "Blechpaneel in voller Höhe (keine Stäbe)",
+          "Höhe unteres Blechpaneel (0 = keins)",
+          "Blechpaneelmuster (Laserschnitt)"
+        ],
+        "Für ein niedrigeres Blatt deaktivieren Sie die volle Höhe und geben Sie eine positive Höhe ein. Bei voller Höhe werden Balken entfernt. Wählen Sie ein Muster. Die Blattgröße erfordert möglicherweise engere Pfosten. Überprüfen Sie die Mengen und starten Sie erneut."
+      ]
+    ]
+  },
+  {
+    "id": "glass",
+    "group": "Geländer- und Glasprojekte",
+    "title": "Glasgeländer und Bestellmappen",
+    "steps": [
+      [
+        [
+          "Glasgeländer",
+          "Befestigungssystem",
+          "Bodenprofil U (eingelassen)",
+          "Punkthalter (Spider)",
+          "Mit Pfosten: Edelstahlpfosten + Glasklemme",
+          "Stahlrahmen: Quadratrohr + Glasklemme"
+        ],
+        "Beginnen Sie mit einem geraden Lauf von 3000 mm. Wählen Sie Kanal, Punktbefestigung, Pfosten oder Stahlrahmen. Überprüfen Sie nach jeder Änderung die Bereichsaufteilung und die neu verfügbaren Felder."
+      ],
+      [
+        [
+          "Bodenprofil",
+          "Glaspfosten (Edelstahlrohr)",
+          "Rahmenprofil (quadratisches Stahlrohr)",
+          "Ende an der Wand",
+          "Rahmenmontage"
+        ],
+        "Wählen Sie für Kanäle das Basisprofil aus. Für Beiträge wählen Sie die Tube aus. Legen Sie bei Rahmen den Abschnitt, die Enden, die eine Wand berühren, und die Montagemethode fest. Bestätigen Sie die Wandseite von oben."
+      ],
+      [
+        [
+          "Glasart",
+          "Glasfarbe",
+          "Handlaufprofil"
+        ],
+        "Wählen Sie Zusammensetzung, Farbton und Oberschiene, sofern verfügbar. Klicken Sie auf einen Bereich, um dessen ID, Kantenzugaben und Lücken zu lesen. Überprüfen Sie auch die Eckkoordinaten und Winkel für schräge Scheiben."
+      ],
+      [
+        [
+          "Befestigungsprodukt",
+          "Befestigungsprodukt",
+          "Untergrund (wo die Befestigung verschraubt wird)",
+          "Nutzung",
+          "Ankerprodukt"
+        ],
+        "Vergleichen Sie das aufgeführte Produkt, den Untergrund und die Verwendung mit der tatsächlichen Dokumentation. Überprüfen Sie die Verankerungsauswahl und die Inkompatibilitätswarnungen. Platzhalterwerte reichen für die Bestellung nicht aus."
+      ],
+      [
+        [
+          "Herstellercode des Befestigungsprodukts (wie im Datenblatt)",
+          "Ankerprodukt: Hersteller + Produktname + Größe (z. B. fischer RM II 10 + RG M10 × 130)",
+          "Glasbohrung Ø",
+          "Bohrloch Beton Ø",
+          "Bohrtiefe",
+          "Verankerungstiefe",
+          "Anzugsmoment"
+        ],
+        "Für die manuelle Eingabe erweitern Sie die erweiterten Einstellungen. Erfassen Sie Produktcode, Anker, Glas- und Betonlöcher, Bohr- und Einbettungstiefen sowie Drehmoment separat. Überprüfen Sie anhand des genehmigten Datenblatts. Manuelle Einträge bleiben Entwürfe."
+      ],
+      [
+        [
+          "Glasbestellung",
+          "Layout",
+          "Glasliste CSV",
+          "Glaszuschnitt DXF"
+        ],
+        "Öffnen Sie unter Ausgänge die Glasbestellung. Passen Sie Layout und Bereichs-IDs an. Vergleichen Sie Löcher vom Ursprung 0,0 unten links. Laden Sie die Liste als CSV und die Konturen als DXF herunter. Halten Sie Bestellungen mit fehlenden Durchmessern oder Produkten zurück."
+      ]
+    ]
+  },
+  {
+    "id": "door",
+    "group": "Eingänge, Fenster und Zäune",
+    "title": "Doppeltüren",
+    "steps": [
+      [
+        [
+          "Tür / Tor",
+          "Türart",
+          "Breite (Zarge außen bis außen)",
+          "Höhe (Zarge außen bis außen)"
+        ],
+        "Wählen Sie im Eingangsbereich eine Servicetür. Geben Sie 1800 × 2100 mm außerhalb des Rahmens ein. Klicken Sie auf den Rahmen, um zu sehen, warum der freie Durchgang kleiner ist."
+      ],
+      [
+        [
+          "Anzahl Flügel",
+          "Flügelteilung (Gang- / Standflügel)",
+          "Öffnungsrichtung (von außen gesehen)"
+        ],
+        "Wählen Sie zwei Blätter. Das Verhältnis legt den Anteil des Gangflügels fest. Wählen Sie von außen nach innen oder nach außen. Ein einzelner Flügel fügt in dieser Liste die Scharnierseite hinzu. Bei einer Warnung vor schmalen Blättern gleichen Sie die Spaltung neu aus oder untersuchen Sie ein einzelnes Blatt."
+      ],
+      [
+        [
+          "Zargenprofil",
+          "Zargenprofil (Ansichtsseite)",
+          "Zargentiefe (in der Wand)",
+          "Flügeldicke",
+          "Flügel-Innenrahmenprofil (quadratisch)"
+        ],
+        "Für einen Kastenrahmen stellen Sie die Breite der Vorderseite und die Tiefe der Wand in den erweiterten Einstellungen ein. Flügelstärke und Rahmeninnenprofil separat prüfen. Voreingestellte Profile liefern einige Abmessungen."
+      ],
+      [
+        [
+          "Füllungsart",
+          "Verglasung",
+          "Glasunterkante (Mittelriegel, ab Boden)",
+          "Glasart",
+          "Höhe oberes offenes Band"
+        ],
+        "Wählen Sie Füllung. Zum Verglasen von Fensterbank und Zusammensetzung. Stellen Sie die Höhe des oberen Bandes ein, sofern angeboten. Balken und Lasermuster offenbaren ihre eigenen Einstellungen."
+      ],
+      [
+        [
+          "Außendrücker",
+          "Schließsystem",
+          "Drücker- / Panikstangenhöhe",
+          "Tür öffnen",
+          "Tür schließen"
+        ],
+        "Wählen Sie Griff, Schloss und Griffhöhe. Öffnen und schließen, um eine Reisevorschau anzuzeigen. Testen Sie die Haupt- und Nebenblätter einzeln. Überprüfen Sie unter „Prüfungen“ die Störungen von oben und die Hardwarewarnungen."
+      ]
+    ]
+  },
+  {
+    "id": "gate",
+    "group": "Eingänge, Fenster und Zäune",
+    "title": "Flügel- und Schiebetore",
+    "steps": [
+      [
+        [
+          "Türart",
+          "Lichte Durchfahrt (Innenseiten der Pfosten)",
+          "Torhöhe (Boden bis Flügeloberkante)",
+          "Bodenfreiheit (Boden – Flügelunterkante)"
+        ],
+        "Wechseln Sie im Tür-Tab zu einem Tor. Versuchen Sie es mit einer Öffnung von 3500 mm und einem Abstand vom Boden bis zur Blattoberkante von 1700 mm. Messen Sie zwischen den inneren Pfostenflächen. Überprüfen Sie den Bodenabstand in den erweiterten Einstellungen."
+      ],
+      [
+        [
+          "Pfostenprofil",
+          "Pfostenmontage",
+          "Flügelrahmenprofil",
+          "Vollblechzone unten, ab Flügelunterkante (inkl. Riegel; 0 = keine)"
+        ],
+        "Pfostenprofil, Montage und Flügelrahmen einstellen. Passen Sie die Höhe der festen Basis an, falls angezeigt. Klicken Sie auf einen Beitrag, um Höhe und Tiefe anzuzeigen."
+      ],
+      [
+        [
+          "Füllstabprofil",
+          "Stababstand (Achse zu Achse)",
+          "Laserschnittmuster",
+          "Musterbereich"
+        ],
+        "Stellen Sie für Stäbe den Mittenabstand ein. Legen Sie für die Laserfüllung das Muster und seinen Bereich fest. Vergrößern Sie die Vorschau und vergleichen Sie feste Ränder. Bestätigen Sie vor der Bestellung die Blatteinträge in der Zuschnittsliste."
+      ],
+      [
+        [
+          "Motorisch (Zahnstange + Motor + Lichtschranke + Blinkleuchte)",
+          "Öffnung",
+          "Gangflügel",
+          "Standflügel"
+        ],
+        "Die Motorisierung fügt Hardware bei Schiebemodellen hinzu. Vorschau der Bewegung mit dem Öffnungsschieberegler. Versuchen Sie es mit separaten Schiebern an Doppelflügeln. Beheben Sie die Motor-, Rad- oder Scharniergrenzwertwarnungen, bevor Sie die aktualisierte Teileliste herunterladen."
+      ]
+    ]
+  },
+  {
+    "id": "storefront",
+    "group": "Eingänge, Fenster und Zäune",
+    "title": "Eine Ladenfront mit drei Feldern",
+    "steps": [
+      [
+        [
+          "Schaufenster / Glaseingang",
+          "Anzahl Felder (inkl. Tür)",
+          "Türposition",
+          "Lichte Breite Türfeld",
+          "Türhöhe (Boden bis Kämpfer)"
+        ],
+        "Versuchen Sie es mit 3200 × 2700 mm mit 3 Feldern einschließlich der Tür. Platzieren Sie in der Mitte eine Tür mit einer lichten Weite von 1000 mm und einer Höhe von 2100 mm. Bestätigen Sie die Reihenfolge von links nach rechts in der Vorderansicht."
+      ],
+      [
+        [
+          "Rahmenprofil",
+          "Ansichtsbreite Rahmenprofil",
+          "Bautiefe Rahmenprofil",
+          "Oberlichthöhe (0 = Rest)"
+        ],
+        "Wählen Sie den Rahmen. Für ein anpassbares Profil geben Sie Fläche und Tiefe ein. Zero nutzt die verbleibende Höhe für das Oberlicht. Berücksichtigen Sie die Rahmenstärken, wenn Sie eine falsche Gesamtsumme überprüfen."
+      ],
+      [
+        [
+          "Automatisch",
+          "Manuell",
+          "Bucht hinzufügen",
+          "Bucht löschen"
+        ],
+        "Beginnen Sie mit der automatischen Verteilung. Wechseln Sie zur manuellen Einstellung, um individuelle lichte Breiten zu erhalten. Fügen Sie Felder hinzu oder entfernen Sie sie, um deren Anzahl zu ändern. Wenn Breite und Rahmen nicht übereinstimmen, korrigieren Sie sie oder kehren Sie zur automatischen Einstellung zurück."
+      ],
+      [
+        [
+          "Pfosten nach links verschieben",
+          "Pfosten nach rechts verschieben",
+          "Spiegel",
+          "Querbalken löschen"
+        ],
+        "Pfeile verschieben einen Pfosten, während die Gesamtbreite der angrenzenden Felder erhalten bleibt. Fügen Sie einen Spiegel hinzu und geben Sie dessen Höhe ein. Korrigieren Sie Überlappungen, indem Sie das Niveau ändern oder den Spiegel entfernen. Klicken Sie auf den Bereich, um seine neue Größe anzuzeigen."
+      ],
+      [
+        [
+          "Öffnungsrichtung (von außen gesehen)",
+          "Tür öffnen"
+        ],
+        "Wählen Sie Scharniere und Schaukel. Wenn ein Blatt seinen Nachbarn trifft, testen Sie eine andere Richtung. Verteilen Sie die Einschübe für Modulbreitenwarnungen neu. Vergleichen Sie die Modulanzahl in der Zusammenfassung und den Ausgaben."
+      ],
+      [
+        [
+          "Oberlichthöhe (0 = Rest)",
+          "Türhöhe (Boden bis Kämpfer)"
+        ],
+        "Bei einem positiven Oberlichtwert wird die Türhöhe automatisch berechnet. Stellen Sie das Oberlicht auf 0 zurück, um die Türhöhe direkt einzugeben. Überprüfen Sie die Zusammenfassung und die Anzahl der Fenster."
+      ]
+    ]
+  },
+  {
+    "id": "window",
+    "group": "Eingänge, Fenster und Zäune",
+    "title": "Fenster und verglaste Trennwand",
+    "steps": [
+      [
+        [
+          "Fenster / Glastrennwand",
+          "Brüstungshöhe (Boden bis Rahmenunterkante)",
+          "Anzahl Felder"
+        ],
+        "Beginnen Sie mit 1600 × 1400 mm. Stellen Sie 900 mm vom Boden bis zur Rahmenunterseite ein und wählen Sie zwei Felder aus. Die Höhe der Fensterbank positioniert das Fenster über dem Boden."
+      ],
+      [
+        [
+          "Flügelöffnung",
+          "Felder (von links nach rechts, lichte Breite)",
+          "Fest"
+        ],
+        "Überprüfen Sie den Fest- oder Öffnungsstatus pro Feld und die Schwenkrichtung. Passen Sie Pfosten und Riegel wie bei einer Schaufensterfront an. Erhöhen Sie die lichte Breite, wenn ein Flügel zu schmal ist. Klicken Sie auf die Verglasung und passen Sie die Abmessungen an die Liste an."
+      ]
+    ]
+  },
+  {
+    "id": "fence",
+    "group": "Eingänge, Fenster und Zäune",
+    "title": "Zaun auf dem Boden oder einer niedrigen Mauer",
+    "steps": [
+      [
+        [
+          "Zaun",
+          "Zaunlänge (Endpfosten-Achsen)",
+          "Höhe (Boden bis Oberkante Obergurt)"
+        ],
+        "Wählen Sie den Bodenzaun. Die Beispielspannweite von 6000 mm erstreckt sich über Endpfostenachsen. Die Höhe von 1500 mm reicht vom Boden bis zur Oberkante der Oberschiene. Vergleichen Sie Plan- und Vorderansichten."
+      ],
+      [
+        [
+          "Zaun auf Mauer",
+          "Mauerhöhe",
+          "Mauerdicke",
+          "Höhe (Mauerkrone bis Oberkante Obergurt)"
+        ],
+        "Versuchen Sie für den Mauerzaun eine Mauer mit einer Höhe von 600 mm und einer Dicke von 200 mm. Eine Zaunhöhe von 1100 beginnt an der Maueroberkante. Fügen Sie Vorsprünge hinzu, wenn Sie die Gesamthöhe überprüfen."
+      ],
+      [
+        [
+          "Pfostenmontage",
+          "Pfostenabstand (max.)"
+        ],
+        "Wählen Sie am Boden die Einbau- oder Grundplattenmontage. Diese Wahl ist auf einer niedrigen Mauer versteckt. Überprüfen Sie nach der Änderung des maximalen Abstands die Anzahl der Pfosten und Felder."
+      ],
+      [
+        [
+          "Pfostenprofil",
+          "Pfostenüberstand über Obergurt",
+          "Gurt-Flachstahl (unten und oben)",
+          "Unterkante Untergurt (ab Sockel)"
+        ],
+        "Stellen Sie Pfostenteil und Überstand, die Fläche für beide Schienen und die untere Schienenebene ein. Erweitern Sie die erweiterten Einstellungen für Beiträge. Tippen Sie auf eine Bucht, um den Schienenabstand zu überprüfen."
+      ],
+      [
+        [
+          "Stabprofil",
+          "Stababstand Achse (max.)",
+          "Stabanordnung",
+          "Anordnungsvariante (Schilf)",
+          "Stabüberstand über Obergurt (alle gleich hoch, max. 50)",
+          "Stabüberstand unter Untergurt"
+        ],
+        "Geben Sie den Taktabschnitt und die maximale Tonhöhe ein. Variieren Sie die Samen im Schilfmuster, um die Anordnung zu vergleichen. Überprüfen Sie die oberen und unteren Projektionen und überprüfen Sie die resultierenden Längen in der Liste."
+      ],
+      [
+        [
+          "Fest",
+          "Bänder links",
+          "Bänder rechts",
+          "Offene Flügel",
+          "Flügel schließen"
+        ],
+        "Eine feste Bucht bleibt still. Für andere wählen Sie ein linkes oder rechtes Scharnier. Öffnen und schließen Sie die Flügel und überprüfen Sie die Öffnungs- und Festanzahl in der Zusammenfassung."
+      ]
+    ]
+  },
+  {
+    "id": "mezzanine",
+    "group": "Strukturen, Bewegung und Blech",
+    "title": "Zwischengeschoss und Kantenschutz",
+    "steps": [
+      [
+        [
+          "Zwischendecke / Bühne",
+          "Breite",
+          "Tiefe",
+          "Höhe über Boden"
+        ],
+        "Wählen Sie unter „Strukturen“ Zwischengeschoss aus. Beginnen Sie mit 3000 × 2000 mm bei 2400 mm Höhe. Klicken Sie auf das Deck und dann auf eine Spalte. Unterscheiden Sie die Balkenunterseite von der Deckhöhe."
+      ],
+      [
+        [
+          "Tragsystem",
+          "Rückseite (Wandseite)",
+          "Hinterkante",
+          "Wandanschluss der Strebe (unterhalb des Trägers)"
+        ],
+        "Wählen Sie für ein Säulengestell Rücksäulen oder Wandhalterungen. Geben Sie an, was die Hinterkante schützt. Überprüfen Sie bei einem Ausleger den Strebenabfall. Vergleichen Sie die modellierte Wand mit der Baustelle."
+      ],
+      [
+        [
+          "Anzahl Stützen vorne",
+          "Anzahl Stützen (vordere und hintere Reihe)",
+          "Stützenabstand (max.)",
+          "Seitlicher Stützenabstand (max.)"
+        ],
+        "Die automatische Zählung folgt dem maximalen Abstand. Wenn Sie eine Anzahl auswählen, überprüfen Sie auch den Seitenabstand. Säulenachsen und Plattenpositionen von oben überprüfen."
+      ],
+      [
+        [
+          "Hauptträgerprofil (quadratisch)",
+          "Nebenträgerprofil",
+          "Nebenträgerabstand (max.)",
+          "Belag",
+          "Belagdicke"
+        ],
+        "Geben Sie die Hauptträger- und Balkenabschnitte sowie den Balkenabstand ein. Wählen Sie Decktyp und -stärke aus. Klicken Sie auf einen Balken und vergleichen Sie seine Länge mit der Liste."
+      ],
+      [
+        [
+          "Geländer Vorderkante",
+          "Geländer Seitenkanten",
+          "Geländerhöhe",
+          "Absturzsicherung der Zwischendecke und Geländermaße (Maße: NF P01-012, 07/1988)"
+        ],
+        "Vorder- und Seitengeländer separat aktivieren. Höhe eingeben. Lesen Sie offene und ungeprüfte Kanten unter Prüfungen. Säulen allein bestätigen keinen Kantenschutz."
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "group": "Strukturen, Bewegung und Blech",
+    "title": "Treppenteile und Gehtest",
+    "steps": [
+      [
+        [
+          "Teile",
+          "Lauf Erdgeschoss",
+          "Treppenabsatz im ersten Stock",
+          "Lauf Obergeschoss",
+          "Treppenabsatz im zweiten Stock",
+          "Geländer"
+        ],
+        "Die Teileleiste neben dem Modell listet vorhandene Abschnitte auf. Klicken Sie auf den Namen, um ihn auszuwählen, und klicken Sie erneut, um ihn freizugeben. Wählen Sie den unteren Treppenlauf aus, um die Steigzahl abzulesen und die Informationszeile einzugeben."
+      ],
+      [
+        [
+          "Ein- / ausblenden (3D-Ansicht, Zuschnittliste, DXF)",
+          "Auswahl aufheben"
+        ],
+        "Wenn Sie ein Häkchen entfernen, wird das Bauteil in der 3D-Ansicht, der Zuschnittsliste und der DXF-Datei ausgeblendet. Die Mengenermittlung umfasst weiterhin alle Bauteile. Aktivieren Sie alle Abschnitte, um fehlende Zeilen einzublenden. Heben Sie die Auswahl auf, um die Detailansicht zu verlassen."
+      ],
+      [
+        [
+          "Bemaßungsebenen:",
+          "Hauptmaße",
+          "Läufe",
+          "Podest / Plattform",
+          "Stützenachsen",
+          "Geländer",
+          "Neigungswinkel",
+          "Bohrungen"
+        ],
+        "Behalten Sie bei aktivierten Bemaßungen die Ebenen bei, die Sie benötigen. Verwenden Sie den Overall für die Hüllkurve, die Treppen für den Lauf, den Podest für die Ebene und die Säulen für die Achsen. Überprüfen Sie Geländer, Neigung und Löcher separat."
+      ],
+      [
+        [
+          "🚶 Person",
+          "▲ Aufwärts",
+          "▼ Abwärts",
+          "▶ Gehen",
+          "Hinten",
+          "■ Stopp",
+          "Position"
+        ],
+        "Wenn verfügbar, aktivieren Sie die menschliche Figur. Verwenden Sie „Auf und Ab“ auf Treppen oder „Gehen und Zurück“ auf ebenen Strecken. Stopp unterbricht die Bewegung. Ziehen Sie die Position, um einen Treppenabsatz von der Seite zu prüfen."
+      ],
+      [
+        [
+          "Gehtest",
+          "Prüfung"
+        ],
+        "Klicken Sie auf die Testzusammenfassung, um sie zu erweitern. Überprüfen Sie die Kopffreiheit, Hindernisse, die Lauffläche und die Kontinuität des Handlaufs. Wenn ein Teil zu fehlen scheint, stellen Sie zunächst verborgene Treppenlauf und Landungen wieder her. Vereinbaren Sie eine gesonderte Verifizierung außerhalb des Simulationsumfangs."
+      ]
+    ]
+  },
+  {
+    "id": "pergola",
+    "group": "Strukturen, Bewegung und Blech",
+    "title": "Wandmontierte Pergola",
+    "steps": [
+      [
+        [
+          "Pergola / Vordach",
+          "Pergolatyp",
+          "Dacheindeckung"
+        ],
+        "Wählen Sie unter den Strukturen eine an der Wand montierte Pergola mit Sandwichpaneelen. Wenn Sie auf freistehend umsteigen, überprüfen Sie die hinteren Pfosten und die Rückseite. Proprietäre Systeme verbergen einige Stahlrahmenfelder."
+      ],
+      [
+        [
+          "Breite",
+          "Tiefe (Wand bis Dachkante)",
+          "Höhe vorne (unter Träger)",
+          "Dachneigung",
+          "Überstand vorne (ab Stützenaußenseite)"
+        ],
+        "Versuchen Sie es mit einer Breite von 4000, einer Tiefe von 3000 und 2500 mm unter dem Vorderbalken. Verwenden Sie für dieses Beispiel eine Neigung von 5° und eine Ausladung von 150 mm. Die Tiefe reicht bis zur Dachkante. Überprüfen Sie die Kanten- und Balkenhöhe von der Seite."
+      ],
+      [
+        [
+          "Anzahl Stützen vorne",
+          "Stützenprofil",
+          "Trägerprofil",
+          "Sparrenprofil",
+          "Sparrenabstand (max.)"
+        ],
+        "Lassen Sie die Beitragszählung auf „Automatisch“ oder wählen Sie eine Zahl aus. Überprüfen Sie in den erweiterten Einstellungen die Pfosten-, Balken- und Sparrenabschnitte sowie den Sparrenabstand. Klicken Sie auf das Dach, um den tatsächlichen Abstand und die tatsächliche Länge zu vergleichen."
+      ],
+      [
+        [
+          "Paneeldicke",
+          "Glas (Verbundsicherheitsglas)",
+          "Rinne + Fallrohr",
+          "Fallrohrseite"
+        ],
+        "Wählen Sie die Platten- oder Glasstärke für die Abdeckung. Aktivieren Sie die Dachrinne und wählen Sie die Fallrohrseite. Beachten Sie bei Polycarbonat die Warnungen zur Neigung und Plattenlänge. Überprüfen Sie die Liste erneut, nachdem Sie die Dacheindeckung geändert haben."
+      ]
+    ]
+  },
+  {
+    "id": "roof",
+    "group": "Strukturen, Bewegung und Blech",
+    "title": "Bewegliche Dächer und Einfriedungen",
+    "steps": [
+      [
+        [
+          "Anzahl Module (nebeneinander)",
+          "Durchgangshöhe (unter Rahmen)",
+          "Lamellenrichtung",
+          "Öffnungsrichtung der Klinge",
+          "Wandspalt (Verbundverkleidung, 0 = keine)"
+        ],
+        "Bei einem Systemdach legen Sie lichte Höhe und Modulanzahl fest. Korrigieren Sie die Breite oder Anzahl, wenn die Modulgrenzen überschritten werden. Die Flügelspannweite beeinflusst die zurückgelegte Strecke und die Öffnungsrichtung beeinflusst den Hub. Überprüfen Sie auch den Wandabstand."
+      ],
+      [
+        [
+          "Offene Klingen",
+          "Messer schließen",
+          "Klingenwinkel",
+          "Stapeln",
+          "Stoff zurückziehen",
+          "Stoff schließen"
+        ],
+        "Öffnen und Schließen zeigen Endpositionen an. Probieren Sie Zwischenwinkel mit dem Schieberegler aus. Wenn die Sperre gesperrt ist, stellen Sie die Stapelung zunächst auf 0 % ein. Bei Stoffdächern wird die Abdeckung durch Ein- und Ausfahren bewegt."
+      ],
+      [
+        [
+          "Frontverschluss – Modul 1",
+          "Frontverschluss – Modul 2",
+          "Heckverschluss – Modul 1",
+          "Heckverschluss – Modul 2"
+        ],
+        "Zwei Module können unterschiedliche Frontverschlüsse haben. Überprüfen Sie die Rückseiten der freistehenden Versionen. Mit steigender Modulanzahl erscheinen die Felder 3 und 4."
+      ],
+      [
+        [
+          "Frontabschluss",
+          "Seitenabschluss links",
+          "Seitenabschluss rechts",
+          "Rückabschluss",
+          "Zwischenpfosten (für seitliche Abschlüsse)",
+          "Trennpfosten mit seitlichem Verschluss (50 × 50)"
+        ],
+        "Wählen Sie ein Gehäuse pro Seite. Bei mehreren Modulen sind die Vorder- und die verfügbaren Rückseiten nach Modulnummer sortiert. Zwischenpfosten und Seitenspalten verändern den Spielraum."
+      ],
+      [
+        [
+          "Abschlüsse öffnen",
+          "Abschlüsse schließen",
+          "Frontabschluss",
+          "Abschluss links",
+          "Abschluss rechts",
+          "Rückabschluss"
+        ],
+        "Vorschau der Gesamtbewegung öffnen und schließen. Verwenden Sie für Teilbewegungen einzelne Flächenschieber. Wenn kein Steuerelement vorhanden ist, prüfen Sie, ob diese Fläche über einen beweglichen Verschluss verfügt."
+      ],
+      [
+        [
+          "Lamellen öffnen",
+          "Lamellen schließen",
+          "Lamellenöffnung",
+          "Max. Lamellenfeldbreite (Grenze)",
+          "Windklasse Rollladen (EN 13659)",
+          "Guillotine-Glas"
+        ],
+        "Seitenlamellenwinkel ändern. Überprüfen Sie die geltende Feldbegrenzung oder Windklasse in den erweiterten Einstellungen oder den Glastyp für ein vertikales Schiebepaneel. Untersuchen Sie das betroffene Gesicht erneut, um eine Warnung zu erhalten."
+      ],
+      [
+        [
+          "LED-Beleuchtung (unter der Pergola)",
+          "LED-Leistung (VENUS TC)"
+        ],
+        "Aktivieren Sie die Beleuchtung und wählen Sie die Leistung aus, falls angeboten. Vergleichen Sie das System und die Menge in der Zusammenfassung mit den Bestellpositionen."
+      ]
+    ]
+  },
+  {
+    "id": "custom",
+    "group": "Strukturen, Bewegung und Blech",
+    "title": "Wie definiere ich mein eigenes Lamellensystem?",
+    "steps": [
+      [
+        [
+          "Lamellendach – mein eigenes System (Hersteller)",
+          "Systemname (Ihr Produkt)",
+          "Säulenabschnitt (Quadrat, mm)",
+          "Rahmenhöhe",
+          "Breite des Rahmenbalkens"
+        ],
+        "Wählen Sie das individuelle Dach. Geben Sie den Produktnamen, die Pfostengröße, die Rahmenhöhe und die Balkenbreite aus dem Herstellerblatt ein. Überprüfen Sie den Namen bei späteren Aufträgen erneut, da die Einstellungen in diesem Browser wiederverwendet werden können."
+      ],
+      [
+        [
+          "Klingenbreite",
+          "Klingenstärke",
+          "Blades pro Modul (0 = ab Breite)",
+          "Maximale Klingenrotation"
+        ],
+        "Stellen Sie die Klingenbreite, -stärke, -anzahl und den maximalen Winkel ein. Wählen Sie das Dach aus und überprüfen Sie den berechneten Abstand."
+      ],
+      [
+        [
+          "Max. Modulbreite",
+          "Maximale Tiefe",
+          "Maximale Durchgangshöhe",
+          "Zwischenpostenposition",
+          "Pfosten an der Wandseite"
+        ],
+        "Geben Sie die maximale Modulbreite, -tiefe und -höhe für dieses Produkt ein. Vergleichen Sie die Positionen der Zwischen- und Hinterpfosten mit der Systemzeichnung."
+      ],
+      [
+        [
+          "Glasdurchlass (Breite und Höhe)",
+          "Schiebefenster aus Glas",
+          "Schiebeöffnung aus Glas"
+        ],
+        "Geben Sie den von den Glasschiebeöffnungen abgezogenen Zuschlag ein. Stellen Sie die Anzahl der Paneele und die einseitige oder zentrale Öffnung ein. Überprüfen Sie die Anzahl der Paneele in der Höhe."
+      ]
+    ]
+  },
+  {
+    "id": "sheet",
+    "group": "Strukturen, Bewegung und Blech",
+    "title": "Blechbiegungen und Flachmuster",
+    "steps": [
+      [
+        [
+          "Gebogenes Blech (Abkantpresse)",
+          "Form",
+          "T – Streifen + gebogene Lasche",
+          "L – eine Biegung",
+          "U – zwei Biegungen, gleiche Richtung",
+          "Z – zwei Biegungen, entgegengesetzte Richtungen"
+        ],
+        "Wählen Sie eine Blattform. T erstellt einen Streifen und eine Lasche, L eine Biegung, U zwei Biegungen in die gleiche Richtung und Z Biegungen in entgegengesetzte Richtungen."
+      ],
+      [
+        [
+          "Blechdicke",
+          "Innerer Biegeradius (leer: Werkzeugreferenz)",
+          "Menge",
+          "Streifenlänge (A)",
+          "Streifenbreite (B)",
+          "Laschenbreite (C)",
+          "Laschenlänge (D)"
+        ],
+        "Versuchen Sie es mit einem T mit 1 mm Dicke, einem Stück, einem 150 × 20-Streifen und einer 80 × 70 mm-Lasche. Der Rohteilradius verwendet die Werkzeugreferenz. Vergleichen Sie es mit den tatsächlichen Werkzeugen und Materialien."
+      ],
+      [
+        [
+          "Biegelänge (W)",
+          "1. Flansch (A)",
+          "2. Flansch (B)",
+          "3. Flansch (C)",
+          "Biegewinkel (Rotation, 90 = Quadrat)",
+          "Biegerichtung"
+        ],
+        "Für ein U versuchen Sie W 200 mit Beinen 40, 60, 40 mm. Stellen Sie eine 90°-Drehung und -Richtung ein. Überprüfen Sie in 3D, ob sich das Teil wie vorgesehen faltet."
+      ],
+      [
+        [
+          "Freies Zeichnen (2D)",
+          "2D-Zeichnung",
+          "PL",
+          "Ortho",
+          "Befehlszeile"
+        ],
+        "Zeichnen Sie im freien Modus den Umriss in 2D. Ortho schränkt horizontale und vertikale Linien ein. Geben Sie mindestens drei nichtkollineare Punkte an und schließen Sie am Anfang. Geben Sie Koordinaten oder einen Punkt ein und geben Sie eine Länge ein."
+      ],
+      [
+        [
+          "BIEGEN",
+          "Winkel",
+          "▲ Aufwärts",
+          "▼ Abwärts",
+          "Biegung löschen"
+        ],
+        "Wählen Sie „Biegen“ und wählen Sie zwei Kantenpunkte aus. Klicken Sie auf die Biegelinie, um Winkel und Richtung anzupassen. Löschen entfernt die ausgewählte Biegung. Kreuzungskurven neu zeichnen."
+      ],
+      [
+        [
+          "Zeichentext (Befehle)",
+          "Flaches Muster",
+          "3D-Teil",
+          "Biegeblatt (PDF)"
+        ],
+        "Im Skizzentext gibt PL den Umriss und B eine Biegung an. Vergleichen Sie die Abwicklung mit dem fertigen Teil. Beheben Sie Warnungen zu kurzen Flanschen oder Überlappungen. Öffnen Sie unter „Ausgaben“ das Biegeblatt für Außenabmessungen, Abwicklung und Biegetabelle."
+      ]
+    ]
+  },
+  {
+    "id": "cut",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "Lesen der Schnittliste",
+    "steps": [
+      [
+        [
+          "zuschnittliste",
+          "Pos.",
+          "Code",
+          "Einbauort"
+        ],
+        "Öffnen Sie rechts die Schnittliste. Ordnen Sie zuerst den Standort und den Teilecode dem Modell zu. Überprüfen Sie verschiedene Endschnitte am gleichen Abschnitt separat."
+      ],
+      [
+        [
+          "Länge (mm)",
+          "Stk.",
+          "Gesamtlänge (mm)",
+          "Stk. in der ganzen Konstruktion"
+        ],
+        "Beispielsweise ergeben 800 mm × 3 Stück insgesamt 2400 mm. Wenn eine Gesamtzahl der Baugruppen angezeigt wird, berücksichtigen Sie verborgene Treppenabschnitte. Finden Sie die Anzahl der gekauften Balken im Mengenermittlung."
+      ],
+      [
+        [
+          "Endschnitt (Anfang / Ende)",
+          "Bohrungen",
+          "Fehlende Daten",
+          "Prüfung"
+        ],
+        "Überprüfen Sie Anfangs- und Endschnitte, Löcher und Überprüfungen. Eine unbestimmte Schnittlänge ist nicht bekannt. Überprüfen Sie die Teilezeichnung und die Liste der fehlenden Informationen auf unvollständige Details."
+      ],
+      [
+        [
+          "Beschaffung / Arbeitsgang",
+          "Bestellstatus",
+          "bestellbereit",
+          "nicht bestellbereit",
+          "Werkstatt wählt das Produkt"
+        ],
+        "Unterscheiden Sie in der Quellenspalte Werkstattzuschnitte, Einkäufe und Vorgänge. Identifizieren Sie unvollständige Artikel und Workshop-Auswahlen. Bestätigen Sie den Produktcode auch in fertigen Reihen."
+      ],
+      [
+        [
+          "Art / Ort",
+          "Verbundene Teile",
+          "Nahtlänge (mm / Stk.)",
+          "Naht gesamt (mm)",
+          "Nahtdicke a"
+        ],
+        "Lesen Sie die verbundenen Teile und deren Position in der Schweißtabelle ab. Unterscheiden Sie die Naht pro Artikel von der Gesamtmenge. Fehlende Schweißdaten erfordern eine gesonderte Überprüfung."
+      ],
+      [
+        [
+          "CSV herunterladen",
+          "PDF herunterladen"
+        ],
+        "CSV exportiert Tabellendaten. PDF erzeugt die Druckliste. Warten Sie während der Berechnungen auf deaktivierte Schaltflächen. Nach einer Überarbeitung erneut exportieren."
+      ]
+    ]
+  },
+  {
+    "id": "pack",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "Fertigungspaket und Teilsätze",
+    "steps": [
+      [
+        [
+          "Fertigungsunterlagen",
+          "Projektreferenz",
+          "Projektname",
+          "Kunde",
+          "Baustelle",
+          "Revision"
+        ],
+        "Drücken Sie oben auf die Fertigungsverknüpfung. Vollständige Projektidentifizierung in den Ausgaben. Verwenden Sie eine Projektreferenz und eine Revision, die Änderungen kennzeichnet."
+      ],
+      [
+        [
+          "Vollständige Unterlagen",
+          "Zuschnitt",
+          "Bohren"
+        ],
+        "Vollständige Kombinationspakete. Beim Schneiden werden Schneiddokumente ausgewählt, beim Bohren werden lochbezogene Seiten ausgewählt. Die verfügbaren Pakete variieren je nach Projekt."
+      ],
+      [
+        [
+          "Schweißen / Baugruppe",
+          "Montage vor Ort",
+          "Einkauf"
+        ],
+        "Schweißgruppen-Unterbaugruppen, Installationsdokumente für Standortgruppen und Einkaufsgruppenbestellungen. Kombinieren Sie Pakete nach Bedarf. Durch Löschen der letzten Auswahl wird das vollständige Paket wiederhergestellt."
+      ],
+      [
+        [
+          "Teilegruppen",
+          "alle wählen",
+          "Sprache der Unterlagen",
+          "PDF herunterladen"
+        ],
+        "Klicken Sie auf eine Gruppe. ✓ schließt es ein und ○ schließt es aus. „Alles auswählen“ stellt den Bereich wieder her. Die Sprache ändert Teilenamen und Dateinamen. Laden Sie es nach der Berechnung über die Schaltfläche „Seitenanzahl“ herunter."
+      ]
+    ]
+  },
+  {
+    "id": "modules",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "Transport- und Modulplan",
+    "steps": [
+      [
+        [
+          "Modulplan",
+          "Module",
+          "Baustellenverbindungen",
+          "Montagereihenfolge",
+          "Prüfungen"
+        ],
+        "Für unterstützte Geländer öffnen Sie Ausgänge → Modulplan. Überprüfen Sie die Modulhüllen, Verbindungscodes, die Platzierungsreihenfolge und die Prüfergebnisse."
+      ],
+      [
+        [
+          "Transport- und Baustellengrenzen",
+          "Max. Modullänge (abgewickelt, inkl. Eckschenkel)",
+          "Max. Modulbreite",
+          "Max. Modulhöhe",
+          "Max. Modulgewicht"
+        ],
+        "Erweitern Sie die Grenzen und legen Sie die zulässige Länge, Breite, Höhe und das Gewicht für ein Modul fest. Wenn keine Aufteilung gefunden wird, überprüfen Sie die Prüfungen, um die einschränkende Einschränkung zu ermitteln."
+      ],
+      [
+        [
+          "Ladefläche des Fahrzeugs",
+          "Länge",
+          "Breite",
+          "Höhe",
+          "Breite der Ladeöffnung",
+          "Höhe der Ladeöffnung"
+        ],
+        "Betreten Sie den Laderaum und machen Sie die Ladetüröffnung getrennt frei. Es kann sein, dass ein Modul hineinpasst und trotzdem nicht durch die Tür gelangt."
+      ],
+      [
+        [
+          "Hebezeug",
+          "Von Hand getragen",
+          "Anzahl Personen",
+          "Last pro Person",
+          "Kran / Stapler",
+          "Kapazität"
+        ],
+        "Für die manuelle Handhabung geben Sie die Besatzungsgröße und die individuellen Grenzen ein. Geben Sie für Hebezeuge die angegebene Tragfähigkeit ein. Ungeprüftes Gewicht gesondert ermitteln."
+      ],
+      [
+        [
+          "Baustellenweg (in Durchgangsreihenfolge)",
+          "Hinzufügen",
+          "Entfernen",
+          "Tür",
+          "Flurbiegung",
+          "Treppenpodest",
+          "Aufzug"
+        ],
+        "Fügen Sie Hindernisse in der Reisereihenfolge hinzu. Geben Sie die Türöffnung, die Breite beider Korridore, das Treppenpodest sowie die Größe der Aufzugskabine und der Türen ein. Entfernen löscht dieses Hindernis. Bei einer leeren Route bleibt der Zugriff unbestätigt."
+      ],
+      [
+        [
+          "Modulunterlagen (CSV)",
+          "DXF"
+        ],
+        "CSV stellt die Moduldokumentation zusammen. Die DXF-Schaltfläche eines Moduls lädt seine Zeichnung herunter. Dateiverweise abgleichen."
+      ],
+      [
+        [
+          "Mauerdicke",
+          "Gewichtsgrenze",
+          "Zufahrtsweg zur Baustelle",
+          "Modell = Zuschnittliste = Unterlagen"
+        ],
+        "Überprüfen Sie bei fehlender Wandstärke die Einstellung vor Ort oder im gemeinsamen Profil. M-02 verfolgt das Gewicht, den M-03-Standortzugriff und die M-12-Konsistenz über Modell und Dokumente hinweg. Unbestätigte Schecks bleiben offen."
+      ]
+    ]
+  },
+  {
+    "id": "export",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "DXF-, STL- und Laserdateien",
+    "steps": [
+      [
+        [
+          "DXF herunterladen (2D-Vorderansicht)",
+          "DXF herunterladen (2D-Draufsicht)",
+          "STL herunterladen (3D-Modell, mm)"
+        ],
+        "Laden Sie unter „Ausgaben“ die Höhe oder den verfügbaren Plan als 2D-DXF herunter. Exportieren Sie STL in mm, sobald das 3D-Modell geladen ist. Überprüfen Sie eine bekannte Dimension im empfangenden Programm."
+      ],
+      [
+        [
+          "DXF-Datei",
+          "Code (wie CIMS-3040)",
+          "Name (optional)",
+          "Hinzufügen",
+          "Entfernen"
+        ],
+        "Wählen Sie im Musterbereich eine DXF-Datei aus, die Sie verwenden möchten. Geben Sie einen eindeutigen Code wie CIMS-3040 und optional einen Namen ein. Fügen Sie Speicherungen zur Browserbibliothek hinzu. Entfernen löscht den Eintrag. Verbinden Sie Endpunkte, wenn offene Ketten gemeldet werden."
+      ],
+      [
+        [
+          "DXF Laserschneiden (nur Blech)",
+          "… Elemente, jeweils eine Datei",
+          "DXF herunterladen (Abschlussbleche)"
+        ],
+        "Klicken Sie auf eine Markierung für eine Konturdatei. Beim Batch-Export wird pro Markierung eine Datei erstellt. Überprüfen Sie die Downloads anhand der Mengen in Dateinamen. Wählen Sie das DXF-Füllblatt separat aus, sofern verfügbar."
+      ]
+    ]
+  },
+  {
+    "id": "takeoff",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "Mengen, Lagerbestand und Schnittplan",
+    "steps": [
+      [
+        [
+          "Mengen / Angebot",
+          "Nettogewicht",
+          "Außenfläche Beschichtung / Verzinkung",
+          "Lagerstangen"
+        ],
+        "Lesen Sie rechts das Nettogewicht, die Beschichtungsfläche und die Vorratsstangen ab. Bleche nutzen sowohl Flächen als auch Profile ihrer Außenflächen. Das Vernachlässigen der Eckradien von Hohlprofilen kann zu Katalogabweichungen führen."
+      ],
+      [
+        [
+          "Einstellungen (Preisquelle, Stangenlänge, Sägeschnitt)",
+          "Stangenlänge",
+          "Sägeschnitt"
+        ],
+        "Geben Sie in den Einstellungen die Materiallänge und die Schnittfuge ein. Beispielsweise verbraucht 3000 + 3000 bereits eine volle 6000-mm-Stange. Es bleibt kein Platz für eine positive Schnittfuge."
+      ],
+      [
+        [
+          "Summe je Profil",
+          "Ausnutzung",
+          "Zuschnittplan",
+          "Rest",
+          "CSV herunterladen"
+        ],
+        "Erweitern Sie den Plan des Abschnitts. Überprüfen Sie Stücke, Verschnitt und Nutzung pro Stange. Überlange Stücke kennzeichnen. Verwenden Sie die CSV-Datei dieser Registerkarte für Kosten- und Planvergleiche."
+      ]
+    ],
+    "image": "metre"
+  },
+  {
+    "id": "prices",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "Lieferantenpreise",
+    "steps": [
+      [
+        [
+          "Preisliste des Lieferanten",
+          "Aus Datei laden",
+          "Einfügen",
+          "Liste übernehmen"
+        ],
+        "Wählen Sie eine Datei oder fügen Sie Tabellenspalten für Abschnitt, Preis, Einheit und Länge ein. Verwendung pro Stange, Meter oder kg und Länge in mm. Übersprungene Zeilen anwenden und überprüfen."
+      ],
+      [
+        [
+          "Preis-Link (CSV / JSON, z. B. veröffentlichte Google Sheets)",
+          "Preise aktualisieren",
+          "€/Stange"
+        ],
+        "Update liest die CSV- oder JSON-URL, falls vorhanden, oder fragt nach einer Datei. Zugriffsfehler können dazu führen, dass alte Preise bestehen bleiben. Überprüfen Sie Quelle, Datum und Abschnittsanzahl."
+      ],
+      [
+        [
+          "Allgemeiner Materialpreis (nicht in der Liste)",
+          "Beschichtung / Verzinkung",
+          "Arbeitszeit",
+          "Stundensatz",
+          "Summe (netto)"
+        ],
+        "Geben Sie einen Fallpreis pro kg, Flächenpreis pro m², Arbeitszeit und Stundensatz ein. Leere Einträge sind ausgeschlossen. Überprüfen Sie die Zusammenfassung vor Steuern und Auslassungen."
+      ]
+    ]
+  },
+  {
+    "id": "quote",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "Erstellen eines maßgeschneiderten Kundenangebots",
+    "steps": [
+      [
+        [
+          "Angebot erstellen",
+          "Kunde",
+          "Kunde",
+          "Baustelle",
+          "Projektname",
+          "Projektreferenz",
+          "Angebot №",
+          "Gültigkeit in Tagen"
+        ],
+        "Wenn das Modell fertig ist, öffnen Sie das Angebot oben. Versuchen Sie es mit „Balkon A“ als Beispiel-Client und „BA-01“ als Referenz. Bewertungsseite, Angebotsnummer und Gültigkeitstage."
+      ],
+      [
+        [
+          "Ihre Firma",
+          "Firmenname",
+          "Adresse",
+          "Telefon",
+          "E-mail",
+          "USt-IdNr.",
+          "Web",
+          "Soziale Medien"
+        ],
+        "Vervollständigen Sie bei einer kostenpflichtigen Lizenz den Namen, die Kontakte und die Identifikation des Ausstellers. In der kostenlosen Version und in der Testversion werden Musterdetails zum Aussteller angezeigt. Überprüfen Sie frühere Einträge zu gemeinsam genutzten Geräten."
+      ],
+      [
+        [
+          "Logo",
+          "Logo entfernen",
+          "Profilbilder (max. 3)",
+          "Pfostenprofil"
+        ],
+        "Laden Sie das Logo hoch oder entfernen Sie es. Fügen Sie bis zu drei Profilbilder für das technische Datenblatt hinzu und benennen Sie sie. Durch Entfernen neben einem Bild wird dieses Bild gelöscht. Versuchen Sie es mit einem anderen Bild, falls es nicht lesbar ist."
+      ],
+      [
+        [
+          "Auftragsdetails",
+          "Rahmenfarbe",
+          "Paneelfarbe",
+          "Glas",
+          "LED",
+          "Verkleidung",
+          "Motor / Steuerung",
+          "Fernbedienungen",
+          "Verpackung",
+          "Schiebeglasschloss",
+          "Mittelschloss"
+        ],
+        "Erweitern Sie den Bestellbereich. Füllen Sie die für dieses Produkt angebotenen Optionen aus. Füllen Sie die relevanten Bestellfelder aus. Separate System- und Panel-Codes. Überprüfen Sie Glas, Beleuchtung, Verkleidung, Motor, Fernzählung, Verpackung und Schiebeschlösser. Klare Werte aus früheren Jobs."
+      ],
+      [
+        [
+          "Aus Kalkulation übernehmen",
+          "Position hinzufügen",
+          "Position löschen"
+        ],
+        "Aus Kostenvoranschlag füllen ersetzt aktuelle Preiszeilen. Tun Sie dies zuerst. Fügen Sie dann fehlende Dienstleistungen oder Einkäufe hinzu. Das × am Ende einer Zeile entfernt nur diese Zeile."
+      ],
+      [
+        [
+          "Beschreibung",
+          "Menge",
+          "Einzelpreis (€)",
+          "Betrag netto (€)",
+          "Gesamt"
+        ],
+        "Fügen Sie „Panel“, Menge 2 und Stückpreis 125 hinzu. Lassen Sie den Betrag leer und prüfen Sie, ob es 250 € ist. Eine Lieferlinie von 50 € bringt diese beiden Linien auf 300 €. Überprüfen Sie alle manuell eingegebenen Beträge noch einmal."
+      ],
+      [
+        [
+          "MwSt.",
+          "Ohne MwSt.",
+          "Hinweise",
+          "Zeichnungseinheit",
+          "Angebotssprache"
+        ],
+        "Wählen Sie aus, wie die Steuer angezeigt werden soll. Wenn Sie die Mehrwertsteuer weglassen, wird nur der Gesamtbetrag vor Steuern angezeigt. Geben Sie Liefer- und Zahlungsscheine ein. Wählen Sie mm oder cm und die Dokumentsprache. Schreiben Sie auch Ihre eigenen Beschreibungen in dieser Sprache."
+      ],
+      [
+        [
+          "PDF herunterladen",
+          "Schließen"
+        ],
+        "Verwenden Sie die feste PDF-Schaltfläche. Der Dateiname wird angezeigt, wenn der Download beginnt. Kostenlose PDFs haben ein Wasserzeichen. Überprüfen Sie Kunden, Gesamtzahl, Aufrufe und Einheiten in der Datei. Ich bin kurz davor, zum Design zurückzukehren."
+      ]
+    ]
+  },
+  {
+    "id": "print",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "A3-Druck und abschließende Überprüfung",
+    "steps": [
+      [
+        [
+          "PDF herunterladen",
+          "PDF herunterladen"
+        ],
+        "In den Versionen mit dem A3-Layout verwenden Angebote und Zuschnittslisten das Querformat A3. Überprüfen Sie die PDF-Eigenschaften für 420 × 297 mm. Überprüfen Sie die Druckvorschau, wenn eine ältere Version eine andere Größe ergibt."
+      ],
+      [
+        [
+          "Papier",
+          "A4 (jede Seite A4)",
+          "A3 (große Baugruppen auf A3)"
+        ],
+        "Das Herstellungspaket verfügt über eine separate Papierauswahl. Es gilt durchgehend A4. Für große Baugruppen wird A3 verwendet. Überprüfen Sie die Seitengrößen einzeln in einem gemischten Dokument."
+      ],
+      [
+        [
+          "Fertigungsunterlagen",
+          "PDF herunterladen"
+        ],
+        "Passen Sie Papier und Ausrichtung an. Überprüfen Sie in der Vorschau die Kanten und letzten Reihen in 100 % Originalgröße. Vergleichen Sie die ersten und letzten Markierungen mit den auf dem Bildschirm angezeigten Mengen. Verlassen Sie sich auf geschriebene Maße."
+      ]
+    ]
+  },
+  {
+    "id": "draw",
+    "group": "Kostenlose CAD-Zeichnung",
+    "title": "Erste 2D-Zeichnung und Dateien",
+    "steps": [
+      [
+        [
+          "CAD-Zeichnung",
+          "Neu",
+          "Produkte"
+        ],
+        "Öffnen Sie CAD. Neu beginnt mit einer leeren Zeichnung. Beim Zurückkehren zu Produkten bleibt Ihr Zeichnungs- und Rückgängig-Verlauf erhalten. In der kostenlosen Version wird durch Aktualisieren oder Schließen der Registerkarte die Zeichnung gelöscht."
+      ],
+      [
+        [
+          "Speichern",
+          "Öffnen",
+          "DXF"
+        ],
+        "Ctrl+S speichert Bemaßungen und Ebenen in .cimsdraw.json. Ctrl+O öffnet dieses Format oder DXF. Überprüfen Sie übersprungene Objekte. Der DXF-Export verwendet Millimeter und wandelt Abmessungen in Linien und Text um."
+      ],
+      [
+        [
+          "Rechteck",
+          "Bestätigen (Eingabe)",
+          "Abbrechen (Esc)"
+        ],
+        "Geben Sie REC ein und drücken Sie die Eingabetaste. Geben Sie 0,0 gefolgt von @200,100 ein und bestätigen Sie jeweils mit Enter. Dies ergibt ein Rechteck von 200 × 100 mm. Esc bricht einen aktiven Befehl ab. Rechtsklick fungiert als Eingabetaste."
+      ],
+      [
+        [
+          "Pfanne (Hand)",
+          "Zoom-Ausmaße",
+          "⛶ Vollbild",
+          "Verlassen Sie den Vollbildmodus"
+        ],
+        "Schwenken Sie mit der Hand- oder Mitteltaste und zoomen Sie mit dem Rad. Doppelklicken Sie auf die mittlere Schaltfläche oder verwenden Sie Z und dann E, um die Zeichnung anzupassen. Wechseln Sie mit derselben Taste zum Vollbildmodus."
+      ],
+      [
+        [
+          "Fenster",
+          "Ausmaße",
+          "Zoom-Ausmaße"
+        ],
+        "Wählen Sie mit Z „Fenster“ und wählen Sie gegenüberliegende Ecken aus, um ein kleines Detail zu untersuchen. Grenzen kehrt zur gesamten Zeichnung zurück. Verwenden Sie die Befehlszeile für eingegebene Koordinaten."
+      ]
+    ],
+    "image": "draw"
+  },
+  {
+    "id": "entities",
+    "group": "Kostenlose CAD-Zeichnung",
+    "title": "Zeichnen, beschriften und bemaßen",
+    "steps": [
+      [
+        [
+          "Linie",
+          "Polylinie"
+        ],
+        "L erstellt separate Linien und PL eine verbundene Polylinie. Nach dem ersten Punkt bewegt sich @100,0 um 100 mm nach rechts und @100<30 um 100 mm bei 30°. Zeigen Sie, bevor Sie eine Entfernung eingeben. Geben Sie die Ausführungen ein."
+      ],
+      [
+        [
+          "Schließen",
+          "Rückgängig machen",
+          "Kreis",
+          "Durchmesser"
+        ],
+        "Mit „Schließen“ wird eine Polylinie an ihren Anfang zurückgeführt. Mit „Rückgängig“ wird der letzte Schritt entfernt. C übernimmt Mittelpunkt und Radius. Der Durchmesser nimmt die volle Breite ein. Für Durchmesser 20 mm Radius 10 mm verwenden."
+      ],
+      [
+        [
+          "Bogen",
+          "Mitte",
+          "Text"
+        ],
+        "Wählen Sie für A Start, zweiten Punkt und Ende. Drei kollineare Punkte können keinen Bogen definieren. Befolgen Sie die Anweisungen für die Option „Mitte“. T übernimmt Einfügepunkt, Texthöhe, Winkel und Text."
+      ],
+      [
+        [
+          "Linear dim.",
+          "Ausgerichtet dim."
+        ],
+        "DLI nimmt zwei Punkte und eine Maßlinienposition darüber oder daneben. DAL misst die wahre Länge entlang eines Hangs. Stellen Sie sicher, dass das Rechteck horizontal 200 mm und vertikal 100 mm misst."
+      ],
+      [
+        [
+          "Radius dim.",
+          "Durchmesser Abm.",
+          "Dimensionsskala",
+          "Texthöhe"
+        ],
+        "DRA zeigt Radius und DDI-Durchmesser. Wählen Sie einen Bogen oder Kreis aus und platzieren Sie die Bemaßung. Überprüfen Sie die Maßskala und die Texthöhe für kleine Etiketten. Überprüfen Sie Dimensionen, die ihre Zuordnung verlieren, noch einmal."
+      ]
+    ]
+  },
+  {
+    "id": "modify",
+    "group": "Kostenlose CAD-Zeichnung",
+    "title": "Bearbeiten von Objekten",
+    "steps": [
+      [
+        [
+          "Bewegen",
+          "Kopieren"
+        ],
+        "M bewegt sich und CO kopiert. Wählen Sie Objekte aus, drücken Sie die Eingabetaste, wählen Sie Basis- und Zielpunkte. Für Kopien wählen Sie weitere Ziele aus und schließen mit Enter ab."
+      ],
+      [
+        [
+          "Drehen",
+          "Maßstab"
+        ],
+        "RO dreht eine Auswahl um einen Winkel um einen Basispunkt. SC skaliert über die Basis. Verwenden Sie 2, um die Größe zu verdoppeln, oder 0,5, um sie zu halbieren."
+      ],
+      [
+        [
+          "Spiegel",
+          "Ja",
+          "Nein"
+        ],
+        "MI verwendet zwei Punkte für die Spiegelachse. Bei der Eingabeaufforderung „Quelle löschen“ wird mit „Ja“ das Original entfernt und mit „Nein“ beides beibehalten."
+      ],
+      [
+        [
+          "Versatz",
+          "Trimmen"
+        ],
+        "Geben Sie für O Entfernung, Objekt und Seite ein. Ein Versatz nach innen muss zum Radius passen. TR entfernt das Segment, auf das Sie zwischen den Schnittpunkten klicken. Geschlossene Formen benötigen mindestens zwei Schnittpunkte."
+      ],
+      [
+        [
+          "Löschen",
+          "Auswahl löschen (Entf)",
+          "Rückgängig machen",
+          "Wiederholen"
+        ],
+        "E oder Entf löscht die Auswahl. Ctrl+Z macht den Vorgang rückgängig und Ctrl+Y stellt ihn wieder her. Überprüfen Sie die Ebenensperren, wenn die Auswahl fehlschlägt. Überprüfen Sie die Abmessungen erneut, nachdem Sie einen Griff verschoben haben."
+      ]
+    ]
+  },
+  {
+    "id": "snap",
+    "group": "Kostenlose CAD-Zeichnung",
+    "title": "Schnappen und Verfolgen",
+    "steps": [
+      [
+        [
+          "GRID",
+          "SCHNAPP",
+          "Rasterschritt",
+          "ORTHO"
+        ],
+        "F7 zeigt das Raster an. F9 beschränkt Punkte auf seinen Schritt. F8 beschränkt auf horizontal oder vertikal. Überprüfen Sie zunächst F8, ob abgewinkelte Leitungen blockiert sind."
+      ],
+      [
+        [
+          "OSNAP",
+          "Snap-Typen",
+          "Endpunkt",
+          "Mittelpunkt",
+          "Mitte",
+          "Kreuzung"
+        ],
+        "F3 aktiviert Objektfänge. Wählen Sie im nebenstehenden Menü Endpunkt, Halbpunkt, Kreismittelpunkt oder Schnittpunkt. Klicken Sie, sobald die gewünschte Markierung erscheint."
+      ],
+      [
+        [
+          "Senkrecht",
+          "Quadrant",
+          "Tangente",
+          "Am nächsten"
+        ],
+        "Perpendicular findet den senkrechten Fuß, Quadrant die vier Himmelsrichtungen, Tangente den Kontaktpunkt auf einer Kurve und den nächstgelegenen Punkt zum Zeiger."
+      ],
+      [
+        [
+          "POLAR",
+          "Polarwinkel",
+          "OTRACK"
+        ],
+        "F10 verfolgt Schritte von 15, 30, 45 oder 90°. Mit F11 über einem Fangpunkt pausieren und dann in die horizontale oder vertikale Ausrichtung wechseln."
+      ]
+    ]
+  },
+  {
+    "id": "holes",
+    "group": "Kostenlose CAD-Zeichnung",
+    "title": "Lochmuster und Koordinaten",
+    "steps": [
+      [
+        [
+          "Lochanordnung",
+          "Lochdurchmesser",
+          "Individueller Ø",
+          "Single"
+        ],
+        "Wählen Sie bei DELIK einen Bolzen oder einen individuellen Durchmesser. Klicken Sie für ein einzelnes Loch auf die Mitte. Verwenden Sie im Beispielrechteck R, um die untere linke Ecke auszuwählen, und geben Sie dann @20,20 ein."
+      ],
+      [
+        [
+          "Gitter",
+          "Reihen",
+          "Spalten",
+          "Abstand X",
+          "Abstand Y"
+        ],
+        "Versuchen Sie es mit einem neuen Rechteck. Verwenden Sie 2 Reihen, 3 Spalten, X 60, Y 40 und die erste Mitte 20,20 für sechs Mitten. Ein negativer Abstand kehrt die Richtung um."
+      ],
+      [
+        [
+          "Flansch (PCD)",
+          "PKD (Ø)",
+          "Zählen",
+          "Startwinkel"
+        ],
+        "Stellen Sie den Teilkreisdurchmesser, die Anzahl und den Startwinkel ein und wählen Sie dann den Mittelpunkt aus. Lochdurchmesser und Teilkreisdurchmesser sind unterschiedlich."
+      ],
+      [
+        [
+          "Entlang einer Linie",
+          "Zählen",
+          "Randabstand",
+          "Fertig stellen (Esc)"
+        ],
+        "Für die Platzierung entlang einer Linie geben Sie die Anzahl und den Endrand ein und wählen dann eine Linie oder Polylinie aus. Zusammengefasste Endränder müssen passen. Esc endet."
+      ],
+      [
+        [
+          "Setze R",
+          "Automatisch",
+          "Lochnummern und R-Markierung auf der Zeichnung",
+          "Ordinate verdunkelt sich",
+          "Lochtabelle (CSV)"
+        ],
+        "Wählen Sie R, um den Ursprung zu ändern oder die Automatik unten links wiederherzustellen. Lochbeschriftungen anzeigen. Ordinatenbemaßungsbeschriftungen jeweils einmal für X und Y. Laden Sie die Tabelle als CSV herunter."
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "group": "Kostenlose CAD-Zeichnung",
+    "title": "Ebenen, Abschnitte und 3D",
+    "steps": [
+      [
+        [
+          "Schichten",
+          "Neue Ebene",
+          "Hinzufügen",
+          "Aktuelle Ebene (neue Objekte gehen hierher)",
+          "Ebenenname",
+          "Farbe (klicken: ändern)"
+        ],
+        "Geben Sie einen Ebenennamen ein und fügen Sie ihn hinzu. Klicken Sie zum Aktivieren auf den Namen oder doppelklicken Sie zum Umbenennen. Das Farbfeld legt die Linienfarbe fest. Neue Geometrie wird auf die aktuelle Ebene verschoben und Bemaßungen auf eine eigene Ebene."
+      ],
+      [
+        [
+          "Sichtbar",
+          "Gesperrt (nicht auswählbar, nicht editierbar)",
+          "Leere Ebene löschen",
+          "Schicht"
+        ],
+        "Das Auge schaltet die Sichtbarkeit um und die Sperre verhindert Bearbeitungen. Aktivieren Sie zunächst eine andere Ebene. Zum Löschen ist eine leere inaktive Ebene ungleich 0 erforderlich. Ordnen Sie Objekte im Auswahlfeld neu zu."
+      ],
+      [
+        [
+          "Arbeitsebene",
+          "Oben (Plan)",
+          "Vorderseite (Höhe)",
+          "Seite",
+          "Höhe",
+          "Dicke"
+        ],
+        "Wählen Sie XY oben, XZ vorne oder YZ Seite. Die Höhe ändert die Platzierung. Ohne Abschnitt wird die äußere Schleife zu einer Platte der Schichtdicke und die innere Form zu einem Loch."
+      ],
+      [
+        [
+          "Profil",
+          "Kastenabschnitt",
+          "Flachstahl",
+          "Rundrohr",
+          "Solides Quadrat",
+          "Massiv rund",
+          "Abschnitt um 90° drehen"
+        ],
+        "Ein Abschnitt verwandelt eine Linie in eine Balkenachse. Wählen Sie zwischen Kasten-, Flach-, Rohr- oder Massivstab. Die 90°-Steuerung dreht den Abschnitt. Bögen und Kreise erscheinen als Biegungen."
+      ],
+      [
+        [
+          "3D",
+          "Isometrisch",
+          "Oben",
+          "vorderansicht",
+          "Seite",
+          "Schließen"
+        ],
+        "Ziehen Sie, um in der isometrischen Ansicht zu drehen. Überprüfen Sie die Platzierung oben, vorne und seitlich. Wenn leer, schließen Sie die Schleife oder weisen Sie ein Profil zu. Schalten Sie 3D erneut um, um zurückzukehren."
+      ],
+      [
+        [
+          "Schnittliste (CSV)",
+          "Länge",
+          "Achsenlänge",
+          "Endwinkel",
+          "Biegen Sie R"
+        ],
+        "In CSV folgt die Länge der langen Kante und die Achsenlänge der Mittellinie. Winkel beziehen sich auf die Achse. 90° ist quadratisch und 45° eine Eckgehrung. Schweiß- und Sägezugaben sind ausgeschlossen."
+      ],
+      [
+        [
+          "Laser",
+          "Schneiden",
+          "Mark",
+          "Keiner",
+          "Laser-DXF"
+        ],
+        "Weisen Sie Schnitt, Markierung oder Abschneiden pro Schicht zu. Laser DXF umfasst geschlossene Schnitte und Markierungen. Text und Bemaßungen werden weggelassen. Endpunkte verbinden und erneut exportieren, wenn offene Konturen gemeldet werden."
+      ]
+    ]
+  },
+  {
+    "id": "licence",
+    "group": "Lizenz und Support",
+    "title": "Lizenz, Testversion und Abonnement",
+    "steps": [
+      [
+        [
+          "Kostenlos",
+          "Testversion",
+          "Lizenziert"
+        ],
+        "Das Lizenzabzeichen öffnet Lizenzdetails. Die kostenlose Nutzung umfasst Bildschirmdesign und mit Wasserzeichen versehene PDFs. Für das Speichern, Öffnen von Projekten und DXF, CSV oder STL ist eine Testversion oder Lizenz erforderlich."
+      ],
+      [
+        [
+          "14 Tage kostenlos testen, ohne Karte",
+          "Schließen"
+        ],
+        "Pro Google-Konto ist eine Testversion verfügbar. Überprüfen Sie das Enddatum. Geben Sie bei einem Speicherfehler Speicherplatz frei und wählen Sie „Wiederholen“."
+      ],
+      [
+        [
+          "Lizenzcode",
+          "Code anwenden"
+        ],
+        "Fügen Sie den vollständigen Code ein und übernehmen Sie ihn. Überprüfen Sie Status und Gültigkeit. Bei abgelaufenen oder abgelehnten Codes wenden Sie sich an den Support, ohne den Code weiterzugeben."
+      ],
+      [
+        [
+          "Monatsabo",
+          "Jahresabo",
+          "Monatsabo / Jahresabo",
+          "Bedingungen und Datenschutz"
+        ],
+        "Die Schaltflächen „Monatlich“ und „Jährlich“ öffnen den Checkout für den ausgewählten Zeitraum. Speichern Sie die aktuelle Arbeit, bevor Sie gehen. Überprüfungszeitraum, Gesamtsumme und Bedingungen. Überprüfen Sie die aktuellen Abmessungen erneut, wenn Sie von einer abgebrochenen Kaufabwicklung zurückkehren."
+      ],
+      [
+        [
+          "Abo verwalten"
+        ],
+        "Wenn die Überprüfung fehlschlägt, wählen Sie auf derselben Registerkarte „Wiederholen“ aus, bevor Sie eine weitere Zahlung vornehmen. Wenden Sie sich an den Support, wenn das Problem weiterhin besteht. Verwalten Sie ein aktives Abonnement, um Rechnungen einzusehen, Karten zu ändern oder zu kündigen."
+      ],
+      [
+        [
+          "Lizenziert",
+          "Testversion",
+          "Lizenzcode"
+        ],
+        "Nach der Aktivierung erneut im gleichen Browserprofil öffnen. Wenn die Lizenz nicht zurückgegeben wird, überprüfen Sie die Konnektivität und Browser-Speicherberechtigungen. Sichern Sie Dateien, bevor Sie Site-Daten löschen."
+      ]
+    ]
+  },
+  {
+    "id": "help",
+    "group": "Lizenz und Support",
+    "title": "Ein Problem melden und Limits dokumentieren",
+    "steps": [
+      [
+        [
+          "Über",
+          "Version",
+          "Für dieses Produkt geprüft",
+          "Nicht geprüft"
+        ],
+        "Öffnen Sie oben „Info“. Der Umfang variiert je nach Produkt. Berechnungen zur mechanischen Festigkeit, Schweißnahtdimensionierung und Verankerung sind ausgeschlossen. Lassen Sie sich vor der Herstellung professionell verifizieren, auch wenn die Prüfungen erfolgreich sind."
+      ],
+      [
+        [
+          "Nutzungs- und Verkaufsbedingungen",
+          "Datenschutzrichtlinie",
+          "Fehler / Vorschlag melden"
+        ],
+        "AGB und Datenschutz öffnen separate Texte. Für Support-Hinweise Produkt, Version, Abmessungen, Schritte und genaue Warnung. Kundendaten ausblenden. Verwenden Sie die Schaltfläche „Melden“ oder wenden Sie sich an contact@ozerlabs.com."
+      ]
+    ]
+  },
+  {
+    "id": "display",
+    "group": "Anzeigeprobleme",
+    "title": "Die 3D-Ansicht ruckelt oder der Boden ist schwarz",
+    "steps": [
+      [
+        [
+          "Öffnen, Speichern und Rückgängigmachen"
+        ],
+        "Speichern Sie zuerst Ihre Arbeit. In der kostenlosen Version können beim Neuladen ungespeicherte Zeichnungen verloren gehen. Eine PDF-Datei stellt das bearbeitbare Projekt nicht wieder her."
+      ],
+      [
+        [
+          "3D-Navigation und Punkt-zu-Punkt-Messung"
+        ],
+        "Pausieren Sie andere rechenintensive Aufgaben. Blenden Sie Bemaßungen und Schweißnähte aus und drehen Sie das Modell. Blenden Sie beide zur Detailprüfung wieder ein."
+      ],
+      [
+        [
+          "Ein Problem melden und Limits dokumentieren"
+        ],
+        "Bleibt der Boden schwarz, öffnen Sie das gespeicherte Projekt erneut. Prüfen Sie Maße und Dokumentcode. Verdecken Sie Kundendaten, bevor Sie das Problem melden."
+      ]
+    ]
+  }
+]

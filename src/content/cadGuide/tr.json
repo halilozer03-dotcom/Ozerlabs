@@ -2050,5 +2050,30 @@
         "Şartlar ve gizlilik ayrı metinlerdir. Destek için ürün adı, sürüm, kullanılan ölçüler, işlem sırası ve uyarı metnini hazırlayın. Müşteri bilgilerini kapatın. Bildirim düğmesini veya contact@ozerlabs.com adresini kullanın."
       ]
     ]
+  },
+  {
+    "id": "display",
+    "group": "Görüntü sorunları",
+    "title": "3B görünüm yavaşsa veya zemin siyahsa",
+    "steps": [
+      [
+        [
+          "Açma, kaydetme ve geri alma"
+        ],
+        "Önce çalışmanızı kaydedin. Ücretsiz sürümde sayfayı yenilemek kaydedilmemiş çizimi silebilir. PDF üzerinden projeyi düzenlemeye devam edemezsiniz."
+      ],
+      [
+        [
+          "3D gezinme ve iki nokta ölçümü"
+        ],
+        "Ağır çalışan diğer işlemleri durdurun. Ölçülendirme ve kaynakları geçici olarak kapatıp modeli döndürün. Ayrıntıları incelerken tekrar açın."
+      ],
+      [
+        [
+          "Sorun bildirimi ve belge sınırları"
+        ],
+        "Siyah zemin devam ederse kaydettiğiniz projeyi yeniden açın. Ölçüleri ve belge kodunu kontrol edin. Sorunu bildirirken müşteri bilgilerini gizleyin."
+      ]
+    ]
   }
 ]

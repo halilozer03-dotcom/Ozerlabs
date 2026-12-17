@@ -2050,5 +2050,30 @@
         "Conditions et confidentialité sont distinctes. Préparez ouvrage, version, cotes, étapes et alerte exacte. Masquez les données client. Utilisez le bouton de signalement ou contact@ozerlabs.com."
       ]
     ]
+  },
+  {
+    "id": "display",
+    "group": "Affichage",
+    "title": "Vue 3D saccadée ou sol noir",
+    "steps": [
+      [
+        [
+          "Ouverture, sauvegarde et annulation"
+        ],
+        "Enregistrez votre travail. Dans la version gratuite, actualiser la page peut effacer un dessin non enregistré. Un PDF ne permet pas de reprendre le projet modifiable."
+      ],
+      [
+        [
+          "Navigation 3D et mesure entre deux points"
+        ],
+        "Suspendez les autres tâches lourdes. Masquez temporairement les cotes et les soudures, puis faites pivoter le modèle. Réactivez-les pour examiner les détails."
+      ],
+      [
+        [
+          "Signaler un problème et limites des documents"
+        ],
+        "Si le sol reste noir, rouvrez le projet enregistré. Vérifiez les cotes et le code du document. Masquez les coordonnées du client avant de signaler le problème."
+      ]
+    ]
   }
 ]

@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "start",
+    "group": "Empezando",
+    "title": "Crea tu primer proyecto",
+    "steps": [
+      [
+        [
+          "Productos",
+          "Barandilla de balcón"
+        ],
+        "Haga clic en ▾ al lado del nombre del producto. En el grupo de barandillas, elija una barandilla de balcón. Haga clic afuera o presione Esc para cerrar el menú."
+      ],
+      [
+        [
+          "Introducir medidas",
+          "Ancho (caras exteriores de los postes)"
+        ],
+        "Elija Ingresar dimensiones para enfocar el primer campo. En línea recta, escriba 2400 y abandone el campo. Esto establece 2,4 metros en milímetros. Verifique las caras exteriores de los postes de los extremos en la vista frontal."
+      ],
+      [
+        [
+          "Control",
+          "Salidas"
+        ],
+        "Presione la insignia de estado. Revisar las advertencias y completar los datos faltantes. Salidas contiene el paquete de fabricación y las exportaciones disponibles para este modelo."
+      ],
+      [
+        [
+          "lista-de-corte",
+          "Mediciones / Presupuesto"
+        ],
+        "Verifique la longitud y el número de piezas y luego compare los costos y los requisitos de existencias. Verifique los precios antes de crear una cotización para el cliente."
+      ],
+      [
+        [
+          "Cerrar",
+          "Idioma"
+        ],
+        "× descarta el consejo introductorio. La lista de idiomas cambia la interfaz. Consulte los idiomas de los documentos de presupuesto y fabricación por separado."
+      ]
+    ],
+    "image": "main"
+  },
+  {
+    "id": "mobile",
+    "group": "Empezando",
+    "title": "¿Dónde están las pestañas de un teléfono?",
+    "steps": [
+      [
+        [
+          "Productos",
+          "CAD"
+        ],
+        "Toque el nombre del producto debajo del modelo. Seleccione el trabajo. El doblado de láminas está en el último grupo y el dibujo libre está en CAD. Utilice Pantalla completa para ampliar el modelo."
+      ],
+      [
+        [
+          "Dossier de fabricación",
+          "Crear presupuesto"
+        ],
+        "Toque el estado para ver la lista de verificación. Abra Crear cotización para ingresar el cliente y el precio. La descarga permanece en la parte inferior. Más herramientas revelan controles de proyecto y vista."
+      ],
+      [
+        [
+          "Control",
+          "Salidas",
+          "lista-de-corte",
+          "Mediciones / Presupuesto"
+        ],
+        "En el escritorio, enfoque una pestaña en el panel derecho. Muévete con las flechas izquierda y derecha. Inicio selecciona la primera pestaña y Finalizar la última."
+      ]
+    ],
+    "image": "mobile"
+  },
+  {
+    "id": "project",
+    "group": "Empezando",
+    "title": "Abrir, guardar y deshacer",
+    "steps": [
+      [
+        [
+          "Más opciones",
+          "Guardar",
+          "Abrir"
+        ],
+        "Abra Más herramientas primero. Ctrl+S guarda el proyecto del producto como .cims.json. Ctrl+O lo abre. Si se sustituyeron los valores predeterminados, compare los campos nombrados con sus medidas."
+      ],
+      [
+        [
+          "Proyectos",
+          "Guardar este trabajo en la lista",
+          "Actualizar el trabajo en la lista"
+        ],
+        "La lista pertenece a este navegador. Agregue una entrada o abra una y actualícela. Transfiera un archivo separado para continuar en otro dispositivo. Guárdelo en un archivo si falla el almacenamiento del navegador."
+      ],
+      [
+        [
+          "Borrar de la lista",
+          "Valores por defecto"
+        ],
+        "Eliminar elimina una entrada local después de la confirmación. Restablecer restaura las dimensiones y los datos de fabricación del producto activo. Primero guarde una copia por separado."
+      ],
+      [
+        [
+          "Deshacer (Ctrl+Z)",
+          "Rehacer (Ctrl+Y)"
+        ],
+        "Deshaga la última edición o restaure un paso deshecho. Una flecha atenuada significa que no queda ningún paso en esa dirección."
+      ]
+    ]
+  },
+  {
+    "id": "settings",
+    "group": "Empezando",
+    "title": "Dimensiones, ajustes preestablecidos y colores.",
+    "steps": [
+      [
+        [
+          "Configuraciones avanzadas",
+          "Modelo (diseño listo)",
+          "Mostrar todo",
+          "Ocultar"
+        ],
+        "Expande los campos avanzados. Mostrar todo abre la lista preestablecida y Ocultar la contrae. Algunos campos requieren primero un material, montaje o relleno en particular."
+      ],
+      [
+        [
+          "Elegir este",
+          "Seleccionado",
+          "Cerrar"
+        ],
+        "Haga clic en una imagen para ampliarla. Haga clic en su nombre o confirme en la vista previa para aplicar la configuración. Consulte el marcador de selección y las dimensiones revisadas. Cerrar sale de la vista previa."
+      ],
+      [
+        [
+          "Más opciones",
+          "Comando:",
+          "Aplicar"
+        ],
+        "Abra Más herramientas primero. Pruebe \"ancho 2200\" y aplique. Vuelva a leer el valor aceptado. Si la edición no está disponible, elija primero el modelo relevante. El plegado de láminas y el dibujo CAD tienen sus propios comandos."
+      ],
+      [
+        [
+          "Tubo cuadrado",
+          "Tubo rectangular",
+          "Pletina",
+          "Tubo redondo",
+          "Perfilado",
+          "Espesor de pared (mm)"
+        ],
+        "Elija la familia de secciones y luego su tamaño externo. Para perfil hueco de 40×20×2 la pared será de 2 mm. Compruebe cómo se orientan el ancho y la profundidad en la pantalla."
+      ],
+      [
+        [
+          "Acabado",
+          "Elija de la carta RAL",
+          "Todos",
+          "Aplicar"
+        ],
+        "Elija una muestra o filtre el gráfico por familia de colores. Todo borra el filtro. Pruebe 7016 o #383d42 en el cuadro de código. Aplicar y comprobar el tono. Los colores de la pantalla son aproximados."
+      ],
+      [
+        [
+          "Color del peldaño / rejilla",
+          "Color del panel de cubierta"
+        ],
+        "Configure los colores de las rejillas de escaleras o de los paneles sándwich de pérgola independientemente del marco. Documente el acabado real por separado."
+      ]
+    ],
+    "image": "types"
+  },
+  {
+    "id": "view",
+    "group": "Empezando",
+    "title": "Navegación 3D y medición punto a punto",
+    "steps": [
+      [
+        [
+          "3D",
+          "alzado",
+          "Detrás",
+          "Planta",
+          "Lateral"
+        ],
+        "Arrastra para orbitar en 3D. Compruebe la simetría desde delante y desde atrás, la disposición desde arriba y la proyección o pendiente desde el lateral. Haga zoom con la rueda o pellizque."
+      ],
+      [
+        [
+          "⤢ Encuadrar",
+          "⛶ Pantalla completa",
+          "Cerrar",
+          "Reintentar"
+        ],
+        "Ajustar o hacer doble clic para enmarcar el modelo. La pantalla completa amplía la vista y Cerrar restaura el panel. Reintentar recarga una vista fallida."
+      ],
+      [
+        [
+          "Cotas",
+          "Soldaduras",
+          "Realista"
+        ],
+        "Active las dimensiones. Haga clic en una pieza compatible para inspeccionarla y haga clic nuevamente para descartarla. Las soldaduras muestran costuras. El modo realista oculta los contornos y la cuadrícula del suelo."
+      ],
+      [
+        [
+          "📏 Medir"
+        ],
+        "Observe el marcador de ajuste para la esquina □, el punto medio △, el borde ⧖ o la cara ×. Haga clic en dos puntos. Esc borra la lectura. Haga clic nuevamente para comenzar de nuevo. Desactive Medir para seleccionar normalmente."
+      ]
+    ]
+  },
+  {
+    "id": "stairs",
+    "group": "Preguntas comunes",
+    "title": "¿Cómo construyo una escalera?",
+    "steps": [
+      [
+        [
+          "Productos",
+          "Estructuras",
+          "Escalera"
+        ],
+        "Abra el menú del producto y seleccione Escalera en Estructuras. Para una barandilla inclinada únicamente, utilice el campo inclinado para barandilla de balcón."
+      ],
+      [
+        [
+          "Altura de planta (total)",
+          "Contrahuella máxima"
+        ],
+        "En la configuración de la izquierda, ingrese la altura de piso a piso y la altura máxima del contrahuella. En el ejemplo de la aplicación, 3432 mm y 156 mm dan 22 contrahuellas. Una contrahuella es un incremento vertical."
+      ],
+      [
+        [
+          "Profundidad de huella",
+          "Ancho libre del tramo (entre zancas)"
+        ],
+        "En este ejemplo el recorrido horizontal es de 280 y el ancho libre entre largueros es de 1500 mm. Lea el aumento real en el resumen. Reemplace estos valores de demostración con sus medidas."
+      ],
+      [
+        [
+          "Giro en U con rellano intermedio (2 tramos)",
+          "Sentido de giro (subiendo desde el tramo inferior)",
+          "Contrahuellas del tramo inferior"
+        ],
+        "Para una escalera recta desactive el giro en U. Para dos tramos, actívelo y elija el sentido de giro al subir. De las 22 contrahuellas, asigne 11 a cada tramo. El tramo inferior ocupa 10 huellas × 280 mm = 2800 mm."
+      ],
+      [
+        [
+          "Fondo del rellano intermedio",
+          "Separación entre tramos (ojo)"
+        ],
+        "El ejemplo utiliza una profundidad de aterrizaje de 1450 mm y un espacio de 130 mm entre tramos. La sección del riel interior puede cambiar el espacio mínimo. Salga del campo y verifique el valor aceptado."
+      ],
+      [
+        [
+          "Plataforma de llegada superior (1.ª planta)",
+          "Fondo de la plataforma (en sentido del tramo)",
+          "Ancho de la plataforma",
+          "Puerta del edificio / borde de salida"
+        ],
+        "Habilite la plataforma superior si es necesario. Ingrese su profundidad a lo largo del tramo, establezca el ancho y seleccione el borde de salida que mira hacia la puerta. Verifique la abertura en vista en planta."
+      ],
+      [
+        [
+          "Altura de la chapa de zanca",
+          "Espesor de peldaño / rejilla",
+          "Perfil del pilar (cuadrado)"
+        ],
+        "Establezca la profundidad de los largueros, el espesor de la banda de rodadura y la sección de la columna estructural por separado. La selección de columnas deja los postes de la barandilla sin cambios."
+      ],
+      [
+        [
+          "Altura de barandilla",
+          "Perfil del poste de barandilla",
+          "Separación de postes de barandilla (máx.)",
+          "Hueco entre barrotes de barandilla (máx.)"
+        ],
+        "Establezca la altura del protector, la sección del poste, el espacio máximo entre postes y el espacio de relleno. Expanda la configuración avanzada para el espaciado. Marque la casilla de barandillas. Continúe con la prueba de caminata y la verificación de materiales faltantes."
+      ],
+      [
+        [
+          "Control",
+          "Barandillas",
+          "lista-de-corte",
+          "Dossier completo"
+        ],
+        "Terminar en vista en planta. Verifique que los rellanos giren en la dirección correcta y que todas las casillas de las secciones estén marcadas. Compare los códigos de tramo, aterrizaje y guardia en la lista de cortes con el paquete de fabricación completo."
+      ]
+    ],
+    "image": "guide-stairs"
+  },
+  {
+    "id": "posts",
+    "group": "Preguntas comunes",
+    "title": "¿Dónde están los postes de las barandillas del balcón?",
+    "steps": [
+      [
+        [
+          "Barandillas",
+          "Barandilla de balcón",
+          "Introducir medidas"
+        ],
+        "Seleccione Barandilla de balcón en el menú de productos. Introducir dimensiones le llevará al ancho."
+      ],
+      [
+        [
+          "Ajustar postes",
+          "Perfil del poste"
+        ],
+        "Seleccione Configuración de publicación para acceder a la lista de perfiles. Elija un tubo cuadrado o rectangular, una barra plana o un tubo redondo. En el escritorio también puedes hacer clic en una publicación del modelo."
+      ],
+      [
+        [
+          "Espesor de pared (mm)",
+          "Perfil del pasamanos",
+          "Perfil del barrote de relleno"
+        ],
+        "Prueba con una sección hueca de 40×40. Ingrese el espesor de pared real donde se ofrece. Los pisos sólidos no necesitan valor de pared. La barandilla pasa por la parte superior y las barras de relleno ocupan el espacio entre los postes."
+      ],
+      [
+        [
+          "Separación de postes (máx.)",
+          "Hueco entre barrotes (máx.)"
+        ],
+        "Ingrese el espacio máximo en lugar de un recuento de publicaciones. Pruebe con una longitud de 3000 mm y un espacio máximo de 1200 mm. Reducirlo manteniendo la longitud fija y comprobar los ejes en vista frontal. Los límites del módulo pueden agregar publicaciones. El espacio entre barras ajusta el relleno."
+      ],
+      [
+        [
+          "lista-de-corte",
+          "Perfil",
+          "Cant."
+        ],
+        "Revisa las secciones y cuenta en las filas de publicaciones. Compare también la orientación. Por ejemplo, 40×20 y 20×40 miran de diferentes maneras. Si falta una sección, evite emitir una casi coincidente para la fabricación."
+      ],
+      [
+        [
+          "Proyecto guardado (antiguo)",
+          "Perfil del poste de barandilla",
+          "Poste de vidrio (tubo inox)"
+        ],
+        "Es posible que una sección heredada aparezca solo al abrir un archivo más antiguo. Guarde una copia antes de cambiar si la sección no está en la lista actual. Para vidrio elija el sistema de postes. Para las escaleras busque puestos de guardia."
+      ]
+    ],
+    "image": "guide-posts"
+  },
+  {
+    "id": "ferforje",
+    "group": "Preguntas comunes",
+    "title": "¿Cómo elijo postes y motivos de hierro forjado?",
+    "steps": [
+      [
+        [
+          "Barandilla de forja",
+          "Modelo (diseño listo)",
+          "Montada sobre"
+        ],
+        "Abra el grupo de barandillas y seleccione hierro forjado. Elija un preajuste y verifique el soporte de losa o muro bajo. Verifique la pendiente de una barandilla de escalera. Revise las secciones después de cambiar los ajustes preestablecidos."
+      ],
+      [
+        [
+          "Ajustar postes",
+          "Perfil del poste",
+          "Separación de postes (máx.)"
+        ],
+        "Abra la configuración de publicación, elija la sección y establezca el espacio máximo. Verifique la orientación del tubo y el espesor de la pared, luego inspeccione la fila de postes en la lista de cortes."
+      ],
+      [
+        [
+          "Barrote decorativo de forja",
+          "Como guardado (recuento por bahía)",
+          "Densidad de barras decorativas (adornos por m²)"
+        ],
+        "Elija una barra decorada y el método de conteo disponible. En archivos más antiguos, los recuentos por bahía se repiten entre publicaciones. Los recuentos basados ​​en áreas varían según la superficie. Revisar la distribución desde el frente."
+      ],
+      [
+        [
+          "Bola de remate (postes extremos y de esquina)",
+          "Ninguna",
+          "Bola con casquillo (Déco Fer Forgé, soldada)"
+        ],
+        "Alternar el remate de la bola. Se asienta sobre el pasamano en un extremo y sobre el poste en una esquina."
+      ],
+      [
+        [
+          "Adorno intermedio de forja (entre dos barrotes)",
+          "Adornos intermedios por vano",
+          "Friso de forja (bajo el larguero superior)"
+        ],
+        "Establecer el motivo intermedio, el recuento y el friso superior por separado. Si S se desplaza con un estado de borrador que activa el friso, lea la advertencia de apertura en Verificaciones. Cambia el motivo y vuelve a comprobarlo."
+      ],
+      [
+        [
+          "Bajada de escalera — barrote de voluta doble corazón",
+          "Barandilla de balcón — voluta S + friso",
+          "Barandilla de balcón — un barrote recto, uno ondulado",
+          "Barandilla de balcón — dos barrotes rectos, uno ondulado",
+          "Barandilla de balcón — barrote de voluta S",
+          "Sobre muro — barrote de jarrón"
+        ],
+        "La escalera preestablecida muestra una pendiente, el patrón S un friso, los dos patrones ondulados diferentes repeticiones de barras rectas, la gran voluta un motivo de bahía y el jarrón un soporte de pared. Vuelva a verificar la pared y la pendiente después de cada ajuste preestablecido."
+      ]
+    ]
+  },
+  {
+    "id": "missing",
+    "group": "Preguntas comunes",
+    "title": "¿Falta algún material o pieza?",
+    "steps": [
+      [
+        [
+          "Control",
+          "Problemas para solucionar",
+          "Datos que faltan"
+        ],
+        "Utilice la insignia de estado para abrir cheques. Inspeccione primero las correcciones y luego la información faltante. Tenga en cuenta el nombre de la pieza y la dimensión. Si el modelo falló, algunas salidas permanecen deshabilitadas hasta que corrija la entrada."
+      ],
+      [
+        [
+          "Espesores de pared",
+          "Espesores fabricados (EN 10219):"
+        ],
+        "Si aparece este panel, revise las paredes de sección hueca. Haga clic en un espesor de acero listado. Al hacer clic nuevamente se borra la elección explícita. Marque el valor predeterminado sugerido en un campo vacío. Las entradas no válidas pueden revertirse."
+      ],
+      [
+        [
+          "lista-de-corte",
+          "Piezas cortadas / fabricadas",
+          "Artículos comprados / pedido",
+          "Lista de soldaduras (cordones)"
+        ],
+        "Inspeccione las piezas cortadas, los artículos comprados y el programa de soldadura, si está presente. Compare marcas o códigos, ubicaciones, cantidades y estado del pedido. Regrese a la configuración del producto si faltan selecciones o longitudes no verificadas."
+      ],
+      [
+        [
+          "…artículos no incluidos",
+          "Resumen del presupuesto",
+          "Compras"
+        ],
+        "Compara los artículos excluidos con el pack de compra. El vidrio, los herrajes y los productos comprados siguen costando dinero. Agregue los precios que faltan como líneas de cotización. Cuente el stock disponible por separado. La aplicación no realiza inventario."
+      ],
+      [
+        [
+          "Comprobaciones de software superadas",
+          "Acerca de",
+          "No comprobado"
+        ],
+        "Ampliar los cheques aprobados. Lea los elementos no marcados en Acerca de. Para las piezas de escalera que faltan, marque también las casillas de sección. Compare el ID del documento y la revisión. Organice una revisión profesional antes de la fabricación."
+      ]
+    ]
+  },
+  {
+    "id": "slope",
+    "group": "Proyectos de barandillas y vidrios.",
+    "title": "¿Cómo hago una barandilla de balcón en ángulo?",
+    "steps": [
+      [
+        [
+          "Barandilla de balcón",
+          "Forma en planta"
+        ],
+        "Identifica la vista que muestra el ángulo. Utilice Recto para un tramo ascendente, L o U para una barandilla nivelada que gira en planta y Personalizado para pendientes combinadas."
+      ],
+      [
+        [
+          "Recta",
+          "Ángulo de pendiente (escalera, sentido +/−)",
+          "Longitud horizontal del tramo (línea de huella: suelo inferior a borde del rellano)"
+        ],
+        "Seleccione Recto e introduzca una pendiente de 32°. El campo de ancho se vuelve horizontal. Ingrese 3000. Pruebe con una altura de 1000 mm. Mida horizontalmente desde el piso inferior hasta el rellano. Mantenga separada la longitud de corte del pasamano inclinado."
+      ],
+      [
+        [
+          "alzado",
+          "Altura",
+          "Cotas"
+        ],
+        "Inspeccione el aumento en la vista frontal. Pruebe −32 para la dirección opuesta. Los tramos rectos aceptan ±45°. En el caso de pendiente cero, el ancho nuevamente se extiende por las caras exteriores del poste. Establezca la altura y verifique el nivel de referencia de dimensión."
+      ],
+      [
+        [
+          "L (una esquina)",
+          "Ancho (caras exteriores de los postes)",
+          "Último lado (exterior a exterior)",
+          "Sentido de giro en la esquina"
+        ],
+        "Para un nivel L, ingrese 3000 de ancho y 1200 del último lado. Elija derecha o izquierda. Verifique la esquina de 90° y la orientación lateral desde arriba. El cuadro de pendiente desaparece en este modo."
+      ],
+      [
+        [
+          "U (dos esquinas)",
+          "Primer lado (exterior a exterior)",
+          "Ancho (caras exteriores de los postes)",
+          "Último lado (exterior a exterior)"
+        ],
+        "Para una U ingrese 2000, 4000, 2000 en orden. El primer y último lado forman las vueltas. Verifique las dimensiones exteriores en el plano. Para un modelo recto entre paredes, compruebe también la proyección de la placa base."
+      ],
+      [
+        [
+          "Planta libre",
+          "Planta (mm, giro R/L, @ángulo pendiente)"
+        ],
+        "2000 R 4000 R 2000 da dos giros a la derecha. 3000@32 L 1200 L 3000@32 conecta dos pistas con un rellano nivelado. Para planos inclinados, las longitudes son de eje a eje y el lado para caminar está a la derecha a medida que avanza."
+      ],
+      [
+        [
+          "Planta (mm, giro R/L, @ángulo pendiente)",
+          "Planta"
+        ],
+        "R y L giran 90° en planta. @32 especifica la pendiente vertical y no puede crear una esquina en planta de 32°. Comienza y termina con un largo. Coloque 300–20000 mm entre vueltas. Resuelva los errores de entrada antes de confiar en la vista."
+      ],
+      [
+        [
+          "Unión con placa base",
+          "Forma de la brida base",
+          "Pletina de unión de módulos"
+        ],
+        "Seleccione la posición de montaje. Cuando esté disponible, establezca la forma de la placa base y la junta plana. Revise el espaciado de las publicaciones en la configuración avanzada. Verifique las publicaciones más cercanas a cada esquina del modelo."
+      ],
+      [
+        [
+          "Perfil del pasamanos",
+          "Orientación del pasamanos (perfil rectangular)",
+          "Posición del pasamanos (respecto al poste)"
+        ],
+        "Elija la sección de pasamanos. Compara secciones rectangulares planas y verticales. La alineación aparece cuando las profundidades de los pasamanos y los postes difieren. Compruebe el borde interior desde arriba."
+      ],
+      [
+        [
+          "Detalles de la junta de transición esquina/suelo",
+          "Descargar CSV (detalles conjuntos)",
+          "Descargar DXF (dibujo de detalle de unión)"
+        ],
+        "En Salidas inspeccionar los detalles de las juntas. Compare pendientes entrantes y salientes, miembros de esquina y cortes finales con marcas de piezas. CSV da la tabla y DXF el dibujo. Resuelva las advertencias de verificación y guarde la revisión."
+      ],
+      [
+        [
+          "Unión con placa base",
+          "Sobre forjado",
+          "Lateral (canto de forjado / zanca)",
+          "Empotrado (en hormigón)"
+        ],
+        "Mire por encima de la losa para el montaje superior y en su borde para el montaje lateral. Para empotrar se distinguen longitudes expuestas y ocultas. Registre el tipo de montaje al comparar cortes enchapados e incrustados."
+      ]
+    ],
+    "image": "guide-slope"
+  },
+  {
+    "id": "well",
+    "group": "Proyectos de barandillas y vidrios.",
+    "title": "Una barandilla de varias plantas",
+    "steps": [
+      [
+        [
+          "Hueco de escalera de varias plantas",
+          "Plantas comunicadas (incl. baja)",
+          "Altura de planta"
+        ],
+        "Elija el plan de varias plantas en barandillas. Introduzca 3 niveles y 2800 mm. El nivel del suelo cuenta, dando transiciones de dos plantas. Utilice Escalera para la escalera de soporte completa."
+      ],
+      [
+        [
+          "Contrahuella",
+          "Huella",
+          "Ancho del hueco de escalera"
+        ],
+        "Pruebe con una elevación de 175 mm, una elevación de 280 mm y un ancho de pozo de 1000 mm. Compare el ascenso real, los pasos por tramo, el ángulo y la longitud en el resumen. Inspeccione las esquinas y descansos desde el frente y desde arriba."
+      ]
+    ]
+  },
+  {
+    "id": "aluminium",
+    "group": "Proyectos de barandillas y vidrios.",
+    "title": "Barandilla y relleno de aluminio.",
+    "steps": [
+      [
+        [
+          "Barandilla de aluminio",
+          "Modelo (diseño listo)",
+          "Forma en planta"
+        ],
+        "Cree un tramo recto de 2400 mm debajo del aluminio. Compara dos ajustes preestablecidos de la misma duración. La lista de publicaciones ofrece secciones de aluminio específicas para este producto."
+      ],
+      [
+        [
+          "Unión con placa base",
+          "Perfil del pasamanos",
+          "Perfil del barrote de relleno"
+        ],
+        "Conjunto de montaje, pasamanos y relleno. Las varillas o cables horizontales pueden ocultar la opción de hoja completa. Verifique la dirección del relleno en la vista y las secciones en la lista de cortes."
+      ],
+      [
+        [
+          "Panel de chapa de altura completa (sin barrotes)",
+          "Altura del panel de chapa inferior (0 = ninguno)",
+          "Motivo del panel de chapa (corte láser)"
+        ],
+        "Para una hoja inferior, deshabilite la altura completa e ingrese una altura positiva. La altura completa elimina las barras. Elige un patrón. El tamaño de la hoja puede requerir postes más cercanos. Revisar cantidades y despegar nuevamente."
+      ]
+    ]
+  },
+  {
+    "id": "glass",
+    "group": "Proyectos de barandillas y vidrios.",
+    "title": "Barandillas de vidrio y archivadores de pedidos.",
+    "steps": [
+      [
+        [
+          "Barandilla de vidrio",
+          "Sistema de fijación",
+          "Perfil U de base (empotrado)",
+          "Fijación puntual (araña)",
+          "Con postes: poste inox + pinza de vidrio",
+          "Bastidor de acero: tubo cuadrado + pinza de vidrio"
+        ],
+        "Comience con un tramo recto de 3000 mm. Elija canal, fijaciones puntuales, postes o estructura de acero. Revise las divisiones del panel y los campos recientemente disponibles después de cada cambio."
+      ],
+      [
+        [
+          "Perfil de base",
+          "Poste de vidrio (tubo inox)",
+          "Perfil del bastidor (tubo cuadrado de acero)",
+          "Extremo contra el muro",
+          "Montaje del bastidor"
+        ],
+        "Para canales seleccione el perfil base. Para publicaciones seleccione el tubo. Para marcos, establezca la sección, los extremos que tocan la pared y el método de montaje. Confirme el lado de la pared desde arriba."
+      ],
+      [
+        [
+          "Tipo de vidrio",
+          "Color del vidrio",
+          "Perfil del pasamanos"
+        ],
+        "Elija la composición, el tinte y el riel superior cuando esté disponible. Haga clic en un panel para leer su ID, márgenes de borde y espacios. Compruebe también las coordenadas de las esquinas y los ángulos de los paneles inclinados."
+      ],
+      [
+        [
+          "Producto de fijación",
+          "Producto de fijación",
+          "Soporte (donde se atornilla la fijación)",
+          "Uso",
+          "Producto de anclaje"
+        ],
+        "Compare el producto, el sustrato y el uso enumerados con la documentación real. Revise la selección de anclajes y las advertencias de incompatibilidad. Los valores del marcador de posición no son suficientes para realizar el pedido."
+      ],
+      [
+        [
+          "Código del fabricante del producto de fijación (como en la ficha)",
+          "Producto de anclaje: fabricante + nombre + tamaño (p. ej. fischer RM II 10 + RG M10 × 130)",
+          "Taladro en vidrio Ø",
+          "Taladro en hormigón Ø",
+          "Profundidad de taladro",
+          "Profundidad de empotramiento",
+          "Par de apriete"
+        ],
+        "Para la entrada manual, expanda la configuración avanzada. Registre el código de producto, los orificios de anclaje, vidrio y concreto, las profundidades de perforación y empotramiento y el torque por separado. Verifique con la hoja de datos aprobada. Las entradas manuales siguen siendo borradores."
+      ],
+      [
+        [
+          "Pedido de vidrio",
+          "Diseño",
+          "Lista de vidrios CSV",
+          "Corte de vidrio DXF"
+        ],
+        "Abra el pedido de vidrio en Salidas. Haga coincidir el diseño y los ID del panel. Compare los agujeros desde el origen 0,0 inferior izquierdo. Descargue la lista como CSV y los contornos como DXF. Retener pedidos con diámetros o productos faltantes."
+      ]
+    ]
+  },
+  {
+    "id": "door",
+    "group": "Entradas, ventanas y vallas.",
+    "title": "Puertas dobles",
+    "steps": [
+      [
+        [
+          "Puerta / Portón",
+          "Tipo de puerta",
+          "Ancho (marco exterior a exterior)",
+          "Altura (marco exterior a exterior)"
+        ],
+        "En accesos elegir puerta de servicio. Introduzca 1800 × 2100 mm fuera del marco. Haga clic en el marco para ver por qué el pasaje libre es más pequeño."
+      ],
+      [
+        [
+          "Número de hojas",
+          "Reparto de hojas (principal / secundaria)",
+          "Sentido de apertura (visto desde fuera)"
+        ],
+        "Elige dos hojas. La relación establece la proporción de la hoja activa. Elija hacia adentro o hacia afuera desde afuera. Una sola hoja añade el lado de las bisagras a esta lista. Para una advertencia de hoja estrecha, reequilibre la división o examine una sola hoja."
+      ],
+      [
+        [
+          "Tipo de perfil del marco",
+          "Perfil del marco (cara vista)",
+          "Fondo del marco (en el muro)",
+          "Espesor de hoja",
+          "Perfil del bastidor interior de hoja (cuadrado)"
+        ],
+        "Para un marco de caja, establezca el ancho de la cara y la profundidad de la pared en la configuración avanzada. Comprobar por separado el espesor de la hoja y la sección interna del marco. Los perfiles preestablecidos proporcionan algunas dimensiones."
+      ],
+      [
+        [
+          "Tipo de relleno",
+          "Acristalamiento",
+          "Cota inferior del vidrio (travesaño intermedio, desde el suelo)",
+          "Tipo de vidrio",
+          "Altura de la banda superior abierta"
+        ],
+        "Elija relleno. Para acristalamiento, establezca el alféizar y la composición. Establezca la altura de la banda superior donde se ofrezca. Las barras y los patrones láser revelan sus propios escenarios."
+      ],
+      [
+        [
+          "Manilla exterior",
+          "Sistema de cierre",
+          "Altura de manilla / barra antipánico",
+          "Abrir puerta",
+          "Cerrar puerta"
+        ],
+        "Elija manija, cerradura y altura de manija. Abrir y cerrar para obtener una vista previa del viaje. Pruebe las hojas principal y secundaria individualmente. Verifique la interferencia desde arriba y las advertencias de hardware en Verificaciones."
+      ]
+    ]
+  },
+  {
+    "id": "gate",
+    "group": "Entradas, ventanas y vallas.",
+    "title": "Puertas batientes y correderas",
+    "steps": [
+      [
+        [
+          "Tipo de puerta",
+          "Paso libre (caras interiores de los postes)",
+          "Altura de la puerta (suelo a parte superior de hoja)",
+          "Holgura inferior (suelo – base de hoja)"
+        ],
+        "Cambie a una puerta en la pestaña de la puerta. Pruebe con una apertura de 3500 mm y 1700 mm desde el suelo hasta la parte superior de la hoja. Mida entre las caras internas de los postes. Revise el espacio libre inferior en configuraciones avanzadas."
+      ],
+      [
+        [
+          "Perfil del poste",
+          "Montaje del poste",
+          "Perfil del bastidor de hoja",
+          "Zona de chapa ciega inferior, desde la base de la hoja (travesaños incl.; 0 = ninguna)"
+        ],
+        "Conjunto perfil de poste, montaje y marco de hoja. Ajuste la altura de la base sólida si se muestra. Haga clic en una publicación para leer la altura y la profundidad."
+      ],
+      [
+        [
+          "Perfil del barrote de relleno",
+          "Separación de barrotes (eje a eje)",
+          "Motivo de corte láser",
+          "Zona del motivo"
+        ],
+        "Para barras, establezca el espacio entre centros. Para relleno láser, establezca el patrón y su región. Amplíe la vista previa y compare márgenes sólidos. Confirme las entradas de hojas en la lista de cortes antes de realizar el pedido."
+      ],
+      [
+        [
+          "Motorizada (cremallera + motor + fotocélula + destellador)",
+          "Apertura",
+          "Hoja principal",
+          "Hoja secundaria"
+        ],
+        "La motorización añade herrajes en los modelos correderos. Vista previa del movimiento con el control deslizante de apertura. Pruebe controles deslizantes separados en hojas dobles. Resuelva las advertencias de límite de motor, rueda o bisagra antes de descargar la lista de piezas actualizada."
+      ]
+    ]
+  },
+  {
+    "id": "storefront",
+    "group": "Entradas, ventanas y vallas.",
+    "title": "Un escaparate de tres bahías",
+    "steps": [
+      [
+        [
+          "Escaparate / Entrada acristalada",
+          "Número de vanos (incl. puerta)",
+          "Posición de la puerta",
+          "Ancho libre del vano de puerta",
+          "Altura de puerta (suelo al travesaño)"
+        ],
+        "Pruebe 3200 × 2700 mm con 3 bahías incluida la puerta. Coloque una puerta de 1000 mm de espacio libre por 2100 mm de alto en el medio. Confirme el orden de izquierda a derecha en la vista frontal."
+      ],
+      [
+        [
+          "Perfil del bastidor",
+          "Cara vista del perfil",
+          "Profundidad del perfil",
+          "Altura del montante acristalado (0 = resto)"
+        ],
+        "Elige el marco. Para un perfil ajustable ingrese la cara y la profundidad. Zero utiliza la altura restante para la luz superior. Incluya los espesores de las estructuras cuando verifique un total incorrecto."
+      ],
+      [
+        [
+          "Automático",
+          "Manual",
+          "Añadir bahía",
+          "Eliminar bahía"
+        ],
+        "Comience con la distribución automática. Cambie a manual para anchos claros personalizados. Agregue o elimine bahías para cambiar su número. Si los anchos y el marco no coinciden, corríjalos o vuelva al modo automático."
+      ],
+      [
+        [
+          "Mover parteluz a la izquierda",
+          "Mover parteluz a la derecha",
+          "espejo de popa",
+          "Eliminar espejo de popa"
+        ],
+        "Las flechas desplazan un parteluz preservando al mismo tiempo el ancho combinado de los tramos adyacentes. Agregue un espejo de popa e ingrese su nivel. Corrija las superposiciones cambiando el nivel o quitando el espejo de popa. Haga clic en el panel para leer su nuevo tamaño."
+      ],
+      [
+        [
+          "Sentido de apertura (visto desde fuera)",
+          "Abrir puerta"
+        ],
+        "Elija bisagras y columpios. Si una hoja golpea a su vecina, pruebe en otra dirección. Redistribuya los compartimentos para las advertencias de ancho de módulo. Compare el recuento de módulos en resumen y resultados."
+      ],
+      [
+        [
+          "Altura del montante acristalado (0 = resto)",
+          "Altura de puerta (suelo al travesaño)"
+        ],
+        "Un valor de iluminación superior positivo calcula la altura de la puerta automáticamente. Vuelva a configurar la luz superior en 0 para ingresar la altura de la puerta directamente. Verifique el resumen y el recuento de paneles."
+      ]
+    ]
+  },
+  {
+    "id": "window",
+    "group": "Entradas, ventanas y vallas.",
+    "title": "Ventana y mampara acristalada.",
+    "steps": [
+      [
+        [
+          "Ventana / Mampara acristalada",
+          "Altura de antepecho (suelo a parte inferior del marco)",
+          "Número de vanos"
+        ],
+        "Comience con 1600 × 1400 mm. Establezca 900 mm desde el suelo hasta la parte inferior del marco y seleccione dos bahías. La altura del alféizar posiciona la ventana por encima del suelo."
+      ],
+      [
+        [
+          "Apertura de las hojas",
+          "Paños (de izquierda a derecha, ancho libre)",
+          "Fijo"
+        ],
+        "Consultar estado fijo o en apertura por plaza y sentido de giro. Ajuste los parteluces y travesaños como si fuera un escaparate. Aumente el ancho libre si una hoja es demasiado estrecha. Haga clic en el acristalamiento y haga coincidir las dimensiones con la lista."
+      ]
+    ]
+  },
+  {
+    "id": "fence",
+    "group": "Entradas, ventanas y vallas.",
+    "title": "Valla en el suelo o muro bajo",
+    "steps": [
+      [
+        [
+          "Valla",
+          "Longitud de la valla (ejes de postes extremos)",
+          "Altura (suelo a parte superior del larguero superior)"
+        ],
+        "Elija la valla del suelo. El ejemplo abarca 6000 mm sobre los ejes de los postes finales. La altura de 1500 mm va desde el suelo hasta la parte superior del carril superior. Compare las vistas en planta y frontal."
+      ],
+      [
+        [
+          "Valla sobre muro",
+          "Altura del muro",
+          "Espesor del muro",
+          "Altura (coronación del muro a parte superior del larguero superior)"
+        ],
+        "Para la valla de la pared, pruebe con una pared de 600 mm de alto y 200 mm de espesor. Una altura de valla de 1100 comienza en la parte superior del muro. Agregue proyecciones al verificar la altura total."
+      ],
+      [
+        [
+          "Montaje del poste",
+          "Separación de postes (máx.)"
+        ],
+        "En el suelo seleccione montaje empotrado o en placa base. Esta elección está escondida en un muro bajo. Después de cambiar el espacio máximo, revise los recuentos de postes y bahías."
+      ],
+      [
+        [
+          "Perfil del poste",
+          "Sobresaliente del poste sobre el larguero superior",
+          "Pletina de larguero (inferior y superior)",
+          "Borde inferior del larguero inferior (desde la base)"
+        ],
+        "Establezca la sección y el saliente del poste, la parte plana para ambos rieles y el nivel del riel inferior. Expanda la configuración avanzada para publicaciones. Toque una bahía para verificar la separación del riel."
+      ],
+      [
+        [
+          "Perfil del barrote",
+          "Separación entre ejes de barrotes (máx.)",
+          "Disposición de barrotes",
+          "Variante de disposición (cañizo)",
+          "Sobresaliente del barrote sobre el larguero superior (todos al mismo nivel, máx. 50)",
+          "Sobresaliente del barrote bajo el larguero inferior"
+        ],
+        "Introduzca la sección de compás y el tono máximo. Varíe la semilla en el patrón de caña para comparar arreglos. Verifique las proyecciones superior e inferior e inspeccione las longitudes resultantes en la lista."
+      ],
+      [
+        [
+          "Fijo",
+          "Bisagras a la izquierda",
+          "Bisagras a la derecha",
+          "fajas abiertas",
+          "Cerrar fajas"
+        ],
+        "Una bahía fija permanece quieta. Para otros, elija una bisagra izquierda o derecha. Abrir y cerrar las hojas y verificar apertura y recuentos fijos en el resumen."
+      ]
+    ]
+  },
+  {
+    "id": "mezzanine",
+    "group": "Estructuras, movimiento y chapa.",
+    "title": "Protección de entrepisos y bordes",
+    "steps": [
+      [
+        [
+          "Entreplanta",
+          "Ancho",
+          "Fondo",
+          "Altura sobre el suelo"
+        ],
+        "En estructuras seleccione entrepiso. Comience con 3000 × 2000 mm a 2400 mm de elevación. Haga clic en la plataforma y luego en una columna. Distinga la parte inferior de la viga de la elevación de la plataforma."
+      ],
+      [
+        [
+          "Sistema portante",
+          "Lado trasero (lado del muro)",
+          "borde trasero",
+          "Unión del tornapuntas al muro (bajo la viga)"
+        ],
+        "Para un marco de columna, elija columnas traseras o soporte de pared. Especifique qué protege el borde trasero. En un voladizo, verifique la caída de la riostra. Compare la pared modelada con el sitio."
+      ],
+      [
+        [
+          "Número de pilares delanteros",
+          "Número de pilares (filas delantera y trasera)",
+          "Separación de pilares (máx.)",
+          "Separación de pilares laterales (máx.)"
+        ],
+        "El conteo automático sigue el espaciado máximo. Cuando seleccione un recuento, verifique también el espacio entre lados. Verifique los ejes de las columnas y las posiciones de las placas desde arriba."
+      ],
+      [
+        [
+          "Perfil de la viga principal (cuadrado)",
+          "Perfil de la vigueta",
+          "Separación de viguetas (máx.)",
+          "Piso",
+          "Espesor del piso"
+        ],
+        "Introduzca las secciones de vigas y vigas principales y el espaciamiento entre vigas. Seleccione el tipo y el espesor de la plataforma. Haga clic en una viga y compare su longitud con la lista."
+      ],
+      [
+        [
+          "Barandilla del borde delantero",
+          "Barandillas de los bordes laterales",
+          "Altura de barandilla",
+          "Protección de bordes del altillo y medidas de barandilla (medidas: NF P01-012, 07/1988)"
+        ],
+        "Habilitar barandillas frontales y laterales por separado. Introduzca la altura. Lea los bordes abiertos y no verificados en Verificaciones. Las columnas por sí solas no confirman la protección de los bordes."
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "group": "Estructuras, movimiento y chapa.",
+    "title": "Partes de escaleras y prueba de caminata.",
+    "steps": [
+      [
+        [
+          "Partes",
+          "Tramo planta baja",
+          "Rellano del primer piso",
+          "Tramo planta alta",
+          "Rellano del segundo piso",
+          "Barandillas"
+        ],
+        "La barra de piezas al lado del modelo enumera las secciones existentes. Haga clic en el nombre para seleccionar y haga clic nuevamente para liberar. Seleccione el tramo inferior para leer el recuento de subidas y ejecute la línea de información."
+      ],
+      [
+        [
+          "Mostrar / ocultar (vista 3D, lista de corte, DXF)",
+          "Quitar selección"
+        ],
+        "Al desmarcar una pieza, se oculta en 3D, en la lista de corte y en el DXF. El cómputo de materiales incluye todo el conjunto. Si faltan filas, marque todas las piezas. Borre la selección para salir del detalle."
+      ],
+      [
+        [
+          "Capas de cotas:",
+          "Cotas principales",
+          "tramos",
+          "Rellano / plataforma",
+          "Ejes de pilares",
+          "Barandilla",
+          "Ángulo de pendiente",
+          "Taladros"
+        ],
+        "Con las dimensiones activadas, conserva las capas que necesites. Úselo en general para envolvente, tramos para carrera, aterrizaje para nivel y columnas para ejes. Inspeccione las barandillas, la pendiente y los agujeros por separado."
+      ],
+      [
+        [
+          "🚶 Persona",
+          "▲ Subir",
+          "▼ Bajar",
+          "▶ Caminar",
+          "Detrás",
+          "■ Parar",
+          "Posición"
+        ],
+        "Si está disponible, habilitar la figura humana. Utilice Arriba y Abajo en escaleras o Caminar y retroceder en tramos nivelados. Detener pausa el movimiento. Posición de arrastre para inspeccionar un rellano desde un lado."
+      ],
+      [
+        [
+          "Prueba de paso",
+          "Control"
+        ],
+        "Haga clic en el resumen de la prueba para expandirlo. Revise el espacio libre, los obstáculos, la superficie para caminar y la continuidad de los pasamanos. Si una pieza parece faltar, restablezca primero los tramo y aterrizajes ocultos. Organice una verificación separada fuera del alcance de la simulación."
+      ]
+    ]
+  },
+  {
+    "id": "pergola",
+    "group": "Estructuras, movimiento y chapa.",
+    "title": "Pérgola adosada",
+    "steps": [
+      [
+        [
+          "Pérgola / Marquesina",
+          "Tipo de pérgola",
+          "Cubierta"
+        ],
+        "Debajo de las estructuras elige una pérgola adosada a la pared con paneles sándwich. Si cambia a independiente, revise los postes traseros y la cara trasera. Los sistemas patentados ocultan algunos campos de estructura de acero."
+      ],
+      [
+        [
+          "Ancho",
+          "Fondo (muro a borde de cubierta)",
+          "Altura delantera (bajo viga)",
+          "Pendiente de cubierta",
+          "tramo delantero (desde cara exterior del pilar)"
+        ],
+        "Pruebe con un ancho de 4000, una profundidad de 3000 y 2500 mm debajo de la viga frontal. Utilice una pendiente de 5° y una proyección de 150 mm para este ejemplo. La profundidad se extiende hasta el borde del tejado. Verifique el borde y la altura de la viga desde el costado."
+      ],
+      [
+        [
+          "Número de pilares delanteros",
+          "Perfil del pilar",
+          "Perfil de la viga",
+          "Perfil del cabio",
+          "Separación de cabios (máx.)"
+        ],
+        "Deje el recuento de publicaciones en automático o elija un número. En la configuración avanzada, verifique las secciones de postes, vigas y vigas y el espacio entre vigas. Haga clic en el techo para comparar el espacio y la longitud reales."
+      ],
+      [
+        [
+          "Espesor del panel",
+          "Vidrio (laminado de seguridad)",
+          "Canalón + bajante",
+          "Lado de la bajante"
+        ],
+        "Elija el espesor del panel o vidrio para el revestimiento. Habilite el canal y elija el lado de la bajante. Para policarbonato, revise las advertencias de pendiente y longitud de la hoja. Vuelva a verificar la lista después de cambiar el techo."
+      ]
+    ]
+  },
+  {
+    "id": "roof",
+    "group": "Estructuras, movimiento y chapa.",
+    "title": "Techos y cerramientos móviles",
+    "steps": [
+      [
+        [
+          "Número de módulos (uno al lado del otro)",
+          "Altura libre (bajo bastidor)",
+          "Dirección de las lamas",
+          "Dirección de apertura de la hoja",
+          "Hueco de pared (revestimiento compuesto, 0 = ninguno)"
+        ],
+        "Para un techo de sistema, establezca la altura libre y el número de módulos. Corrija el ancho o cuente si se exceden los límites del módulo. La extensión de la hoja afecta la distancia recorrida y la dirección de apertura afecta el recorrido. Verifique también la distancia a la pared."
+      ],
+      [
+        [
+          "Cuchillas abiertas",
+          "Cerrar cuchillas",
+          "Ángulo de la hoja",
+          "apilamiento",
+          "Retraer la tela",
+          "Cerrar tela"
+        ],
+        "Abrir y cerrar muestran las posiciones finales. Pruebe ángulos intermedios usando el control deslizante. Si está bloqueado, configure el apilamiento al 0% primero. Los techos de tela se retraen y cierran para mover la cubierta."
+      ],
+      [
+        [
+          "Cierre frontal — módulo 1",
+          "Cierre frontal — módulo 2",
+          "Cierre trasero — módulo 1",
+          "Cierre trasero — módulo 2"
+        ],
+        "Dos módulos pueden tener cierres frontales diferentes. Verifique las caras traseras en las versiones independientes. Los campos 3 y 4 aparecen a medida que aumenta el recuento de módulos."
+      ],
+      [
+        [
+          "Cierre frontal",
+          "Cierre lateral izquierdo",
+          "Cierre lateral derecho",
+          "Cierre trasero",
+          "Poste intermedio (para cierres laterales)",
+          "Poste divisorio de cierre lateral (50×50)"
+        ],
+        "Elija un cerramiento por cara. Con varios módulos, configure las caras frontal y posterior disponibles por número de módulo. Los postes intermedios y las divisiones laterales modifican la apertura clara."
+      ],
+      [
+        [
+          "Abrir los cierres",
+          "Cerrar los cierres",
+          "Cierre frontal",
+          "Cierre izquierdo",
+          "Cierre derecho",
+          "Cierre trasero"
+        ],
+        "Abrir y cerrar vista previa del movimiento general. Utilice controles deslizantes de caras individuales para recorridos parciales. Si falta algún control comprobar si esa cara tiene cierre móvil."
+      ],
+      [
+        [
+          "Abrir lamas",
+          "Cerrar lamas",
+          "Apertura de lamas",
+          "Ancho máx. de módulo de lamas (límite)",
+          "Clase de viento de la persiana (EN 13659)",
+          "Vidrio guillotina"
+        ],
+        "Cambie el ángulo de la lama lateral. Revise el límite de bahía aplicable o la clase de viento en configuraciones avanzadas, o el tipo de vidrio para un panel deslizante vertical. Vuelva a visitar la cara afectada en una advertencia."
+      ],
+      [
+        [
+          "Iluminación LED (bajo la pérgola)",
+          "Potencia LED (VENUS TC)"
+        ],
+        "Habilite la iluminación y seleccione la energía si se ofrece. Compare el sistema y la cantidad en el resumen con las líneas de pedido."
+      ]
+    ]
+  },
+  {
+    "id": "custom",
+    "group": "Estructuras, movimiento y chapa.",
+    "title": "¿Cómo defino mi propio sistema de lamas?",
+    "steps": [
+      [
+        [
+          "Techo de lamas: mi propio sistema (fabricante)",
+          "Nombre del sistema (su producto)",
+          "Sección de columna (cuadrado, mm)",
+          "Altura del marco",
+          "Ancho de la viga del marco"
+        ],
+        "Elija el techo personalizado. Ingrese el nombre del producto, el tamaño del poste, la altura del marco y el ancho de la viga de la hoja del fabricante. Verifique el nombre nuevamente en trabajos posteriores, ya que la configuración se puede reutilizar en este navegador."
+      ],
+      [
+        [
+          "Ancho de la hoja",
+          "Grosor de la hoja",
+          "Lamas por módulo (0 = desde ancho)",
+          "Rotación máxima de la hoja"
+        ],
+        "Establezca el ancho, el grosor, el número y el ángulo máximo de la hoja. Seleccione el techo y verifique el espacio calculado."
+      ],
+      [
+        [
+          "Ancho máx. de módulo",
+          "Profundidad máxima",
+          "Altura máxima de paso",
+          "puesto intermedio",
+          "Publicar en el lado de la pared"
+        ],
+        "Introduzca el ancho, la profundidad y la altura máximos del módulo para este producto. Compare las posiciones de los postes intermedios y traseros con el dibujo del sistema."
+      ],
+      [
+        [
+          "Espacio libre de vidrio (ancho y alto)",
+          "Paneles corredizos de vidrio",
+          "Apertura de vidrio corrediza"
+        ],
+        "Ingrese la asignación deducida de las aberturas corredizas de vidrio. Configurar número de paneles y apertura unilateral o central. Verifique el recuento de paneles en elevación."
+      ]
+    ]
+  },
+  {
+    "id": "sheet",
+    "group": "Estructuras, movimiento y chapa.",
+    "title": "Plegados de hojas y patrones planos",
+    "steps": [
+      [
+        [
+          "Hoja doblada (plegadora)",
+          "Forma",
+          "T — tira + pestaña doblada",
+          "L - una curva",
+          "U - dos curvas, misma dirección",
+          "Z — dos curvas, direcciones opuestas"
+        ],
+        "Elija una forma de hoja. T crea una tira y una pestaña, L una curva, U dos curvas en la misma dirección y Z curvas en direcciones opuestas."
+      ],
+      [
+        [
+          "Espesor de la hoja",
+          "Radio de curvatura interior (vacío: referencia de herramienta)",
+          "Cantidad",
+          "Longitud de la tira (A)",
+          "Ancho de tira (B)",
+          "Ancho de pestaña (C)",
+          "Longitud de la pestaña (D)"
+        ],
+        "Prueba con una T de 1 mm de espesor, de una sola pieza, un listón de 150×20 y una pestaña de 80×70 mm. El radio en blanco utiliza la referencia de herramientas. Compruébelo con las herramientas y el material reales."
+      ],
+      [
+        [
+          "Longitud de curvatura (W)",
+          "1.ª brida (A)",
+          "2.ª brida (B)",
+          "Tercera brida (C)",
+          "Ángulo de curvatura (rotación, 90 = cuadrado)",
+          "Dirección de curvatura"
+        ],
+        "Para una U, pruebe con W 200 con patas de 40, 60, 40 mm. Establezca giro y dirección de 90°. En 3D comprueba que la pieza se pliega de la forma prevista."
+      ],
+      [
+        [
+          "Dibujo libre (2D)",
+          "dibujo 2D",
+          "PL",
+          "orto",
+          "línea de comando"
+        ],
+        "En modo libre dibuja el contorno en 2D. Orto restringe las líneas horizontales y verticales. Dé al menos tres puntos no colineales y cierre al principio. Ingrese coordenadas o punto y escriba una longitud."
+      ],
+      [
+        [
+          "DOBLAR",
+          "ángulo",
+          "▲ Subir",
+          "▼ Bajar",
+          "borrar curva"
+        ],
+        "Elija Curvar y elija dos puntos de borde. Haga clic en la línea de plegado para ajustar el ángulo y la dirección. Eliminar elimina el pliegue seleccionado. Vuelva a dibujar las curvas cruzadas."
+      ],
+      [
+        [
+          "Dibujar texto (comandos)",
+          "patrón plano",
+          "parte 3D",
+          "Ficha de plegado (PDF)"
+        ],
+        "En el texto de boceto, PL da el contorno y B una curva. Compare el patrón plano con la pieza terminada. Resolver advertencias de brida corta o superposición. En Salidas, abra la hoja de plegado para dimensiones exteriores, desarrollo y tabla de plegado."
+      ]
+    ]
+  },
+  {
+    "id": "cut",
+    "group": "Taller, compras y cliente.",
+    "title": "Leyendo la lista de cortes",
+    "steps": [
+      [
+        [
+          "lista-de-corte",
+          "Pos.",
+          "Código",
+          "Ubicación"
+        ],
+        "Abra la lista de cortes a la derecha. Primero haga coincidir la ubicación y el código de pieza con el modelo. Verifique diferentes cortes de extremos en la misma sección por separado."
+      ],
+      [
+        [
+          "Longitud (mm)",
+          "Cant.",
+          "Longitud total (mm)",
+          "Cant. en toda la estructura"
+        ],
+        "Por ejemplo, 800 mm × 3 piezas suman un total de 2400 mm. Si aparece un recuento de ensamblaje completo, tenga en cuenta las secciones de escaleras ocultas. Encuentra el número de barras compradas en el cómputo de materiales."
+      ],
+      [
+        [
+          "Corte de extremos (inicio / fin)",
+          "Taladros",
+          "Datos que faltan",
+          "Comprobación"
+        ],
+        "Inspeccionar cortes iniciales y finales, agujeros y verificación. Se desconoce una longitud de corte no especificada. Consulte el dibujo de la pieza y la lista de información faltante para ver detalles incompletos."
+      ],
+      [
+        [
+          "Suministro / operación",
+          "Estado del pedido",
+          "listo para pedir",
+          "no listo para pedir",
+          "el taller elige el producto"
+        ],
+        "Distinga cortes, compras y operaciones de taller en la columna de origen. Identificar artículos incompletos y selecciones de talleres. Confirme el código del producto incluso en filas listas."
+      ],
+      [
+        [
+          "Tipo / ubicación",
+          "Piezas unidas",
+          "Longitud de cordón (mm / ud.)",
+          "Cordón total (mm)",
+          "Garganta a"
+        ],
+        "Lea las piezas unidas y su ubicación en la tabla de soldadura. Distinga la costura por artículo del total. Los datos de soldadura faltantes requieren una revisión por separado."
+      ],
+      [
+        [
+          "Descargar CSV",
+          "Descargar PDF"
+        ],
+        "CSV exporta datos de la tabla. PDF produce la lista de impresión. Espere a que los botones estén deshabilitados durante los cálculos. Exportar nuevamente después de una revisión."
+      ]
+    ]
+  },
+  {
+    "id": "pack",
+    "group": "Taller, compras y cliente.",
+    "title": "Paquete de fabricación y subconjuntos.",
+    "steps": [
+      [
+        [
+          "Dossier de fabricación",
+          "Referencia del proyecto",
+          "Nombre del proyecto",
+          "Cliente",
+          "Obra",
+          "Revisión"
+        ],
+        "Presione el acceso directo de fabricación en la parte superior. Complete la identificación del proyecto en Productos. Utilice una referencia del proyecto y una revisión que distinga los cambios."
+      ],
+      [
+        [
+          "Dossier completo",
+          "Corte",
+          "Taladrado"
+        ],
+        "Paquetes combinados completos. Cortar selecciona documentos de corte y Perforar selecciona páginas relacionadas con agujeros. Los paquetes disponibles varían según el proyecto."
+      ],
+      [
+        [
+          "Soldadura / subconjunto",
+          "Montaje en obra",
+          "Compras"
+        ],
+        "Subconjuntos de grupos de soldadura, documentos de instalación de grupos de sitio y pedidos de grupos de compra. Combine paquetes según sea necesario. Al borrar la última opción se restaura el paquete completo."
+      ],
+      [
+        [
+          "Grupos de piezas",
+          "seleccionar todo",
+          "Idioma del dossier",
+          "Descargar PDF"
+        ],
+        "Haga clic en un grupo. ✓ lo incluye y ○ lo excluye. Seleccionar todo restaura el alcance. El idioma cambia los nombres de las piezas y del archivo. Descargue usando el botón de recuento de páginas después del cálculo."
+      ]
+    ]
+  },
+  {
+    "id": "modules",
+    "group": "Taller, compras y cliente.",
+    "title": "Plano de transporte y módulos.",
+    "steps": [
+      [
+        [
+          "Plano del módulo",
+          "Módulos",
+          "Juntas del sitio",
+          "Secuencia de montaje",
+          "Comprobaciones"
+        ],
+        "Para barandillas soportadas, abra Salidas → plano del módulo. Inspeccione los sobres de los módulos, los códigos de unión, la secuencia de colocación y verifique los resultados."
+      ],
+      [
+        [
+          "Límites de transporte y obra",
+          "Longitud máx. de módulo (desarrollada, con retornos)",
+          "Ancho máx. de módulo",
+          "Alto máx. de módulo",
+          "Peso máx. de módulo"
+        ],
+        "Amplíe los límites y establezca la longitud, el ancho, la altura y el peso permitidos para un módulo. Si no se encuentra ninguna división, inspeccione las comprobaciones para identificar la restricción limitante."
+      ],
+      [
+        [
+          "Zona de carga del vehículo",
+          "Longitud",
+          "Ancho",
+          "Altura",
+          "Ancho de la abertura de carga",
+          "Alto de la abertura de carga"
+        ],
+        "Ingrese al espacio de carga y despeje la apertura de la puerta de carga por separado. Es posible que quepa un módulo en el interior y aun así no pueda pasar la puerta."
+      ],
+      [
+        [
+          "Medio de manipulación",
+          "Llevado a mano",
+          "Número de personas",
+          "Carga por persona",
+          "Grúa / carretilla",
+          "Capacidad"
+        ],
+        "Para manejo manual ingrese el tamaño de la tripulación y los límites individuales. Para equipos de elevación ingrese la capacidad especificada. Investigue el peso no verificado por separado."
+      ],
+      [
+        [
+          "Recorrido en obra (en orden de paso)",
+          "Añadir",
+          "Quitar",
+          "Puerta",
+          "Giro de pasillo",
+          "Rellano de escalera",
+          "Ascensor"
+        ],
+        "Agregue obstáculos en orden de viaje. Ingrese la apertura de la puerta, tanto el ancho del pasillo como el rellano de la escalera y la cabina del ascensor y los tamaños de las puertas. Eliminar elimina ese obstáculo. Una ruta vacía deja el acceso sin verificar."
+      ],
+      [
+        [
+          "Documentos del módulo (CSV)",
+          "DXF"
+        ],
+        "CSV proporciona la documentación del módulo en conjunto. El botón DXF de un módulo descarga su dibujo. Coincidencia de referencias de archivos."
+      ],
+      [
+        [
+          "Espesor del muro",
+          "Límite de peso",
+          "Acceso a la obra",
+          "Modelo = lista de corte = documentos"
+        ],
+        "Para comprobar el espesor de pared faltante, consulte el campo o la configuración del perfil compartido. M-02 realiza un seguimiento del peso, el acceso al sitio de M-03 y la coherencia de M-12 en todos los modelos y documentos. Los cheques no verificados permanecen abiertos."
+      ]
+    ]
+  },
+  {
+    "id": "export",
+    "group": "Taller, compras y cliente.",
+    "title": "Archivos DXF, STL y láser",
+    "steps": [
+      [
+        [
+          "Descargar DXF (alzado frontal 2D)",
+          "Descargar DXF (planta 2D)",
+          "Descargar STL (modelo 3D, mm)"
+        ],
+        "En Salidas, descargue la elevación o el plano disponible como 2D DXF. Exporte STL en mm una vez que se cargue el modelo 3D. Verifique una dimensión conocida en el programa receptor."
+      ],
+      [
+        [
+          "archivo DXF",
+          "Código (como CIMS-3040)",
+          "Nombre (opcional)",
+          "Añadir",
+          "Quitar"
+        ],
+        "En el área de patrones, seleccione un DXF que pueda utilizar. Ingrese un código único como CIMS-3040 y un nombre opcional. Agregue archivos guardados a la biblioteca del navegador. Eliminar elimina la entrada. Únase a los puntos finales si se informan cadenas abiertas."
+      ],
+      [
+        [
+          "DXF corte láser (solo chapa)",
+          "… artículos, un archivo cada uno",
+          "Descargar DXF (chapas de cierre)"
+        ],
+        "Haga clic en una marca para un archivo de contorno. La exportación por lotes crea un archivo por marca. Verifique las descargas con las cantidades en los nombres de archivos. Elija la hoja de relleno DXF por separado cuando esté disponible."
+      ]
+    ]
+  },
+  {
+    "id": "takeoff",
+    "group": "Taller, compras y cliente.",
+    "title": "Cantidades, stock y plan de corte.",
+    "steps": [
+      [
+        [
+          "Mediciones / Presupuesto",
+          "peso neto",
+          "superficie exterior pintura / galvanizado",
+          "barras de valores"
+        ],
+        "Lea el peso neto, el área de recubrimiento y las barras de existencias a la derecha. Las láminas utilizan ambas caras y perfilan sus superficies exteriores. Despreciar los radios de las esquinas de las secciones huecas puede provocar diferencias en el catálogo."
+      ],
+      [
+        [
+          "Ajustes (origen del precio, longitud de barra, corte de sierra)",
+          "Longitud de barra",
+          "Corte de sierra"
+        ],
+        "En la configuración, ingrese la longitud del material y el corte de la sierra. Por ejemplo 3000 + 3000 ya consume una barra completa de 6000 mm. No queda espacio para un corte positivo."
+      ],
+      [
+        [
+          "Total por perfil",
+          "Aprovechamiento",
+          "Plan de corte",
+          "retal",
+          "Descargar CSV"
+        ],
+        "Ampliar el plano de la sección. Inspeccionar piezas, sobrantes y utilización por barra. Marcar piezas extralargas. Utilice el CSV de esta pestaña para comparar costos y planes."
+      ]
+    ],
+    "image": "metre"
+  },
+  {
+    "id": "prices",
+    "group": "Taller, compras y cliente.",
+    "title": "Precios de proveedores",
+    "steps": [
+      [
+        [
+          "Tarifa del proveedor",
+          "Cargar desde archivo",
+          "Pegar",
+          "Aplicar lista"
+        ],
+        "Elija un archivo o pegue las columnas de la hoja de cálculo para sección, precio, unidad y longitud. Uso por barra, metro o kg y longitud en mm. Aplicar y revisar filas omitidas."
+      ],
+      [
+        [
+          "Enlace de precios (CSV / JSON, p. ej. Google Sheets publicado)",
+          "Actualizar precios",
+          "€/barra"
+        ],
+        "La actualización lee la URL CSV o JSON si está presente o solicita un archivo. Los errores de acceso pueden dejar los precios antiguos en su lugar. Consulta fuente, fecha y recuento de secciones."
+      ],
+      [
+        [
+          "Precio general de material (no en la lista)",
+          "Pintura / galvanizado",
+          "Tiempo de mano de obra",
+          "Precio por hora",
+          "Total (sin IVA)"
+        ],
+        "Introduzca un precio alternativo por kg, tarifa de superficie por m², tiempo de mano de obra y tarifa por hora. Se excluyen las entradas en blanco. Consulta el resumen antes de impuestos y las omisiones."
+      ]
+    ]
+  },
+  {
+    "id": "quote",
+    "group": "Taller, compras y cliente.",
+    "title": "Crear una cotización de cliente dimensionada",
+    "steps": [
+      [
+        [
+          "Crear presupuesto",
+          "Cliente",
+          "Cliente",
+          "Obra",
+          "Nombre del proyecto",
+          "Referencia del proyecto",
+          "Presupuesto №",
+          "Validez en días"
+        ],
+        "Cuando el modelo esté listo, abra la cotización en la parte superior. Pruebe \"Balcón A\" como cliente de muestra y \"BA-01\" como referencia. Sitio de revisión, número de cotización y días de vigencia."
+      ],
+      [
+        [
+          "Su empresa",
+          "Empresa",
+          "Dirección",
+          "Teléfono",
+          "E-mail",
+          "N.º fiscal",
+          "Web",
+          "Redes sociales"
+        ],
+        "En una licencia paga, complete el nombre, los contactos y la identificación del emisor. Las versiones gratuita y de prueba muestran detalles de muestra del emisor. Consulta entradas anteriores en dispositivos compartidos."
+      ],
+      [
+        [
+          "Logo",
+          "Quitar logo",
+          "Imágenes de perfiles (máx. 3)",
+          "Perfil del poste"
+        ],
+        "Sube o elimina el logo. Añade y nombra hasta tres imágenes de perfil para la ficha técnica. Eliminar al lado de una imagen borra esa imagen. Pruebe con otra imagen si es ilegible."
+      ],
+      [
+        [
+          "Detalles del pedido",
+          "Color del marco",
+          "Color del panel",
+          "Vidrio",
+          "LED",
+          "Revestimiento",
+          "Motor / mando",
+          "Mandos",
+          "Embalaje",
+          "Cerradura de corredera",
+          "Cerradura central"
+        ],
+        "Expanda la sección de pedidos. Complete las opciones ofrecidas para este producto. Complete los campos de pedido relevantes. Códigos separados del sistema y del panel. Revisión de vidrios, iluminación, revestimientos, motor, conteo remoto, empaques y cerraduras corredizas. Borrar valores de trabajos anteriores."
+      ],
+      [
+        [
+          "Rellenar desde el cálculo",
+          "Añadir partida",
+          "Borrar partida"
+        ],
+        "Completar desde estimación reemplaza las líneas de precios actuales. Haz esto primero. Luego agregue los servicios o compras que falten. La × al final de una fila elimina solo esa línea."
+      ],
+      [
+        [
+          "Descripción",
+          "Cantidad",
+          "Precio unitario (€)",
+          "Importe sin IVA (€)",
+          "Total"
+        ],
+        "Añade “Panel”, cantidad 2 y precio unitario 125. Deja el importe en blanco y consulta por 250€. Una línea de entrega de 50€ eleva estas dos líneas a 300€. Vuelva a verificar cualquier monto ingresado manualmente."
+      ],
+      [
+        [
+          "IVA",
+          "Sin IVA",
+          "Notas",
+          "Unidad de dibujo",
+          "Idioma del presupuesto"
+        ],
+        "Elija cómo mostrar los impuestos. Al omitir el IVA se muestra únicamente el total antes de impuestos. Introducir albaranes de entrega y pago. Elija mm o cm y el idioma del documento. Escribe tus propias descripciones en ese idioma también."
+      ],
+      [
+        [
+          "Descargar PDF",
+          "Cerrar"
+        ],
+        "Utilice el botón PDF fijo. El nombre del archivo aparece cuando comienza la descarga. Los PDF gratuitos tienen una marca de agua. Consulta cliente, total, vistas y unidades en la ficha. Cerca para volver al diseño."
+      ]
+    ]
+  },
+  {
+    "id": "print",
+    "group": "Taller, compras y cliente.",
+    "title": "Impresión A3 y revisión final.",
+    "steps": [
+      [
+        [
+          "Descargar PDF",
+          "Descargar PDF"
+        ],
+        "En las versiones con diseño A3, las citas y las listas de cortes utilizan el formato A3 horizontal. Consulte las propiedades del PDF para 420 × 297 mm. Verifique la vista previa de impresión si una versión anterior produce otro tamaño."
+      ],
+      [
+        [
+          "Papel",
+          "A4 (todas las hojas A4)",
+          "A3 (conjuntos grandes en A3)"
+        ],
+        "El paquete de fabricación tiene una opción de papel independiente. A4 se aplica en todas partes. A3 se utiliza para montajes grandes. Verifique los tamaños de página individualmente en un documento mixto."
+      ],
+      [
+        [
+          "Dossier de fabricación",
+          "Descargar PDF"
+        ],
+        "Coincidencia de papel y orientación. Verifique los bordes y las filas finales al 100 % del tamaño real en la vista previa. Compare la primera y la última marca con las cantidades en pantalla. Confíe en las dimensiones escritas."
+      ]
+    ]
+  },
+  {
+    "id": "draw",
+    "group": "Dibujo CAD gratuito",
+    "title": "Primer dibujo 2D y archivos.",
+    "steps": [
+      [
+        [
+          "Dibujo CAD",
+          "Nuevo",
+          "Productos"
+        ],
+        "Abra CAD. Nuevo comienza un dibujo en blanco. Al regresar de Productos se conserva su historial de dibujos y deshacer. En la versión gratuita, al actualizar o cerrar la pestaña se borra el dibujo."
+      ],
+      [
+        [
+          "Guardar",
+          "Abrir",
+          "DXF"
+        ],
+        "Ctrl+S guarda dimensiones y capas en .cimsdraw.json. Ctrl+O abre ese formato o DXF. Verifique los objetos omitidos. La exportación DXF utiliza milímetros y convierte dimensiones en líneas y texto."
+      ],
+      [
+        [
+          "rectángulo",
+          "Confirmar (Entrar)",
+          "Cancelar (Esc)"
+        ],
+        "Escriba REC y presione Entrar. Ingrese 0,0 seguido de @200,100, confirmando cada uno con Enter. Esto forma un rectángulo de 200 × 100 mm. Esc cancela un comando activo. El clic derecho actúa como Enter."
+      ],
+      [
+        [
+          "Pan (mano)",
+          "Extensiones de zoom",
+          "⛶ Pantalla completa",
+          "Salir de pantalla completa"
+        ],
+        "Desplázate con la mano o el botón central y haz zoom con la rueda. Haga doble clic en el botón central o use Z y luego E para ajustarlo al dibujo. Alternar pantalla completa con el mismo botón."
+      ],
+      [
+        [
+          "ventana",
+          "Extensiones",
+          "Extensiones de zoom"
+        ],
+        "Con Z elige Ventana y elige las esquinas opuestas para inspeccionar un pequeño detalle. Las extensiones regresan a todo el dibujo. Utilice la línea de comando para las coordenadas escritas."
+      ]
+    ],
+    "image": "draw"
+  },
+  {
+    "id": "entities",
+    "group": "Dibujo CAD gratuito",
+    "title": "Dibujar, etiquetar y acotar",
+    "steps": [
+      [
+        [
+          "Línea",
+          "Polilínea"
+        ],
+        "L crea líneas separadas y PL una polilínea conectada. Después del primer punto, @100,0 se mueve 100 mm hacia la derecha y @100<30 se mueve 100 mm a 30°. Señale antes de escribir una distancia. Entrar termina."
+      ],
+      [
+        [
+          "Cerrar",
+          "Deshacer",
+          "circulo",
+          "Diámetro"
+        ],
+        "Cerrar devuelve una polilínea a su inicio. Deshacer elimina el último paso. C toma centro y radio. El diámetro ocupa todo el ancho. Para un diámetro de 20 mm utilice un radio de 10 mm."
+      ],
+      [
+        [
+          "Arco",
+          "Centro",
+          "Texto"
+        ],
+        "Para A elija inicio, segundo punto y final. Tres puntos colineales no pueden definir un arco. Siga las indicaciones para la opción central. T toma el punto de inserción, la altura del texto, el ángulo y el texto."
+      ],
+      [
+        [
+          "Tenue lineal.",
+          "Alineado tenue."
+        ],
+        "DLI toma dos puntos y una línea de dimensión situada encima o al lado de ellos. DAL mide la longitud real a lo largo de una pendiente. Verifique que el rectángulo indique 200 mm horizontalmente y 100 mm verticalmente."
+      ],
+      [
+        [
+          "Radio tenue.",
+          "Diámetro tenue.",
+          "Escala de dimensión",
+          "Altura del texto"
+        ],
+        "DRA muestra el radio y el diámetro DDI. Seleccione un arco o círculo y coloque la dimensión. Verifique la escala de dimensión y la altura del texto para etiquetas pequeñas. Vuelva a comprobar las dimensiones que pierden asociación."
+      ]
+    ]
+  },
+  {
+    "id": "modify",
+    "group": "Dibujo CAD gratuito",
+    "title": "Editar objetos",
+    "steps": [
+      [
+        [
+          "Mover",
+          "Copiar"
+        ],
+        "M se mueve y CO copia. Seleccione objetos, presione Entrar, elija puntos base y objetivo. Para copias, seleccione más destinos y finalice con Enter."
+      ],
+      [
+        [
+          "rotar",
+          "Escala"
+        ],
+        "RO gira una selección alrededor de un punto base en un ángulo. Escalas SC sobre la base. Utilice 2 para duplicar el tamaño o 0,5 para reducirlo a la mitad."
+      ],
+      [
+        [
+          "espejo",
+          "si",
+          "No"
+        ],
+        "MI utiliza dos puntos para el eje del espejo. En el mensaje de borrado de origen, Sí elimina el original y No conserva ambos."
+      ],
+      [
+        [
+          "compensación",
+          "Recortar"
+        ],
+        "Para O ingrese la distancia, el objeto y el lado. Un desplazamiento hacia adentro debe ajustarse al radio. TR elimina el segmento en el que hace clic entre las intersecciones. Las formas cerradas necesitan al menos dos intersecciones."
+      ],
+      [
+        [
+          "borrar",
+          "Borrar selección (Del)",
+          "Deshacer",
+          "Rehacer"
+        ],
+        "E o Del borran la selección. Ctrl+Z deshace y Ctrl+Y restaura. Verifique los bloqueos de capa si la selección falla. Vuelva a comprobar las dimensiones después de mover un agarre."
+      ]
+    ]
+  },
+  {
+    "id": "snap",
+    "group": "Dibujo CAD gratuito",
+    "title": "Ajuste y seguimiento",
+    "steps": [
+      [
+        [
+          "GRID",
+          "chasquido",
+          "Paso de cuadrícula",
+          "ORTHO"
+        ],
+        "F7 muestra la cuadrícula. F9 restringe puntos a su paso. F8 se restringe a horizontal o vertical. Primero verifique F8 si las líneas en ángulo están bloqueadas."
+      ],
+      [
+        [
+          "OSNAP",
+          "Tipos de ajuste",
+          "Punto final",
+          "punto medio",
+          "Centro",
+          "Intersección"
+        ],
+        "F3 habilita las referencias a objetos. Elija punto final, punto medio, centro del círculo o intersección en el menú adyacente. Haga clic una vez que aparezca el marcador deseado."
+      ],
+      [
+        [
+          "perpendicular",
+          "Cuadrante",
+          "tangente",
+          "Más cercano"
+        ],
+        "Perpendicular encuentra el pie perpendicular, cuadrante los cuatro puntos cardinales, tangente el punto de contacto en una curva y el punto más cercano al puntero."
+      ],
+      [
+        [
+          "POLAR",
+          "ángulo polar",
+          "OTRACK"
+        ],
+        "F10 rastrea incrementos de 15, 30, 45 o 90°. Con F11, haga una pausa sobre un punto de ajuste y luego muévase hacia la alineación horizontal o vertical."
+      ]
+    ]
+  },
+  {
+    "id": "holes",
+    "group": "Dibujo CAD gratuito",
+    "title": "Patrones de agujeros y coordenadas.",
+    "steps": [
+      [
+        [
+          "Disposición del agujero",
+          "Diámetro del agujero",
+          "Ø personalizado",
+          "soltero"
+        ],
+        "Con DELIK elija un perno o un diámetro personalizado. Haga clic en el centro para ver un solo agujero. En el rectángulo de ejemplo, use R para seleccionar la esquina inferior izquierda y luego escriba @20,20."
+      ],
+      [
+        [
+          "Cuadrícula",
+          "Filas",
+          "columnas",
+          "Espaciado X",
+          "Espaciado Y"
+        ],
+        "Pruebe con un rectángulo nuevo. Utilice 2 filas, 3 columnas, X 60, Y 40 y el primer centro 20,20 para seis centros. El espaciado negativo invierte la dirección."
+      ],
+      [
+        [
+          "Brida (PCD)",
+          "PCD (Ø)",
+          "contar",
+          "Ángulo inicial"
+        ],
+        "Establezca el diámetro del círculo primitivo, el recuento y el ángulo inicial, luego elija el centro. El diámetro del agujero y el diámetro del círculo primitivo son distintos."
+      ],
+      [
+        [
+          "A lo largo de una línea",
+          "contar",
+          "Distancia al borde",
+          "Finalizar (Esc)"
+        ],
+        "Para colocarlo a lo largo de una línea, ingrese el recuento y el margen final y luego seleccione una línea o polilínea. Los márgenes finales combinados deben encajar. Esc finaliza."
+      ],
+      [
+        [
+          "Establecer R",
+          "Automático",
+          "Números de agujeros y marca R en el dibujo.",
+          "ordenadas se atenúa",
+          "Tabla de agujeros (CSV)"
+        ],
+        "Elija R para cambiar el origen o restaurar la parte inferior izquierda automática. Mostrar etiquetas de agujeros. La acotación por ordenadas etiqueta cada X e Y distintas una vez. Descargue la tabla como CSV."
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "group": "Dibujo CAD gratuito",
+    "title": "Capas, secciones y 3D",
+    "steps": [
+      [
+        [
+          "capas",
+          "Nueva capa",
+          "Añadir",
+          "Capa actual (los nuevos objetos van aquí)",
+          "Nombre de capa",
+          "Color (haga clic: cambiar)"
+        ],
+        "Escriba un nombre de capa y agréguelo. Haga clic en su nombre para activarlo o haga doble clic para cambiarle el nombre. La muestra de color establece el color de la línea. La nueva geometría va a la capa actual y las dimensiones a su propia capa."
+      ],
+      [
+        [
+          "Visibles",
+          "Bloqueado (no seleccionable, no editable)",
+          "Eliminar capa vacía",
+          "capa"
+        ],
+        "El ojo alterna la visibilidad y el bloqueo evita las ediciones. Activa otra capa primero. Eliminar requiere una capa inactiva vacía distinta de 0. Reasigne objetos en el panel de selección."
+      ],
+      [
+        [
+          "Plano de trabajo",
+          "Arriba (plano)",
+          "Frente (alzado)",
+          "Lateral",
+          "Elevación",
+          "Espesor"
+        ],
+        "Elija XY superior, XZ frontal o lateral YZ. La elevación cambia la ubicación. Sin una sección, el bucle exterior se convierte en una placa del espesor de la capa y la forma interior en un agujero."
+      ],
+      [
+        [
+          "Perfil",
+          "Sección de caja",
+          "Pletina",
+          "tubo redondo",
+          "cuadrado sólido",
+          "Ronda sólida",
+          "Girar la sección 90°"
+        ],
+        "Una sección convierte una línea en un eje de barra. Elija caja, plano, tubo o barra maciza. El control de 90° gira la sección. Los arcos y círculos aparecen como curvas."
+      ],
+      [
+        [
+          "3D",
+          "isometrico",
+          "Planta",
+          "alzado",
+          "Lateral",
+          "Cerrar"
+        ],
+        "Arrastre para rotar en vista isométrica. Verifique la ubicación superior, frontal y lateral. Si está vacío, cierre el ciclo o asigne un perfil. Cambie 3D nuevamente para regresar."
+      ],
+      [
+        [
+          "Lista de cortes (CSV)",
+          "Longitud",
+          "Longitud del eje",
+          "Ángulos finales",
+          "Curva R"
+        ],
+        "En CSV, la longitud sigue el borde largo y la longitud del eje la línea central. Los ángulos hacen referencia al eje. 90° es un cuadrado y 45° una inglete de esquina. Se excluyen los márgenes de soldadura y aserrado."
+      ],
+      [
+        [
+          "Láser",
+          "cortar",
+          "marca",
+          "Ninguna",
+          "DXF láser"
+        ],
+        "Asigne corte, marca o apagado por capa. Laser DXF incluye cortes y marcas cerrados. Se omiten el texto y las dimensiones. Una los puntos finales y exporte nuevamente si se informan contornos abiertos."
+      ]
+    ]
+  },
+  {
+    "id": "licence",
+    "group": "Licencia y soporte",
+    "title": "Licencia, prueba y suscripción",
+    "steps": [
+      [
+        [
+          "Gratis",
+          "Prueba",
+          "Con licencia"
+        ],
+        "La insignia de licencia abre los detalles de la licencia. El uso gratuito cubre el diseño en pantalla y los archivos PDF con marcas de agua. Guardar, abrir proyectos y DXF, CSV o STL requieren una prueba o licencia."
+      ],
+      [
+        [
+          "Prueba gratis de 14 días sin tarjeta",
+          "Cerrar"
+        ],
+        "Hay una prueba disponible por cuenta de Google. Consulta la fecha de finalización. Si se produce un error de almacenamiento, libere espacio y seleccione Reintentar."
+      ],
+      [
+        [
+          "Código de licencia",
+          "Aplicar código"
+        ],
+        "Pega el código completo y aplica. Verificar estado y vigencia. Para códigos caducados o rechazados, comuníquese con el soporte sin compartir el código."
+      ],
+      [
+        [
+          "Suscripción mensual",
+          "Suscripción anual",
+          "Suscripción mensual / Suscripción anual",
+          "Condiciones y privacidad"
+        ],
+        "Los botones mensuales y anuales abren el proceso de pago para el período seleccionado. Guarde el trabajo actual antes de salir. Periodo de revisión, total y plazos. Vuelva a verificar las dimensiones actuales si regresa de un pago cancelado."
+      ],
+      [
+        [
+          "Gestionar suscripción"
+        ],
+        "Si la verificación falla, elija Reintentar en la misma pestaña antes de realizar otro pago. Póngase en contacto con el soporte si persiste. Gestiona una suscripción activa para ver facturas, cambiar tarjetas o cancelar."
+      ],
+      [
+        [
+          "Con licencia",
+          "Prueba",
+          "Código de licencia"
+        ],
+        "Después de la activación, vuelva a abrir en el mismo perfil del navegador. Si la licencia no regresa, verifique la conectividad y los permisos de almacenamiento del navegador. Haga una copia de seguridad de los archivos antes de borrar los datos del sitio."
+      ]
+    ]
+  },
+  {
+    "id": "help",
+    "group": "Licencia y soporte",
+    "title": "Informar un problema y límites de documentos",
+    "steps": [
+      [
+        [
+          "Acerca de",
+          "Versión",
+          "Comprobado para este producto",
+          "No comprobado"
+        ],
+        "Abra Acerca de en la parte superior. El alcance varía según el producto. Se excluyen los cálculos de resistencia mecánica, tamaño de soldadura y anclaje. Obtenga una verificación profesional antes de la fabricación incluso si se aprueban las comprobaciones."
+      ],
+      [
+        [
+          "Condiciones de uso y venta.",
+          "Política de privacidad",
+          "Informar de un error / sugerencia"
+        ],
+        "Términos y privacidad abren textos separados. Para obtener soporte, observe el producto, la versión, las dimensiones, los pasos y la advertencia exacta. Ocultar los datos del cliente. Utilice el botón de informe o contact@ozerlabs.com."
+      ]
+    ]
+  },
+  {
+    "id": "display",
+    "group": "Problemas de visualización",
+    "title": "La vista 3D da saltos o el suelo se ve negro",
+    "steps": [
+      [
+        [
+          "Abrir, guardar y deshacer"
+        ],
+        "Guarde su trabajo. En la versión gratuita, al recargar la página puede perder dibujos sin guardar. Un PDF no permite recuperar un proyecto editable."
+      ],
+      [
+        [
+          "Navegación 3D y medición punto a punto"
+        ],
+        "Pause las tareas pesadas. Oculte las cotas y las soldaduras y gire el modelo. Vuelva a mostrarlas para revisar los detalles."
+      ],
+      [
+        [
+          "Informar un problema y límites de documentos"
+        ],
+        "Si el suelo sigue negro, vuelva a abrir el proyecto guardado. Revise las medidas y el código del documento. Oculte los datos del cliente antes de informar del problema."
+      ]
+    ]
+  }
+]

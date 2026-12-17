@@ -1,4 +1,4 @@
-const normal = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll('ı', 'i').replace(/[^a-z0-9]+/g, ' ').trim()
+const normal = s => s.toLowerCase().normalize('NFKC').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll('ı', 'i').normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim()
 
 // Common workshop vocabulary, including inflected Turkish and plural forms.
 // Canonical tokens are internal only. Display the actual labels in results.
@@ -46,7 +46,7 @@ function index(book) {
 export function chapterLinks(book, query) {
   const tokens = [...new Set(words(query))]
   if (!tokens.length) return book.map(({id, title, group}) => ({id, title, group}))
-  const matches = (list, t) => list.some(w => w === t || (t.length >= 3 && w.startsWith(t)))
+  const matches = (list, t) => list.some(w => w === t || (t.length >= 3 && w.startsWith(t)) || (/[\p{Script=Han}\p{Script=Katakana}\p{Script=Hiragana}\p{Script=Hangul}]/u.test(t) && w.includes(t)))
   const ranked = []
   for (const { id, title, group, heading, tags, groupTerms, items } of index(book)) {
     const inHeading = t => matches(heading, t) || matches(tags, t)
@@ -66,7 +66,7 @@ export function chapterLinks(book, query) {
     // A named product takes precedence over a shared control, such as a post.
     const topic = {stairs: 'stairs', missing: 'missing', slope: 'angle', ferforje: 'iron', posts: 'post'}[id]
     const weight = topic === 'post' ? 8 : 20
-    const score = hits * 12 + best + (tokens.includes(topic) ? weight : 0)
+    const score = (normal(title) === normal(query) ? 1000 : 0) + hits * 12 + best + (tokens.includes(topic) ? weight : 0)
     ranked.push({id, group, title, score, exact: hits === tokens.length || relevant.length > 0, relevant})
   }
   const exact = ranked.filter(c => c.exact)

@@ -4,8 +4,12 @@ import { posts, CAD_GUIDE } from '../src/content/blog.js'
 
 const guide = posts.find(p => p.slug === CAD_GUIDE)
 let reference
-for (const lang of ['tr', 'en', 'fr']) {
-  assert.ok(guide[lang].title && guide[lang].excerpt)
+const languages = JSON.parse(await readFile(new URL('../src/content/cadGuide/interface.json', import.meta.url), 'utf8'))
+assert.equal(Object.keys(languages).length, 16)
+for (const lang of Object.keys(languages)) {
+  if (guide[lang]) assert.ok(guide[lang].title && guide[lang].excerpt)
+  assert.equal(languages[lang].strings.length, 24)
+  await access(new URL('../public/cad/flags/' + lang + '.svg', import.meta.url))
   const file = new URL('../src/content/cadGuide/' + lang + '.json', import.meta.url)
   const book = JSON.parse(await readFile(file, 'utf8'))
   const outline = book.map(c => [c.id, c.image, c.steps.map(([labels]) => labels.length)])

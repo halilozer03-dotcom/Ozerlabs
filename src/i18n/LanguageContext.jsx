@@ -92,7 +92,7 @@ const COUNTRY_LANG = {
 function guideLang() {
   if (!/^\/blog\/ozerlabs-cad-guide\/?$/.test(window.location.pathname)) return null
   const code = new URLSearchParams(window.location.search).get('lang')
-  return ['tr', 'en', 'fr'].includes(code) ? code : null
+  return SUPPORTED.includes(code) ? code : ['hi', 'nl'].includes(code) ? 'en' : null
 }
 
 function okuSecim() {
@@ -146,8 +146,9 @@ export function LanguageProvider({ children }) {
     if (!SUPPORTED.includes(code)) return
     if (guideLang()) {
       const url = new URL(window.location.href)
-      url.searchParams.delete('lang')
+      url.searchParams.set('lang', code)
       window.history.replaceState(window.history.state, '', url)
+      window.dispatchEvent(new PopStateEvent('popstate', { state: window.history.state }))
     }
     try {
       window.localStorage.setItem(STORAGE_KEY, code)

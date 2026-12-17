@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "start",
+    "group": "Aan de slag",
+    "title": "Maak uw eerste project",
+    "steps": [
+      [
+        [
+          "Producten",
+          "Balkonbalustrade"
+        ],
+        "Klik op ▾ naast de productnaam. Kies in de railinggroep voor een balkonreling. Klik buiten of druk op Esc om het menu te sluiten."
+      ],
+      [
+        [
+          "Maten invoeren",
+          "Breedte (buitenkanten van de staanders)"
+        ],
+        "Kies Dimensies invoeren om het eerste veld de focus te geven. Tijdens een rechte traparm typt u 2400 en verlaat u het veld. Dit stelt 2,4 meter in millimeters in. Controleer de buitenvlakken van de eindstijlen in vooraanzicht."
+      ],
+      [
+        [
+          "Controle",
+          "Uitvoer"
+        ],
+        "Druk op de statusbadge. Bekijk waarschuwingen en vul ontbrekende gegevens aan. Uitvoer bevat het fabricagepakket en de exports die beschikbaar zijn voor dit model."
+      ],
+      [
+        [
+          "zaaglijst",
+          "Aantallen / Offerte"
+        ],
+        "Controleer de stuklengtes en -aantallen en vergelijk vervolgens de voorraadvereisten en -kosten. Controleer prijzen voordat u een klantofferte maakt."
+      ],
+      [
+        [
+          "Sluiten",
+          "Taal"
+        ],
+        "× wijst de inleidende tip af. De talenlijst verandert de interface. Controleer de offerte- en fabricagedocumenttalen afzonderlijk."
+      ]
+    ],
+    "image": "main"
+  },
+  {
+    "id": "mobile",
+    "group": "Aan de slag",
+    "title": "Waar zijn de tabbladen op een telefoon?",
+    "steps": [
+      [
+        [
+          "Producten",
+          "CAD"
+        ],
+        "Tik op de productnaam onder het model. Selecteer de taak. Plaatbuigen valt in de laatste groep en vrij tekenen valt onder CAD. Gebruik Volledig scherm om het model te vergroten."
+      ],
+      [
+        [
+          "Werkplaatsdossier",
+          "Offerte maken"
+        ],
+        "Tik op de status om de checklist te bekijken. Open Offerte maken om de klant en de prijs in te voeren. Downloaden blijft onderaan staan. Meer tools onthullen project- en weergavebesturingselementen."
+      ],
+      [
+        [
+          "Controle",
+          "Uitvoer",
+          "zaaglijst",
+          "Aantallen / Offerte"
+        ],
+        "Op het bureaublad focus je op een tabblad in het rechterpaneel. Beweeg met de pijltjes naar links en rechts. Home selecteert het eerste tabblad en Beëindigt het laatste."
+      ]
+    ],
+    "image": "mobile"
+  },
+  {
+    "id": "project",
+    "group": "Aan de slag",
+    "title": "Openen, opslaan en ongedaan maken",
+    "steps": [
+      [
+        [
+          "Meer opties",
+          "Opslaan",
+          "Openen"
+        ],
+        "Open eerst Meer tools. Ctrl+S slaat het productproject op als .cims.json. Ctrl+O opent het. Als de standaardwaarden zijn vervangen, vergelijk dan de genoemde velden met uw metingen."
+      ],
+      [
+        [
+          "Projecten",
+          "Deze opdracht in de lijst opslaan",
+          "Opdracht in de lijst bijwerken"
+        ],
+        "De lijst hoort bij deze browser. Voeg een item toe of open er een en update deze. Breng een afzonderlijk bestand over om verder te gaan op een ander apparaat. Opslaan in bestand als browseropslag mislukt."
+      ],
+      [
+        [
+          "Uit de lijst verwijderen",
+          "Standaard herstellen"
+        ],
+        "Verwijderen verwijdert een lokaal item na bevestiging. Reset herstelt de afmetingen en productiegegevens van het actieve product. Bewaar eerst een aparte kopie."
+      ],
+      [
+        [
+          "Ongedaan maken (Ctrl+Z)",
+          "Opnieuw (Ctrl+Y)"
+        ],
+        "Maak de laatste bewerking ongedaan of herstel een ongedaan gemaakte stap. Een gedimde pijl betekent dat er geen stap meer in die richting staat."
+      ]
+    ]
+  },
+  {
+    "id": "settings",
+    "group": "Aan de slag",
+    "title": "Afmetingen, presets en kleuren",
+    "steps": [
+      [
+        [
+          "Geavanceerde instellingen",
+          "Model (kant-en-klaar ontwerp)",
+          "Toon alles",
+          "Verbergen"
+        ],
+        "Vouw de geavanceerde velden uit. Met Alles weergeven wordt de lijst met voorinstellingen geopend en met Verbergen wordt deze samengevouwen. Sommige velden vereisen eerst een bepaald materiaal, montage of vulling."
+      ],
+      [
+        [
+          "Dit kiezen",
+          "Gekozen",
+          "Sluiten"
+        ],
+        "Klik op een afbeelding om deze te vergroten. Klik op de naam of bevestig in het voorbeeld om de instellingen toe te passen. Controleer de selectiemarkering en herziene afmetingen. Sluiten sluit het voorbeeld af."
+      ],
+      [
+        [
+          "Meer opties",
+          "Opdracht:",
+          "Toepassen"
+        ],
+        "Open eerst Meer tools. Probeer “breedte 2200” en pas toe. Lees de geaccepteerde waarde terug. Als bewerken niet mogelijk is, kies dan eerst het betreffende model. Plaatbuigen en CAD-tekenen hebben hun eigen opdrachten."
+      ],
+      [
+        [
+          "Vierkante koker",
+          "Rechthoekige koker",
+          "Platstaal",
+          "Ronde buis",
+          "Vormprofiel",
+          "Wanddikte (mm)"
+        ],
+        "Kies de sectiefamilie en vervolgens de externe grootte. Bij 40×20×2 holle profielen is de wand 2 mm. Controleer hoe breedte en diepte op het scherm zijn georiënteerd."
+      ],
+      [
+        [
+          "Afwerking",
+          "Kies uit de RAL-grafiek",
+          "Alle",
+          "Toepassen"
+        ],
+        "Kies een staal of filter het diagram op kleurfamilie. Alles wist het filter. Probeer 7016 of #383d42 in het codevak. Breng aan en controleer de kleur. Schermkleuren zijn bij benadering."
+      ],
+      [
+        [
+          "Kleur trede / rooster",
+          "Kleur dakpaneel"
+        ],
+        "Stel de kleuren van traproosters of pergola-sandwichpanelen onafhankelijk van het frame in. Documenteer de daadwerkelijke afwerking afzonderlijk."
+      ]
+    ],
+    "image": "types"
+  },
+  {
+    "id": "view",
+    "group": "Aan de slag",
+    "title": "3D-navigatie en punt-tot-punt-meting",
+    "steps": [
+      [
+        [
+          "3D",
+          "vooraanzicht",
+          "Achter",
+          "Boven",
+          "Zij"
+        ],
+        "Sleep naar een baan in 3D. Controleer de symmetrie van voor en achter, indeling van boven en projectie of helling vanaf de zijkant. Zoom met het wiel of knijp."
+      ],
+      [
+        [
+          "⤢ Passend",
+          "⛶ Volledig scherm",
+          "Sluiten",
+          "Opnieuw proberen"
+        ],
+        "Pas het aan of dubbelklik om het model in te kaderen. Volledig scherm vergroot de weergave en Sluiten herstelt het paneel. Opnieuw proberen laadt een mislukte weergave opnieuw."
+      ],
+      [
+        [
+          "Maatvoering",
+          "Lassen",
+          "Realistisch"
+        ],
+        "Schakel afmetingen in. Klik op een ondersteund onderdeel om het te inspecteren en klik nogmaals om het te sluiten. Lassen geeft naden weer. De realistische modus verbergt contouren en het grondraster."
+      ],
+      [
+        [
+          "📏 Meten"
+        ],
+        "Bekijk de snapmarkering voor hoek □, middelpunt △, rand ⧖ of vlak ×. Klik op twee punten. Esc wist de meting. Klik nogmaals om opnieuw te beginnen. Schakel Meten uit om normaal te selecteren."
+      ]
+    ]
+  },
+  {
+    "id": "stairs",
+    "group": "Veelgestelde vragen",
+    "title": "Hoe bouw ik een trap?",
+    "steps": [
+      [
+        [
+          "Producten",
+          "Constructies",
+          "Trap"
+        ],
+        "Open het productmenu en selecteer Trap onder Constructies. Alleen al voor een schuine balustrade gebruikt u het hellingsveld balkonleuning."
+      ],
+      [
+        [
+          "Verdiepingshoogte (totaal)",
+          "Max. optrede"
+        ],
+        "Voer in de linkerinstellingen de verdiepingshoogte en de maximale stijghoogte in. In het app-voorbeeld geven 3432 mm en 156 mm 22 stootborden. Een stijgleiding is een verticale verhoging."
+      ],
+      [
+        [
+          "Aantrede (diepte)",
+          "Netto trapbreedte (tussen trapbomen)"
+        ],
+        "In dit voorbeeld is de horizontale gang 280 mm en de vrije breedte tussen de dragers 1500 mm. Lees de daadwerkelijke stijging in de samenvatting. Vervang deze demonstratiewaarden door uw metingen."
+      ],
+      [
+        [
+          "U-trap met tussenbordes (2 trappen)",
+          "Draairichting (oplopend vanaf onderste trap)",
+          "Optreden onderste trap"
+        ],
+        "Schakel de U-bocht uit voor een rechte trap. Schakel deze in voor twee traparmen en kies de draairichting bij het oplopen. Verdeel 22 optredes gelijkmatig over de traparmen, 11 per arm. De onderste traparm heeft 10 aantredes × 280 mm = 2800 mm."
+      ],
+      [
+        [
+          "Diepte tussenbordes",
+          "Afstand tussen trappen (trapgat)"
+        ],
+        "In het voorbeeld wordt een landingsdiepte van 1450 mm en een opening van 130 mm tussen de traparm gebruikt. Het binnenste railgedeelte kan de minimale opening wijzigen. Verlaat het veld en controleer de geaccepteerde waarde."
+      ],
+      [
+        [
+          "Uitstapbordes boven (1e verdieping)",
+          "Bordesdiepte (in looprichting)",
+          "Bordesbreedte",
+          "Gebouwdeur / uitgangsrand"
+        ],
+        "Schakel indien nodig het bovenste platform in. Voer de diepte in langs de traparm, stel de breedte in en selecteer de uitgangsrand die naar de deur is gericht. Controleer de opening in bovenaanzicht."
+      ],
+      [
+        [
+          "Hoogte trapboomplaat",
+          "Dikte trede / rooster",
+          "Kolomprofiel (vierkant)"
+        ],
+        "Stel de stringerdiepte, de profieldikte en het structurele kolomgedeelte afzonderlijk in. Kolomselectie laat de relingpalen ongewijzigd."
+      ],
+      [
+        [
+          "Balustradehoogte",
+          "Profiel balustradestaander",
+          "Afstand balustradestaanders (max.)",
+          "Spijlopening balustrade (max.)"
+        ],
+        "Stel de hekhoogte, het paalgedeelte, de maximale paalafstand en de opvulspleet in. Vouw geavanceerde instellingen voor afstand uit. Vink het vakje Leuningen aan. Ga verder met de looptest en controle op ontbrekende materialen."
+      ],
+      [
+        [
+          "Controle",
+          "Balustrades",
+          "zaaglijst",
+          "Volledig dossier"
+        ],
+        "Afwerken in bovenaanzicht. Controleer of de landingsbochten de juiste kant op gaan en of alle sectievakken zijn aangevinkt. Vergelijk de traparm-, landings- en bewakingscodes in de kniplijst met het volledige fabricagepakket."
+      ]
+    ],
+    "image": "guide-stairs"
+  },
+  {
+    "id": "posts",
+    "group": "Veelgestelde vragen",
+    "title": "Waar zijn de balkonleuningpalen?",
+    "steps": [
+      [
+        [
+          "Balustrades",
+          "Balkonbalustrade",
+          "Maten invoeren"
+        ],
+        "Selecteer Balkonleuning in het productmenu. Afmetingen invoeren brengt u naar de breedte."
+      ],
+      [
+        [
+          "Staanders instellen",
+          "Paalprofiel"
+        ],
+        "Selecteer Berichtinstellingen om naar de profiellijst te gaan. Kies voor een vierkante of rechthoekige buis, platte staaf of ronde buis. Op desktop kunt u ook op een bericht in het model klikken."
+      ],
+      [
+        [
+          "Wanddikte (mm)",
+          "Leuningprofiel",
+          "Vulspijlprofiel"
+        ],
+        "Probeer een hol profiel van 40×40. Voer de werkelijke wanddikte in, indien aangeboden. Stevige appartementen hebben geen muurwaarde nodig. De leuning loopt over de bovenkant en opvulbalken nemen de ruimte tussen de palen in beslag."
+      ],
+      [
+        [
+          "Staanderafstand (max.)",
+          "Spijlopening (max.)"
+        ],
+        "Voer de maximale afstand in in plaats van een aantal berichten. Probeer een lengte van 3000 mm en een maximale tussenruimte van 1200 mm. Verklein deze terwijl u de lengte vasthoudt en controleer de assen in vooraanzicht. Modulegrenzen kunnen berichten toevoegen. De spijlafstand past de vulling aan."
+      ],
+      [
+        [
+          "zaaglijst",
+          "Profiel",
+          "Aantal"
+        ],
+        "Controleer de secties en tellingen op de berichtrijen. Vergelijk ook oriëntatie. 40×20 en 20×40 hebben bijvoorbeeld verschillende manieren. Als een sectie ontbreekt, vermijd dan het uitgeven van een bijna-match voor fabricage."
+      ],
+      [
+        [
+          "Opgeslagen project (oud)",
+          "Profiel balustradestaander",
+          "Glasstaander (rvs-buis)"
+        ],
+        "Een verouderde sectie verschijnt mogelijk alleen bij het openen van een ouder bestand. Sla een kopie op voordat u overschakelt als de sectie afwezig is in de huidige lijst. Voor glas kiest u voor het paalsysteem. Zoek voor trappen naar wachtposten."
+      ]
+    ],
+    "image": "guide-posts"
+  },
+  {
+    "id": "ferforje",
+    "group": "Veelgestelde vragen",
+    "title": "Hoe kies ik smeedijzeren palen en motieven?",
+    "steps": [
+      [
+        [
+          "Smeedijzeren balustrade",
+          "Model (kant-en-klaar ontwerp)",
+          "Gemonteerd op"
+        ],
+        "Open de relinggroep en selecteer smeedijzer. Kies een voorinstelling en controleer de plaat- of lage muursteun. Controleer de helling op een trapleuning. Bekijk secties nadat u de voorinstellingen hebt gewijzigd."
+      ],
+      [
+        [
+          "Staanders instellen",
+          "Paalprofiel",
+          "Staanderafstand (max.)"
+        ],
+        "Open de berichtinstellingen, kies de sectie en stel de maximale afstand in. Controleer de richting van de buis en de wanddikte en inspecteer vervolgens de palenrij in de kniplijst."
+      ],
+      [
+        [
+          "Smeedijzeren sierspijl",
+          "Zoals opgeslagen (aantal per vak)",
+          "Dichtheid decoratieve balken (ornamenten per m²)"
+        ],
+        "Kies een versierde balk en de beschikbare telmethode. In oudere bestanden wordt het aantal per bay herhaald tussen berichten. Op oppervlakte gebaseerde tellingen variëren afhankelijk van het oppervlak. Bekijk de distributie vanaf de voorkant."
+      ],
+      [
+        [
+          "Bolkap (eind- en hoekstaanders)",
+          "Geen",
+          "Bol met huls (Déco Fer Forgé, gelast)"
+        ],
+        "Schakel de balknop om. Het zit aan het uiteinde boven de leuning en op de paal in een hoek."
+      ],
+      [
+        [
+          "Smeedijzeren tussenornament (tussen twee spijlen)",
+          "Tussenornamenten per vak",
+          "Smeedijzeren fries (onder de bovenregel)"
+        ],
+        "Stel het tussenmotief, de tel en het bovenste fries apart in. Als S scrolt met een frieze-trigger-conceptstatus, lees dan de openingswaarschuwing onder controles. Verander het motief en controleer opnieuw."
+      ],
+      [
+        [
+          "Trapafgang — spijl met dubbel-hartvoluut",
+          "Balkonbalustrade — S-voluut + fries",
+          "Balkonbalustrade — één rechte, één golvende spijl",
+          "Balkonbalustrade — twee rechte, één golvende spijl",
+          "Balkonbalustrade — spijl met S-voluut",
+          "Op muur — vaasspijl"
+        ],
+        "De voorinstelling van de trap toont een helling, het S-patroon een fries, de twee golvende patronen verschillende rechte staafherhalingen, de grote krul een erkermotief en de vaas een muursteun. Controleer de muur en helling opnieuw na elke voorinstelling."
+      ]
+    ]
+  },
+  {
+    "id": "missing",
+    "group": "Veelgestelde vragen",
+    "title": "Ontbreken er materialen of onderdelen?",
+    "steps": [
+      [
+        [
+          "Controle",
+          "Problemen die moeten worden opgelost",
+          "Ontbrekende gegevens"
+        ],
+        "Gebruik de statusbadge om cheques te openen. Inspecteer eerst de correcties en daarna de ontbrekende informatie. Noteer de naam en de afmeting van het onderdeel. Als het model mislukt, blijven sommige uitgangen uitgeschakeld totdat u de invoer corrigeert."
+      ],
+      [
+        [
+          "Wanddiktes",
+          "Geproduceerde dikten (EN 10219):"
+        ],
+        "Als dit paneel verschijnt, controleer dan de holle wanden. Klik op een vermelde staaldikte. Als u nogmaals klikt, wordt de expliciete keuze gewist. Controleer de voorgestelde standaard in een leeg veld. Ongeldige invoer kan worden teruggedraaid."
+      ],
+      [
+        [
+          "zaaglijst",
+          "Gezaagde / bewerkte onderdelen",
+          "Inkoopdelen / bestelling",
+          "Lassenlijst"
+        ],
+        "Inspecteer gesneden onderdelen, gekochte artikelen en het lasschema, indien aanwezig. Vergelijk merken of codes, locaties, aantallen en bestelstatus. Keer terug naar de productinstellingen voor ontbrekende selecties of niet-geverifieerde lengtes."
+      ],
+      [
+        [
+          "… artikelen niet inbegrepen",
+          "Offerteoverzicht",
+          "Inkoop"
+        ],
+        "Vergelijk uitgesloten artikelen met het aankooppakket. Glas, beslag en ingekochte producten kosten nog steeds geld. Voeg ontbrekende prijzen toe als prijsopgaveregels. Tel de beschikbare voorraad apart. De app inventariseert niet."
+      ],
+      [
+        [
+          "Softwarecontroles geslaagd",
+          "Over",
+          "Niet gecontroleerd"
+        ],
+        "Vouw geslaagde controles uit. Lees niet-aangevinkte items onder Info. Vink bij ontbrekende traponderdelen ook de vakjes aan. Vergelijk document-ID en revisie. Zorg voor een professionele beoordeling vóór de fabricage."
+      ]
+    ]
+  },
+  {
+    "id": "slope",
+    "group": "Railing- en glasprojecten",
+    "title": "Hoe maak ik een schuine balkonleuning?",
+    "steps": [
+      [
+        [
+          "Balkonbalustrade",
+          "Plattegrondvorm"
+        ],
+        "Identificeer het aanzicht dat de hoek weergeeft. Gebruik Recht voor één stijgende loop, L of U voor een vlakke reling die in bovenaanzicht draait en Aangepast voor gecombineerde hellingen."
+      ],
+      [
+        [
+          "Recht",
+          "Hellingshoek (trap, richting +/−)",
+          "Horizontale traplengte (neuslijn: ondervloer tot bordesrand)"
+        ],
+        "Selecteer Recht en voer een helling van 32° in. Het breedteveld wordt horizontaal uitgevoerd. Voer 3000 in. Probeer een hoogte van 1000 mm. Meet horizontaal vanaf de benedenverdieping tot aan de overloopneus. Houd de schuine leuninglengte apart."
+      ],
+      [
+        [
+          "vooraanzicht",
+          "Hoogte",
+          "Maatvoering"
+        ],
+        "Inspecteer de stijging in vooraanzicht. Probeer −32 voor de tegenovergestelde richting. Rechte stukken accepteren ±45°. Bij een helling van nul overspant de breedte opnieuw de buitenste paalvlakken. Stel de hoogte in en controleer het maatreferentieniveau."
+      ],
+      [
+        [
+          "L (één hoek)",
+          "Breedte (buitenkanten van de staanders)",
+          "Laatste zijde (buitenwerks)",
+          "Draairichting hoek"
+        ],
+        "Voor een niveau L voert u 3000 breedte en 1200 laatste zijde in. Kies rechts of links. Controleer de hoek van 90° en de handigheid van bovenaf. Het hellingsvak verdwijnt in deze modus."
+      ],
+      [
+        [
+          "U (twee hoeken)",
+          "Eerste zijde (buitenwerks)",
+          "Breedte (buitenkanten van de staanders)",
+          "Laatste zijde (buitenwerks)"
+        ],
+        "Voor een U voert u 2000, 4000, 2000 in de volgorde in. De eerste en laatste zijde vormen de rendementen. Controleer de buitenafmetingen op de plattegrond. Controleer bij een recht model tussen muren ook de projectie van de voetplaat."
+      ],
+      [
+        [
+          "Vrije plattegrond",
+          "Plattegrond (mm, R/L draai, @hoek helling)"
+        ],
+        "2000 R 4000 R 2000 geeft twee bochten naar rechts. 3000@32 L 1200 L 3000@32 verbindt twee hellingen met een vlakke bordes. Voor hellende plannen zijn de lengtes as-tot-as en bevindt de loopzijde zich aan de rechterkant naarmate u verder komt."
+      ],
+      [
+        [
+          "Plattegrond (mm, R/L draai, @hoek helling)",
+          "Boven"
+        ],
+        "R en L draaien 90° in bovenaanzicht. @32 specificeert de verticale helling en kan geen hoek van 32° creëren. Begin en eindig met een lengte. Plaats 300–20.000 mm tussen de windingen. Los invoerfouten op voordat u op de weergave vertrouwt."
+      ],
+      [
+        [
+          "Voetplaatverbinding",
+          "Vorm voetflens",
+          "Platstaal moduleverbinding"
+        ],
+        "Selecteer de montagepositie. Stel, indien beschikbaar, de vorm van de basisplaat en de verbinding vlak in. Controleer de berichtafstand in de geavanceerde instellingen. Controleer de palen die zich het dichtst bij elke hoek van het model bevinden."
+      ],
+      [
+        [
+          "Leuningprofiel",
+          "Ligging leuning (rechthoekig profiel)",
+          "Positie leuning (t.o.v. staander)"
+        ],
+        "Kies het leuninggedeelte. Vergelijk platte en rechtopstaande rechthoekige profielen. Uitlijning verschijnt wanneer de diepte van de leuning en de paal verschillend is. Controleer de binnenrand van bovenaf."
+      ],
+      [
+        [
+          "Hoek-/vloerovergangsvoegdetails",
+          "Download CSV (gezamenlijke gegevens)",
+          "Download DXF (gezamenlijke detailtekening)"
+        ],
+        "In Uitgangen kunt u de verbindingsdetails inspecteren. Vergelijk inkomende en uitgaande hellingen, hoekelementen en eindsneden met onderdeellabels. CSV geeft de tabel en DXF de tekening. Los controlewaarschuwingen op en sla de revisie op."
+      ],
+      [
+        [
+          "Voetplaatverbinding",
+          "Bovenop (op de vloer)",
+          "Zijkant (vloerrand / trapboom)",
+          "Ingestort (in beton)"
+        ],
+        "Kijk boven de plaat voor montage aan de bovenzijde en aan de rand voor montage aan de zijkant. Maak voor de inbedding onderscheid tussen zichtbare en verborgen lengtes. Noteer het montagetype bij het vergelijken van geplateerde en ingebedde sneden."
+      ]
+    ],
+    "image": "guide-slope"
+  },
+  {
+    "id": "well",
+    "group": "Railing- en glasprojecten",
+    "title": "Een reling over meerdere verdiepingen",
+    "steps": [
+      [
+        [
+          "Trappenhuis over meerdere verdiepingen",
+          "Verbonden verdiepingen (incl. begane grond)",
+          "Verdiepingshoogte"
+        ],
+        "Kies voor het plan met meerdere verdiepingen in balustrades. Voer 3 niveaus en 2800 mm in. Het maaiveld telt mee, waardoor er twee verdiepingsovergangen ontstaan. Gebruik Staircase voor de complete draagtrap."
+      ],
+      [
+        [
+          "Optrede",
+          "Aantrede",
+          "Breedte trapgat"
+        ],
+        "Probeer een stijging van 175 mm, een stijging van 280 mm en een putbreedte van 1000 mm. Vergelijk de werkelijke stijging, stappen per traparm, hoek en lengte in het overzicht. Inspecteer hoeken en bordes van voren en van boven."
+      ]
+    ]
+  },
+  {
+    "id": "aluminium",
+    "group": "Railing- en glasprojecten",
+    "title": "Aluminium balustrade en vulling",
+    "steps": [
+      [
+        [
+          "Aluminium balustrade",
+          "Model (kant-en-klaar ontwerp)",
+          "Plattegrondvorm"
+        ],
+        "Creëer een rechte doorgang van 2400 mm onder aluminium. Vergelijk twee presets met dezelfde lengte. De postlijst biedt aluminiumprofielen die specifiek zijn voor dit product."
+      ],
+      [
+        [
+          "Voetplaatverbinding",
+          "Leuningprofiel",
+          "Vulspijlprofiel"
+        ],
+        "Set montage, leuning en vulling. Horizontale stangen of kabels kunnen de optie voor volledige platen verbergen. Controleer de invulrichting in de weergave en secties in de zaaglijst."
+      ],
+      [
+        [
+          "Plaatpaneel over de volle hoogte (geen spijlen)",
+          "Hoogte onderste plaatpaneel (0 = geen)",
+          "Patroon plaatpaneel (lasersnijden)"
+        ],
+        "Voor een lagere plaat schakelt u de volledige hoogte uit en voert u een positieve hoogte in. Volledige hoogte verwijdert staven. Kies een patroon. Het bladformaat vereist mogelijk dichtere berichten. Controleer de hoeveelheden en start opnieuw."
+      ]
+    ]
+  },
+  {
+    "id": "glass",
+    "group": "Railing- en glasprojecten",
+    "title": "Glazen balustrade en bestelbestanden",
+    "steps": [
+      [
+        [
+          "Glazen balustrade",
+          "Bevestigingssysteem",
+          "U-voetprofiel (ingelaten)",
+          "Puntbevestiging (spider)",
+          "Met staanders: rvs-staander + glasklem",
+          "Stalen frame: vierkante koker + glasklem"
+        ],
+        "Begin met een recht stuk van 3000 mm. Kies voor een goot, puntbevestiging, paal of stalen frame. Controleer de deelvensterverdelingen en de nieuwe beschikbare velden na elke wijziging."
+      ],
+      [
+        [
+          "Voetprofiel",
+          "Glasstaander (rvs-buis)",
+          "Frameprofiel (vierkante stalen koker)",
+          "Uiteinde tegen de muur",
+          "Framemontage"
+        ],
+        "Voor kanalen selecteert u het basisprofiel. Voor berichten selecteer je de tube. Voor frames stelt u de sectie, de uiteinden die een muur raken en de montagemethode in. Bevestig de muurzijde van bovenaf."
+      ],
+      [
+        [
+          "Glassoort",
+          "Glaskleur",
+          "Leuningprofiel"
+        ],
+        "Kies samenstelling, tint en bovenrail indien beschikbaar. Klik op een deelvenster om de ID, randtoelagen en openingen ervan te lezen. Controleer ook hoekcoördinaten en hoeken voor schuine ruiten."
+      ],
+      [
+        [
+          "Bevestigingsproduct",
+          "Bevestigingsproduct",
+          "Ondergrond (waar de bevestiging wordt geschroefd)",
+          "Gebruik",
+          "Ankerproduct"
+        ],
+        "Vergelijk het vermelde product, substraat en gebruik met de daadwerkelijke documentatie. Bekijk de ankerplaatsselectie en incompatibiliteitswaarschuwingen. Tijdelijke aanduidingswaarden zijn onvoldoende om te bestellen."
+      ],
+      [
+        [
+          "Fabrikantcode van het bevestigingsproduct (zoals op het blad)",
+          "Ankerproduct: fabrikant + naam + maat (bijv. fischer RM II 10 + RG M10 × 130)",
+          "Gat in glas Ø",
+          "Boorgat beton Ø",
+          "Boordiepte",
+          "Verankeringsdiepte",
+          "Aanhaalmoment"
+        ],
+        "Voor handmatige invoer vouwt u geavanceerde instellingen uit. Noteer productcode, anker-, glas- en betongaten, boor- en inbeddingsdieptes en aanhaalmomenten afzonderlijk. Controleer dit aan de hand van het goedgekeurde gegevensblad. Handmatige invoer blijft een concept."
+      ],
+      [
+        [
+          "Glasbestelling",
+          "Indeling",
+          "Glaslijst CSV",
+          "Glassnijden DXF"
+        ],
+        "Open de glasbestelling onder Uitvoer. Zorg ervoor dat de lay-out en paneel-ID's overeenkomen. Vergelijk gaten vanaf de 0,0-oorsprong linksonder. Download de lijst als CSV en contouren als DXF. Houd bestellingen met ontbrekende diameters of producten vast."
+      ]
+    ]
+  },
+  {
+    "id": "door",
+    "group": "Ingangen, ramen en hekken",
+    "title": "Dubbele deuren",
+    "steps": [
+      [
+        [
+          "Deur / Poort",
+          "Deurtype",
+          "Breedte (kozijn buitenwerks)",
+          "Hoogte (kozijn buitenwerks)"
+        ],
+        "Kies bij ingangen voor een servicedeur. Voer 1800 × 2100 mm buiten het frame in. Klik op het frame om te zien waarom de vrije doorgang kleiner is."
+      ],
+      [
+        [
+          "Aantal vleugels",
+          "Vleugelverdeling (loop- / standdeur)",
+          "Draairichting (van buiten gezien)"
+        ],
+        "Kies twee blaadjes. De verhouding bepaalt het aandeel van het actieve blad. Kies naar binnen of naar buiten van buitenaf. Een enkel blad voegt een scharnierzijde toe aan deze lijst. Breng voor een waarschuwing met een smal blad de splitsing opnieuw in evenwicht of onderzoek een enkel blad."
+      ],
+      [
+        [
+          "Type kozijnprofiel",
+          "Kozijnprofiel (zichtzijde)",
+          "Kozijndiepte (in de muur)",
+          "Vleugeldikte",
+          "Profiel binnenframe vleugel (vierkant)"
+        ],
+        "Voor een doosframe stelt u de gezichtsbreedte en wanddiepte in onder geavanceerde instellingen. Vleugeldikte en binnenframesectie apart controleren. Vooraf ingestelde profielen leveren enkele afmetingen."
+      ],
+      [
+        [
+          "Vulling",
+          "Beglazing",
+          "Onderkant glas (tussenregel, vanaf vloer)",
+          "Glassoort",
+          "Hoogte open band boven"
+        ],
+        "Kies vulling. Voor beglazing stel dorpel en compositie in. Stel de bovenste bandhoogte in waar aangeboden. Staven en laserpatronen onthullen hun eigen instellingen."
+      ],
+      [
+        [
+          "Buitenkruk",
+          "Sluitsysteem",
+          "Hoogte kruk / panieksluiting",
+          "Deur openen",
+          "Deur sluiten"
+        ],
+        "Kies handgreep, slot en handgreephoogte. Open en sluit om een ​​reisvoorbeeld te bekijken. Test het hoofd- en tweede blad afzonderlijk. Controleer interferentie van bovenaf en hardwarewaarschuwingen onder Controles."
+      ]
+    ]
+  },
+  {
+    "id": "gate",
+    "group": "Ingangen, ramen en hekken",
+    "title": "Draai- en schuifpoorten",
+    "steps": [
+      [
+        [
+          "Deurtype",
+          "Vrije doorgang (binnenkanten palen)",
+          "Poorthoogte (maaiveld tot bovenkant vleugel)",
+          "Bodemvrijheid (maaiveld – onderkant vleugel)"
+        ],
+        "Schakel over naar een poort op het tabblad Deur. Probeer een opening van 3500 mm en 1700 mm van grond tot bladtop. Meet tussen de binnenste paalvlakken. Controleer de bodemvrijheid in de geavanceerde instellingen."
+      ],
+      [
+        [
+          "Paalprofiel",
+          "Paalmontage",
+          "Profiel vleugelframe",
+          "Dichte plaatzone onder, vanaf onderkant vleugel (incl. regels; 0 = geen)"
+        ],
+        "Stel het paalprofiel, de montage en het vleugelframe in. Pas de hoogte van de stevige basis aan, indien afgebeeld. Klik op een bericht om de hoogte en diepte te lezen."
+      ],
+      [
+        [
+          "Vulspijlprofiel",
+          "Spijlafstand (hart op hart)",
+          "Lasersnijpatroon",
+          "Patroonzone"
+        ],
+        "Voor staven stelt u de hartafstand in. Voor laserinvulling stelt u het patroon en de regio ervan in. Vergroot het voorbeeld en vergelijk vaste marges. Bevestig de plaatinvoer in de snijlijst voordat u bestelt."
+      ],
+      [
+        [
+          "Gemotoriseerd (tandheugel + motor + fotocel + knipperlicht)",
+          "Opening",
+          "Loopdeur",
+          "Standdeur"
+        ],
+        "Motorisatie voegt hardware toe aan schuifmodellen. Bekijk een voorbeeld van de beweging met de openingsschuif. Probeer aparte schuifregelaars op dubbele bladeren. Los waarschuwingen over motor-, wiel- of scharnierlimieten op voordat u de bijgewerkte onderdelenlijst downloadt."
+      ]
+    ]
+  },
+  {
+    "id": "storefront",
+    "group": "Ingangen, ramen en hekken",
+    "title": "Een winkelpand met drie vakken",
+    "steps": [
+      [
+        [
+          "Pui / Glazen entree",
+          "Aantal vakken (incl. deur)",
+          "Deurpositie",
+          "Netto breedte deurvak",
+          "Deurhoogte (vloer tot kalf)"
+        ],
+        "Probeer 3200 × 2700 mm met 3 vakken inclusief de deur. Plaats in het midden een deur van 1000 mm vrije bij 2100 mm hoge deur. Bevestig de volgorde van links naar rechts in vooraanzicht."
+      ],
+      [
+        [
+          "Kozijnprofiel",
+          "Zichtbreedte profiel",
+          "Diepte profiel",
+          "Hoogte bovenlicht (0 = rest)"
+        ],
+        "Kies het kader. Voor een verstelbaar profiel voert u vlak en diepte in. Zero gebruikt de resterende hoogte voor het toplicht. Voeg framediktes toe bij het controleren van een onjuist totaal."
+      ],
+      [
+        [
+          "Automatisch",
+          "Handmatig",
+          "Baai toevoegen",
+          "Baai verwijderen"
+        ],
+        "Begin met automatische distributie. Schakel over naar handmatig voor aangepaste dagbreedtes. Voeg baaien toe of verwijder ze om hun aantal te wijzigen. Als de breedte en omlijsting niet overeenkomen, corrigeer deze dan of ga terug naar automatisch."
+      ],
+      [
+        [
+          "Verplaats de stijl naar links",
+          "Verplaats de kolom naar rechts",
+          "Spiegel",
+          "Spiegel verwijderen"
+        ],
+        "Pijlen verplaatsen een stijl terwijl de gecombineerde breedte van aangrenzende traveeën behouden blijft. Voeg een spiegel toe en voer het niveau ervan in. Corrigeer overlappingen door het niveau te veranderen of de spiegel te verwijderen. Klik op het venster om de nieuwe grootte ervan te lezen."
+      ],
+      [
+        [
+          "Draairichting (van buiten gezien)",
+          "Deur openen"
+        ],
+        "Kies scharnieren en schommel. Als een blad zijn buurman raakt, test dan een andere richting. Verdeel de vakken opnieuw voor waarschuwingen over de modulebreedte. Vergelijk het aantal modules in samenvatting en output."
+      ],
+      [
+        [
+          "Hoogte bovenlicht (0 = rest)",
+          "Deurhoogte (vloer tot kalf)"
+        ],
+        "Een positieve toplichtwaarde berekent automatisch de deurhoogte. Zet het bovenlicht terug op 0 om de deurhoogte direct in te voeren. Controleer het overzicht en het aantal vensters."
+      ]
+    ]
+  },
+  {
+    "id": "window",
+    "group": "Ingangen, ramen en hekken",
+    "title": "Raam en glazen scheidingswand",
+    "steps": [
+      [
+        [
+          "Raam / Glazen scheidingswand",
+          "Borstweringshoogte (vloer tot onderkant kozijn)",
+          "Aantal vakken"
+        ],
+        "Begin met 1600 × 1400 mm. Stel 900 mm in vanaf de vloer tot de onderkant van het frame en selecteer twee vakken. De drempelhoogte positioneert het raam boven de vloer."
+      ],
+      [
+        [
+          "Draairichting ramen",
+          "Vakken (van links naar rechts, vrije breedte)",
+          "Vast"
+        ],
+        "Controleer de vaste of openingsstatus per vak en de draairichting. Pas de stijlen en dwarsbalken aan zoals bij een winkelpui. Vergroot de dagbreedte als een vleugel te smal is. Klik op de beglazing en stem de afmetingen af ​​op de lijst."
+      ]
+    ]
+  },
+  {
+    "id": "fence",
+    "group": "Ingangen, ramen en hekken",
+    "title": "Hek op de grond of lage muur",
+    "steps": [
+      [
+        [
+          "Hekwerk",
+          "Lengte hekwerk (hartlijnen eindpalen)",
+          "Hoogte (maaiveld tot bovenkant bovenregel)"
+        ],
+        "Kies het grondhek. Het voorbeeld 6000 mm overspant eindpaalassen. De hoogte van 1500 mm loopt van de grond tot de bovenkant van de bovenrail. Vergelijk plattegrond en vooraanzicht."
+      ],
+      [
+        [
+          "Hekwerk op muur",
+          "Muurhoogte",
+          "Muurdikte",
+          "Hoogte (muurkop tot bovenkant bovenregel)"
+        ],
+        "Probeer voor het muurhek een muur van 600 mm hoog en 200 mm dik. Een hekhoogte van 1100 begint bij de muurtop. Voeg projecties toe bij het controleren van de totale hoogte."
+      ],
+      [
+        [
+          "Paalmontage",
+          "Staanderafstand (max.)"
+        ],
+        "Op de grond kunt u kiezen voor ingebedde montage of montage op basisplaat. Deze keuze is verborgen op een lage muur. Controleer na het wijzigen van de maximale afstand het aantal palen en vakken."
+      ],
+      [
+        [
+          "Paalprofiel",
+          "Uitsteek paal boven bovenregel",
+          "Platstaal regel (onder en boven)",
+          "Onderkant onderregel (vanaf de voet)"
+        ],
+        "Stel het paalgedeelte en de projectie in, het vlak voor beide rails en het onderste railniveau. Vouw geavanceerde instellingen voor berichten uit. Tik op een vak om de railscheiding te controleren."
+      ],
+      [
+        [
+          "Spijlprofiel",
+          "Hart-op-hart spijlen (max.)",
+          "Spijlindeling",
+          "Indelingsvariant (riet)",
+          "Uitsteek spijl boven bovenregel (alle op één hoogte, max. 50)",
+          "Uitsteek spijl onder onderregel"
+        ],
+        "Voer het bargedeelte en de maximale toonhoogte in. Varieer het zaad in het rietpatroon om arrangementen te vergelijken. Controleer de boven- en onderuitsteeksels en inspecteer de resulterende lengtes in de lijst."
+      ],
+      [
+        [
+          "Vast",
+          "Scharnieren links",
+          "Scharnieren rechts",
+          "Open sjerpen",
+          "Sluit sjerpen"
+        ],
+        "Een vaste baai blijft stil. Voor anderen kiest u voor een links- of rechtsscharnier. Open en sluit de vleugels en controleer de openings- en vaste tellingen in het overzicht."
+      ]
+    ]
+  },
+  {
+    "id": "mezzanine",
+    "group": "Structuren, beweging en plaatwerk",
+    "title": "Entresol- en randbescherming",
+    "steps": [
+      [
+        [
+          "Entresol",
+          "Breedte",
+          "Diepte",
+          "Hoogte boven vloer"
+        ],
+        "Onder constructies selecteert u tussenverdieping. Begin met 3000 × 2000 mm op een hoogte van 2400 mm. Klik op het kaartspel en vervolgens op een kolom. Onderscheid de onderkant van de balk van de hoogte van het dek."
+      ],
+      [
+        [
+          "Draagsysteem",
+          "Achterzijde (muurzijde)",
+          "Achterrand",
+          "Muuraansluiting schoor (onder de balk)"
+        ],
+        "Voor een kolomframe kiest u voor achterkolommen of muursteun. Specificeer wat de achterrand beschermt. Controleer op een cantilever of de beugel zakt. Vergelijk de gemodelleerde muur met de locatie."
+      ],
+      [
+        [
+          "Aantal kolommen voor",
+          "Aantal kolommen (voorste en achterste rij)",
+          "Kolomafstand (max.)",
+          "Afstand zijkolommen (max.)"
+        ],
+        "Automatische telling volgt de maximale afstand. Wanneer u een telling selecteert, controleer dan ook de zijafstand. Controleer de kolomassen en plaatposities van bovenaf."
+      ],
+      [
+        [
+          "Profiel hoofdbalk (vierkant)",
+          "Profiel ligger",
+          "Liggerafstand (max.)",
+          "Vloer",
+          "Vloerdikte"
+        ],
+        "Voer de hoofdligger- en dwarsbalksecties en de afstand tussen de balken in. Selecteer het type en de dikte van het terras. Klik op een balk en vergelijk de lengte ervan met de lijst."
+      ],
+      [
+        [
+          "Balustrade voorrand",
+          "Balustrades zijranden",
+          "Balustradehoogte",
+          "Randbeveiliging entresol en leuningmaten (maten: NF P01-012, 07/1988)"
+        ],
+        "Schakel voor- en zijleuningen afzonderlijk in. Hoogte invoeren. Lees open en niet-geverifieerde randen onder Controles. Kolommen alleen bevestigen de randbescherming niet."
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "group": "Structuren, beweging en plaatwerk",
+    "title": "Traponderdelen en looptest",
+    "steps": [
+      [
+        [
+          "Delen",
+          "Trap begane grond",
+          "Overloop op de eerste verdieping",
+          "Trap verdieping",
+          "Overloop op de tweede verdieping",
+          "Balustrades"
+        ],
+        "De onderdelenbalk naast het model vermeldt bestaande secties. Klik op de naam om te selecteren en klik nogmaals om los te laten. Selecteer de lagere traparm om de stijgingstelling te lezen en in de informatieregel te rennen."
+      ],
+      [
+        [
+          "Tonen / verbergen (3D-weergave, zaaglijst, DXF)",
+          "Selectie wissen"
+        ],
+        "Haal het vinkje weg om het onderdeel te verbergen in 3D, de zaaglijst en het DXF-bestand. De materiaalstaat omvat de volledige constructie. Vink alle onderdelen aan om ontbrekende regels terug te halen. Wis de selectie om de detailweergave te verlaten."
+      ],
+      [
+        [
+          "Maatlagen:",
+          "Hoofdmaten",
+          "trappen",
+          "Bordes / platform",
+          "Kolomassen",
+          "Balustrade",
+          "Hellingshoek",
+          "Gaten"
+        ],
+        "Houd de lagen aan die u nodig hebt, terwijl de afmetingen zijn ingeschakeld. Gebruik overall voor envelop, traparm voor rennen, landen voor niveau en kolommen voor bijlen. Inspecteer leuningen, hellingen en gaten afzonderlijk."
+      ],
+      [
+        [
+          "🚶 Persoon",
+          "▲ Omhoog",
+          "▼ Omlaag",
+          "▶ Lopen",
+          "Achter",
+          "■ Stop",
+          "Positie"
+        ],
+        "Schakel, indien beschikbaar, de menselijke figuur in. Gebruik Up en Down op trappen of Walk and Back op vlakke runs. Stop pauzeert de beweging. Sleep positie om een ​​landing vanaf de zijkant te inspecteren."
+      ],
+      [
+        [
+          "Looptest",
+          "Controle"
+        ],
+        "Klik op de testsamenvatting om deze uit te vouwen. Controleer de hoofdruimte, obstakels, loopoppervlak en continuïteit van de leuning. Als een onderdeel ontbreekt, herstel dan eerst verborgen traparm en landingen. Zorg voor een aparte verificatie buiten de simulatiescope."
+      ]
+    ]
+  },
+  {
+    "id": "pergola",
+    "group": "Structuren, beweging en plaatwerk",
+    "title": "Pergola aan de muur",
+    "steps": [
+      [
+        [
+          "Pergola / Overkapping",
+          "Type pergola",
+          "Dakbedekking"
+        ],
+        "Kies onder constructies voor een aan de muur gemonteerde pergola met sandwichpanelen. Als u overstapt op vrijstaand, controleer dan de achterstijlen en de achterkant. Eigen systemen verbergen enkele stalen framevelden."
+      ],
+      [
+        [
+          "Breedte",
+          "Diepte (gevel tot dakrand)",
+          "Hoogte voorzijde (onder balk)",
+          "Dakhelling",
+          "Overstek voor (vanaf buitenkant kolom)"
+        ],
+        "Probeer breedte 4000, diepte 3000 en 2500 mm onder de voorbalk. Gebruik voor dit voorbeeld een helling van 5° en een projectie van 150 mm. De diepte reikt tot aan de dakrand. Controleer de rand- en balkhoogte vanaf de zijkant."
+      ],
+      [
+        [
+          "Aantal kolommen voor",
+          "Kolomprofiel",
+          "Balkprofiel",
+          "Spoorprofiel",
+          "Spoorafstand (max.)"
+        ],
+        "Laat het aantal berichten op automatisch staan of kies een aantal. Controleer in de geavanceerde instellingen de paal-, ligger- en spantsecties en de spantafstand. Klik op het dak om de werkelijke afstand en lengte te vergelijken."
+      ],
+      [
+        [
+          "Paneeldikte",
+          "Glas (gelaagd veiligheidsglas)",
+          "Goot + hemelwaterafvoer",
+          "Zijde hemelwaterafvoer"
+        ],
+        "Kies de paneel- of glasdikte voor de bekleding. Schakel de goot in en kies de regenpijpzijde. Voor waarschuwingen over hellingshoek en plaatlengte van polycarbonaat. Controleer de lijst opnieuw nadat u de dakbedekking hebt vervangen."
+      ]
+    ]
+  },
+  {
+    "id": "roof",
+    "group": "Structuren, beweging en plaatwerk",
+    "title": "Beweegbare daken en behuizingen",
+    "steps": [
+      [
+        [
+          "Aantal modules (naast elkaar)",
+          "Doorloophoogte (onder frame)",
+          "Richting lamellen",
+          "Openingsrichting van het blad",
+          "Muuropening (composietbekleding, 0 = geen)"
+        ],
+        "Voor een systeemdak stelt u de vrije hoogte en het aantal modules in. Corrigeer de breedte of het aantal als de modulelimieten worden overschreden. De lameloverspanning beïnvloedt de afgelegde afstand en de openingsrichting beïnvloedt de beweging. Controleer ook de muurafstand."
+      ],
+      [
+        [
+          "Open messen",
+          "Sluit de messen",
+          "Bladhoek",
+          "Stapelen",
+          "Trek de stof terug",
+          "Sluit de stof"
+        ],
+        "Eindposities van shows openen en sluiten. Probeer tussenliggende hoeken met behulp van de schuifregelaar. Indien vergrendeld, stelt u eerst het stapelen in op 0%. Bij stoffen daken wordt intrekken en sluiten gebruikt om de afdekking te verplaatsen."
+      ],
+      [
+        [
+          "Voorsluiting — module 1",
+          "Voorsluiting — module 2",
+          "Achtersluiting — module 1",
+          "Achtersluiting — module 2"
+        ],
+        "Twee modules kunnen verschillende frontsluitingen hebben. Controleer de achterkanten van vrijstaande versies. Velden 3 en 4 verschijnen naarmate het aantal modules toeneemt."
+      ],
+      [
+        [
+          "Afsluiting voorzijde",
+          "Afsluiting linkerzijde",
+          "Afsluiting rechterzijde",
+          "Afsluiting achterzijde",
+          "Tussenpaal (voor zijsluitingen)",
+          "Zijsluiting scheidingspaal (50×50)"
+        ],
+        "Kies een behuizing per zijde. Met meerdere modules, ingesteld op voorkant en beschikbare achterkant op modulenummer. Tussenpalen en zijsplitten veranderen de vrije opening."
+      ],
+      [
+        [
+          "Afsluitingen openen",
+          "Afsluitingen sluiten",
+          "Afsluiting voorzijde",
+          "Afsluiting links",
+          "Afsluiting rechts",
+          "Afsluiting achterzijde"
+        ],
+        "Open en sluit een voorbeeld van de algemene beweging. Gebruik individuele schuifregelaars voor gedeeltelijke verplaatsing. Als een bedieningselement ontbreekt, controleer dan of dat vlak een beweegbare sluiting heeft."
+      ],
+      [
+        [
+          "Lamellen openen",
+          "Lamellen sluiten",
+          "Lamelopening",
+          "Max. breedte lamellenvak (grens)",
+          "Windklasse rolluik (EN 13659)",
+          "Guillotineglas"
+        ],
+        "Verander de hoek van de zijlamellen. Bekijk de toepasselijke vaklimiet of windklasse in de geavanceerde instellingen, of het glastype voor een verticaal schuifpaneel. Bezoek het getroffen gezicht opnieuw bij een waarschuwing."
+      ],
+      [
+        [
+          "LED-verlichting (onder de pergola)",
+          "LED-vermogen (VENUS TC)"
+        ],
+        "Schakel verlichting in en selecteer stroom indien aangeboden. Vergelijk het systeem en de hoeveelheid in het overzicht met orderregels."
+      ]
+    ]
+  },
+  {
+    "id": "custom",
+    "group": "Structuren, beweging en plaatwerk",
+    "title": "Hoe definieer ik mijn eigen lamellensysteem?",
+    "steps": [
+      [
+        [
+          "Lamellendak — mijn eigen systeem (fabrikant)",
+          "Systeemnaam (uw product)",
+          "Kolomdoorsnede (vierkant, mm)",
+          "Framehoogte",
+          "Breedte framebalk"
+        ],
+        "Kies voor het maatwerk dak. Voer de productnaam, paalgrootte, framehoogte en balkbreedte uit het blad van de fabrikant in. Controleer de naam bij latere opdrachten opnieuw, aangezien de instellingen in deze browser opnieuw kunnen worden gebruikt."
+      ],
+      [
+        [
+          "Breedte mes",
+          "Dikte van het blad",
+          "Lamellen per module (0 = vanaf breedte)",
+          "Maximale bladrotatie"
+        ],
+        "Stel de bladbreedte, dikte, aantal en maximale hoek in. Selecteer het dak en controleer de berekende afstand."
+      ],
+      [
+        [
+          "Max. modulebreedte",
+          "Maximale diepte",
+          "Maximale doorgangshoogte",
+          "Tussenliggende postpositie",
+          "Post aan de muurzijde"
+        ],
+        "Voer de maximale modulebreedte, -diepte en -hoogte in voor dit product. Vergelijk de tussen- en achterstijlposities met de systeemtekening."
+      ],
+      [
+        [
+          "Glasafstand (breedte en hoogte)",
+          "Glazen schuifpanelen",
+          "Glazen schuifopening"
+        ],
+        "Vul de toeslag in die wordt afgetrokken van glasschuifopeningen. Stel paneeltelling en eenzijdige of centrale opening in. Controleer het aantal panelen in hoogte."
+      ]
+    ]
+  },
+  {
+    "id": "sheet",
+    "group": "Structuren, beweging en plaatwerk",
+    "title": "Plaatbochten en vlakke patronen",
+    "steps": [
+      [
+        [
+          "Gebogen plaat (kantbank)",
+          "Vorm",
+          "T — strip + gebogen lipje",
+          "L — één bocht",
+          "U — twee bochten, dezelfde richting",
+          "Z — twee bochten, tegengestelde richtingen"
+        ],
+        "Kies een bladvorm. T maakt een strook en lip, L één bocht, U twee bochten in dezelfde richting en Z buigt in tegengestelde richtingen."
+      ],
+      [
+        [
+          "Plaatdikte",
+          "Binnenbuigradius (leeg: gereedschapsreferentie)",
+          "Aantal",
+          "Strooklengte (A)",
+          "Strookbreedte (B)",
+          "Tabbreedte (C)",
+          "Tablengte (D)"
+        ],
+        "Probeer een T met een dikte van 1 mm, één stuk, een strook van 150 × 20 en een lipje van 80 × 70 mm. De blanco radius gebruikt de gereedschapsreferentie. Vergelijk het met het daadwerkelijke gereedschap en materiaal."
+      ],
+      [
+        [
+          "Buiglengte (W)",
+          "1e flens (A)",
+          "2e flens (B)",
+          "3e flens (C)",
+          "Buighoek (rotatie, 90 = vierkant)",
+          "Buig richting"
+        ],
+        "Voor een U try W 200 met poten 40, 60, 40 mm. Stel een draai en richting van 90° in. Bij 3D-controle vouwt het onderdeel op de beoogde manier."
+      ],
+      [
+        [
+          "Gratis tekening (2D)",
+          "2D tekening",
+          "PL",
+          "Ortho",
+          "Commandoregel"
+        ],
+        "Teken in de vrije modus de omtrek in 2D. Ortho beperkt horizontale en verticale lijnen. Geef minimaal drie niet-collineaire punten en sluit af bij het begin. Voer coördinaten of punt in en typ een lengte."
+      ],
+      [
+        [
+          "BUIGEN",
+          "Hoek",
+          "▲ Omhoog",
+          "▼ Omlaag",
+          "Wis bocht"
+        ],
+        "Kies Buigen en wijs twee randpunten aan. Klik op de buiglijn om de hoek en richting aan te passen. Verwijderen verwijdert de geselecteerde bocht. Kruisende bochten opnieuw tekenen."
+      ],
+      [
+        [
+          "Tekst tekenen (opdrachten)",
+          "Plat patroon",
+          "3D-deel",
+          "Buigstaat (PDF)"
+        ],
+        "In schetstekst geeft PL de omtrek aan en B een buiging. Vergelijk het platte patroon met het voltooide onderdeel. Los korte flens- of overlapwaarschuwingen op. Open in Uitvoer het buigblad voor buitenafmetingen, vlak patroon en buigtafel."
+      ]
+    ]
+  },
+  {
+    "id": "cut",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "Het lezen van de kniplijst",
+    "steps": [
+      [
+        [
+          "zaaglijst",
+          "Pos.",
+          "Code",
+          "Plaats"
+        ],
+        "Open de kniplijst aan de rechterkant. Zorg er eerst voor dat de locatie en onderdeelcode overeenkomen met het model. Controleer verschillende eindsneden op hetzelfde gedeelte afzonderlijk."
+      ],
+      [
+        [
+          "Lengte (mm)",
+          "Aantal",
+          "Totale lengte (mm)",
+          "Aantal in de hele constructie"
+        ],
+        "800 mm × 3 stuks is bijvoorbeeld in totaal 2400 mm. Als er een volledige montagetelling verschijnt, houd dan rekening met verborgen trapsecties. Vind het aantal gekochte staven materiaalstaat."
+      ],
+      [
+        [
+          "Eindsnede (begin / einde)",
+          "Gaten",
+          "Ontbrekende gegevens",
+          "Controle"
+        ],
+        "Inspecteer begin- en eindsneden, gaten en verificatie. Een niet-gespecificeerde snijlengte is onbekend. Controleer de onderdeeltekening en de lijst met ontbrekende informatie op onvolledige details."
+      ],
+      [
+        [
+          "Levering / bewerking",
+          "Bestelstatus",
+          "klaar om te bestellen",
+          "niet klaar om te bestellen",
+          "werkplaats kiest het product"
+        ],
+        "Onderscheid winkelknipsels, aankopen en handelingen in de bronkolom. Identificeer onvolledige items en workshopselecties. Bevestig de productcode, zelfs op gereedstaande rijen."
+      ],
+      [
+        [
+          "Soort / plaats",
+          "Verbonden delen",
+          "Laslengte (mm / st.)",
+          "Las totaal (mm)",
+          "Keelhoogte a"
+        ],
+        "Lees de samengevoegde onderdelen en locatie in de lastabel. Onderscheid de naad per item van het totaal. Ontbrekende lasgegevens vereisen een afzonderlijke beoordeling."
+      ],
+      [
+        [
+          "CSV downloaden",
+          "PDF downloaden"
+        ],
+        "CSV exporteert tabelgegevens. PDF produceert de printlijst. Wacht op uitgeschakelde knoppen tijdens berekeningen. Exporteer opnieuw na een revisie."
+      ]
+    ]
+  },
+  {
+    "id": "pack",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "Fabricagepakket en subsets",
+    "steps": [
+      [
+        [
+          "Werkplaatsdossier",
+          "Projectreferentie",
+          "Projectnaam",
+          "Klant",
+          "Bouwplaats",
+          "Revisie"
+        ],
+        "Druk bovenaan op de fabricagesnelkoppeling. Voltooi de projectidentificatie in Outputs. Gebruik een projectreferentie en een revisie die wijzigingen onderscheidt."
+      ],
+      [
+        [
+          "Volledig dossier",
+          "Zagen",
+          "Boren"
+        ],
+        "Volledige combinatiepakketten. Met Snijden selecteert u snijdocumenten en met Boren selecteert u pagina's die betrekking hebben op gaten. Beschikbare pakketten variëren per project."
+      ],
+      [
+        [
+          "Lassen / samenstelling",
+          "Montage op de bouw",
+          "Inkoop"
+        ],
+        "Lasgroepen-subassemblages, installatiedocumenten van bouwgroepen en bestellingen van inkoopgroepen. Combineer pakketten indien nodig. Als u de laatste keuze wist, wordt het volledige pakket hersteld."
+      ],
+      [
+        [
+          "Onderdeelgroepen",
+          "alles selecteren",
+          "Taal van het dossier",
+          "PDF downloaden"
+        ],
+        "Klik op een groep. ✓ omvat het en ○ sluit het uit. Alles selecteren herstelt het bereik. Taal verandert onderdeelnamen en bestandsnaam. Download na berekening met de knop voor het tellen van pagina's."
+      ]
+    ]
+  },
+  {
+    "id": "modules",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "Transport- en moduleplan",
+    "steps": [
+      [
+        [
+          "Moduleplan",
+          "Modules",
+          "Plaats gewrichten",
+          "Montagevolgorde",
+          "Controles"
+        ],
+        "Voor ondersteunde balustrades opent u Uitgangen → moduleplan. Inspecteer de module-enveloppen, verbindingscodes, plaatsingsvolgorde en controleer de resultaten."
+      ],
+      [
+        [
+          "Transport- en bouwplaatsgrenzen",
+          "Max. modulelengte (ontwikkeld, incl. hoekdelen)",
+          "Max. modulebreedte",
+          "Max. modulehoogte",
+          "Max. modulegewicht"
+        ],
+        "Vergroot de limieten en stel de toegestane lengte, breedte, hoogte en gewicht in voor één module. Als er geen splitsing wordt gevonden, controleer dan de controles om de beperkende beperking te identificeren."
+      ],
+      [
+        [
+          "Laadruimte voertuig",
+          "Lengte",
+          "Breedte",
+          "Hoogte",
+          "Breedte laadopening",
+          "Hoogte laadopening"
+        ],
+        "Betreed de laadruimte en maak de laaddeuropening afzonderlijk vrij. Het kan zijn dat er een module in past, maar er nog steeds niet in slaagt de deur te openen."
+      ],
+      [
+        [
+          "Hijsmiddel",
+          "Met de hand gedragen",
+          "Aantal personen",
+          "Last per persoon",
+          "Kraan / heftruck",
+          "Capaciteit"
+        ],
+        "Voor handmatige bediening voert u de bemanningsgrootte en individuele limieten in. Voor hijswerktuigen het gespecificeerde vermogen invullen. Onderzoek het niet-geverifieerde gewicht afzonderlijk."
+      ],
+      [
+        [
+          "Route op de bouwplaats (in doorgangsvolgorde)",
+          "Toevoegen",
+          "Verwijderen",
+          "Deur",
+          "Bocht in gang",
+          "Trapbordes",
+          "Lift"
+        ],
+        "Voeg obstakels toe in reisvolgorde. Voer de deuropening in, zowel gangbreedtes, trapovergang en liftcabine- en deurafmetingen. Verwijderen verwijdert dat obstakel. Bij een lege route is de toegang niet geverifieerd."
+      ],
+      [
+        [
+          "Moduledocumenten (CSV)",
+          "DXF"
+        ],
+        "CSV geeft de moduledocumentatie samen. De DXF-knop van een module downloadt de tekening ervan. Match bestandsreferenties."
+      ],
+      [
+        [
+          "Muurdikte",
+          "Gewichtsgrens",
+          "Toegangsroute bouwplaats",
+          "Model = zaaglijst = documenten"
+        ],
+        "Controleer de veld- of gedeelde profielinstelling voor ontbrekende wanddikte. M-02 houdt het gewicht, de toegang tot de M-03-site en de M-12-consistentie bij in modellen en documenten. Niet-geverifieerde cheques blijven open."
+      ]
+    ]
+  },
+  {
+    "id": "export",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "DXF-, STL- en laserbestanden",
+    "steps": [
+      [
+        [
+          "DXF downloaden (2D-vooraanzicht)",
+          "DXF downloaden (2D-bovenaanzicht)",
+          "STL downloaden (3D-model, mm)"
+        ],
+        "Onder Uitgangen kunt u de hoogte of de beschikbare plattegrond downloaden als 2D DXF. Exporteer STL in mm zodra het 3D-model is geladen. Controleer een bekende afmeting in het ontvangstprogramma."
+      ],
+      [
+        [
+          "DXF-bestand",
+          "Code (zoals CIMS-3040)",
+          "Naam (optioneel)",
+          "Toevoegen",
+          "Verwijderen"
+        ],
+        "Selecteer in het patroongebied een DXF die u kunt gebruiken. Voer een unieke code in, zoals CIMS-3040 en optionele naam. Voeg opgeslagen bestanden toe aan de browserbibliotheek. Verwijderen verwijdert de vermelding. Sluit u aan bij eindpunten als er open ketens worden gerapporteerd."
+      ],
+      [
+        [
+          "DXF lasersnijden (alleen plaat)",
+          "… items, elk één bestand",
+          "DXF downloaden (afsluitplaten)"
+        ],
+        "Klik op een label voor één contourbestand. Batchexport creëert een bestand per markering. Controleer downloads aan de hand van de hoeveelheden in bestandsnamen. Kies opvulblad DXF afzonderlijk indien beschikbaar."
+      ]
+    ]
+  },
+  {
+    "id": "takeoff",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "Hoeveelheden, voorraad en snijplan",
+    "steps": [
+      [
+        [
+          "Aantallen / Offerte",
+          "netto gewicht",
+          "buitenoppervlak lak / verzinking",
+          "voorraad staven"
+        ],
+        "Lees rechts het nettogewicht, coatingoppervlak en voorraadbalken af. Platen gebruiken beide vlakken en profileren hun buitenoppervlakken. Het verwaarlozen van de hoekradii van holle profielen kan catalogusverschillen veroorzaken."
+      ],
+      [
+        [
+          "Instellingen (prijsbron, handelslengte, zaagsnede)",
+          "Handelslengte",
+          "Zaagsnede"
+        ],
+        "Voer bij de instellingen de lengte van het hout en de zaagsnede in. 3000 + 3000 verbruikt bijvoorbeeld al een volledige staaf van 6000 mm. Er blijft geen ruimte over voor positieve kerf."
+      ],
+      [
+        [
+          "Totaal per profiel",
+          "Benutting",
+          "Zaagplan",
+          "rest",
+          "CSV downloaden"
+        ],
+        "Vouw het plan van de sectie uit. Inspecteer stukken, afgesneden stukken en gebruik per staaf. Overlengte stukken met vlag. Gebruik de CSV van dit tabblad voor kosten- en abonnementsvergelijkingen."
+      ]
+    ],
+    "image": "metre"
+  },
+  {
+    "id": "prices",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "Prijzen van leveranciers",
+    "steps": [
+      [
+        [
+          "Prijslijst leverancier",
+          "Laden uit bestand",
+          "Plakken",
+          "Lijst toepassen"
+        ],
+        "Kies een bestand of plak spreadsheetkolommen voor sectie, prijs, eenheid en lengte. Gebruik per staaf, meter of kg en lengte in mm. Overgeslagen rijen toepassen en bekijken."
+      ],
+      [
+        [
+          "Prijslink (CSV / JSON, bv. gepubliceerde Google Sheets)",
+          "Prijzen bijwerken",
+          "€/lengte"
+        ],
+        "Update leest de CSV- of JSON-URL indien aanwezig of vraagt om een bestand. Toegangsfouten kunnen ervoor zorgen dat oude prijzen blijven bestaan. Controleer de bron, de datum en het aantal secties."
+      ],
+      [
+        [
+          "Algemene materiaalprijs (niet in de lijst)",
+          "Lak / verzinking",
+          "Arbeidstijd",
+          "Uurtarief",
+          "Totaal (excl. btw)"
+        ],
+        "Vul een uitwijkprijs per kg, oppervlaktetarief per m², arbeidstijd en uurtarief in. Blanco vermeldingen zijn uitgesloten. Controleer het overzicht en de omissies vóór belastingen."
+      ]
+    ]
+  },
+  {
+    "id": "quote",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "Het maken van een gedimensioneerde klantofferte",
+    "steps": [
+      [
+        [
+          "Offerte maken",
+          "Klant",
+          "Klant",
+          "Bouwplaats",
+          "Projectnaam",
+          "Projectreferentie",
+          "Offerte №",
+          "Geldigheid in dagen"
+        ],
+        "Als het model klaar is, opent u de offerte bovenaan. Probeer “Balkon A” voor een voorbeeldclient en “BA-01” voor de referentie. Reviewsite, offertenummer en geldigheidsdagen."
+      ],
+      [
+        [
+          "Uw bedrijf",
+          "Bedrijfsnaam",
+          "Adres",
+          "Telefoon",
+          "E-mail",
+          "Btw-nummer",
+          "Web",
+          "Sociale media"
+        ],
+        "Vul op een betaalde licentie de naam, contactpersonen en identificatie van de uitgever in. Gratis versies en proefversies tonen voorbeeldgegevens van de uitgever. Controleer eerdere vermeldingen op gedeelde apparaten."
+      ],
+      [
+        [
+          "Logo",
+          "Logo verwijderen",
+          "Profielafbeeldingen (max. 3)",
+          "Staanderprofiel"
+        ],
+        "Upload of verwijder het logo. Voeg maximaal drie profielafbeeldingen toe en benoem ze voor de technische fiche. Verwijderen naast een afbeelding wist die afbeelding. Probeer een andere afbeelding als deze onleesbaar is."
+      ],
+      [
+        [
+          "Bestelgegevens",
+          "Framekleur",
+          "Paneelkleur",
+          "Glas",
+          "LED",
+          "Bekleding",
+          "Motor / bediening",
+          "Afstandsbedieningen",
+          "Verpakking",
+          "Schuifslot",
+          "Middenslot"
+        ],
+        "Vouw het bestelgedeelte uit. Vul de aangeboden opties voor dit product in. Vul de relevante bestelvelden in. Afzonderlijke systeem- en paneelcodes. Controleer glas, verlichting, bekleding, motor, telling op afstand, verpakking en schuifsloten. Duidelijke waarden uit eerdere banen."
+      ],
+      [
+        [
+          "Uit raming invullen",
+          "Post toevoegen",
+          "Post verwijderen"
+        ],
+        "Opvullen vanaf schatting vervangt de huidige prijsregels. Doe dit eerst. Voeg vervolgens eventuele ontbrekende diensten of aankopen toe. De × aan het einde van een rij verwijdert alleen die lijn."
+      ],
+      [
+        [
+          "Omschrijving",
+          "Aantal",
+          "Eenheidsprijs (€)",
+          "Bedrag excl. btw (€)",
+          "Totaal"
+        ],
+        "Voeg “Paneel”, hoeveelheid 2 en eenheidsprijs 125 toe. Laat het bedrag leeg en controleer op € 250. Een leveringsregel van € 50 brengt deze twee regels op € 300. Controleer elk handmatig ingevoerd bedrag nogmaals."
+      ],
+      [
+        [
+          "Btw",
+          "Geen btw",
+          "Opmerkingen",
+          "Tekeneenheid",
+          "Offertetaal"
+        ],
+        "Kies hoe u de belasting wilt weergeven. Als u de BTW weglaat, wordt alleen het totaal vóór belastingen weergegeven. Leverings- en betalingsnota's invoeren. Kies mm of cm en documenttaal. Schrijf ook uw eigen beschrijvingen in die taal."
+      ],
+      [
+        [
+          "PDF downloaden",
+          "Sluiten"
+        ],
+        "Gebruik de vaste PDF-knop. De bestandsnaam verschijnt wanneer het downloaden start. Gratis PDF's hebben een watermerk. Controleer klant, totaal, views en eenheden in het bestand. Sluiten om terug te keren naar het ontwerp."
+      ]
+    ]
+  },
+  {
+    "id": "print",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "A3 printen en eindbeoordeling",
+    "steps": [
+      [
+        [
+          "PDF downloaden",
+          "PDF downloaden"
+        ],
+        "In versies met de A3-indeling wordt bij offertes en kniplijsten gebruik gemaakt van liggend A3. Controleer PDF-eigenschappen voor 420 × 297 mm. Controleer het afdrukvoorbeeld als een oudere versie een ander formaat produceert."
+      ],
+      [
+        [
+          "Papier",
+          "A4 (elke pagina A4)",
+          "A3 (grote samenstellingen op A3)"
+        ],
+        "Het fabricagepakket heeft een aparte papierkeuze. A4 is overal van toepassing. Voor grote montages wordt A3 gebruikt. Controleer de paginaformaten afzonderlijk in een gemengd document."
+      ],
+      [
+        [
+          "Werkplaatsdossier",
+          "PDF downloaden"
+        ],
+        "Match papier en oriëntatie. Controleer randen en laatste rijen op 100% werkelijke grootte in het voorbeeld. Vergelijk de eerste en laatste cijfers met de hoeveelheden op het scherm. Vertrouw op geschreven afmetingen."
+      ]
+    ]
+  },
+  {
+    "id": "draw",
+    "group": "Gratis CAD-tekening",
+    "title": "Eerste 2D-tekening en bestanden",
+    "steps": [
+      [
+        [
+          "CAD-tekening",
+          "Nieuw",
+          "Producten"
+        ],
+        "CAD openen. Nieuw begint een blanco tekening. Bij het retourneren van producten blijft uw tekening- en ongedaanmakingsgeschiedenis behouden. In de gratis versie wordt de tekening gewist door het tabblad te vernieuwen of te sluiten."
+      ],
+      [
+        [
+          "Opslaan",
+          "Openen",
+          "DXF"
+        ],
+        "Ctrl+S slaat dimensies en lagen op in .cimsdraw.json. Ctrl+O opent dat formaat of DXF. Controleer overgeslagen objecten. DXF-export gebruikt millimeters en converteert afmetingen naar lijnen en tekst."
+      ],
+      [
+        [
+          "rechthoek",
+          "Bevestig (invoeren)",
+          "Annuleren (Esc)"
+        ],
+        "Typ REC en druk op Enter. Voer 0,0 in, gevolgd door @200,100, en bevestig elk met Enter. Dit maakt een rechthoek van 200 × 100 mm. Esc annuleert een actieve opdracht. Klik met de rechtermuisknop fungeert als Enter."
+      ],
+      [
+        [
+          "Pan (hand)",
+          "Zoombereiken",
+          "⛶ Volledig scherm",
+          "Sluit het volledige scherm af"
+        ],
+        "Pannen met de hand of middelste knop en zoomen met het wiel. Dubbelklik op de middelste knop of gebruik Z en vervolgens E om de tekening passend te maken. Schakel over op volledig scherm met dezelfde knop."
+      ],
+      [
+        [
+          "Venster",
+          "Omvang",
+          "Zoombereiken"
+        ],
+        "Met Z kiest u Venster en kiest u tegenovergestelde hoeken om een klein detail te inspecteren. Omvang keert terug naar de gehele tekening. Gebruik de opdrachtregel voor getypte coördinaten."
+      ]
+    ],
+    "image": "draw"
+  },
+  {
+    "id": "entities",
+    "group": "Gratis CAD-tekening",
+    "title": "Teken, label en dimensie",
+    "steps": [
+      [
+        [
+          "Lijn",
+          "Polylijn"
+        ],
+        "L creëert afzonderlijke lijnen en PL een verbonden polylijn. Na het eerste punt beweegt @100,0 100 mm naar rechts en @100<30 beweegt 100 mm onder een hoek van 30°. Wijs voordat u een afstand typt. Voer afwerkingen in."
+      ],
+      [
+        [
+          "Sluiten",
+          "Ongedaan maken",
+          "Cirkel",
+          "Diameter"
+        ],
+        "Sluiten retourneert een polylijn naar het beginpunt. Ongedaan maken verwijdert de laatste stap. C neemt het middelpunt en de straal. Diameter neemt de volledige breedte in beslag. Voor diameter 20 mm gebruik radius 10 mm."
+      ],
+      [
+        [
+          "Boog",
+          "Centrum",
+          "Tekst"
+        ],
+        "Kies voor A start, tweede punt en einde. Drie collineaire punten kunnen geen boog definiëren. Volg de aanwijzingen voor de middelste optie. T neemt het invoegpunt, de teksthoogte, de hoek en de tekst over."
+      ],
+      [
+        [
+          "Lineaire afm.",
+          "Uitgelijnd afm."
+        ],
+        "DLI neemt twee punten en een maatlijnpositie erboven of ernaast. DAL meet de werkelijke lengte langs een helling. Controleer of de rechthoek horizontaal 200 en verticaal 100 mm bedraagt."
+      ],
+      [
+        [
+          "Radius afm.",
+          "Diameter afm.",
+          "Afmeting schaal",
+          "Tekst hoogte"
+        ],
+        "DRA toont straal en DDI-diameter. Selecteer een boog of cirkel en plaats de afmeting. Controleer de maatschaal en teksthoogte voor kleine labels. Controleer dimensies die de associatie verliezen opnieuw."
+      ]
+    ]
+  },
+  {
+    "id": "modify",
+    "group": "Gratis CAD-tekening",
+    "title": "Objecten bewerken",
+    "steps": [
+      [
+        [
+          "Verplaatsen",
+          "Kopieer"
+        ],
+        "M zetten en CO kopieën. Selecteer objecten, druk op Enter, kies basis- en richtpunten. Voor kopieën kiest u verdere bestemmingen en sluit u af met Enter."
+      ],
+      [
+        [
+          "Draaien",
+          "Schaal"
+        ],
+        "RO roteert een selectie rond een basispunt met een hoek. SC schaalt rond de basis. Gebruik 2 om de grootte te verdubbelen of 0,5 om de grootte te halveren."
+      ],
+      [
+        [
+          "Spiegel",
+          "Ja",
+          "Nee"
+        ],
+        "MI gebruikt twee punten voor de spiegelas. Bij de prompt voor het wissen van de bron verwijdert Yes het origineel en No bewaart beide."
+      ],
+      [
+        [
+          "Offset",
+          "Trimmen"
+        ],
+        "Voor O voer afstand, object en zijde in. Een binnenwaartse offset moet in de straal passen. TR verwijdert het segment waarop u klikt tussen kruispunten. Gesloten vormen hebben minimaal twee snijpunten nodig."
+      ],
+      [
+        [
+          "Wissen",
+          "Selectie wissen (Del)",
+          "Ongedaan maken",
+          "Opnieuw uitvoeren"
+        ],
+        "E of Del wist de selectie. Ctrl+Z maakt het ongedaan en Ctrl+Y herstelt. Controleer laagvergrendelingen als selectie mislukt. Controleer de afmetingen opnieuw nadat u een handgreep hebt verplaatst."
+      ]
+    ]
+  },
+  {
+    "id": "snap",
+    "group": "Gratis CAD-tekening",
+    "title": "Snappen en volgen",
+    "steps": [
+      [
+        [
+          "GRID",
+          "SNAP",
+          "Raster stap",
+          "ORTHO"
+        ],
+        "F7 geeft het raster weer. F9 beperkt punten tot hun stap. F8 beperkt zich tot horizontaal of verticaal. Controleer eerst F8 als schuine lijnen geblokkeerd zijn."
+      ],
+      [
+        [
+          "OSNAP",
+          "Snap-typen",
+          "Eindpunt",
+          "Middelpunt",
+          "Centrum",
+          "Kruising"
+        ],
+        "F3 maakt objectmagneten mogelijk. Kies eindpunt, halverwege, cirkelmiddelpunt of snijpunt in het aangrenzende menu. Klik zodra de beoogde markering verschijnt."
+      ],
+      [
+        [
+          "Loodrecht",
+          "Kwadrant",
+          "Raaklijn",
+          "Dichtstbijzijnde"
+        ],
+        "Loodrecht vindt de loodrechte voet, kwadrant de vier windstreken, raakt het contactpunt op een curve en ligt het dichtst bij het punt dat het dichtst bij de wijzer ligt."
+      ],
+      [
+        [
+          "POLAR",
+          "Polaire hoek",
+          "OTRACK"
+        ],
+        "F10 volgt stappen van 15, 30, 45 of 90°. Met F11 pauzeer je boven een snappunt en ga je vervolgens horizontaal of verticaal uitlijnen."
+      ]
+    ]
+  },
+  {
+    "id": "holes",
+    "group": "Gratis CAD-tekening",
+    "title": "Gatenpatronen en coördinaten",
+    "steps": [
+      [
+        [
+          "Indeling van gaten",
+          "Diameter gat",
+          "Aangepaste Ø",
+          "Enkel"
+        ],
+        "Bij DELIK kiest u voor een bout of aangepaste diameter. Klik in het midden voor een enkel gat. Gebruik in de voorbeeldrechthoek R om de linkerbenedenhoek te selecteren en typ vervolgens @20,20."
+      ],
+      [
+        [
+          "Raster",
+          "Rijen",
+          "Kolommen",
+          "Afstand X",
+          "Afstand Y"
+        ],
+        "Probeer een nieuwe rechthoek. Gebruik 2 rijen, 3 kolommen, X 60, Y 40 en eerste midden 20,20 voor zes centra. Negatieve afstand keert de richting om."
+      ],
+      [
+        [
+          "Flens (PCD)",
+          "PCD (Ø)",
+          "Tel",
+          "Beginhoek"
+        ],
+        "Stel de diameter van de steekcirkel, de telling en de starthoek in en kies vervolgens het middelpunt. Gatdiameter en steekcirkeldiameter zijn verschillend."
+      ],
+      [
+        [
+          "Langs een lijn",
+          "Tel",
+          "Rand afstand",
+          "Voltooien (Esc)"
+        ],
+        "Voor plaatsing langs een lijn voert u het aantal en de eindmarge in en kiest u vervolgens een lijn of polylijn. Gecombineerde eindmarges moeten passen. Esc is voltooid."
+      ],
+      [
+        [
+          "Stel R in",
+          "Automatisch",
+          "Gatnummers en R-markering op de tekening",
+          "Geordende dimmen",
+          "Gatentabel (CSV)"
+        ],
+        "Kies R om de oorsprong te wijzigen of de automatische linksonder te herstellen. Toon hole-tags. Ordentelijke maatlabels onderscheiden X en Y één keer. Download de tabel als CSV."
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "group": "Gratis CAD-tekening",
+    "title": "Lagen, secties en 3D",
+    "steps": [
+      [
+        [
+          "Lagen",
+          "Nieuwe laag",
+          "Toevoegen",
+          "Huidige laag (nieuwe objecten komen hier)",
+          "Naam van laag",
+          "Kleur (klik: wijzigen)"
+        ],
+        "Typ een laagnaam en voeg deze toe. Klik op de naam om te activeren of dubbelklik om de naam te wijzigen. Met het kleurstaal wordt de lijnkleur ingesteld. Nieuwe geometrie gaat naar de huidige laag en afmetingen naar hun eigen laag."
+      ],
+      [
+        [
+          "Zichtbaar",
+          "Vergrendeld (niet selecteerbaar, niet bewerkbaar)",
+          "Verwijder lege laag",
+          "Laag"
+        ],
+        "Het oog schakelt de zichtbaarheid in en het slot voorkomt bewerkingen. Activeer eerst nog een laag. Voor verwijderen is een andere lege, inactieve laag dan 0 vereist. Wijs objecten opnieuw toe in het selectiepaneel."
+      ],
+      [
+        [
+          "Werkvlak",
+          "Boven (plan)",
+          "Voorkant (hoogte)",
+          "Zij",
+          "Hoogte",
+          "Dikte"
+        ],
+        "Kies XY-bovenkant, XZ-voorkant of YZ-kant. Hoogte verandert plaatsing. Zonder doorsnede wordt de buitenste lus een plaat met de laagdikte en een binnenvorm een ​​gat."
+      ],
+      [
+        [
+          "Profiel",
+          "Vaksectie",
+          "Platstaal",
+          "Ronde buis",
+          "Stevig vierkant",
+          "Stevig rond",
+          "Roteer het gedeelte 90°"
+        ],
+        "Een sectie verandert een lijn in een staafas. Kies voor doos, plat, buis of massief staaf. De 90°-bediening roteert de sectie. Bogen en cirkels verschijnen als bochten."
+      ],
+      [
+        [
+          "3D",
+          "Isometrisch",
+          "Boven",
+          "vooraanzicht",
+          "Zij",
+          "Sluiten"
+        ],
+        "Sleep om te roteren in isometrische weergave. Controleer de plaatsing aan de bovenkant, voorkant en zijkant. Indien leeg, sluit u de lus of wijst u een profiel toe. Schakel opnieuw 3D in om terug te keren."
+      ],
+      [
+        [
+          "Kniplijst (CSV)",
+          "Lengte",
+          "As lengte",
+          "Eindhoeken",
+          "Buig R"
+        ],
+        "In CSV volgt de lengte de lange zijde en de aslengte de middellijn. Hoeken verwijzen naar de as. 90° is vierkant en 45° een hoekverstek. Las- en zaagtoeslagen zijn uitgesloten."
+      ],
+      [
+        [
+          "Laser",
+          "Knippen",
+          "Markeer",
+          "Geen",
+          "Laser-DXF"
+        ],
+        "Wijs knippen, markeren of afsnijden toe per laag. Laser DXF omvat gesloten sneden en markeringen. Tekst en afmetingen zijn weggelaten. Sluit eindpunten aan en exporteer opnieuw als er open contouren worden gerapporteerd."
+      ]
+    ]
+  },
+  {
+    "id": "licence",
+    "group": "Licentie en ondersteuning",
+    "title": "Licentie, proefversie en abonnement",
+    "steps": [
+      [
+        [
+          "Gratis",
+          "Proefversie",
+          "Licentie actief"
+        ],
+        "De licentiebadge opent licentiegegevens. Gratis gebruik van covers op het schermontwerp en PDF's met watermerk. Voor het opslaan, openen van projecten en DXF, CSV of STL is een proefversie of licentie vereist."
+      ],
+      [
+        [
+          "14 dagen gratis zonder betaalkaart",
+          "Sluiten"
+        ],
+        "Er is één proefperiode beschikbaar per Google-account. Controleer de einddatum. Maak bij een opslagfout ruimte vrij en selecteer Opnieuw proberen."
+      ],
+      [
+        [
+          "Licentiecode",
+          "Code toepassen"
+        ],
+        "Plak de volledige code en pas deze toe. Controleer status en geldigheid. Neem voor verlopen of afgewezen codes contact op met de ondersteuning zonder de code te delen."
+      ],
+      [
+        [
+          "Maandabonnement",
+          "Jaarabonnement",
+          "Maandabonnement / Jaarabonnement",
+          "Voorwaarden en privacy"
+        ],
+        "Maandelijkse en jaarlijkse knoppen openen de kassa voor de geselecteerde termijn. Bewaar huidig ​​werk voordat u vertrekt. Reviewperiode, totaal en voorwaarden. Controleer de huidige afmetingen opnieuw als u terugkeert van een geannuleerde kassa."
+      ],
+      [
+        [
+          "Abonnement beheren"
+        ],
+        "Als de verificatie mislukt, kiest u Opnieuw proberen op hetzelfde tabblad voordat u een nieuwe betaling uitvoert. Neem contact op met de ondersteuning als het probleem zich blijft voordoen. Beheer een actief abonnement om facturen te bekijken, kaarten te wijzigen of op te zeggen."
+      ],
+      [
+        [
+          "Licentie actief",
+          "Proefversie",
+          "Licentiecode"
+        ],
+        "Na activering opnieuw openen in hetzelfde browserprofiel. Als de licentie niet terugkeert, controleer dan de connectiviteit en browseropslagrechten. Maak een back-up van bestanden voordat u sitegegevens wist."
+      ]
+    ]
+  },
+  {
+    "id": "help",
+    "group": "Licentie en ondersteuning",
+    "title": "Een probleem melden en documentlimieten",
+    "steps": [
+      [
+        [
+          "Over",
+          "Versie",
+          "Gecontroleerd voor dit product",
+          "Niet gecontroleerd"
+        ],
+        "Open Over bovenaan. De reikwijdte verschilt per product. Mechanische sterkte, lasafmetingen en verankeringsberekeningen zijn uitgesloten. Zorg voor professionele verificatie vóór de fabricage, zelfs als de controles slagen."
+      ],
+      [
+        [
+          "Gebruiks- en verkoopvoorwaarden",
+          "Privacybeleid",
+          "Fout / suggestie melden"
+        ],
+        "Voorwaarden en privacy openen afzonderlijke teksten. Voor ondersteuning noteer product, versie, afmetingen, stappen en exacte waarschuwing. Klantgegevens verbergen. Gebruik de meldknop of contact@ozerlabs.com."
+      ]
+    ]
+  },
+  {
+    "id": "display",
+    "group": "Weergaveproblemen",
+    "title": "De 3D-weergave hapert of de vloer is zwart",
+    "steps": [
+      [
+        [
+          "Openen, opslaan en ongedaan maken"
+        ],
+        "Sla eerst uw werk op. In de gratis versie kunnen niet-opgeslagen tekeningen verloren gaan bij het vernieuwen. Met een pdf kunt u het bewerkbare project niet herstellen."
+      ],
+      [
+        [
+          "3D-navigatie en punt-tot-punt-meting"
+        ],
+        "Pauzeer zware taken. Verberg tijdelijk de maatvoering en lasnaden en draai het model. Toon ze weer om details te controleren."
+      ],
+      [
+        [
+          "Een probleem melden en documentlimieten"
+        ],
+        "Blijft de vloer zwart, open dan het opgeslagen project opnieuw. Controleer de maten en de documentcode. Maak klantgegevens onleesbaar voordat u het probleem meldt."
+      ]
+    ]
+  }
+]

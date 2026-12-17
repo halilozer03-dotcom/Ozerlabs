@@ -2050,5 +2050,30 @@
         "Terms and privacy open separate texts. For support note product, version, dimensions, steps and exact warning. Hide customer details. Use the report button or contact@ozerlabs.com."
       ]
     ]
+  },
+  {
+    "id": "display",
+    "group": "Display issues",
+    "title": "If the 3D view stutters or the ground turns black",
+    "steps": [
+      [
+        [
+          "Opening, saving and undoing"
+        ],
+        "Save your work first. Reloading the free version can erase unsaved drawings. A PDF cannot restore an editable project."
+      ],
+      [
+        [
+          "3D navigation and point-to-point measurement"
+        ],
+        "Pause other demanding tasks. Temporarily hide dimensions and welds and rotate the model. Turn them back on to review details."
+      ],
+      [
+        [
+          "Reporting a problem and document limits"
+        ],
+        "If the ground stays black, reopen the saved project. Check the dimensions and document code. Hide customer details before reporting the issue."
+      ]
+    ]
   }
 ]

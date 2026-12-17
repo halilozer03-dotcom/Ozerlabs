@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "start",
+    "group": "Iniziare",
+    "title": "Crea il tuo primo progetto",
+    "steps": [
+      [
+        [
+          "Prodotti",
+          "Parapetto per balcone"
+        ],
+        "Fare clic su ▾ accanto al nome del prodotto. Nel gruppo ringhiere scegli una ringhiera per balcone. Fare clic all'esterno o premere Esc per chiudere il menu."
+      ],
+      [
+        [
+          "Inserisci misure",
+          "Larghezza (facce esterne dei montanti)"
+        ],
+        "Scegli Inserisci dimensioni per evidenziare il primo campo. Su un percorso rettilineo, digita 2400 e lascia il campo. Questo imposta 2,4 metri in millimetri. Controllare le facce esterne dei montanti terminali nella vista frontale."
+      ],
+      [
+        [
+          "Controllo",
+          "Uscite"
+        ],
+        "Premi il badge di stato. Esaminare gli avvisi e completare i dati mancanti. Gli output contengono il pacchetto di fabbricazione e le esportazioni disponibili per questo modello."
+      ],
+      [
+        [
+          "distinta-di-taglio",
+          "Computo / Preventivo"
+        ],
+        "Controlla la lunghezza e il numero dei pezzi, quindi confronta i requisiti e i costi delle scorte. Verifica i prezzi prima di creare un preventivo per il cliente."
+      ],
+      [
+        [
+          "Chiudi",
+          "Lingua"
+        ],
+        "× respinge il suggerimento introduttivo. L'elenco delle lingue cambia l'interfaccia. Controllare separatamente le lingue del preventivo e del documento di fabbricazione."
+      ]
+    ],
+    "image": "main"
+  },
+  {
+    "id": "mobile",
+    "group": "Iniziare",
+    "title": "Dove sono le schede su un telefono?",
+    "steps": [
+      [
+        [
+          "Prodotti",
+          "CAD"
+        ],
+        "Tocca il nome del prodotto sotto il modello. Seleziona il lavoro. La piegatura della lamiera è nell'ultimo gruppo e il disegno libero è in CAD. Utilizzare lo schermo intero per ingrandire il modello."
+      ],
+      [
+        [
+          "Fascicolo di produzione",
+          "Crea preventivo"
+        ],
+        "Tocca lo stato per visualizzare l'elenco di controllo. Apri Crea preventivo per inserire il cliente e il prezzo. Il download rimane in fondo. Altri strumenti rivelano i controlli di progetto e visualizzazione."
+      ],
+      [
+        [
+          "Controllo",
+          "Uscite",
+          "distinta-di-taglio",
+          "Computo / Preventivo"
+        ],
+        "Sul desktop concentrati su una scheda nel pannello di destra. Muoviti con le frecce sinistra e destra. Home seleziona la prima scheda e Fine l'ultima."
+      ]
+    ],
+    "image": "mobile"
+  },
+  {
+    "id": "project",
+    "group": "Iniziare",
+    "title": "Apertura, salvataggio e annullamento",
+    "steps": [
+      [
+        [
+          "Altri strumenti",
+          "Salva",
+          "Apri"
+        ],
+        "Apri prima Altri strumenti. Ctrl+S salva il progetto del prodotto come .cims.json. Ctrl+O lo apre. Se sono state sostituite le impostazioni predefinite, confronta i campi nominati con le tue misurazioni."
+      ],
+      [
+        [
+          "Progetti",
+          "Salva questo lavoro nell'elenco",
+          "Aggiorna il lavoro nell'elenco"
+        ],
+        "L'elenco appartiene a questo browser. Aggiungi una voce o aprine una e aggiornala. Trasferisci un file separato per continuare su un altro dispositivo. Salva su file se la memorizzazione nel browser fallisce."
+      ],
+      [
+        [
+          "Elimina dall'elenco",
+          "Ripristina"
+        ],
+        "Elimina rimuove una voce locale dopo la conferma. Il ripristino ripristina le dimensioni e i dati di produzione del prodotto attivo. Salva prima una copia separata."
+      ],
+      [
+        [
+          "Annulla (Ctrl+Z)",
+          "Ripeti (Ctrl+Y)"
+        ],
+        "Annulla l'ultima modifica o ripristina un passaggio annullato. Una freccia attenuata indica che non rimane alcun passo in quella direzione."
+      ]
+    ]
+  },
+  {
+    "id": "settings",
+    "group": "Iniziare",
+    "title": "Dimensioni, preimpostazioni e colori",
+    "steps": [
+      [
+        [
+          "Impostazioni avanzate",
+          "Modello (design pronto)",
+          "Mostra tutto",
+          "Nascondi"
+        ],
+        "Espandi i campi avanzati. Mostra tutto apre l'elenco delle preimpostazioni e Nascondi lo comprime. Alcuni campi richiedono prima un materiale particolare, il montaggio o il riempimento."
+      ],
+      [
+        [
+          "Scegli questo",
+          "Selezionato",
+          "Chiudi"
+        ],
+        "Fare clic su un'immagine per ingrandirla. Fare clic sul suo nome o confermare nell'anteprima per applicare le impostazioni. Controllare l'indicatore di selezione e le dimensioni riviste. Chiudi esce dall'anteprima."
+      ],
+      [
+        [
+          "Altri strumenti",
+          "Comando:",
+          "Applica"
+        ],
+        "Apri prima Altri strumenti. Prova \"larghezza 2200\" e fai domanda. Rileggere il valore accettato. Se la modifica non è disponibile, scegli prima il modello pertinente. La piegatura della lamiera e il disegno CAD hanno i propri comandi."
+      ],
+      [
+        [
+          "Tubolare quadro",
+          "Tubolare rettangolare",
+          "Piatto",
+          "Tubo tondo",
+          "Sagomato",
+          "Spessore parete (mm)"
+        ],
+        "Scegli la famiglia della sezione e poi la sua dimensione esterna. Per profilato cavo 40×20×2 la parete è di 2 mm. Controlla come sono orientate la larghezza e la profondità sullo schermo."
+      ],
+      [
+        [
+          "Finitura",
+          "Scegli dalla tabella RAL",
+          "Tutti",
+          "Applica"
+        ],
+        "Scegli un campione o filtra la tabella per famiglia di colori. Tutto cancella il filtro. Prova 7016 o #383d42 nella casella del codice. Applicare e controllare la tonalità. I colori dello schermo sono approssimativi."
+      ],
+      [
+        [
+          "Colore gradino / grigliato",
+          "Colore pannello di copertura"
+        ],
+        "Impostate i colori delle griglie delle scale o dei pannelli sandwich della pergola indipendentemente dal telaio. Documentare separatamente la finitura effettiva."
+      ]
+    ],
+    "image": "types"
+  },
+  {
+    "id": "view",
+    "group": "Iniziare",
+    "title": "Navigazione 3D e misurazione punto-punto",
+    "steps": [
+      [
+        [
+          "3D",
+          "prospetto",
+          "Retro",
+          "Pianta",
+          "Lato"
+        ],
+        "Trascina per orbitare in 3D. Controllare la simmetria dalla parte anteriore e posteriore, la disposizione dall'alto e la proiezione o l'inclinazione lateralmente. Ingrandisci con la rotella o pizzica."
+      ],
+      [
+        [
+          "⤢ Adatta",
+          "⛶ Schermo intero",
+          "Chiudi",
+          "Riprova"
+        ],
+        "Adatta o fai doppio clic per inquadrare il modello. Lo schermo intero ingrandisce la visualizzazione e Chiudi ripristina il pannello. Riprova ricarica una visualizzazione non riuscita."
+      ],
+      [
+        [
+          "Quote",
+          "Saldature",
+          "Realistico"
+        ],
+        "Attiva le dimensioni. Fare clic su una parte supportata per esaminarla e fare nuovamente clic per ignorarla. Le saldature visualizzano le cuciture. La modalità realistica nasconde i contorni e la griglia di base."
+      ],
+      [
+        [
+          "📏 Misura"
+        ],
+        "Osserva il marcatore a scatto per l'angolo □, il punto medio △, il bordo ⧖ o la faccia ×. Fare clic su due punti. Esc cancella la lettura. Fare di nuovo clic per ricominciare. Disattiva Misura per selezionare normalmente."
+      ]
+    ]
+  },
+  {
+    "id": "stairs",
+    "group": "Domande comuni",
+    "title": "Come faccio a costruire una scala?",
+    "steps": [
+      [
+        [
+          "Prodotti",
+          "Strutture",
+          "Scala"
+        ],
+        "Apri il menu del prodotto e seleziona Scala sotto Strutture. Solo per una ringhiera inclinata, utilizzare il campo Pendenza ringhiera del balcone."
+      ],
+      [
+        [
+          "Altezza di piano (totale)",
+          "Alzata massima"
+        ],
+        "Nelle impostazioni a sinistra inserisci l'alzata da pavimento a pavimento e l'altezza massima dell'alzata. Nell'esempio dell'app, 3432 mm e 156 mm danno 22 alzate. Un montante è un incremento verticale."
+      ],
+      [
+        [
+          "Profondità pedata",
+          "Larghezza netta della rampa (tra i cosciali)"
+        ],
+        "In questo esempio la pedata orizzontale è 280 e la larghezza libera tra i cosciali è 1500 mm. Leggi l'aumento effettivo nel riepilogo. Sostituisci questi valori dimostrativi con le tue misurazioni."
+      ],
+      [
+        [
+          "Rampa a U con pianerottolo intermedio (2 rampe)",
+          "Senso di rotazione (salendo dalla rampa inferiore)",
+          "Alzate della rampa inferiore"
+        ],
+        "Per una scala rettilinea disattivare la svolta a U. Per due rampe attivarla e indicare il verso di svolta in salita. Delle 22 alzate, assegnarne 11 a ciascuna rampa. La prima rampa occupa 10 pedate × 280 mm = 2800 mm."
+      ],
+      [
+        [
+          "Profondità pianerottolo intermedio",
+          "Distanza tra le rampe (pozzo)"
+        ],
+        "L'esempio utilizza una profondità di atterraggio di 1450 mm e uno spazio tra i facchini di 130 mm. La sezione della guida interna può modificare lo spazio minimo. Lasciare il campo e verificare il valore accettato."
+      ],
+      [
+        [
+          "Piattaforma di arrivo superiore (1° piano)",
+          "Profondità piattaforma (in direzione rampa)",
+          "Larghezza piattaforma",
+          "Porta dell'edificio / bordo d'uscita"
+        ],
+        "Abilita la piattaforma principale, se necessario. Inserisci la sua profondità lungo la rampa, imposta la larghezza e seleziona il bordo di uscita rivolto verso la porta. Controllare l'apertura nella vista in pianta."
+      ],
+      [
+        [
+          "Altezza lamiera del cosciale",
+          "Spessore gradino / grigliato",
+          "Profilo pilastro (quadro)"
+        ],
+        "Impostare separatamente la profondità della traversa, lo spessore della pedata e la sezione della colonna strutturale. La selezione delle colonne lascia invariati i montanti della ringhiera."
+      ],
+      [
+        [
+          "Altezza parapetto",
+          "Profilo montante parapetto",
+          "Interasse montanti parapetto (max)",
+          "Luce tra le barre del parapetto (max)"
+        ],
+        "Impostare l'altezza della protezione, la sezione dei montanti, la spaziatura massima dei montanti e lo spazio di riempimento. Espandi le impostazioni avanzate per la spaziatura. Spunta la casella delle ringhiere. Proseguire con il walk test e il controllo dei materiali mancanti."
+      ],
+      [
+        [
+          "Controllo",
+          "Parapetti",
+          "distinta-di-taglio",
+          "Fascicolo completo"
+        ],
+        "Termina in vista in pianta. Controlla che le svolte di pianerottolo siano corrette e che tutte le caselle delle sezioni siano spuntate. Confronta i codici di rampa, atterraggio e guardia nella lista di taglio con il pacchetto di fabbricazione completo."
+      ]
+    ],
+    "image": "guide-stairs"
+  },
+  {
+    "id": "posts",
+    "group": "Domande comuni",
+    "title": "Dove sono i montanti della ringhiera del balcone?",
+    "steps": [
+      [
+        [
+          "Parapetti",
+          "Parapetto per balcone",
+          "Inserisci misure"
+        ],
+        "Seleziona Ringhiera per balcone nel menu prodotto. Inserisci le dimensioni per visualizzare la larghezza."
+      ],
+      [
+        [
+          "Regola montanti",
+          "Profilo del montante"
+        ],
+        "Seleziona Impostazioni post per accedere all'elenco dei profili. Scegli un tubo quadrato o rettangolare, una barra piatta o un tubo tondo. Sul desktop puoi anche fare clic su un post nel modello."
+      ],
+      [
+        [
+          "Spessore parete (mm)",
+          "Profilo corrimano",
+          "Profilo barra di riempimento"
+        ],
+        "Prova una sezione cava 40×40. Inserisci lo spessore effettivo della parete dove offerto. Gli appartamenti solidi non hanno bisogno di valore della parete. Il corrimano corre nella parte superiore e le barre di riempimento occupano lo spazio tra i montanti."
+      ],
+      [
+        [
+          "Interasse montanti (max)",
+          "Luce tra le barre (max)"
+        ],
+        "Inserisci la spaziatura massima invece del conteggio dei post. Prova la lunghezza 3000 mm e la spaziatura massima 1200 mm. Ridurlo mantenendo fissa la lunghezza e controllare gli assi nella vista frontale. I confini del modulo possono aggiungere post. Lo spazio tra le barre regola il riempimento."
+      ],
+      [
+        [
+          "distinta-di-taglio",
+          "Profilo",
+          "Q.tà"
+        ],
+        "Controlla le sezioni e i conteggi nelle righe del post. Confronta anche l'orientamento. Ad esempio, 40×20 e 20×40 si affacciano in modi diversi. Se una sezione è assente, evitare di emettere una corrispondenza quasi per la fabbricazione."
+      ],
+      [
+        [
+          "Progetto salvato (vecchio)",
+          "Profilo montante parapetto",
+          "Montante vetro (tubo inox)"
+        ],
+        "Una sezione legacy può essere visualizzata solo all'apertura di un file precedente. Salva una copia prima di cambiare se la sezione è assente dall'elenco corrente. Per il vetro scegliere il sistema a montanti. Per le scale cercare posti di guardia."
+      ]
+    ],
+    "image": "guide-posts"
+  },
+  {
+    "id": "ferforje",
+    "group": "Domande comuni",
+    "title": "Come scelgo i pali e i motivi in ferro battuto?",
+    "steps": [
+      [
+        [
+          "Parapetto in ferro battuto",
+          "Modello (design pronto)",
+          "Montato su"
+        ],
+        "Apri il gruppo ringhiera e seleziona ferro battuto. Scegli un preset e controlla il supporto della soletta o del muretto. Controlla la pendenza per una ringhiera delle scale. Rivedi le sezioni dopo aver modificato le preimpostazioni."
+      ],
+      [
+        [
+          "Regola montanti",
+          "Profilo del montante",
+          "Interasse montanti (max)"
+        ],
+        "Apri le impostazioni del post, scegli la sezione e imposta la spaziatura massima. Controllare l'orientamento del tubo e lo spessore della parete, quindi ispezionare la fila di montanti nella distinta di taglio."
+      ],
+      [
+        [
+          "Barra decorativa in ferro battuto",
+          "Come salvato (conteggio per baia)",
+          "Densità delle barre decorative (ornamenti per m²)"
+        ],
+        "Scegli una barra decorata e il metodo di conteggio disponibile. Nei file più vecchi i conteggi per alloggiamento si ripetono tra i post. I conteggi basati sull'area variano in base alla superficie. Rivedi la distribuzione dal davanti."
+      ],
+      [
+        [
+          "Sfera terminale (montanti d'estremità e d'angolo)",
+          "Nessuna",
+          "Sfera con bussola (Déco Fer Forgé, saldata)"
+        ],
+        "Attiva/disattiva la palla finale. Si trova sopra il corrimano a un'estremità e sul palo in un angolo."
+      ],
+      [
+        [
+          "Decoro intermedio in ferro battuto (tra due barre)",
+          "Decori intermedi per campata",
+          "Fregio in ferro battuto (sotto il corrente superiore)"
+        ],
+        "Imposta il motivo intermedio, il conteggio e il fregio superiore separatamente. Se S scorre con uno stato di bozza di attivazione del fregio, leggere l'avviso di apertura nella sezione controlli. Cambia il motivo e controlla di nuovo."
+      ],
+      [
+        [
+          "Discesa scala — barra a voluta doppio cuore",
+          "Parapetto balcone — voluta S + fregio",
+          "Parapetto balcone — una barra dritta, una ondulata",
+          "Parapetto balcone — due barre dritte, una ondulata",
+          "Parapetto balcone — barra a voluta S",
+          "Su muretto — barra a vaso"
+        ],
+        "La preimpostazione della scala mostra una pendenza, il motivo a S un fregio, i due motivi ondulati diverse ripetizioni di barre diritte, il grande cartiglio un motivo a baia e il vaso un supporto a parete. Ricontrollare muro e pendenza dopo ogni preimpostazione."
+      ]
+    ]
+  },
+  {
+    "id": "missing",
+    "group": "Domande comuni",
+    "title": "Mancano materiali o parti?",
+    "steps": [
+      [
+        [
+          "Controllo",
+          "Problemi da risolvere",
+          "Dati mancanti"
+        ],
+        "Utilizza il badge di stato per aprire gli assegni. Esaminare prima le correzioni e poi le informazioni mancanti. Prendere nota del nome e della dimensione della parte. Se il modello fallisce, alcuni output rimangono disabilitati finché non si corregge l'input."
+      ],
+      [
+        [
+          "Spessori di parete",
+          "Spessori prodotti (EN 10219):"
+        ],
+        "Se viene visualizzato questo pannello, controllare le pareti a sezione cava. Fare clic su uno spessore di acciaio elencato. Facendo nuovamente clic si cancella la scelta esplicita. Controlla l'impostazione predefinita suggerita in un campo vuoto. Le voci non valide possono essere ripristinate."
+      ],
+      [
+        [
+          "distinta-di-taglio",
+          "Pezzi tagliati / lavorati",
+          "Articoli acquistati / ordine",
+          "Elenco saldature (cordoni)"
+        ],
+        "Ispezionare le parti tagliate, gli articoli acquistati e il programma di saldatura, ove presente. Confronta marchi o codici, posizioni, quantità e stato dell'ordine. Torna alle impostazioni del prodotto per selezioni mancanti o lunghezze non verificate."
+      ],
+      [
+        [
+          "…articoli non inclusi",
+          "Riepilogo preventivo",
+          "Acquisti"
+        ],
+        "Confronta gli articoli esclusi con il pacchetto d'acquisto. Vetro, ferramenta e prodotti acquistati costano ancora. Aggiungi i prezzi mancanti come righe di preventivo. Contare separatamente lo stock disponibile. L'app non effettua l'inventario."
+      ],
+      [
+        [
+          "Controlli software superati",
+          "Informazioni",
+          "Non verificato"
+        ],
+        "Espandi i controlli superati. Leggi gli elementi non selezionati in Informazioni. Per le parti mancanti della scala spuntare anche le caselle della sezione. Confronta l'ID e la revisione del documento. Organizzare una revisione professionale prima della fabbricazione."
+      ]
+    ]
+  },
+  {
+    "id": "slope",
+    "group": "Progetti di ringhiere e vetri",
+    "title": "Come faccio a realizzare una ringhiera per balcone ad angolo?",
+    "steps": [
+      [
+        [
+          "Parapetto per balcone",
+          "Forma in pianta"
+        ],
+        "Identificare la vista che mostra l'angolo. Utilizzare Diritta per una corsa in salita, L o U per una ringhiera livellata che gira in piano e Personalizzata per pendenze combinate."
+      ],
+      [
+        [
+          "Diritto",
+          "Angolo di pendenza (scala, verso +/−)",
+          "Lunghezza orizzontale della rampa (linea dei gradini: piano inferiore a bordo pianerottolo)"
+        ],
+        "Selezionare Diritta e immettere una pendenza di 32°. Il campo della larghezza diventa orizzontale. Immettere 3000. Provare un'altezza di 1000 mm. Misurare orizzontalmente dal piano inferiore al muso del pianerottolo. Mantenere separata la lunghezza di taglio del corrimano inclinato."
+      ],
+      [
+        [
+          "prospetto",
+          "Altezza",
+          "Quote"
+        ],
+        "Ispezionare l'aumento nella vista frontale. Prova −32 per la direzione opposta. I tratti rettilinei accettano ±45°. A pendenza zero la larghezza si estende nuovamente sulle facce esterne del montante. Impostare l'altezza e controllare il livello di riferimento della dimensione."
+      ],
+      [
+        [
+          "L (un angolo)",
+          "Larghezza (facce esterne dei montanti)",
+          "Ultimo lato (esterno-esterno)",
+          "Senso di rotazione all'angolo"
+        ],
+        "Per un livello L, inserisci 3000 larghezza e 1200 ultimo lato. Scegli destra o sinistra. Controllare l'angolo di 90° e la mano dall'alto. In questa modalità la casella della pendenza scompare."
+      ],
+      [
+        [
+          "U (due angoli)",
+          "Primo lato (esterno-esterno)",
+          "Larghezza (facce esterne dei montanti)",
+          "Ultimo lato (esterno-esterno)"
+        ],
+        "Per una U inserire 2000, 4000, 2000 in ordine. Il primo e l'ultimo lato formano i ritorni. Controllare le dimensioni esterne in pianta. Per un modello diritto tra pareti verificare anche la proiezione della piastra di base."
+      ],
+      [
+        [
+          "Pianta libera",
+          "Pianta (mm, svolta R/L, @angolo pendenza)"
+        ],
+        "2000 R 4000 R 2000 dà due svolte a destra. 3000@32 L 1200 L 3000@32 collega due piste con pianerottolo pianeggiante. Per i piani inclinati le lunghezze sono da asse a asse e il lato di camminamento è a destra man mano che si avanza."
+      ],
+      [
+        [
+          "Pianta (mm, svolta R/L, @angolo pendenza)",
+          "Pianta"
+        ],
+        "R e L ruotano di 90° in piano. @32 specifica la pendenza verticale e non può creare un angolo in pianta di 32°. Inizia e termina con una lunghezza. Posizionare 300–20.000 mm tra le curve. Risolvere gli errori di input prima di fare affidamento sulla vista."
+      ],
+      [
+        [
+          "Attacco con piastra",
+          "Forma della flangia di base",
+          "Piatto di giunzione moduli"
+        ],
+        "Selezionare la posizione di montaggio. Ove disponibile, impostare la forma della piastra di base e la planarità del giunto. Controlla la spaziatura dei post nelle impostazioni avanzate. Controlla i montanti più vicini a ciascun angolo nel modello."
+      ],
+      [
+        [
+          "Profilo corrimano",
+          "Orientamento corrimano (profilo rettangolare)",
+          "Posizione corrimano (rispetto al montante)"
+        ],
+        "Scegli la sezione del corrimano. Confronta le sezioni rettangolari piatte e verticali. L'allineamento viene visualizzato quando la profondità del corrimano e del montante è diversa. Controllare il bordo interno dall'alto."
+      ],
+      [
+        [
+          "Dettagli del giunto di transizione angolo/pavimento",
+          "Scarica CSV (dettagli comuni)",
+          "Scarica DXF (disegno dettaglio giunto)"
+        ],
+        "In Output ispezionare i dettagli dei giunti. Confrontare le pendenze in entrata e in uscita, gli elementi angolari e i tagli finali con i segni delle parti. CSV fornisce la tabella e DXF il disegno. Risolvi gli avvisi di controllo e salva la revisione."
+      ],
+      [
+        [
+          "Attacco con piastra",
+          "Dall'alto (su solaio)",
+          "Laterale (frontalino / cosciale)",
+          "Annegato (nel calcestruzzo)"
+        ],
+        "Guarda sopra la lastra per il montaggio superiore e sul bordo per il montaggio laterale. Per l'incasso distinguere le lunghezze a vista e quelle nascoste. Registrare il tipo di montaggio quando si confrontano i tagli placcati e incassati."
+      ]
+    ],
+    "image": "guide-slope"
+  },
+  {
+    "id": "well",
+    "group": "Progetti di ringhiere e vetri",
+    "title": "Una ringhiera su più piani",
+    "steps": [
+      [
+        [
+          "Vano scala a più piani",
+          "Piani collegati (piano terra incl.)",
+          "Altezza di piano"
+        ],
+        "Scegli la pianta multipiano a ringhiere. Inserisci 3 livelli e 2800 mm. Il livello del suolo conta, offrendo transizioni tra due piani. Utilizzare Staircase per la scala di supporto completa."
+      ],
+      [
+        [
+          "Alzata",
+          "Pedata",
+          "Larghezza del vano scala"
+        ],
+        "Prova un'alzata di 175 mm, una corsa di 280 mm e una larghezza del pozzo di 1000 mm. Confronta l'aumento effettivo, i passi per rampa, l'angolo e la lunghezza nel riepilogo. Ispezionare gli angoli e i pianerottoli dalla parte anteriore e dall'alto."
+      ]
+    ]
+  },
+  {
+    "id": "aluminium",
+    "group": "Progetti di ringhiere e vetri",
+    "title": "Ringhiera e tamponamento in alluminio",
+    "steps": [
+      [
+        [
+          "Parapetto in alluminio",
+          "Modello (design pronto)",
+          "Forma in pianta"
+        ],
+        "Creare un tratto rettilineo di 2400 mm sotto l'alluminio. Confronta due preset della stessa lunghezza. L'elenco dei post offre sezioni in alluminio specifiche per questo prodotto."
+      ],
+      [
+        [
+          "Attacco con piastra",
+          "Profilo corrimano",
+          "Profilo barra di riempimento"
+        ],
+        "Impostare il montaggio, il corrimano e il riempimento. Aste o cavi orizzontali possono nascondere l'opzione telo intero. Controllare la direzione di riempimento nella vista e nelle sezioni nella distinta di taglio."
+      ],
+      [
+        [
+          "Pannello in lamiera a tutta altezza (senza barre)",
+          "Altezza pannello in lamiera inferiore (0 = nessuno)",
+          "Motivo pannello in lamiera (taglio laser)"
+        ],
+        "Per un foglio inferiore disabilita l'altezza completa e inserisci un'altezza positiva. L'altezza completa rimuove le barre. Scegli un modello. Le dimensioni del foglio potrebbero richiedere montanti più vicini. Rivedere le quantità e ripartire."
+      ]
+    ]
+  },
+  {
+    "id": "glass",
+    "group": "Progetti di ringhiere e vetri",
+    "title": "Ringhiera in vetro e file per gli ordini",
+    "steps": [
+      [
+        [
+          "Parapetto in vetro",
+          "Sistema di fissaggio",
+          "Profilo a U di base (annegato)",
+          "Fissaggio puntuale (spider)",
+          "Con montanti: montante inox + morsetto per vetro",
+          "Telaio d'acciaio: tubolare quadro + morsetto per vetro"
+        ],
+        "Iniziare con un tratto rettilineo di 3000 mm. Scegli canale, fissaggi puntuali, montanti o telaio in acciaio. Esamina le divisioni del riquadro e i nuovi campi disponibili dopo ogni modifica."
+      ],
+      [
+        [
+          "Profilo di base",
+          "Montante vetro (tubo inox)",
+          "Profilo telaio (tubolare quadro in acciaio)",
+          "Estremità contro il muro",
+          "Montaggio del telaio"
+        ],
+        "Per i canali selezionare il profilo base. Per i post seleziona il tubo. Per le cornici impostare la sezione, le estremità a contatto con la parete e il metodo di montaggio. Confermare il lato del muro dall'alto."
+      ],
+      [
+        [
+          "Tipo di vetro",
+          "Colore del vetro",
+          "Profilo corrimano"
+        ],
+        "Scegli composizione, tinta e binario superiore dove disponibile. Fare clic su un riquadro per leggerne l'ID, i margini dei bordi e gli spazi vuoti. Controlla le coordinate degli angoli e gli angoli anche per i riquadri inclinati."
+      ],
+      [
+        [
+          "Prodotto di fissaggio",
+          "Prodotto di fissaggio",
+          "Supporto (dove si avvita il fissaggio)",
+          "Destinazione d'uso",
+          "Prodotto di ancoraggio"
+        ],
+        "Confrontare il prodotto, il substrato e l'utilizzo elencati con la documentazione effettiva. Esaminare la selezione dell'ancoraggio e gli avvisi di incompatibilità. I valori dei segnaposto non sono sufficienti per l'ordine."
+      ],
+      [
+        [
+          "Codice del produttore del fissaggio (come in scheda)",
+          "Ancorante: produttore + nome + misura (es. fischer RM II 10 + RG M10 × 130)",
+          "Foro nel vetro Ø",
+          "Foro nel calcestruzzo Ø",
+          "Profondità di foratura",
+          "Profondità di ancoraggio",
+          "Coppia di serraggio"
+        ],
+        "Per l'inserimento manuale espandere le impostazioni avanzate. Registrare separatamente il codice prodotto, l'ancoraggio, i fori in vetro e cemento, la profondità di foratura e di ancoraggio e la coppia. Verificare rispetto alla scheda tecnica approvata. Gli inserimenti manuali rimangono bozze."
+      ],
+      [
+        [
+          "Ordine vetri",
+          "Disposizione",
+          "Distinta vetri CSV",
+          "Taglio vetro DXF"
+        ],
+        "Apri l'ordine del vetro in Output. Abbina gli ID di layout e riquadro. Confronta i fori dall'origine 0,0 in basso a sinistra. Scarica l'elenco come CSV e i contorni come DXF. Mantieni ordini con diametri o prodotti mancanti."
+      ]
+    ]
+  },
+  {
+    "id": "door",
+    "group": "Ingressi, finestre e recinzioni",
+    "title": "Doppie porte",
+    "steps": [
+      [
+        [
+          "Porta / Cancello",
+          "Tipo di porta",
+          "Larghezza (telaio esterno-esterno)",
+          "Altezza (telaio esterno-esterno)"
+        ],
+        "Negli ingressi scegliere una porta di servizio. Inserisci 1800 × 2100 mm fuori dalla cornice. Fare clic sul riquadro per vedere perché il passaggio libero è più piccolo."
+      ],
+      [
+        [
+          "Numero di ante",
+          "Ripartizione ante (principale / secondaria)",
+          "Senso di apertura (visto dall'esterno)"
+        ],
+        "Scegli due foglie. Il rapporto determina la quota della foglia attiva. Scegli verso l'interno o verso l'esterno dall'esterno. Una singola anta aggiunge il lato cerniera a questo elenco. Per un avviso di foglia stretta riequilibrare la divisione o esaminare una singola foglia."
+      ],
+      [
+        [
+          "Tipo di profilo del telaio",
+          "Profilo del telaio (faccia a vista)",
+          "Profondità del telaio (nel muro)",
+          "Spessore anta",
+          "Profilo telaio interno dell'anta (quadro)"
+        ],
+        "Per un telaio a scatola, impostare la larghezza della faccia e la profondità del muro nelle impostazioni avanzate. Controllare separatamente lo spessore dell'anta e la sezione interna del telaio. I profili preimpostati forniscono alcune dimensioni."
+      ],
+      [
+        [
+          "Tipo di riempimento",
+          "Vetratura",
+          "Quota inferiore del vetro (traverso intermedio, da pavimento)",
+          "Tipo di vetro",
+          "Altezza fascia superiore aperta"
+        ],
+        "Scegli il riempimento. Per set di vetri davanzale e composizione. Impostare l'altezza della fascia superiore dove offerto. Barre e motivi laser rivelano le proprie impostazioni."
+      ],
+      [
+        [
+          "Maniglia esterna",
+          "Sistema di chiusura",
+          "Altezza maniglia / maniglione antipanico",
+          "Apri porta",
+          "Chiudi porta"
+        ],
+        "Scegli maniglia, serratura e altezza maniglia. Apri e chiudi per visualizzare in anteprima il viaggio. Prova la foglia principale e quella secondaria individualmente. Controllare le interferenze dall'alto e gli avvisi hardware in Controlli."
+      ]
+    ]
+  },
+  {
+    "id": "gate",
+    "group": "Ingressi, finestre e recinzioni",
+    "title": "Cancelli battenti e scorrevoli",
+    "steps": [
+      [
+        [
+          "Tipo di porta",
+          "Luce di passaggio (facce interne dei pilastri)",
+          "Altezza cancello (suolo a sommità anta)",
+          "Luce inferiore (suolo – fondo anta)"
+        ],
+        "Passa a un cancello nella scheda della porta. Provare un'apertura di 3500 mm e 1700 mm da terra alla sommità dell'anta. Misurare tra le facce interne del montante. Controlla la distanza dal fondo nelle impostazioni avanzate."
+      ],
+      [
+        [
+          "Profilo del montante",
+          "Montaggio pilastro",
+          "Profilo telaio anta",
+          "Zona in lamiera piena in basso, dal fondo dell'anta (traversi incl.; 0 = nessuna)"
+        ],
+        "Set profilo montante, supporto e telaio dell'anta. Regolare l'altezza della base solida, se mostrato. Fare clic su un post per leggere l'altezza e la profondità."
+      ],
+      [
+        [
+          "Profilo barra di riempimento",
+          "Interasse barre",
+          "Motivo di taglio laser",
+          "Zona del motivo"
+        ],
+        "Per le barre impostare la spaziatura centrale. Per il riempimento laser impostare il modello e la relativa regione. Ingrandisci l'anteprima e confronta i margini solidi. Confermare le voci del foglio nella distinta di taglio prima di ordinare."
+      ],
+      [
+        [
+          "Motorizzato (cremagliera + motore + fotocellula + lampeggiante)",
+          "Apertura",
+          "Anta principale",
+          "Anta secondaria"
+        ],
+        "La motorizzazione aggiunge hardware sui modelli scorrevoli. Anteprima del movimento con il cursore di apertura. Prova i cursori separati su doppie ante. Risolvere gli avvisi relativi ai limiti di motore, ruota o cerniera prima di scaricare l'elenco delle parti aggiornato."
+      ]
+    ]
+  },
+  {
+    "id": "storefront",
+    "group": "Ingressi, finestre e recinzioni",
+    "title": "Una vetrina a tre vani",
+    "steps": [
+      [
+        [
+          "Vetrina / Ingresso vetrato",
+          "Numero di campate (porta inclusa)",
+          "Posizione della porta",
+          "Luce netta della campata porta",
+          "Altezza porta (pavimento al traverso)"
+        ],
+        "Prova 3200×2700 mm con 3 vani compresa la porta. Posizionare al centro una porta di 1.000 mm di spazio libero e 2.100 mm di altezza. Conferma l'ordine da sinistra a destra nella vista frontale."
+      ],
+      [
+        [
+          "Profilo del telaio",
+          "Faccia a vista del profilo",
+          "Profondità del profilo",
+          "Altezza del sopraluce (0 = resto)"
+        ],
+        "Scegli la cornice. Per un profilo regolabile inserire faccia e profondità. Zero utilizza l'altezza rimanente per la luce superiore. Includere gli spessori del telaio quando si controlla un totale errato."
+      ],
+      [
+        [
+          "Automatico",
+          "Manuale",
+          "Aggiungi baia",
+          "Elimina baia"
+        ],
+        "Inizia con la distribuzione automatica. Passa al manuale per larghezze chiare personalizzate. Aggiungi o rimuovi alloggiamenti per modificarne il numero. Se le larghezze e l'inquadratura non corrispondono, correggile o torna alla modalità automatica."
+      ],
+      [
+        [
+          "Sposta il montante a sinistra",
+          "Sposta il montante a destra",
+          "Specchio di poppa",
+          "Elimina lo specchio di poppa"
+        ],
+        "Le frecce spostano un montante preservando la larghezza combinata delle campate adiacenti. Aggiungi una traversa e inserisci il suo livello. Correggere le sovrapposizioni modificando il livello o rimuovendo la traversa. Fare clic sul riquadro per leggerne la nuova dimensione."
+      ],
+      [
+        [
+          "Senso di apertura (visto dall'esterno)",
+          "Apri porta"
+        ],
+        "Scegli le cerniere e l'altalena. Se una foglia colpisce la vicina, prova in un'altra direzione. Ridistribuire gli alloggiamenti per gli avvisi sulla larghezza del modulo. Confronta il conteggio dei moduli nel riepilogo e nei risultati."
+      ],
+      [
+        [
+          "Altezza del sopraluce (0 = resto)",
+          "Altezza porta (pavimento al traverso)"
+        ],
+        "Un valore positivo della luce superiore calcola automaticamente l'altezza della porta. Riportare la luce superiore su 0 per inserire direttamente l'altezza della porta. Controlla il riepilogo e il conteggio dei riquadri."
+      ]
+    ]
+  },
+  {
+    "id": "window",
+    "group": "Ingressi, finestre e recinzioni",
+    "title": "Finestra e parete vetrata",
+    "steps": [
+      [
+        [
+          "Finestra / Parete vetrata",
+          "Altezza davanzale (pavimento a fondo telaio)",
+          "Numero di campate"
+        ],
+        "Inizia con 1600 × 1400 mm. Impostare 900 mm dal pavimento al fondo del telaio e selezionare due campate. L'altezza del davanzale posiziona la finestra sopra il pavimento."
+      ],
+      [
+        [
+          "Apertura delle ante",
+          "Campate (da sinistra a destra, luce netta)",
+          "Fissa"
+        ],
+        "Controllare lo stato fisso o di apertura per baia e la direzione di oscillazione. Regola montanti e traversi come per una vetrina. Aumentare la larghezza utile se l'anta è troppo stretta. Fare clic sulla vetrata e abbinare le dimensioni all'elenco."
+      ]
+    ]
+  },
+  {
+    "id": "fence",
+    "group": "Ingressi, finestre e recinzioni",
+    "title": "Recinzione a terra o muretto",
+    "steps": [
+      [
+        [
+          "Recinzione",
+          "Lunghezza recinzione (assi dei montanti d'estremità)",
+          "Altezza (suolo a sommità del corrente superiore)"
+        ],
+        "Scegli la recinzione da terra. L'esempio 6000 mm si estende sugli assi terminali dei montanti. L'altezza di 1500 mm va da terra fino alla sommità del binario superiore. Confronta le viste in pianta e frontale."
+      ],
+      [
+        [
+          "Recinzione su muretto",
+          "Altezza del muretto",
+          "Spessore del muretto",
+          "Altezza (testa del muretto a sommità del corrente superiore)"
+        ],
+        "Per la recinzione del muro provare un muro alto 600 mm e spesso 200 mm. Dalla parte superiore del muro inizia un'altezza della recinzione di 1100 m. Aggiungi proiezioni quando controlli l'altezza complessiva."
+      ],
+      [
+        [
+          "Montaggio pilastro",
+          "Interasse montanti (max)"
+        ],
+        "A terra selezionare il montaggio incassato o su piastra di base. Questa scelta è nascosta su un muretto. Dopo aver modificato la spaziatura massima, rivedere il conteggio dei montanti e degli alloggiamenti."
+      ],
+      [
+        [
+          "Profilo del montante",
+          "Sporgenza del montante sopra il corrente superiore",
+          "Piatto del corrente (inferiore e superiore)",
+          "Bordo inferiore del corrente inferiore (dalla base)"
+        ],
+        "Impostare la sezione e la sporgenza del montante, il piano per entrambi i binari e il livello del binario inferiore. Espandi le impostazioni avanzate per i post. Tocca una baia per verificare la separazione dei binari."
+      ],
+      [
+        [
+          "Profilo della barra",
+          "Interasse barre (max)",
+          "Disposizione delle barre",
+          "Variante di disposizione (canne)",
+          "Sporgenza della barra sopra il corrente superiore (tutte alla stessa quota, max 50)",
+          "Sporgenza della barra sotto il corrente inferiore"
+        ],
+        "Inserisci la sezione della barra e il passo massimo. Varia il seme nel modello dell'ancia per confrontare le disposizioni. Controlla le proiezioni superiore e inferiore e controlla le lunghezze risultanti nell'elenco."
+      ],
+      [
+        [
+          "Fissa",
+          "Cerniere a sinistra",
+          "Cerniere a destra",
+          "Ante aperte",
+          "Chiudere le ante"
+        ],
+        "Una baia fissa rimane ferma. Per gli altri scegli una cerniera sinistra o destra. Aprire e chiudere le ante e verificare nel riepilogo i conteggi di apertura e fissi."
+      ]
+    ]
+  },
+  {
+    "id": "mezzanine",
+    "group": "Strutture, movimento e lamiera",
+    "title": "Mezzanino e protezione dei bordi",
+    "steps": [
+      [
+        [
+          "Soppalco",
+          "Larghezza",
+          "Profondità",
+          "Altezza da terra"
+        ],
+        "Sotto le strutture seleziona il soppalco. Inizia con 3000 × 2000 mm a un'altitudine di 2400 mm. Fai clic sul mazzo e poi su una colonna. Distinguere la parte inferiore della trave dall'elevazione del ponte."
+      ],
+      [
+        [
+          "Sistema portante",
+          "Lato posteriore (lato muro)",
+          "Bordo posteriore",
+          "Attacco a muro della saetta (sotto la trave)"
+        ],
+        "Per un telaio a colonna scegliere le colonne posteriori o il supporto a parete. Specificare cosa protegge il bordo posteriore. Su un cantilever controllare la caduta del controvento. Confrontare il muro modellato con il sito."
+      ],
+      [
+        [
+          "Numero di pilastri anteriori",
+          "Numero di pilastri (file anteriore e posteriore)",
+          "Interasse pilastri (max)",
+          "Interasse pilastri laterali (max)"
+        ],
+        "Il conteggio automatico segue la spaziatura massima. Quando selezioni un conteggio, controlla anche la spaziatura laterale. Verificare gli assi delle colonne e le posizioni delle piastre dall'alto."
+      ],
+      [
+        [
+          "Profilo trave principale (quadro)",
+          "Profilo travetto",
+          "Interasse travetti (max)",
+          "Piano di calpestio",
+          "Spessore piano"
+        ],
+        "Immettere le sezioni della trave principale e del travetto e la spaziatura dei travetti. Seleziona il tipo e lo spessore del ponte. Fare clic su una trave e confrontare la sua lunghezza con l'elenco."
+      ],
+      [
+        [
+          "Parapetto bordo anteriore",
+          "Parapetti bordi laterali",
+          "Altezza parapetto",
+          "Protezione dei bordi del soppalco e misure del parapetto (misure: NF P01-012, 07/1988)"
+        ],
+        "Abilitare le ringhiere anteriori e laterali separatamente. Inserisci l'altezza. Leggere i bordi aperti e non verificati in Verifiche. Le colonne da sole non confermano la protezione dei bordi."
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "group": "Strutture, movimento e lamiera",
+    "title": "Parti di scale e test di camminata",
+    "steps": [
+      [
+        [
+          "Parti",
+          "Rampa piano terra",
+          "Approdo al primo piano",
+          "Rampa piano superiore",
+          "Pianerottolo del secondo piano",
+          "Parapetti"
+        ],
+        "La barra delle parti accanto al modello elenca le sezioni esistenti. Fare clic sul nome per selezionarlo e fare nuovamente clic per rilasciarlo. Selezionare la rampa più bassa per leggere il conteggio degli aumenti e correre nella riga delle informazioni."
+      ],
+      [
+        [
+          "Mostra / nascondi (vista 3D, distinta di taglio, DXF)",
+          "Annulla selezione"
+        ],
+        "Togliendo la spunta si nasconde il componente nella vista 3D, nella distinta di taglio e nel DXF. Il computo considera l’intera struttura. Per ripristinare le righe mancanti, selezionare tutti i componenti. Annullare la selezione per uscire dal dettaglio."
+      ],
+      [
+        [
+          "Livelli di quotatura:",
+          "Quote principali",
+          "rampe",
+          "Pianerottolo / piattaforma",
+          "Assi dei pilastri",
+          "Parapetto",
+          "Angolo di pendenza",
+          "Fori"
+        ],
+        "Con le dimensioni attive, mantieni i livelli che ti servono. Utilizzare la tuta per l'inviluppo, le rampe per la corsa, l'atterraggio per il livello e le colonne per gli assi. Ispezionare separatamente ringhiere, pendenza e fori."
+      ],
+      [
+        [
+          "🚶 Persona",
+          "▲ Sali",
+          "▼ Scendi",
+          "▶ Cammina",
+          "Retro",
+          "■ Ferma",
+          "Posizione"
+        ],
+        "Se disponibile, abilita la figura umana. Utilizza Su e Giù per le scale o Cammina e Indietro per le corse in piano. Stop mette in pausa il movimento. Trascina la posizione per ispezionare un pianerottolo lateralmente."
+      ],
+      [
+        [
+          "Prova di percorso",
+          "Controllo"
+        ],
+        "Fare clic sul riepilogo del test per espanderlo. Esaminare l'altezza libera, gli ostacoli, la superficie di calpestio e la continuità del corrimano. Se una parte sembra assente, ripristinare prima i rampa e gli atterraggi nascosti. Organizzare una verifica separata al di fuori dell'ambito della simulazione."
+      ]
+    ]
+  },
+  {
+    "id": "pergola",
+    "group": "Strutture, movimento e lamiera",
+    "title": "Pergolato a parete",
+    "steps": [
+      [
+        [
+          "Pergola / Pensilina",
+          "Tipo di pergola",
+          "Copertura"
+        ],
+        "Sotto le strutture scegli una pergola addossata a parete con pannelli sandwich. Se passi alla versione indipendente, controlla i montanti posteriori e la parte posteriore. I sistemi proprietari nascondono alcuni campi del telaio in acciaio."
+      ],
+      [
+        [
+          "Larghezza",
+          "Profondità (muro a bordo copertura)",
+          "Altezza anteriore (sotto trave)",
+          "Pendenza copertura",
+          "Sbalzo anteriore (dalla faccia esterna del pilastro)"
+        ],
+        "Prova larghezza 4000, profondità 3000 e 2500 mm sotto la trave anteriore. Per questo esempio utilizzare una pendenza di 5° e una sporgenza di 150 mm. La profondità si estende fino al bordo del tetto. Controlla il bordo e l'altezza della trave dal lato."
+      ],
+      [
+        [
+          "Numero di pilastri anteriori",
+          "Profilo pilastro",
+          "Profilo trave",
+          "Profilo travetto",
+          "Interasse travetti (max)"
+        ],
+        "Lascia il conteggio dei post su automatico o scegli un numero. Nelle impostazioni avanzate controlla le sezioni di montanti, travi e travi e la spaziatura delle travi. Fare clic sul tetto per confrontare la spaziatura e la lunghezza effettive."
+      ],
+      [
+        [
+          "Spessore pannello",
+          "Vetro (stratificato di sicurezza)",
+          "Grondaia + pluviale",
+          "Lato pluviale"
+        ],
+        "Scegli lo spessore del pannello o del vetro per il rivestimento. Abilita la grondaia e scegli il lato del pluviale. Per il policarbonato rivedere gli avvisi sulla pendenza e sulla lunghezza della lastra. Ricontrolla l'elenco dopo aver cambiato la copertura."
+      ]
+    ]
+  },
+  {
+    "id": "roof",
+    "group": "Strutture, movimento e lamiera",
+    "title": "Tetti mobili e recinzioni",
+    "steps": [
+      [
+        [
+          "Numero di moduli (affiancati)",
+          "Altezza di passaggio (sotto telaio)",
+          "Direzione delle lamelle",
+          "Direzione di apertura della lama",
+          "Spazio nel muro (rivestimento composito, 0 = nessuno)"
+        ],
+        "Per un tetto del sistema, impostare l'altezza libera e il numero dei moduli. Correggere la larghezza o il conteggio se vengono superati i limiti del modulo. La portata della lama influisce sulla distanza percorsa e la direzione di apertura influisce sulla corsa. Controllare anche la distanza dalla parete."
+      ],
+      [
+        [
+          "Lame aperte",
+          "Chiudere le lame",
+          "Angolo della lama",
+          "Impilamento",
+          "Ritirare il tessuto",
+          "Chiudere il tessuto"
+        ],
+        "Apri e chiudi le posizioni finali dello spettacolo. Prova gli angoli intermedi utilizzando il cursore. Se bloccato, imposta prima l'impilamento su 0%. I tetti in tessuto utilizzano la retrazione e la chiusura per spostare la copertura."
+      ],
+      [
+        [
+          "Chiusura frontale — modulo 1",
+          "Chiusura frontale — modulo 2",
+          "Chiusura posteriore — modulo 1",
+          "Chiusura posteriore — modulo 2"
+        ],
+        "Due moduli possono avere chiusure frontali diverse. Controllare le facce posteriori sulle versioni indipendenti. I campi 3 e 4 appaiono man mano che il numero dei moduli aumenta."
+      ],
+      [
+        [
+          "Chiusura frontale",
+          "Chiusura laterale sinistra",
+          "Chiusura laterale destra",
+          "Chiusura posteriore",
+          "Montante intermedio (per chiusure laterali)",
+          "Divisorio chiusura laterale (50×50)"
+        ],
+        "Scegli un recinto per faccia. Con più moduli, impostare le facce anteriore e posteriore disponibile in base al numero del modulo. I montanti intermedi e le spaccature laterali modificano l'apertura netta."
+      ],
+      [
+        [
+          "Apri le chiusure",
+          "Chiudi le chiusure",
+          "Chiusura frontale",
+          "Chiusura sinistra",
+          "Chiusura destra",
+          "Chiusura posteriore"
+        ],
+        "Apri e chiudi in anteprima il movimento complessivo. Utilizzare i singoli cursori del viso per la corsa parziale. Se manca un controllo verificare se quella faccia ha una chiusura mobile."
+      ],
+      [
+        [
+          "Apri lamelle",
+          "Chiudi lamelle",
+          "Apertura lamelle",
+          "Larghezza max modulo lamelle (limite)",
+          "Classe di vento dell'avvolgibile (EN 13659)",
+          "Vetro a ghigliottina"
+        ],
+        "Modificare l'angolazione della feritoia laterale. Esaminare il limite della baia applicabile o la classe del vento nelle impostazioni avanzate o il tipo di vetro per un pannello scorrevole verticale. Rivisitare il volto interessato da un avviso."
+      ],
+      [
+        [
+          "Illuminazione LED (sotto la pergola)",
+          "Potenza LED (VENUS TC)"
+        ],
+        "Abilita l'illuminazione e seleziona la potenza, se offerta. Confronta il sistema e la quantità nel riepilogo con le righe dell'ordine."
+      ]
+    ]
+  },
+  {
+    "id": "custom",
+    "group": "Strutture, movimento e lamiera",
+    "title": "Come definisco il mio sistema di lamelle?",
+    "steps": [
+      [
+        [
+          "Tetto a persiana: il mio sistema (produttore)",
+          "Nome del sistema (il tuo prodotto)",
+          "Sezione colonna (quadrata, mm)",
+          "Altezza del telaio",
+          "Larghezza della trave del telaio"
+        ],
+        "Scegli il tetto su misura. Inserisci il nome del prodotto, la dimensione del montante, l'altezza del telaio e la larghezza della trave dalla scheda del produttore. Controlla di nuovo il nome nei lavori successivi poiché le impostazioni possono essere riutilizzate in questo browser."
+      ],
+      [
+        [
+          "Larghezza della lama",
+          "Spessore della lama",
+          "Lame per modulo (0 = dalla larghezza)",
+          "Rotazione massima della lama"
+        ],
+        "Imposta larghezza, spessore, conteggio e angolo massimo della lama. Selezionare il tetto e verificare l'interasse calcolato."
+      ],
+      [
+        [
+          "Larghezza max modulo",
+          "Profondità massima",
+          "Altezza massima di passaggio",
+          "Posizione di post intermedio",
+          "Posta sul lato del muro"
+        ],
+        "Inserisci la larghezza, la profondità e l'altezza massime del modulo per questo prodotto. Confrontare le posizioni dei montanti intermedi e posteriori con il disegno del sistema."
+      ],
+      [
+        [
+          "Distanza dal vetro (larghezza e altezza)",
+          "Pannelli in vetro scorrevoli",
+          "Apertura in vetro scorrevole"
+        ],
+        "Inserisci l'indennità detratta dalle aperture in vetro scorrevoli. Imposta il numero di pannelli e l'apertura unilaterale o centrale. Controllare il conteggio dei pannelli in elevazione."
+      ]
+    ]
+  },
+  {
+    "id": "sheet",
+    "group": "Strutture, movimento e lamiera",
+    "title": "Piegature di lamiere e modelli piatti",
+    "steps": [
+      [
+        [
+          "Lamiera piegata (pressa piegatrice)",
+          "Forma",
+          "T: striscia + linguetta piegata",
+          "L: una curva",
+          "U: due curve, stessa direzione",
+          "Z: due curve, direzioni opposte"
+        ],
+        "Scegli una forma del foglio. T crea una striscia e una linguetta, L una piega, U due pieghe nella stessa direzione e Z piega in direzioni opposte."
+      ],
+      [
+        [
+          "Spessore della lamiera",
+          "Raggio di piegatura interno (vuoto: riferimento utensile)",
+          "Quantità",
+          "Lunghezza della striscia (A)",
+          "Larghezza della striscia (B)",
+          "Larghezza linguetta (C)",
+          "Lunghezza linguetta (D)"
+        ],
+        "Prova una T con spessore 1 mm, un pezzo, una striscia 150×20 e una linguetta 80×70 mm. Il raggio del pezzo grezzo utilizza il riferimento dell'utensileria. Confrontarlo con gli utensili e il materiale effettivi."
+      ],
+      [
+        [
+          "Lunghezza di piegatura (W)",
+          "1a flangia (A)",
+          "2a flangia (B)",
+          "3a flangia (C)",
+          "Angolo di piega (rotazione, 90 = quadrato)",
+          "Direzione della piega"
+        ],
+        "Per una U prova W 200 con gambe 40, 60, 40 mm. Imposta la svolta e la direzione di 90°. Nel controllo 3D la parte si piega nel modo previsto."
+      ],
+      [
+        [
+          "Disegno libero (2D)",
+          "Disegno 2D",
+          "PL",
+          "Orto",
+          "Riga di comando"
+        ],
+        "In modalità libera disegna il contorno in 2D. Orto vincola le linee orizzontali e verticali. Dare almeno tre punti non collineari e chiudere in partenza. Immettere le coordinate o il punto e digitare una lunghezza."
+      ],
+      [
+        [
+          "PIEGARE",
+          "Angolo",
+          "▲ Sali",
+          "▼ Scendi",
+          "Cancella piega"
+        ],
+        "Scegli Piega e scegli due punti bordo. Fare clic sulla linea di piegatura per regolare l'angolo e la direzione. Elimina rimuove la piega selezionata. Ridisegnare le curve incrociate."
+      ],
+      [
+        [
+          "Testo del disegno (comandi)",
+          "Modello piatto",
+          "Parte 3D",
+          "Scheda di piega (PDF)"
+        ],
+        "Nel testo dello schizzo PL dà il contorno e B una piega. Confronta il modello piatto con la parte finita. Risolvere gli avvisi di flangia corta o sovrapposizione. In Output aprire il foglio di piega per le dimensioni esterne, il modello piatto e la tabella di piega."
+      ]
+    ]
+  },
+  {
+    "id": "cut",
+    "group": "Officina, acquisti e cliente",
+    "title": "Lettura della distinta di taglio",
+    "steps": [
+      [
+        [
+          "distinta-di-taglio",
+          "Pos.",
+          "Codice",
+          "Posizione"
+        ],
+        "Apri la distinta di taglio a destra. Abbinare prima la posizione e il codice parte al modello. Controllare separatamente i diversi tagli finali sulla stessa sezione."
+      ],
+      [
+        [
+          "Lunghezza (mm)",
+          "Q.tà",
+          "Lunghezza totale (mm)",
+          "Q.tà nell'intera struttura"
+        ],
+        "Ad esempio 800 mm × 3 pezzi totalizzano 2400 mm. Se viene visualizzato il conteggio completo dell'assemblaggio, tenere conto delle sezioni delle scale nascoste. Trova il conteggio delle barre acquistate in computo dei materiali."
+      ],
+      [
+        [
+          "Taglio estremità (inizio / fine)",
+          "Fori",
+          "Dati mancanti",
+          "Verifica"
+        ],
+        "Ispezionare i tagli iniziali e finali, i fori e la verifica. Una lunghezza di taglio non specificata è sconosciuta. Controllare il disegno della parte e l'elenco delle informazioni mancanti per dettagli incompleti."
+      ],
+      [
+        [
+          "Fornitura / lavorazione",
+          "Stato dell'ordine",
+          "pronto per l'ordine",
+          "non pronto per l'ordine",
+          "l'officina sceglie il prodotto"
+        ],
+        "Distinguere il taglio del negozio, gli acquisti e le operazioni nella colonna di origine. Identificare gli elementi incompleti e le selezioni del workshop. Conferma il codice prodotto anche su righe già pronte."
+      ],
+      [
+        [
+          "Tipo / posizione",
+          "Pezzi uniti",
+          "Lunghezza cordone (mm / pz)",
+          "Cordone totale (mm)",
+          "Gola a"
+        ],
+        "Leggere le parti unite e la loro posizione nella tabella di saldatura. Distinguere la cucitura per articolo dal totale. I dati di saldatura mancanti richiedono una revisione separata."
+      ],
+      [
+        [
+          "Scarica CSV",
+          "Scarica PDF"
+        ],
+        "CSV esporta i dati della tabella. PDF produce l'elenco di stampa. Attendi i pulsanti disabilitati durante i calcoli. Esportare nuovamente dopo una revisione."
+      ]
+    ]
+  },
+  {
+    "id": "pack",
+    "group": "Officina, acquisti e cliente",
+    "title": "Pacchetto e sottoinsiemi di fabbricazione",
+    "steps": [
+      [
+        [
+          "Fascicolo di produzione",
+          "Riferimento progetto",
+          "Nome progetto",
+          "Cliente",
+          "Cantiere",
+          "Revisione"
+        ],
+        "Premi la scorciatoia di fabbricazione in alto. Completa l'identificazione del progetto in Output. Utilizzare un riferimento al progetto e una revisione che distingua le modifiche."
+      ],
+      [
+        [
+          "Fascicolo completo",
+          "Taglio",
+          "Foratura"
+        ],
+        "Pacchetti completi di mietitrebbie. Taglio seleziona i documenti di taglio e Perforazione seleziona le pagine relative ai fori. I pacchetti disponibili variano in base al progetto."
+      ],
+      [
+        [
+          "Saldatura / sottoassieme",
+          "Montaggio in cantiere",
+          "Acquisti"
+        ],
+        "Sottoassiemi di gruppi di saldatura, documenti di installazione di gruppi di cantiere e ordini di gruppi di acquisto. Combina i pacchetti secondo necessità. Cancellando l'ultima scelta si ripristina il pacchetto completo."
+      ],
+      [
+        [
+          "Gruppi di pezzi",
+          "seleziona tutto",
+          "Lingua del fascicolo",
+          "Scarica PDF"
+        ],
+        "Fare clic su un gruppo. ✓ lo include e ○ lo esclude. Seleziona tutto ripristina l'ambito. La lingua cambia i nomi delle parti e il nome del file. Scarica utilizzando il pulsante di conteggio delle pagine dopo il calcolo."
+      ]
+    ]
+  },
+  {
+    "id": "modules",
+    "group": "Officina, acquisti e cliente",
+    "title": "Piano dei trasporti e dei moduli",
+    "steps": [
+      [
+        [
+          "Piano del modulo",
+          "Moduli",
+          "Giunti del sito",
+          "Sequenza di montaggio",
+          "Verifiche"
+        ],
+        "Per le ringhiere supportate aprire Output → schema dei moduli. Ispezionare gli involucri dei moduli, i codici dei giunti, la sequenza di posizionamento e verificare i risultati."
+      ],
+      [
+        [
+          "Limiti di trasporto e cantiere",
+          "Lunghezza max modulo (sviluppata, risvolti inclusi)",
+          "Larghezza max modulo",
+          "Altezza max modulo",
+          "Peso max modulo"
+        ],
+        "Espandi i limiti e imposta lunghezza, larghezza, altezza e peso consentiti per un modulo. Se non viene trovata alcuna divisione, ispezionare i controlli per identificare il vincolo limitante."
+      ],
+      [
+        [
+          "Piano di carico del veicolo",
+          "Lunghezza",
+          "Larghezza",
+          "Altezza",
+          "Larghezza apertura di carico",
+          "Altezza apertura di carico"
+        ],
+        "Entrare nello spazio di carico e liberare l'apertura della porta di carico separatamente. Un modulo potrebbe essere inserito all'interno e tuttavia non riuscire a liberare la porta."
+      ],
+      [
+        [
+          "Mezzo di movimentazione",
+          "Trasportato a mano",
+          "Numero di persone",
+          "Carico per persona",
+          "Gru / carrello elevatore",
+          "Capacità"
+        ],
+        "Per la movimentazione manuale inserire la dimensione dell'equipaggio e i limiti individuali. Per le attrezzature di sollevamento inserire la capacità specificata. Investigare separatamente sul peso non verificato."
+      ],
+      [
+        [
+          "Percorso in cantiere (in ordine di passaggio)",
+          "Aggiungi",
+          "Rimuovi",
+          "Porta",
+          "Svolta del corridoio",
+          "Pianerottolo della scala",
+          "Ascensore"
+        ],
+        "Aggiungi ostacoli in ordine di viaggio. Immettere l'apertura della porta, la larghezza del corridoio, il pianerottolo delle scale e la cabina dell'ascensore e le dimensioni della porta. Rimuovi elimina l'ostacolo. Un percorso vuoto lascia l'accesso non verificato."
+      ],
+      [
+        [
+          "Documenti del modulo (CSV)",
+          "DXF"
+        ],
+        "CSV fornisce insieme la documentazione del modulo. Il pulsante DXF di un modulo ne scarica il disegno. Corrisponde ai riferimenti ai file."
+      ],
+      [
+        [
+          "Spessore del muretto",
+          "Limite di peso",
+          "Percorso di accesso al cantiere",
+          "Modello = distinta di taglio = documenti"
+        ],
+        "Per lo spessore della parete mancante, controllare il campo o l'impostazione del profilo condiviso. M-02 tiene traccia del peso, dell'accesso al sito M-03 e della coerenza M-12 tra modello e documenti. Gli assegni non verificati rimangono aperti."
+      ]
+    ]
+  },
+  {
+    "id": "export",
+    "group": "Officina, acquisti e cliente",
+    "title": "File DXF, STL e laser",
+    "steps": [
+      [
+        [
+          "Scarica DXF (prospetto frontale 2D)",
+          "Scarica DXF (pianta 2D)",
+          "Scarica STL (modello 3D, mm)"
+        ],
+        "In Output scarica l'elevazione o la pianta disponibile come DXF 2D. Esporta STL in mm una volta caricato il modello 3D. Controllare una dimensione nota nel programma ricevente."
+      ],
+      [
+        [
+          "File DXF",
+          "Codice (come CIMS-3040)",
+          "Nome (facoltativo)",
+          "Aggiungi",
+          "Rimuovi"
+        ],
+        "Nell'area del modello seleziona un DXF che puoi utilizzare. Immettere un codice univoco come CIMS-3040 e un nome facoltativo. Aggiungi salvataggi alla libreria del browser. Rimuovi elimina la voce. Unisci gli endpoint se vengono segnalate catene aperte."
+      ],
+      [
+        [
+          "DXF taglio laser (solo lamiera)",
+          "… elementi, un file ciascuno",
+          "Scarica DXF (lamiere di chiusura)"
+        ],
+        "Fare clic su un segno per un file di contorno. L'esportazione batch crea un file per segno. Controlla i download rispetto alle quantità nei nomi dei file. Scegliere il foglio di riempimento DXF separatamente, ove disponibile."
+      ]
+    ]
+  },
+  {
+    "id": "takeoff",
+    "group": "Officina, acquisti e cliente",
+    "title": "Quantità, stock e piano di taglio",
+    "steps": [
+      [
+        [
+          "Computo / Preventivo",
+          "peso netto",
+          "superficie esterna verniciatura / zincatura",
+          "barre di serie"
+        ],
+        "Leggi il peso netto, l'area di rivestimento e le barre di stock sulla destra. I fogli utilizzano entrambe le facce e i profili utilizzano le loro superfici esterne. Trascurare i raggi degli angoli delle sezioni cave può causare differenze nel catalogo."
+      ],
+      [
+        [
+          "Impostazioni (fonte prezzi, lunghezza barra, taglio sega)",
+          "Lunghezza barra",
+          "Taglio sega"
+        ],
+        "Nelle impostazioni inserire la lunghezza del grezzo e il taglio della sega. Ad esempio 3000+3000 consuma già una barra intera da 6000 mm. Non rimane spazio per un kerf positivo."
+      ],
+      [
+        [
+          "Totale per profilo",
+          "Resa",
+          "Piano di taglio",
+          "sfrido",
+          "Scarica CSV"
+        ],
+        "Espandi il piano della sezione. Ispezionare pezzi, scarti e utilizzo per barra. Pezzi lunghi a bandiera. Utilizza il CSV di questa scheda per confrontare costi e piani."
+      ]
+    ],
+    "image": "metre"
+  },
+  {
+    "id": "prices",
+    "group": "Officina, acquisti e cliente",
+    "title": "Prezzi dei fornitori",
+    "steps": [
+      [
+        [
+          "Listino del fornitore",
+          "Carica da file",
+          "Incolla",
+          "Applica listino"
+        ],
+        "Scegli un file o incolla le colonne del foglio di calcolo per sezione, prezzo, unità e lunghezza. Utilizzo per barra, metro o kg e lunghezza in mm. Applicare e rivedere le righe saltate."
+      ],
+      [
+        [
+          "Link prezzi (CSV / JSON, es. Google Sheets pubblicato)",
+          "Aggiorna prezzi",
+          "€/barra"
+        ],
+        "L'aggiornamento legge l'URL CSV o JSON se presente o richiede un file. Errori di accesso potrebbero lasciare in vigore i vecchi prezzi. Controlla la fonte, la data e il conteggio delle sezioni."
+      ],
+      [
+        [
+          "Prezzo generale materiale (non in listino)",
+          "Verniciatura / zincatura",
+          "Tempo di manodopera",
+          "Costo orario",
+          "Totale (IVA esclusa)"
+        ],
+        "Inserisci un prezzo alternativo per kg, tariffa di superficie per m², tempo di manodopera e tariffa oraria. Sono escluse le voci vuote. Controlla il riepilogo al lordo delle imposte e le omissioni."
+      ]
+    ]
+  },
+  {
+    "id": "quote",
+    "group": "Officina, acquisti e cliente",
+    "title": "Creazione di un preventivo cliente dimensionato",
+    "steps": [
+      [
+        [
+          "Crea preventivo",
+          "Cliente",
+          "Cliente",
+          "Cantiere",
+          "Nome progetto",
+          "Riferimento progetto",
+          "Preventivo №",
+          "Validità in giorni"
+        ],
+        "Quando il modello è pronto apri il preventivo in alto. Prova \"Balcony A\" per un cliente campione e \"BA-01\" come riferimento. Controlla il sito, il numero del preventivo e i giorni di validità."
+      ],
+      [
+        [
+          "La tua azienda",
+          "Ragione sociale",
+          "Indirizzo",
+          "Telefono",
+          "E-mail",
+          "Partita IVA",
+          "Web",
+          "Reti sociali"
+        ],
+        "Su una licenza a pagamento completare il nome, i contatti e l'identificazione dell'emittente. Le versioni gratuite e di prova mostrano i dettagli dell'emittente di esempio. Controlla le voci precedenti sui dispositivi condivisi."
+      ],
+      [
+        [
+          "Logo",
+          "Rimuovi logo",
+          "Immagini profili (max 3)",
+          "Profilo montante"
+        ],
+        "Carica o rimuovi il logo. Aggiungi e nomina fino a tre immagini del profilo per la scheda tecnica. Rimuovi accanto a un'immagine cancella l'immagine. Prova un'altra immagine se illeggibile."
+      ],
+      [
+        [
+          "Dettagli ordine",
+          "Colore telaio",
+          "Colore pannello",
+          "Vetro",
+          "LED",
+          "Rivestimento",
+          "Motore / comando",
+          "Telecomandi",
+          "Imballaggio",
+          "Serratura scorrevole",
+          "Serratura centrale"
+        ],
+        "Espandi la sezione degli ordini. Compila le opzioni offerte per questo prodotto. Completa i campi dell'ordine pertinenti. Codici sistema e pannello separati. Controlla vetri, illuminazione, rivestimenti, motore, conteggio remoto, imballi e serrature scorrevoli. Cancella valori da lavori precedenti."
+      ],
+      [
+        [
+          "Compila dal computo",
+          "Aggiungi voce",
+          "Elimina voce"
+        ],
+        "Riempi da stima sostituisce le linee di prezzo correnti. Fallo prima. Quindi aggiungi eventuali servizi o acquisti mancanti. La x alla fine di una riga rimuove solo quella riga."
+      ],
+      [
+        [
+          "Descrizione",
+          "Quantità",
+          "Prezzo unitario (€)",
+          "Importo netto (€)",
+          "Totale"
+        ],
+        "Aggiungi \"Pannello\", quantità 2 e prezzo unitario 125. Lascia vuoto l'importo e controlla € 250. Una linea di consegna da 50€ porta queste due linee a 300€. Ricontrolla qualsiasi importo inserito manualmente."
+      ],
+      [
+        [
+          "IVA",
+          "Senza IVA",
+          "Note",
+          "Unità disegno",
+          "Lingua preventivo"
+        ],
+        "Scegli come visualizzare le tasse. Omettendo l'IVA viene mostrato solo il totale al lordo delle imposte. Inserisci le note di consegna e di pagamento. Scegli mm o cm e la lingua del documento. Scrivi anche le tue descrizioni in quella lingua."
+      ],
+      [
+        [
+          "Scarica PDF",
+          "Chiudi"
+        ],
+        "Utilizza il pulsante PDF fisso. Il nome del file viene visualizzato all'avvio del download. I PDF gratuiti hanno una filigrana. Controlla cliente, totale, visualizzazioni e unità nel file. Chiudi per tornare al design."
+      ]
+    ]
+  },
+  {
+    "id": "print",
+    "group": "Officina, acquisti e cliente",
+    "title": "Stampa A3 e revisione finale",
+    "steps": [
+      [
+        [
+          "Scarica PDF",
+          "Scarica PDF"
+        ],
+        "Nelle versioni con layout A3, i preventivi e le distinte di taglio utilizzano il formato A3 orizzontale. Controlla le proprietà del PDF per 420 × 297 mm. Controlla l'anteprima di stampa se una versione precedente produce un'altra dimensione."
+      ],
+      [
+        [
+          "Carta",
+          "A4 (ogni pagina A4)",
+          "A3 (assiemi grandi su A3)"
+        ],
+        "Il pacchetto di fabbricazione ha una scelta di carta separata. A4 si applica ovunque. A3 viene utilizzato per assiemi di grandi dimensioni. Controlla le dimensioni della pagina singolarmente in un documento misto."
+      ],
+      [
+        [
+          "Fascicolo di produzione",
+          "Scarica PDF"
+        ],
+        "Abbina carta e orientamento. Controlla i bordi e le righe finali al 100% delle dimensioni effettive nell'anteprima. Confronta il primo e l'ultimo voto con le quantità sullo schermo. Affidarsi alle dimensioni scritte."
+      ]
+    ]
+  },
+  {
+    "id": "draw",
+    "group": "Disegno CAD gratuito",
+    "title": "Primo disegno e file 2D",
+    "steps": [
+      [
+        [
+          "Disegno CAD",
+          "Nuovo",
+          "Prodotti"
+        ],
+        "Apri CAD. Nuovo inizia un disegno vuoto. Il ritorno da Prodotti mantiene la cronologia dei disegni e degli annullamenti. Nella versione gratuita aggiornando o chiudendo la scheda si cancella il disegno."
+      ],
+      [
+        [
+          "Salva",
+          "Apri",
+          "DXF"
+        ],
+        "Ctrl+S salva dimensioni e layer in .cimsdraw.json. Ctrl+O apre quel formato o DXF. Controlla gli oggetti saltati. L'esportazione DXF utilizza i millimetri e converte le quote in linee e testo."
+      ],
+      [
+        [
+          "rettangolo",
+          "Conferma (Invio)",
+          "Annulla (Esc)"
+        ],
+        "Digitare REC e premere Invio. Immettere 0,0 seguito da @200,100, confermando ciascuno con Invio. Questo crea un rettangolo di 200 × 100 mm. Esc annulla un comando attivo. Il clic con il tasto destro funge da Invio."
+      ],
+      [
+        [
+          "Pan (mano)",
+          "Estensioni dello zoom",
+          "⛶ Schermo intero",
+          "Esci dallo schermo intero"
+        ],
+        "Effettua la panoramica con la mano o il pulsante centrale e ingrandisci con la rotella. Fare doppio clic sul pulsante centrale o utilizzare Z e poi E per adattare il disegno. Attiva/disattiva lo schermo intero con lo stesso pulsante."
+      ],
+      [
+        [
+          "Finestra",
+          "Estensioni",
+          "Estensioni dello zoom"
+        ],
+        "Con Z scegli Finestra e scegli gli angoli opposti per ispezionare un piccolo dettaglio. Le estensioni ritornano all'intero disegno. Utilizzare la riga di comando per le coordinate digitate."
+      ]
+    ],
+    "image": "draw"
+  },
+  {
+    "id": "entities",
+    "group": "Disegno CAD gratuito",
+    "title": "Disegna, etichetta e quota",
+    "steps": [
+      [
+        [
+          "Linea",
+          "Polilinea"
+        ],
+        "L crea linee separate e PL una polilinea connessa. Dopo il primo punto, @100,0 si sposta di 100 mm a destra e @100<30 si sposta di 100 mm a 30°. Puntare prima di digitare una distanza. Inserisci le finiture."
+      ],
+      [
+        [
+          "Chiudi",
+          "Annulla",
+          "Cerchio",
+          "Diametro"
+        ],
+        "Chiudi riporta una polilinea al suo inizio. Annulla rimuove l'ultimo passaggio. C prende centro e raggio. Il diametro occupa l'intera larghezza. Per diametro 20 mm utilizzare raggio 10 mm."
+      ],
+      [
+        [
+          "Arco",
+          "Centro",
+          "Testo"
+        ],
+        "Per A scegliere inizio, secondo punto e fine. Tre punti collineari non possono definire un arco. Segui le istruzioni per l'opzione centrale. T prende il punto di inserimento, l'altezza del testo, l'angolo e il testo."
+      ],
+      [
+        [
+          "Dim. lineare",
+          "Allineato dim."
+        ],
+        "DLI prende due punti e una posizione della linea di quota sopra o accanto ad essi. DAL misura la lunghezza reale lungo un pendio. Verificare che il rettangolo indichi 200 in orizzontale e 100 mm in verticale."
+      ],
+      [
+        [
+          "Raggio fioco",
+          "Diametro dim.",
+          "Scala dimensionale",
+          "Altezza del testo"
+        ],
+        "DRA mostra il raggio e il diametro DDI. Selezionare un arco o un cerchio e posizionare la quota. Controlla la scala delle dimensioni e l'altezza del testo per le etichette piccole. Ricontrolla le dimensioni che perdono l'associazione."
+      ]
+    ]
+  },
+  {
+    "id": "modify",
+    "group": "Disegno CAD gratuito",
+    "title": "Modifica di oggetti",
+    "steps": [
+      [
+        [
+          "Muoviti",
+          "Copia"
+        ],
+        "M si muove e CO copia. Seleziona gli oggetti, premi Invio, seleziona i punti base e target. Per le copie selezionare ulteriori destinazioni e terminare con Invio."
+      ],
+      [
+        [
+          "Ruota",
+          "Scala"
+        ],
+        "RO ruota una selezione attorno a un punto base di un angolo. SC scala attorno alla base. Utilizzare 2 per raddoppiare la dimensione o 0,5 per dimezzarla."
+      ],
+      [
+        [
+          "Specchio",
+          "Sì",
+          "No"
+        ],
+        "MI utilizza due punti per l'asse dello specchio. Alla richiesta di cancellazione dell'origine, Sì rimuove l'originale e No li mantiene entrambi."
+      ],
+      [
+        [
+          "Compensazione",
+          "Tagliare"
+        ],
+        "Per O inserire distanza, oggetto e lato. Un offset verso l'interno deve adattarsi al raggio. TR rimuove il segmento su cui fai clic tra le intersezioni. Le forme chiuse necessitano di almeno due intersezioni."
+      ],
+      [
+        [
+          "Cancella",
+          "Cancella selezione (Canc)",
+          "Annulla",
+          "Rifare"
+        ],
+        "E o Del cancella la selezione. Ctrl+Z annulla e Ctrl+Y ripristina. Controlla i blocchi dei livelli se la selezione fallisce. Ricontrollare le dimensioni dopo aver spostato un grip."
+      ]
+    ]
+  },
+  {
+    "id": "snap",
+    "group": "Disegno CAD gratuito",
+    "title": "Scatto e tracciamento",
+    "steps": [
+      [
+        [
+          "GRID",
+          "SCATTO",
+          "Passo della griglia",
+          "ORTHO"
+        ],
+        "F7 visualizza la griglia. F9 vincola i punti al suo passo. F8 limita a orizzontale o verticale. Controllare prima F8 se le linee angolate sono bloccate."
+      ],
+      [
+        [
+          "OSNAP",
+          "Tipi di snap",
+          "Punto finale",
+          "Punto medio",
+          "Centro",
+          "Intersezione"
+        ],
+        "F3 abilita gli snap ad oggetto. Scegli punto finale, punto a metà strada, centro del cerchio o intersezione nel menu adiacente. Fare clic una volta visualizzato l'indicatore desiderato."
+      ],
+      [
+        [
+          "Perpendicolare",
+          "Quadrante",
+          "Tangente",
+          "Il più vicino"
+        ],
+        "Perpendicolare trova il piede perpendicolare, il quadrante dei quattro punti cardinali, la tangente al punto di contatto su una curva e il punto più vicino al puntatore."
+      ],
+      [
+        [
+          "POLAR",
+          "Angolo polare",
+          "OTRACK"
+        ],
+        "F10 traccia incrementi di 15, 30, 45 o 90°. Con F11 fai una pausa su un punto di snap, quindi spostati nell'allineamento orizzontale o verticale."
+      ]
+    ]
+  },
+  {
+    "id": "holes",
+    "group": "Disegno CAD gratuito",
+    "title": "Schemi e coordinate dei fori",
+    "steps": [
+      [
+        [
+          "Disposizione dei fori",
+          "Diametro del foro",
+          "Ø personalizzato",
+          "Singolo"
+        ],
+        "Con DELIK scegli un bullone o un diametro personalizzato. Fare clic al centro per un singolo foro. Nel rettangolo di esempio usa R per selezionare l'angolo in basso a sinistra, quindi digita @20,20."
+      ],
+      [
+        [
+          "Griglia",
+          "Righe",
+          "Colonne",
+          "Spaziatura X",
+          "Spaziatura Y"
+        ],
+        "Prova un rettangolo fresco. Usa 2 righe, 3 colonne, X 60, Y 40 e primo centro 20,20 per sei centri. La spaziatura negativa inverte la direzione."
+      ],
+      [
+        [
+          "Flangia (PCD)",
+          "PCD (Ø)",
+          "Conte",
+          "Angolo iniziale"
+        ],
+        "Impostare il diametro del cerchio primitivo, il conteggio e l'angolo iniziale, quindi selezionare il centro. Il diametro del foro e il diametro del cerchio primitivo sono distinti."
+      ],
+      [
+        [
+          "Lungo una linea",
+          "Conte",
+          "Distanza dal bordo",
+          "Fine (Esc)"
+        ],
+        "Per il posizionamento lungo una linea, immettere il conteggio e il margine finale, quindi selezionare una linea o una polilinea. I margini finali combinati devono adattarsi. Termina l'Esc."
+      ],
+      [
+        [
+          "Imposta R",
+          "Automatico",
+          "Numeri dei fori e segno R sul disegno",
+          "Dim. ordinate",
+          "Tabella fori (CSV)"
+        ],
+        "Scegli R per cambiare origine o ripristinare la modalità automatica in basso a sinistra. Mostra etichette foro. La quotatura delle ordinate etichetta ciascuna X e Y distinte una volta. Scarica la tabella come CSV."
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "group": "Disegno CAD gratuito",
+    "title": "Livelli, sezioni e 3D",
+    "steps": [
+      [
+        [
+          "Strati",
+          "Nuovo livello",
+          "Aggiungi",
+          "Livello corrente (i nuovi oggetti vanno qui)",
+          "Nome del livello",
+          "Colore (clicca: cambia)"
+        ],
+        "Digita un nome per il livello e aggiungilo. Fare clic sul nome per attivarlo o fare doppio clic per rinominarlo. Il campione di colore imposta il colore della linea. La nuova geometria va al livello corrente e quota al proprio livello."
+      ],
+      [
+        [
+          "Visibile",
+          "Bloccato (non selezionabile, non modificabile)",
+          "Elimina il livello vuoto",
+          "Strato"
+        ],
+        "L'occhio attiva/disattiva la visibilità e il blocco impedisce le modifiche. Attiva prima un altro livello. L'eliminazione richiede un livello inattivo vuoto diverso da 0. Riassegnare gli oggetti nel pannello di selezione."
+      ],
+      [
+        [
+          "Piano di lavoro",
+          "In alto (piano)",
+          "Fronte (elevazione)",
+          "Lato",
+          "Elevazione",
+          "Spessore"
+        ],
+        "Scegli XY superiore, XZ anteriore o YZ laterale. L'elevazione cambia posizione. Senza una sezione, l'anello esterno diventa una piastra dello spessore dello strato e una forma interna un foro."
+      ],
+      [
+        [
+          "Profilo",
+          "Sezione scatolare",
+          "Piatto",
+          "Tubo tondo",
+          "Quadrato solido",
+          "Rotondo solido",
+          "Ruota la sezione di 90°"
+        ],
+        "Una sezione trasforma una linea in un asse della barra. Scegli scatola, piatto, tubo o barra piena. Il comando di 90° ruota la sezione. Archi e cerchi appaiono come pieghe."
+      ],
+      [
+        [
+          "3D",
+          "Isometrico",
+          "Pianta",
+          "prospetto",
+          "Lato",
+          "Chiudi"
+        ],
+        "Trascina per ruotare nella vista isometrica. Controlla il posizionamento superiore, anteriore e laterale. Se vuoto chiude il loop o assegna un profilo. Attiva nuovamente il 3D per tornare."
+      ],
+      [
+        [
+          "Distinta di taglio (CSV)",
+          "Lunghezza",
+          "Lunghezza dell'asse",
+          "Angoli finali",
+          "Piegare R"
+        ],
+        "In CSV, la lunghezza segue il bordo lungo e la lunghezza dell'asse segue la linea centrale. Gli angoli fanno riferimento all'asse. 90° è quadrato e 45° è un angolo obliquo. Sono escluse le indennità per saldature e seghe."
+      ],
+      [
+        [
+          "Laser",
+          "Taglia",
+          "Marco",
+          "Nessuna",
+          "DXF laser"
+        ],
+        "Assegna taglio, contrassegno o disattivazione per livello. Laser DXF include tagli e segni chiusi. Il testo e le dimensioni vengono omessi. Unisci gli endpoint ed esporta nuovamente se vengono segnalati contorni aperti."
+      ]
+    ]
+  },
+  {
+    "id": "licence",
+    "group": "Licenza e supporto",
+    "title": "Licenza, prova e abbonamento",
+    "steps": [
+      [
+        [
+          "Gratis",
+          "Prova",
+          "Con licenza"
+        ],
+        "Il badge della licenza apre i dettagli della licenza. L'uso gratuito copre la progettazione su schermo e i PDF con filigrana. Il salvataggio, l'apertura di progetti e DXF, CSV o STL richiedono una prova o una licenza."
+      ],
+      [
+        [
+          "Prova gratis per 14 giorni senza carta",
+          "Chiudi"
+        ],
+        "È disponibile una prova per ogni Account Google. Controlla la data di fine. In caso di errore di archiviazione, libera spazio e seleziona Riprova."
+      ],
+      [
+        [
+          "Codice licenza",
+          "Applica codice"
+        ],
+        "Incolla il codice completo e applica. Verificare lo stato e la validità. Per codici scaduti o rifiutati contatta l'assistenza senza condividere il codice."
+      ],
+      [
+        [
+          "Abbonamento mensile",
+          "Abbonamento annuale",
+          "Abbonamento mensile / Abbonamento annuale",
+          "Condizioni e privacy"
+        ],
+        "I pulsanti mensili e annuali aprono il pagamento per il periodo selezionato. Salva il lavoro corrente prima di uscire. Periodo di revisione, totale e termini. Ricontrolla le dimensioni attuali se torni da un checkout annullato."
+      ],
+      [
+        [
+          "Gestisci abbonamento"
+        ],
+        "Se la verifica fallisce, seleziona Riprova nella stessa scheda prima di effettuare un altro pagamento. Contatta l'assistenza se il problema persiste. Gestisci un abbonamento attivo per visualizzare fatture, cambiare carte o annullare."
+      ],
+      [
+        [
+          "Con licenza",
+          "Prova",
+          "Codice licenza"
+        ],
+        "Dopo l'attivazione riaprire nello stesso profilo del browser. Se la licenza non viene restituita, controlla la connettività e le autorizzazioni di archiviazione del browser. Eseguire il backup dei file prima di cancellare i dati del sito."
+      ]
+    ]
+  },
+  {
+    "id": "help",
+    "group": "Licenza e supporto",
+    "title": "Segnalazione di un problema e limiti del documento",
+    "steps": [
+      [
+        [
+          "Informazioni",
+          "Versione",
+          "Verificato per questo prodotto",
+          "Non verificato"
+        ],
+        "Apri Informazioni in alto. L'ambito varia in base al prodotto. Sono esclusi i calcoli relativi alla resistenza meccanica, al dimensionamento delle saldature e all'ancoraggio. Ottieni una verifica professionale prima della fabbricazione, anche se i controlli superano."
+      ],
+      [
+        [
+          "Condizioni d'uso e vendita",
+          "Informativa sulla privacy",
+          "Segnala un errore / suggerimento"
+        ],
+        "Termini e privacy aprono testi separati. Per supporto, annotare prodotto, versione, dimensioni, passaggi e avvertenza esatta. Nascondi i dettagli del cliente. Utilizza il pulsante di segnalazione o contact@ozerlabs.com."
+      ]
+    ]
+  },
+  {
+    "id": "display",
+    "group": "Problemi di visualizzazione",
+    "title": "La vista 3D va a scatti o il pavimento è nero",
+    "steps": [
+      [
+        [
+          "Apertura, salvataggio e annullamento"
+        ],
+        "Salva il lavoro. Nella versione gratuita, ricaricando la pagina si rischia di perdere i disegni non salvati. Il PDF non ripristina il progetto modificabile."
+      ],
+      [
+        [
+          "Navigazione 3D e misurazione punto-punto"
+        ],
+        "Sospendi le attività pesanti. Nascondi temporaneamente le quote e le saldature e ruota il modello. Riattivale per controllare i dettagli."
+      ],
+      [
+        [
+          "Segnalazione di un problema e limiti del documento"
+        ],
+        "Se il pavimento resta nero, riapri il progetto salvato. Verifica le misure e il codice del documento. Oscura i dati del cliente prima di segnalare il problema."
+      ]
+    ]
+  }
+]

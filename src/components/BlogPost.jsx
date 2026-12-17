@@ -7,6 +7,8 @@ import { lazy, Suspense } from 'react'
 import { posts, CAD_GUIDE, guideTitle } from '../content/blog.js'
 import { BLOG_LABELS } from './BlogShared.jsx'
 import { contentLang } from '../i18n/locales.js'
+import manuals from '../content/cadGuide/interface.json'
+import { useLocation } from 'react-router-dom'
 import Icon from './Icon.jsx'
 
 const Manual = lazy(() => import('./CadManual.jsx'))
@@ -16,8 +18,13 @@ export default function BlogPost() {
   const { lang, t } = useLanguage()
   const post = posts.find((p) => p.slug === slug)
   // Yazılar fr/en/tr: ek dilde İngilizcesi gösterilir ve bu açıkça yazılır.
-  const cl = contentLang(lang)
-  const localized = post ? post[cl] || post.en : null
+  const location = useLocation()
+  const guide = slug === CAD_GUIDE
+  const requested = new URLSearchParams(location.search).get('lang')
+  const chosen = Object.hasOwn(manuals, requested) ? requested : lang
+  const cl = guide && Object.hasOwn(manuals, chosen) ? chosen : contentLang(lang)
+  const strings = guide ? manuals[cl].strings : null
+  const localized = guide ? { title: strings[0], content: strings[17], excerpt: strings[17] } : post ? post[cl] || post.en : null
   const labels = BLOG_LABELS[lang] || BLOG_LABELS.en
 
   // SEO: başlık ve açıklama yazıya ve dile göre güncellenir.
@@ -40,9 +47,9 @@ export default function BlogPost() {
           {labels.back}
         </Link>
 
-        {cl !== lang && labels.langNote && <p className="lang-note">{labels.langNote}</p>}
+        {!guide && cl !== lang && labels.langNote && <p className="lang-note">{labels.langNote}</p>}
 
-        <article lang={cl} dir={slug === CAD_GUIDE ? "ltr" : undefined}>
+        <article lang={cl} dir={guide ? (cl === "ar" ? "rtl" : "ltr") : undefined}>
           <header style={{ marginBottom: 'var(--space-10)' }}>
             <time className="post-card__date" dateTime={post.date}>
               {post.date}
