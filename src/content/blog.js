@@ -1,4 +1,30 @@
+export const CAD_GUIDE = 'ozerlabs-cad-guide'
+export const guideTitle = {
+  tr: 'Ozerlabs CAD kullanım kılavuzu',
+  en: 'Ozerlabs CAD user manual',
+  fr: 'Manuel d’utilisation d’Ozerlabs CAD',
+}
+
 export const posts = [
+  {
+    slug: CAD_GUIDE,
+    date: '2026-12-17',
+    tr: {
+      title: guideTitle.tr,
+      excerpt: 'Merdiven oluşturma, açılı balkon demiri, dikme seçimi, serbest çizim ve teklif. 13 ürün için adım adım uygulamalar ve düğme araması.',
+      content: 'Ürün veya düğme adıyla arayın. Bir bölümün bağlantısını kopyalayarak aynı sayfayı ekibinizle paylaşın.',
+    },
+    en: {
+      title: guideTitle.en,
+      excerpt: 'Build stairs, draw an angled railing, select posts, draft in CAD and create a quote. Search controls and follow worked examples for 13 products.',
+      content: 'Search for a product or control. Copy a chapter link to share the same instructions with your team.',
+    },
+    fr: {
+      title: guideTitle.fr,
+      excerpt: 'Créer un escalier, tracer une rampe, choisir les poteaux, dessiner et établir un devis. Commandes et exemples guidés pour 13 ouvrages.',
+      content: 'Recherchez un ouvrage ou une commande. Copiez le lien d’un chapitre pour partager les instructions avec votre équipe.',
+    },
+  },
   /* Ozerlabs CAD dizisi (15.12.2026) — 3 yazı. Kaynak ve doğrulama notları:
      src/content/cadPage.js (Store açıklaması, cims-cad DEVAM_NOTU, canlı ekran,
      autodesk.com/fr fiyatları 15.12.2026). Fiyat değişirse burası da güncellenir. */
@@ -168,7 +194,7 @@ Un logiciel d'atelier doit se comprendre en quelques minutes. Voici l'écran d'O
 
 ## En haut : l'ouvrage et le dossier
 
-La barre du haut contient le **menu des ouvrages** (garde-corps, portes et entrées, clôtures, structures, tôlerie), l'état des **contrôles du dessin**, Annuler / Rétablir, Ouvrir, Enregistrer, Projets, la langue, et le bouton **Dossier de fabrication** qui produit le PDF en un clic.
+Choisissez le produit en haut. **Autres outils** donne accès aux projets et à la barre de commande. Pour le devis, renseignez le client et les prix puis téléchargez le PDF.
 
 ## À gauche : les cotes
 
@@ -209,7 +235,7 @@ Shop software should make sense within minutes. Here is the Ozerlabs CAD screen 
 
 ## Top: the job and the file
 
-The top bar holds the **job menu** (railings, doors and entrances, fences, structures, sheet metal), the status of the **drawing checks**, Undo / Redo, Open, Save, Projects, the language, and the **Fabrication dossier** button that produces the PDF in one click.
+Choose a product at the top. **More tools** shows project actions and the command bar. To create a quote, enter the customer and prices and download the PDF.
 
 ## Left: the dimensions
 
@@ -250,7 +276,7 @@ Atölye programı birkaç dakikada anlaşılmalı. İşte Ozerlabs CAD'in bilgis
 
 ## Üstte: iş türü ve dosya
 
-Üst çubukta **iş türü menüsü** (korkuluklar, kapılar ve girişler, çitler, yapılar, sac işleri), **çizim kontrollerinin** durumu, Geri al / Yinele, Aç, Kaydet, Projeler, dil seçimi ve tek tıkla PDF üreten **İmalat dosyası** düğmesi bulunur.
+Üstten ürün seçin. **Diğer işlemler** ile projeleri ve komut çubuğunu açın. Teklif için müşteri ve fiyat bilgilerini girip PDF’i indirin.
 
 ## Solda: ölçüler
 

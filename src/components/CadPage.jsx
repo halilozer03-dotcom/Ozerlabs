@@ -12,6 +12,7 @@ import {
   CAD_MOBILE_W,
   CAD_MOBILE_H,
 } from '../content/cadPage.js'
+import { CAD_GUIDE, guideTitle } from '../content/blog.js'
 import Reveal from './Reveal.jsx'
 import SectionHead from './SectionHead.jsx'
 import Icon from './Icon.jsx'
@@ -88,6 +89,7 @@ export default function CadPage() {
               <OutLink href={CAD_STORE} className="btn btn--secondary">
                 {p.hero.ctaStore}
               </OutLink>
+              <Link to={`/blog/${CAD_GUIDE}`} className="btn btn--ghost">{guideTitle[cl]} →</Link>
             </div>
 
             <ul className="bq-trust">

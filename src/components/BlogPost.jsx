@@ -3,10 +3,13 @@ import { marked } from 'marked'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
 import { blogPostTitle } from '../content/brand.js'
-import { posts } from '../content/blog.js'
+import { lazy, Suspense } from 'react'
+import { posts, CAD_GUIDE, guideTitle } from '../content/blog.js'
 import { BLOG_LABELS } from './BlogShared.jsx'
 import { contentLang } from '../i18n/locales.js'
 import Icon from './Icon.jsx'
+
+const Manual = lazy(() => import('./CadManual.jsx'))
 
 export default function BlogPost() {
   const { slug } = useParams()
@@ -31,7 +34,7 @@ export default function BlogPost() {
 
   return (
     <main className="section blog-page" id="main">
-      <div className="container-read">
+      <div className={slug === CAD_GUIDE ? "container" : "container-read"}>
         <Link to="/blog" className="btn btn--ghost" style={{ marginBottom: 'var(--space-6)' }}>
           <Icon name="arrow-right" size={15} style={{ transform: 'rotate(180deg)' }} />
           {labels.back}
@@ -39,7 +42,7 @@ export default function BlogPost() {
 
         {cl !== lang && labels.langNote && <p className="lang-note">{labels.langNote}</p>}
 
-        <article lang={cl}>
+        <article lang={cl} dir={slug === CAD_GUIDE ? "ltr" : undefined}>
           <header style={{ marginBottom: 'var(--space-10)' }}>
             <time className="post-card__date" dateTime={post.date}>
               {post.date}
@@ -49,10 +52,20 @@ export default function BlogPost() {
             </h1>
           </header>
 
-          <div
-            className="prose"
-            dangerouslySetInnerHTML={{ __html: marked.parse(localized.content) }}
-          />
+          {slug === CAD_GUIDE ? (
+            <Suspense fallback={<p>{localized.content}</p>}>
+              <Manual key={cl} lang={cl} intro={localized.content} />
+            </Suspense>
+          ) : (
+            <>
+              {['ozerlabs-cad-interface-visite-guidee', 'ozerlabs-cad-logiciel-cao-metallerie', 'liste-de-debit-plan-de-coupe-chutes'].includes(slug) && (
+                <Link to={`/blog/${CAD_GUIDE}`} className="btn btn--secondary" style={{ marginBottom: 'var(--space-6)' }}>
+                  {guideTitle[cl]} →
+                </Link>
+              )}
+              <div className="prose" dangerouslySetInnerHTML={{ __html: marked.parse(localized.content) }} />
+            </>
+          )}
         </article>
 
         {/* Yazı sonu CTA: blog dönüşüm hunisinin girişidir.

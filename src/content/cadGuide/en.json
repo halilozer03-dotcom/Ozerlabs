@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "start",
+    "group": "Getting started",
+    "title": "Create your first project",
+    "steps": [
+      [
+        [
+          "Products",
+          "Balcony Railing"
+        ],
+        "Click ▾ beside the product name. In the railing group choose a balcony railing. Click outside or press Esc to dismiss the menu."
+      ],
+      [
+        [
+          "Enter dimensions",
+          "Width (outside faces of posts)"
+        ],
+        "Choose Enter dimensions to focus the first field. On a straight run, type 2400 and leave the field. This sets 2.4 metres in millimetres. Check the outside faces of the end posts in front view."
+      ],
+      [
+        [
+          "Check",
+          "Outputs"
+        ],
+        "Press the status badge. Review warnings and complete missing data. Outputs contains the fabrication pack and exports available for this model."
+      ],
+      [
+        [
+          "Cut list",
+          "Quantities / Quote"
+        ],
+        "Check piece lengths and counts, then compare stock requirements and costs. Verify prices before creating a customer quote."
+      ],
+      [
+        [
+          "Close",
+          "Language"
+        ],
+        "× dismisses the introductory tip. The language list changes the interface. Check the quote and fabrication document languages separately."
+      ]
+    ],
+    "image": "main"
+  },
+  {
+    "id": "mobile",
+    "group": "Getting started",
+    "title": "Where are the tabs on a phone?",
+    "steps": [
+      [
+        [
+          "Products",
+          "CAD"
+        ],
+        "Tap the product name below the model. Select the job. Sheet bending is in the last group and free drawing is under CAD. Use Full screen to enlarge the model."
+      ],
+      [
+        [
+          "Fabrication dossier",
+          "Create quote"
+        ],
+        "Tap the status to see the checklist. Open Create quote to enter the customer and price. Download stays at the bottom. More tools reveals project and view controls."
+      ],
+      [
+        [
+          "Check",
+          "Outputs",
+          "Cut list",
+          "Quantities / Quote"
+        ],
+        "On desktop focus a tab in the right panel. Move with left and right arrows. Home selects the first tab and End the last."
+      ]
+    ],
+    "image": "mobile"
+  },
+  {
+    "id": "project",
+    "group": "Getting started",
+    "title": "Opening, saving and undoing",
+    "steps": [
+      [
+        [
+          "More tools",
+          "Save",
+          "Open"
+        ],
+        "Open More tools first. Ctrl+S saves the product project as .cims.json. Ctrl+O opens it. If defaults were substituted, compare the named fields with your measurements."
+      ],
+      [
+        [
+          "Projects",
+          "Save this job to the list",
+          "Update the job in the list"
+        ],
+        "The list belongs to this browser. Add an entry or open one and update it. Transfer a separate file to continue on another device. Save to file if browser storage fails."
+      ],
+      [
+        [
+          "Delete from list",
+          "Reset to default"
+        ],
+        "Delete removes a local entry after confirmation. Reset restores the active product’s dimensions and manufacturing data. Save a separate copy first."
+      ],
+      [
+        [
+          "Undo (Ctrl+Z)",
+          "Redo (Ctrl+Y)"
+        ],
+        "Undo the last edit or restore an undone step. A dimmed arrow means no step remains in that direction."
+      ]
+    ]
+  },
+  {
+    "id": "settings",
+    "group": "Getting started",
+    "title": "Dimensions, presets and colours",
+    "steps": [
+      [
+        [
+          "Advanced settings",
+          "Model (ready design)",
+          "Show all",
+          "Hide"
+        ],
+        "Expand the advanced fields. Show all opens the preset list and Hide collapses it. Some fields require a particular material, mounting or infill first."
+      ],
+      [
+        [
+          "Choose this",
+          "Selected",
+          "Close"
+        ],
+        "Click an image to enlarge it. Click its name or confirm in the preview to apply the settings. Check the selection marker and revised dimensions. Close exits the preview."
+      ],
+      [
+        [
+          "More tools",
+          "Command:",
+          "Apply"
+        ],
+        "Open More tools first. Try “width 2200” and apply. Read back the accepted value. If editing is unavailable, choose the relevant model first. Sheet bending and CAD drawing have their own commands."
+      ],
+      [
+        [
+          "Square box",
+          "Rectangular box",
+          "Flat bar",
+          "Tube",
+          "Shaped",
+          "Wall thickness (mm)"
+        ],
+        "Choose the section family and then its external size. For 40×20×2 hollow section the wall is 2 mm. Check how width and depth are oriented on screen."
+      ],
+      [
+        [
+          "Finish",
+          "Pick from RAL chart",
+          "All",
+          "Apply"
+        ],
+        "Choose a swatch or filter the chart by colour family. All clears the filter. Try 7016 or #383d42 in the code box. Apply and check the shade. Screen colours are approximate."
+      ],
+      [
+        [
+          "Tread / grating colour",
+          "Roof panel colour"
+        ],
+        "Set stair grating or pergola sandwich panel colours independently of the frame. Document the actual finish separately."
+      ]
+    ],
+    "image": "types"
+  },
+  {
+    "id": "view",
+    "group": "Getting started",
+    "title": "3D navigation and point-to-point measurement",
+    "steps": [
+      [
+        [
+          "3D",
+          "Front",
+          "Back",
+          "Top",
+          "Side"
+        ],
+        "Drag to orbit in 3D. Check symmetry from front and rear, layout from above and projection or slope from the side. Zoom with the wheel or pinch."
+      ],
+      [
+        [
+          "⤢ Fit",
+          "⛶ Full screen",
+          "✕ Close",
+          "Retry"
+        ],
+        "Fit or double-click to frame the model. Full screen enlarges the view and Close restores the panel. Retry reloads a failed view."
+      ],
+      [
+        [
+          "Dimensions",
+          "Welds",
+          "Realistic"
+        ],
+        "Turn on dimensions. Click a supported part to inspect it and click again to dismiss. Welds displays seams. Realistic mode hides outlines and the ground grid."
+      ],
+      [
+        [
+          "📏 Measure"
+        ],
+        "Watch the snap marker for corner □, midpoint △, edge ⧖ or face ×. Click two points. Esc clears the reading. Click again to start over. Toggle Measure off to select normally."
+      ]
+    ]
+  },
+  {
+    "id": "stairs",
+    "group": "Common questions",
+    "title": "How do I build a staircase?",
+    "steps": [
+      [
+        [
+          "Products",
+          "Structures",
+          "Staircase"
+        ],
+        "Open the product menu and select Staircase under Structures. For a sloping railing alone, use the balcony railing slope field."
+      ],
+      [
+        [
+          "Floor height (total)",
+          "Max riser height"
+        ],
+        "In the left settings enter floor-to-floor rise and maximum riser height. In the app example, 3432 mm and 156 mm give 22 risers. A riser is a vertical increment."
+      ],
+      [
+        [
+          "Tread depth (going)",
+          "Flight clear width (between stringers)"
+        ],
+        "In this example the horizontal going is 280 and the clear width between stringers is 1500 mm. Read the actual rise in the summary. Replace these demonstration values with your measurements."
+      ],
+      [
+        [
+          "U-turn with mid landing (2 flights)",
+          "Turn direction (going up from lower flight)",
+          "Lower flight riser count"
+        ],
+        "Disable the U-turn for a straight flight. Enable it for two flights and choose the turn as you ascend. Assign 11 risers below to leave 11 above. The lower run is 10 goings × 280 = 2800 mm."
+      ],
+      [
+        [
+          "Mid landing depth",
+          "Gap between flights (well)"
+        ],
+        "The example uses a 1450 mm landing depth and a 130 mm gap between flights. The inner rail section can change the minimum gap. Leave the field and check the accepted value."
+      ],
+      [
+        [
+          "Top arrival platform (1st floor)",
+          "Platform depth (along flight)",
+          "Platform width",
+          "Building door / exit edge"
+        ],
+        "Enable the top platform if required. Enter its depth along the flight, set the width and select the exit edge facing the door. Check the opening in plan view."
+      ],
+      [
+        [
+          "Stringer plate height",
+          "Tread / grating thickness",
+          "Column profile (square)"
+        ],
+        "Set stringer depth, tread thickness and structural column section separately. Column selection leaves railing posts unchanged."
+      ],
+      [
+        [
+          "Railing height",
+          "Railing post profile",
+          "Railing post spacing (max)",
+          "Railing bar gap (max)"
+        ],
+        "Set guard height, post section, maximum post spacing and infill gap. Expand advanced settings for spacing. Tick the railings box. Continue with the walk test and missing materials check."
+      ],
+      [
+        [
+          "Check",
+          "Railings",
+          "Cut list",
+          "Full dossier"
+        ],
+        "Finish in plan view. Check the landing turns the right way and all section boxes are ticked. Compare flight, landing and guard codes in the cut list with the full fabrication pack."
+      ]
+    ],
+    "image": "guide-stairs"
+  },
+  {
+    "id": "posts",
+    "group": "Common questions",
+    "title": "Where are the balcony railing posts?",
+    "steps": [
+      [
+        [
+          "Railings",
+          "Balcony Railing",
+          "Enter dimensions"
+        ],
+        "Select Balcony Railing in the product menu. Enter dimensions takes you to the width."
+      ],
+      [
+        [
+          "Post settings",
+          "Post profile"
+        ],
+        "Select Post settings to reach the profile list. Choose a square or rectangular tube, flat bar or round tube. On desktop you can also click a post in the model."
+      ],
+      [
+        [
+          "Wall thickness (mm)",
+          "Handrail profile",
+          "Infill bar profile"
+        ],
+        "Try a 40×40 hollow section. Enter the actual wall thickness where offered. Solid flats need no wall value. The handrail runs across the top and infill bars occupy the space between posts."
+      ],
+      [
+        [
+          "Post spacing (max)",
+          "Bar gap (max)"
+        ],
+        "Enter maximum spacing instead of a post count. Try 3000 mm length and 1200 mm maximum spacing. Reduce it while keeping the length fixed and check the axes in front view. Module boundaries can add posts. Bar gap adjusts the infill."
+      ],
+      [
+        [
+          "Cut list",
+          "Profile",
+          "Qty"
+        ],
+        "Check the sections and counts on the post rows. Compare orientation too. For example, 40×20 and 20×40 face different ways. If a section is absent, avoid issuing a near match for fabrication."
+      ],
+      [
+        [
+          "Saved project (old)",
+          "Railing post profile",
+          "Glass post (stainless tube)"
+        ],
+        "A legacy section may appear only on opening an older file. Save a copy before switching if the section is absent from the current list. For glass choose the post system. For stairs look for guard posts."
+      ]
+    ],
+    "image": "guide-posts"
+  },
+  {
+    "id": "ferforje",
+    "group": "Common questions",
+    "title": "How do I choose wrought iron posts and motifs?",
+    "steps": [
+      [
+        [
+          "Wrought-iron Railing",
+          "Model (ready design)",
+          "Mounted on"
+        ],
+        "Open the railing group and select wrought iron. Choose a preset and check the slab or low wall support. Check the slope for a stair railing. Review sections after changing presets."
+      ],
+      [
+        [
+          "Post settings",
+          "Post profile",
+          "Post spacing (max)"
+        ],
+        "Open Post settings, choose the section and set maximum spacing. Check tube orientation and wall thickness, then inspect the post row in the cut list."
+      ],
+      [
+        [
+          "Wrought-iron decorative bar",
+          "As saved (count per bay)",
+          "Decorative bar density (ornaments per m²)"
+        ],
+        "Choose a decorated bar and the available count method. In older files per-bay counts repeat between posts. Area-based counts vary with surface. Review distribution from the front."
+      ],
+      [
+        [
+          "Ball finial (end and corner posts)",
+          "None",
+          "Socket ball (Déco Fer Forgé, welded)"
+        ],
+        "Toggle the ball finial. It sits above the handrail at an end and on the post at a corner."
+      ],
+      [
+        [
+          "Wrought-iron infill ornament (between two bars)",
+          "Infill ornaments per bay",
+          "Wrought-iron frieze (under top rail)"
+        ],
+        "Set the intermediate motif, count and upper frieze separately. If S scrolls with a frieze trigger draft status, read the opening warning under checks. Change the motif and check again."
+      ],
+      [
+        [
+          "Stair descent — double-heart scroll bar",
+          "Balcony railing — S scroll + frieze",
+          "Balcony railing — one straight, one wavy",
+          "Balcony railing — two straight, one wavy",
+          "Balcony railing — S-scroll bar",
+          "Wall top — vase bar"
+        ],
+        "The stair preset demonstrates a slope, the S pattern a frieze, the two wavy patterns different straight bar repeats, the large scroll a bay motif and the vase a wall support. Recheck wall and slope after each preset."
+      ]
+    ]
+  },
+  {
+    "id": "missing",
+    "group": "Common questions",
+    "title": "Are any materials or parts missing?",
+    "steps": [
+      [
+        [
+          "Check",
+          "Issues to fix",
+          "Missing data"
+        ],
+        "Use the status badge to open checks. Inspect corrections first and then missing information. Note the part name and dimension. If the model failed, some outputs stay disabled until you correct the input."
+      ],
+      [
+        [
+          "Wall thicknesses",
+          "Produced thicknesses (EN 10219):"
+        ],
+        "If this panel appears, check hollow section walls. Click a listed steel thickness. Clicking again clears the explicit choice. Check the suggested default in an empty field. Invalid entries can revert."
+      ],
+      [
+        [
+          "Cut list",
+          "Cut / fabricated parts",
+          "Purchased items / order",
+          "Weld (seam) list"
+        ],
+        "Inspect cut parts, purchased items and the weld schedule where present. Compare marks or codes, locations, quantities and order status. Return to product settings for missing selections or unverified lengths."
+      ],
+      [
+        [
+          "… items not included",
+          "Quote summary",
+          "Purchasing"
+        ],
+        "Compare excluded items with the purchasing pack. Glass, fittings and bought-in products still cost money. Add missing prices as quote lines. Count available stock separately. The app does not take inventory."
+      ],
+      [
+        [
+          "Software checks passed",
+          "About",
+          "Not checked"
+        ],
+        "Expand passed checks. Read unchecked items under About. For missing stair parts also tick the section boxes. Compare document ID and revision. Arrange professional review before fabrication."
+      ]
+    ]
+  },
+  {
+    "id": "slope",
+    "group": "Railing and glass projects",
+    "title": "How do I make an angled balcony railing?",
+    "steps": [
+      [
+        [
+          "Balcony Railing",
+          "Plan shape"
+        ],
+        "Identify the view that shows the angle. Use Straight for one rising run, L or U for a level railing turning in plan and Custom for combined slopes."
+      ],
+      [
+        [
+          "Straight",
+          "Pitch angle (stairs, +/− direction)",
+          "Flight horizontal length (nosing line: lower floor to landing nosing)"
+        ],
+        "Select Straight and enter a slope of 32°. The width field becomes horizontal run. Enter 3000. Try a height of 1000 mm. Measure horizontally from the lower floor to the landing nosing. Keep the inclined handrail cut length separate."
+      ],
+      [
+        [
+          "Front",
+          "Height",
+          "Dimensions"
+        ],
+        "Inspect the rise in front view. Try −32 for the opposite direction. Straight runs accept ±45°. At zero slope width again spans the outer post faces. Set height and check the dimension reference level."
+      ],
+      [
+        [
+          "L (one corner)",
+          "Width (outside faces of posts)",
+          "Last side (outside to outside)",
+          "Corner turn direction"
+        ],
+        "For a level L, enter 3000 width and 1200 last side. Choose right or left. Check the 90° corner and handedness from above. The slope box disappears in this mode."
+      ],
+      [
+        [
+          "U (two corners)",
+          "First side (outside to outside)",
+          "Width (outside faces of posts)",
+          "Last side (outside to outside)"
+        ],
+        "For a U enter 2000, 4000, 2000 in order. First and last sides form the returns. Check outside dimensions in plan. For a straight model between walls also check base plate projection."
+      ],
+      [
+        [
+          "Free plan",
+          "Plan (mm, R/L turn, @angle pitch)"
+        ],
+        "2000 R 4000 R 2000 gives two right turns. 3000@32 L 1200 L 3000@32 connects two slopes with a level landing. For sloping plans lengths are axis to axis and the walking side is on the right as you advance."
+      ],
+      [
+        [
+          "Plan (mm, R/L turn, @angle pitch)",
+          "Top"
+        ],
+        "R and L turn 90° in plan. @32 specifies vertical slope and cannot create a 32° plan corner. Start and end with a length. Place 300–20000 mm between turns. Resolve input errors before relying on the view."
+      ],
+      [
+        [
+          "Base plate connection",
+          "Base flange shape",
+          "Module joint flat bar"
+        ],
+        "Select the mounting position. Where available, set base plate shape and joint flat. Review post spacing in advanced settings. Check the posts nearest each corner in the model."
+      ],
+      [
+        [
+          "Handrail profile",
+          "Handrail orientation (rectangular profile)",
+          "Handrail position (relative to post)"
+        ],
+        "Choose the handrail section. Compare flat and upright rectangular sections. Alignment appears when handrail and post depths differ. Check the inner edge from above."
+      ],
+      [
+        [
+          "Corner / floor transition joint details",
+          "Download CSV (joint details)",
+          "Download DXF (joint detail drawing)"
+        ],
+        "In Outputs inspect joint details. Compare incoming and outgoing slopes, corner member and end cuts with part marks. CSV gives the table and DXF the drawing. Resolve check warnings and save the revision."
+      ],
+      [
+        [
+          "Base plate connection",
+          "Top-mounted (on slab)",
+          "Side-mounted (slab / stringer face)",
+          "Embedded (in concrete)"
+        ],
+        "Look above the slab for top mounting and at its edge for side mounting. For embedment distinguish exposed and concealed lengths. Record the mounting type when comparing plated and embedded cuts."
+      ]
+    ],
+    "image": "guide-slope"
+  },
+  {
+    "id": "well",
+    "group": "Railing and glass projects",
+    "title": "A railing across several storeys",
+    "steps": [
+      [
+        [
+          "Multi-storey stairwell",
+          "Floors served (incl. ground)",
+          "Floor height"
+        ],
+        "Choose the multi-storey plan in railings. Enter 3 levels and 2800 mm. The ground level counts, giving two storey transitions. Use Staircase for the complete supporting stair."
+      ],
+      [
+        [
+          "Step rise",
+          "Step going",
+          "Stairwell width"
+        ],
+        "Try 175 mm rise, 280 mm going and 1000 mm well width. Compare actual rise, steps per flight, angle and length in the summary. Inspect corners and landings from the front and above."
+      ]
+    ]
+  },
+  {
+    "id": "aluminium",
+    "group": "Railing and glass projects",
+    "title": "Aluminium railing and infill",
+    "steps": [
+      [
+        [
+          "Aluminium Railing",
+          "Model (ready design)",
+          "Plan shape"
+        ],
+        "Create a straight 2400 mm run under aluminium. Compare two presets at the same length. The post list offers aluminium sections specific to this product."
+      ],
+      [
+        [
+          "Base plate connection",
+          "Handrail profile",
+          "Infill bar profile"
+        ],
+        "Set mounting, handrail and infill. Horizontal rods or cables can hide the full sheet option. Check infill direction in the view and sections in the cut list."
+      ],
+      [
+        [
+          "Full-height sheet panel (no bars)",
+          "Lower sheet panel height (0 = none)",
+          "Sheet panel pattern (laser cut)"
+        ],
+        "For a lower sheet disable full height and enter a positive height. Full height removes bars. Pick a pattern. Sheet size may require closer posts. Review quantities and takeoff again."
+      ]
+    ]
+  },
+  {
+    "id": "glass",
+    "group": "Railing and glass projects",
+    "title": "Glass railing and ordering files",
+    "steps": [
+      [
+        [
+          "Glass Balcony Railing",
+          "Fixing system",
+          "Base U channel (embedded)",
+          "Point clamp (spider)",
+          "With posts: stainless post + glass clamp",
+          "Steel frame: square box + glass clamp"
+        ],
+        "Start with a 3000 mm straight run. Choose channel, point fixings, posts or steel frame. Review pane divisions and the newly available fields after each change."
+      ],
+      [
+        [
+          "Base profile",
+          "Glass post (stainless tube)",
+          "Frame profile (square steel box)",
+          "End against wall",
+          "Frame mounting"
+        ],
+        "For channels select the base profile. For posts select the tube. For frames set the section, ends touching a wall and mounting method. Confirm the wall side from above."
+      ],
+      [
+        [
+          "Glass type",
+          "Glass tint",
+          "Handrail profile"
+        ],
+        "Choose composition, tint and top rail where available. Click a pane to read its ID, edge allowances and gaps. Check corner coordinates and angles for sloping panes too."
+      ],
+      [
+        [
+          "Fixing product",
+          "Fixing product",
+          "Substrate (where the fixing is screwed)",
+          "Use",
+          "Anchor product"
+        ],
+        "Compare the listed product, substrate and use with actual documentation. Review anchorage selection and incompatibility warnings. Placeholder values are insufficient to order."
+      ],
+      [
+        [
+          "Fixing product manufacturer code (as on the data sheet)",
+          "Anchor product: maker + product name + size (e.g. fischer RM II 10 + RG M10 × 130)",
+          "Glass hole Ø",
+          "Concrete hole Ø",
+          "Drilling depth",
+          "Embedment depth",
+          "Tightening torque"
+        ],
+        "For manual entry expand advanced settings. Record product code, anchor, glass and concrete holes, drilling and embedment depths and torque separately. Verify against the approved data sheet. Manual entries remain drafts."
+      ],
+      [
+        [
+          "Glass order",
+          "Layout",
+          "Glass list CSV",
+          "Glass cutting DXF"
+        ],
+        "Open the glass order under Outputs. Match layout and pane IDs. Compare holes from the lower-left 0,0 origin. Download the list as CSV and contours as DXF. Hold orders with missing diameters or products."
+      ]
+    ]
+  },
+  {
+    "id": "door",
+    "group": "Entrances, windows and fences",
+    "title": "Double doors",
+    "steps": [
+      [
+        [
+          "Door / Gate",
+          "Door type",
+          "Width (frame outside to outside)",
+          "Height (frame outside to outside)"
+        ],
+        "In entrances choose a service door. Enter 1800 × 2100 mm outside the frame. Click the frame to see why clear passage is smaller."
+      ],
+      [
+        [
+          "Number of leaves",
+          "Leaf ratio (main / second leaf)",
+          "Opening direction (seen from outside)"
+        ],
+        "Choose two leaves. The ratio sets the active leaf’s share. Choose inward or outward from outside. A single leaf adds hinge side in this list. For a narrow leaf warning rebalance the split or examine a single leaf."
+      ],
+      [
+        [
+          "Frame profile type",
+          "Frame profile (visible face)",
+          "Frame depth (into wall)",
+          "Leaf thickness",
+          "Leaf inner frame profile (square)"
+        ],
+        "For a box frame set face width and wall depth under advanced settings. Check leaf thickness and internal frame section separately. Preset profiles supply some dimensions."
+      ],
+      [
+        [
+          "Infill type",
+          "Glazing",
+          "Glass bottom level (mid rail, from floor)",
+          "Glass type",
+          "Top open band height"
+        ],
+        "Choose infill. For glazing set sill and composition. Set upper band height where offered. Bars and laser patterns reveal their own settings."
+      ],
+      [
+        [
+          "Outside handle",
+          "Lock system",
+          "Handle / panic bar height",
+          "Open door",
+          "Close door"
+        ],
+        "Choose handle, lock and handle height. Open and close to preview travel. Test the main and second leaves individually. Check interference from above and hardware warnings under Checks."
+      ]
+    ]
+  },
+  {
+    "id": "gate",
+    "group": "Entrances, windows and fences",
+    "title": "Hinged and sliding gates",
+    "steps": [
+      [
+        [
+          "Door type",
+          "Clear opening (inside faces of posts)",
+          "Gate height (ground to leaf top)",
+          "Bottom clearance (ground – leaf bottom)"
+        ],
+        "Switch to a gate in the door tab. Try a 3500 mm opening and 1700 mm from ground to leaf top. Measure between inner post faces. Review bottom clearance in advanced settings."
+      ],
+      [
+        [
+          "Post profile",
+          "Post mounting",
+          "Leaf frame profile",
+          "Solid sheet zone at bottom, from leaf bottom (rails incl.; 0 = none)"
+        ],
+        "Set post profile, mounting and leaf frame. Adjust solid base height if shown. Click a post to read height and depth."
+      ],
+      [
+        [
+          "Infill bar profile",
+          "Bar spacing (axis to axis)",
+          "Laser-cut pattern",
+          "Pattern zone"
+        ],
+        "For bars set centre spacing. For laser infill set the pattern and its region. Enlarge the preview and compare solid margins. Confirm sheet entries in the cut list before ordering."
+      ],
+      [
+        [
+          "Motorised (rack + motor + photocell + flasher)",
+          "Opening",
+          "Main leaf",
+          "Second leaf"
+        ],
+        "Motorisation adds hardware on sliding models. Preview movement with the opening slider. Try separate sliders on double leaves. Resolve motor, wheel or hinge limit warnings before downloading the updated parts list."
+      ]
+    ]
+  },
+  {
+    "id": "storefront",
+    "group": "Entrances, windows and fences",
+    "title": "A three-bay storefront",
+    "steps": [
+      [
+        [
+          "Storefront / Glazed Entrance",
+          "Number of bays (incl. door)",
+          "Door position",
+          "Door bay clear width",
+          "Door height (floor to transom)"
+        ],
+        "Try 3200 × 2700 mm with 3 bays including the door. Place a 1000 mm clear by 2100 mm high door in the middle. Confirm left-to-right order in front view."
+      ],
+      [
+        [
+          "Frame profile",
+          "Frame profile face",
+          "Frame profile depth",
+          "Transom glass height (0 = remainder)"
+        ],
+        "Choose the frame. For an adjustable profile enter face and depth. Zero uses the remaining height for the toplight. Include framing thicknesses when checking an incorrect total."
+      ],
+      [
+        [
+          "Automatic",
+          "Manual",
+          "Add bay",
+          "Delete bay"
+        ],
+        "Start with automatic distribution. Switch to manual for custom clear widths. Add or remove bays to change their number. If widths plus framing do not match, correct them or return to automatic."
+      ],
+      [
+        [
+          "Move mullion left",
+          "Move mullion right",
+          "Transom",
+          "Delete transom"
+        ],
+        "Arrows shift a mullion while preserving the combined width of adjacent bays. Add a transom and enter its level. Correct overlaps by changing the level or removing the transom. Click the pane to read its new size."
+      ],
+      [
+        [
+          "Opening direction (seen from outside)",
+          "Open door"
+        ],
+        "Choose hinges and swing. If a leaf hits its neighbour, test another direction. Redistribute bays for module width warnings. Compare the module count in summary and outputs."
+      ],
+      [
+        [
+          "Transom glass height (0 = remainder)",
+          "Door height (floor to transom)"
+        ],
+        "A positive toplight value calculates door height automatically. Set the toplight back to 0 to enter door height directly. Check the summary and pane count."
+      ]
+    ]
+  },
+  {
+    "id": "window",
+    "group": "Entrances, windows and fences",
+    "title": "Window and glazed partition",
+    "steps": [
+      [
+        [
+          "Window / Glazed Partition",
+          "Sill height (floor to frame bottom)",
+          "Number of bays"
+        ],
+        "Start with 1600 × 1400 mm. Set 900 mm from the floor to frame bottom and select two bays. Sill height positions the window above the floor."
+      ],
+      [
+        [
+          "Sash opening",
+          "Bays (left to right, clear width)",
+          "Fixed"
+        ],
+        "Check fixed or opening status per bay and the swing direction. Adjust mullions and transoms as for a storefront. Increase clear width if a sash is too narrow. Click the glazing and match dimensions to the list."
+      ]
+    ]
+  },
+  {
+    "id": "fence",
+    "group": "Entrances, windows and fences",
+    "title": "Fence on ground or low wall",
+    "steps": [
+      [
+        [
+          "Fence",
+          "Fence length (end post axes)",
+          "Height (ground to top of upper rail)"
+        ],
+        "Choose the ground fence. The example 6000 mm spans end post axes. The 1500 mm height runs from ground to the top of the upper rail. Compare plan and front views."
+      ],
+      [
+        [
+          "Wall-top Fence",
+          "Wall height",
+          "Wall thickness",
+          "Height (wall top to top of upper rail)"
+        ],
+        "For the wall fence try a wall 600 mm high and 200 mm thick. A fence height of 1100 starts at the wall top. Add projections when checking overall height."
+      ],
+      [
+        [
+          "Post mounting",
+          "Post spacing (max)"
+        ],
+        "On ground select embedded or base plate mounting. This choice is hidden on a low wall. After changing maximum spacing review the post and bay counts."
+      ],
+      [
+        [
+          "Post profile",
+          "Post projection above upper rail",
+          "Rail flat bar (lower and upper)",
+          "Lower rail bottom edge (from base)"
+        ],
+        "Set post section and projection, the flat for both rails and the lower rail level. Expand advanced settings for posts. Tap a bay to check rail separation."
+      ],
+      [
+        [
+          "Bar profile",
+          "Bar axis spacing (max)",
+          "Bar arrangement",
+          "Arrangement variant (reeds)",
+          "Bar top projection above upper rail (all at one level, max 50)",
+          "Bar projection below lower rail"
+        ],
+        "Enter the bar section and maximum pitch. Vary the seed in the reed pattern to compare arrangements. Check top and bottom projections and inspect the resulting lengths in the list."
+      ],
+      [
+        [
+          "Fixed",
+          "Hinged left",
+          "Hinged right",
+          "Open sashes",
+          "Close sashes"
+        ],
+        "A fixed bay stays still. For others choose a left or right hinge. Open and close the sashes and verify opening and fixed counts in the summary."
+      ]
+    ]
+  },
+  {
+    "id": "mezzanine",
+    "group": "Structures, movement and sheet metal",
+    "title": "Mezzanine and edge protection",
+    "steps": [
+      [
+        [
+          "Mezzanine",
+          "Width",
+          "Depth",
+          "Height above floor"
+        ],
+        "Under structures select mezzanine. Start with 3000 × 2000 mm at 2400 mm elevation. Click the deck and then a column. Distinguish the beam underside from deck elevation."
+      ],
+      [
+        [
+          "Support system",
+          "Rear side (wall side)",
+          "Rear edge",
+          "Brace wall connection (below the beam)"
+        ],
+        "For a column frame choose rear columns or wall support. Specify what protects the rear edge. On a cantilever check the brace drop. Compare the modelled wall with the site."
+      ],
+      [
+        [
+          "Front column count",
+          "Column count (front and rear rows)",
+          "Column spacing (max)",
+          "Side column spacing (max)"
+        ],
+        "Automatic count follows maximum spacing. When you select a count check side spacing too. Verify column axes and plate positions from above."
+      ],
+      [
+        [
+          "Main beam profile (square)",
+          "Secondary beam (joist) profile",
+          "Secondary beam (joist) spacing (max)",
+          "Deck",
+          "Deck thickness"
+        ],
+        "Enter main beam and joist sections and joist spacing. Select deck type and thickness. Click a beam and compare its length with the list."
+      ],
+      [
+        [
+          "Front edge railing",
+          "Side edge railings",
+          "Railing height",
+          "Mezzanine edge protection and railing dimensions (dimensions: NF P01-012, 07/1988)"
+        ],
+        "Enable front and side railings separately. Enter height. Read open and unverified edges under Checks. Columns alone do not confirm edge protection."
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "group": "Structures, movement and sheet metal",
+    "title": "Stair parts and walk test",
+    "steps": [
+      [
+        [
+          "Parts",
+          "Ground-floor flight",
+          "First-floor landing",
+          "Upper-floor flight",
+          "Second-floor landing",
+          "Railings"
+        ],
+        "The parts bar beside the model lists existing sections. Click the name to select and click again to release. Select the lower flight to read rise count and run in the information line."
+      ],
+      [
+        [
+          "Show / hide (3D view, cut list, DXF)",
+          "Clear selection"
+        ],
+        "The checkbox hides the part in 3D, the cut list and DXF. Takeoff uses the complete assembly. Restore every checkbox for missing rows. Clear selection releases the detail focus."
+      ],
+      [
+        [
+          "Dimension layers:",
+          "Main dimensions",
+          "Flights",
+          "Landing / platform",
+          "Column axes",
+          "Railing",
+          "Pitch angle",
+          "Holes"
+        ],
+        "With dimensions on, keep the layers you need. Use overall for envelope, flights for run, landing for level and columns for axes. Inspect railings, slope and holes separately."
+      ],
+      [
+        [
+          "🚶 Person",
+          "▲ Up",
+          "▼ Down",
+          "▶ Walk",
+          "◀ Back",
+          "■ Stop",
+          "Position"
+        ],
+        "If available, enable the human figure. Use Up and Down on stairs or Walk and Back on level runs. Stop pauses movement. Drag position to inspect a landing from the side."
+      ],
+      [
+        [
+          "Walking test",
+          "Check"
+        ],
+        "Click the test summary to expand it. Review headroom, obstacles, walking surface and handrail continuity. If a part seems absent, restore hidden flights and landings first. Arrange separate verification outside the simulation scope."
+      ]
+    ]
+  },
+  {
+    "id": "pergola",
+    "group": "Structures, movement and sheet metal",
+    "title": "Wall-mounted pergola",
+    "steps": [
+      [
+        [
+          "Pergola / Canopy",
+          "Pergola type",
+          "Roof covering"
+        ],
+        "Under structures choose a wall-mounted pergola with sandwich panels. If you switch to freestanding check rear posts and rear face. Proprietary systems hide some steel frame fields."
+      ],
+      [
+        [
+          "Width",
+          "Depth (wall to roof edge)",
+          "Front height (under beam)",
+          "Roof pitch",
+          "Front overhang (from column outer face)"
+        ],
+        "Try width 4000, depth 3000 and 2500 mm under the front beam. Use 5° slope and 150 mm projection for this example. Depth extends to the roof edge. Check that edge and beam height from the side."
+      ],
+      [
+        [
+          "Front column count",
+          "Column profile",
+          "Beam profile",
+          "Rafter profile",
+          "Rafter spacing (max)"
+        ],
+        "Leave the post count on automatic or choose a number. In advanced settings check post, beam and rafter sections and rafter spacing. Click the roof to compare actual spacing and length."
+      ],
+      [
+        [
+          "Panel thickness",
+          "Glass (laminated safety glass)",
+          "Gutter + downpipe",
+          "Downpipe side"
+        ],
+        "Choose panel or glass thickness for the covering. Enable the gutter and choose the downpipe side. For polycarbonate review slope and sheet length warnings. Recheck the list after changing roofing."
+      ]
+    ]
+  },
+  {
+    "id": "roof",
+    "group": "Structures, movement and sheet metal",
+    "title": "Movable roofs and enclosures",
+    "steps": [
+      [
+        [
+          "Number of modules (side by side)",
+          "Clear height (under frame)",
+          "Louvre blade direction",
+          "Blade opening direction",
+          "Wall gap (composite cladding, 0 = none)"
+        ],
+        "For a system roof set clear height and module count. Correct width or count if module limits are exceeded. Blade span affects the covered distance and opening direction affects travel. Check wall clearance too."
+      ],
+      [
+        [
+          "Open blades",
+          "Close blades",
+          "Blade angle",
+          "Stacking",
+          "Retract fabric",
+          "Close fabric"
+        ],
+        "Open and close show end positions. Try intermediate angles using the slider. If locked set stacking to 0% first. Fabric roofs use retract and close to move the cover."
+      ],
+      [
+        [
+          "Front closure — module 1",
+          "Front closure — module 2",
+          "Rear closure — module 1",
+          "Rear closure — module 2"
+        ],
+        "Two modules can have different front closures. Check rear faces on freestanding versions. Fields 3 and 4 appear as the module count increases."
+      ],
+      [
+        [
+          "Front closure",
+          "Left side closure",
+          "Right side closure",
+          "Rear closure",
+          "Intermediate post (for side closures)",
+          "Side closure dividing post (50 × 50)"
+        ],
+        "Choose an enclosure per face. With multiple modules set front and available rear faces by module number. Intermediate posts and side splits change the clear opening."
+      ],
+      [
+        [
+          "Open the closures",
+          "Close the closures",
+          "Front closure",
+          "Left closure",
+          "Right closure",
+          "Rear closure"
+        ],
+        "Open and close preview overall movement. Use individual face sliders for partial travel. If a control is absent check whether that face has a movable closure."
+      ],
+      [
+        [
+          "Open louvres",
+          "Close louvres",
+          "Louvre opening",
+          "Max louvre bay width (limit)",
+          "Roller shutter wind class (EN 13659)",
+          "Guillotine glass"
+        ],
+        "Change side louvre angle. Review the applicable bay limit or wind class in advanced settings, or glass type for a vertical sliding panel. Revisit the affected face on a warning."
+      ],
+      [
+        [
+          "LED lighting (under pergola)",
+          "LED power (VENUS TC)"
+        ],
+        "Enable lighting and select power if offered. Compare the system and quantity in the summary to order lines."
+      ]
+    ]
+  },
+  {
+    "id": "custom",
+    "group": "Structures, movement and sheet metal",
+    "title": "How do I define my own louvre system?",
+    "steps": [
+      [
+        [
+          "Louvred roof — my own system (manufacturer)",
+          "System name (your product)",
+          "Column section (square, mm)",
+          "Frame height",
+          "Frame beam width"
+        ],
+        "Choose the custom roof. Enter product name, post size, frame height and beam width from the manufacturer’s sheet. Check the name again on later jobs as settings can be reused in this browser."
+      ],
+      [
+        [
+          "Blade width",
+          "Blade thickness",
+          "Blades per module (0 = from width)",
+          "Max blade rotation"
+        ],
+        "Set blade width, thickness, count and maximum angle. Select the roof and verify the calculated spacing."
+      ],
+      [
+        [
+          "Max module width",
+          "Max depth",
+          "Max passage height",
+          "Intermediate post position",
+          "Post on the wall side"
+        ],
+        "Enter maximum module width, depth and height for this product. Compare intermediate and rear post positions to the system drawing."
+      ],
+      [
+        [
+          "Glass clearance (width and height)",
+          "Sliding glass panels",
+          "Sliding glass opening"
+        ],
+        "Enter the allowance deducted from sliding glass openings. Set panel count and one-sided or central opening. Check the panel count in elevation."
+      ]
+    ]
+  },
+  {
+    "id": "sheet",
+    "group": "Structures, movement and sheet metal",
+    "title": "Sheet bends and flat patterns",
+    "steps": [
+      [
+        [
+          "Bent sheet (press brake)",
+          "Shape",
+          "T — strip + bent tab",
+          "L — one bend",
+          "U — two bends, same direction",
+          "Z — two bends, opposite directions"
+        ],
+        "Choose a sheet shape. T creates a strip and tab, L one bend, U two bends in the same direction and Z bends in opposite directions."
+      ],
+      [
+        [
+          "Sheet thickness",
+          "Inner bend radius (empty: tool reference)",
+          "Quantity",
+          "Strip length (A)",
+          "Strip width (B)",
+          "Tab width (C)",
+          "Tab length (D)"
+        ],
+        "Try a T with 1 mm thickness, one piece, a 150 × 20 strip and an 80 × 70 mm tab. Blank radius uses the tooling reference. Check it against actual tooling and material."
+      ],
+      [
+        [
+          "Bend length (W)",
+          "1st flange (A)",
+          "2nd flange (B)",
+          "3rd flange (C)",
+          "Bend angle (rotation, 90 = square)",
+          "Bend direction"
+        ],
+        "For a U try W 200 with legs 40, 60, 40 mm. Set 90° turn and direction. In 3D check the part folds the intended way."
+      ],
+      [
+        [
+          "Free drawing (2D)",
+          "2D drawing",
+          "PL",
+          "Ortho",
+          "Command line"
+        ],
+        "In free mode draw the outline in 2D. Ortho constrains horizontal and vertical lines. Give at least three non-collinear points and close at the start. Enter coordinates or point and type a length."
+      ],
+      [
+        [
+          "BEND",
+          "Angle",
+          "Up",
+          "Down",
+          "Erase bend"
+        ],
+        "Choose Bend and pick two edge points. Click the bend line to adjust angle and direction. Delete removes the selected bend. Redraw crossing bends."
+      ],
+      [
+        [
+          "Drawing text (commands)",
+          "Flat pattern",
+          "3D part",
+          "Bending sheet (PDF)"
+        ],
+        "In sketch text PL gives the outline and B a bend. Compare the flat pattern with the finished part. Resolve short flange or overlap warnings. In Outputs open the bend sheet for outside dimensions, flat pattern and bend table."
+      ]
+    ]
+  },
+  {
+    "id": "cut",
+    "group": "Workshop, purchasing and customer",
+    "title": "Reading the cut list",
+    "steps": [
+      [
+        [
+          "Cut list",
+          "Item",
+          "Code",
+          "Location"
+        ],
+        "Open the cut list on the right. Match the location and part code to the model first. Check different end cuts on the same section separately."
+      ],
+      [
+        [
+          "Length (mm)",
+          "Qty",
+          "Total Length (mm)",
+          "Qty in full structure"
+        ],
+        "For example 800 mm × 3 pieces totals 2400 mm. If a full-assembly count appears, account for hidden stair sections. Find purchased bar count in takeoff."
+      ],
+      [
+        [
+          "End cut (start / end)",
+          "Holes",
+          "Missing data",
+          "Verification"
+        ],
+        "Inspect start and end cuts, holes and verification. An unspecified cut length is unknown. Check the part drawing and missing information list for incomplete details."
+      ],
+      [
+        [
+          "Supply / operation",
+          "Order status",
+          "ready to order",
+          "not ready to order",
+          "workshop chooses the product"
+        ],
+        "Distinguish shop cutting, purchases and operations in the source column. Identify incomplete items and workshop selections. Confirm the product code even on ready rows."
+      ],
+      [
+        [
+          "Type / location",
+          "Joined parts",
+          "Seam length (mm / pc)",
+          "Total seam (mm)",
+          "Throat a"
+        ],
+        "Read the joined parts and location in the weld table. Distinguish seam per item from total. Missing weld data requires separate review."
+      ],
+      [
+        [
+          "Download CSV",
+          "Download PDF"
+        ],
+        "CSV exports table data. PDF produces the print list. Wait for disabled buttons during calculations. Export again after a revision."
+      ]
+    ]
+  },
+  {
+    "id": "pack",
+    "group": "Workshop, purchasing and customer",
+    "title": "Fabrication pack and subsets",
+    "steps": [
+      [
+        [
+          "Fabrication dossier",
+          "Project reference",
+          "Project name",
+          "Client",
+          "Site",
+          "Revision"
+        ],
+        "Press the fabrication shortcut at the top. Complete project identification in Outputs. Use a project reference and a revision that distinguishes changes."
+      ],
+      [
+        [
+          "Full dossier",
+          "Cutting",
+          "Drilling"
+        ],
+        "Full combines packages. Cutting selects cutting documents and Drilling selects hole-related pages. Available packages vary by project."
+      ],
+      [
+        [
+          "Welding / sub-assembly",
+          "Site assembly",
+          "Purchasing"
+        ],
+        "Welding groups subassemblies, site groups installation documents and purchasing groups orders. Combine packages as needed. Clearing the last choice restores the full pack."
+      ],
+      [
+        [
+          "Part groups",
+          "select all",
+          "Dossier language",
+          "Download PDF"
+        ],
+        "Click a group. ✓ includes it and ○ excludes it. Select all restores the scope. Language changes part names and filename. Download using the page-count button after calculation."
+      ]
+    ]
+  },
+  {
+    "id": "modules",
+    "group": "Workshop, purchasing and customer",
+    "title": "Transport and module plan",
+    "steps": [
+      [
+        [
+          "Module plan",
+          "Modules",
+          "Site joints",
+          "Assembly sequence",
+          "Checks"
+        ],
+        "For supported railings open Outputs → module plan. Inspect module envelopes, joint codes, placement sequence and check results."
+      ],
+      [
+        [
+          "Transport and site limits",
+          "Max module length (developed, incl. corner returns)",
+          "Max module width",
+          "Max module height",
+          "Max module weight"
+        ],
+        "Expand limits and set allowable length, width, height and weight for one module. If no split is found inspect checks to identify the limiting constraint."
+      ],
+      [
+        [
+          "Vehicle load area",
+          "Length",
+          "Width",
+          "Height",
+          "Loading opening width",
+          "Loading opening height"
+        ],
+        "Enter the cargo space and clear loading door opening separately. A module may fit inside and still fail to clear the door."
+      ],
+      [
+        [
+          "Handling equipment",
+          "Carried by hand",
+          "Number of people",
+          "Load per person",
+          "Crane / forklift",
+          "Capacity"
+        ],
+        "For manual handling enter crew size and individual limits. For lifting equipment enter specified capacity. Investigate unverified weight separately."
+      ],
+      [
+        [
+          "Site route (in passing order)",
+          "Add",
+          "Remove",
+          "Door",
+          "Corridor turn",
+          "Stair landing",
+          "Lift"
+        ],
+        "Add obstacles in travel order. Enter door opening, both corridor widths, stair landing and lift cabin and door sizes. Remove deletes that obstacle. An empty route leaves access unverified."
+      ],
+      [
+        [
+          "Module documents (CSV)",
+          "DXF"
+        ],
+        "CSV gives the module documentation together. A module’s DXF button downloads its drawing. Match file references."
+      ],
+      [
+        [
+          "Wall thickness — …",
+          "Weight limit",
+          "Site access route",
+          "Model = cut list = documents"
+        ],
+        "For missing wall thickness check the field or shared profile setting. M-02 tracks weight, M-03 site access and M-12 consistency across model and documents. Unverified checks remain open."
+      ]
+    ]
+  },
+  {
+    "id": "export",
+    "group": "Workshop, purchasing and customer",
+    "title": "DXF, STL and laser files",
+    "steps": [
+      [
+        [
+          "Download DXF (2D front view)",
+          "Download DXF (2D top plan)",
+          "Download STL (3D model, mm)"
+        ],
+        "Under Outputs download elevation or available plan as 2D DXF. Export STL in mm once the 3D model loads. Check a known dimension in the receiving program."
+      ],
+      [
+        [
+          "DXF file",
+          "Code (like CIMS-3040)",
+          "Name (optional)",
+          "Add",
+          "Remove"
+        ],
+        "In the pattern area select a DXF you may use. Enter a unique code such as CIMS-3040 and optional name. Add saves to the browser library. Remove deletes the entry. Join endpoints if open chains are reported."
+      ],
+      [
+        [
+          "DXF laser cutting (sheet only)",
+          "… items, one file each",
+          "Download DXF (closure sheets)"
+        ],
+        "Click a mark for one contour file. Batch export creates a file per mark. Check downloads against quantities in filenames. Choose filler sheet DXF separately where available."
+      ]
+    ]
+  },
+  {
+    "id": "takeoff",
+    "group": "Workshop, purchasing and customer",
+    "title": "Quantities, stock and cutting plan",
+    "steps": [
+      [
+        [
+          "Quantities / Quote",
+          "net weight",
+          "paint / galvanising outer surface",
+          "stock bars"
+        ],
+        "Read net weight, coating area and stock bars on the right. Sheets use both faces and profiles their outer surfaces. Neglecting hollow section corner radii can cause catalogue differences."
+      ],
+      [
+        [
+          "Settings (price source, stock length, saw kerf)",
+          "Stock length",
+          "Saw kerf"
+        ],
+        "In settings enter stock length and saw kerf. For example 3000 + 3000 already consumes a full 6000 mm bar. No room remains for positive kerf."
+      ],
+      [
+        [
+          "Total by section",
+          "Yield",
+          "Cutting plan",
+          "offcut",
+          "Download CSV"
+        ],
+        "Expand the section’s plan. Inspect pieces, offcut and utilisation per bar. Flag overlength pieces. Use this tab’s CSV for cost and plan comparisons."
+      ]
+    ],
+    "image": "metre"
+  },
+  {
+    "id": "prices",
+    "group": "Workshop, purchasing and customer",
+    "title": "Supplier prices",
+    "steps": [
+      [
+        [
+          "Supplier price list",
+          "Load from file",
+          "Paste",
+          "Apply list"
+        ],
+        "Choose a file or paste spreadsheet columns for section, price, unit and length. Use per bar, metre or kg and length in mm. Apply and review skipped rows."
+      ],
+      [
+        [
+          "Price link (CSV / JSON, e.g. published Google Sheets)",
+          "Update prices",
+          "€/bar"
+        ],
+        "Update reads the CSV or JSON URL if present or asks for a file. Access errors may leave old prices in place. Check source, date and section count."
+      ],
+      [
+        [
+          "General material price (not in the list)",
+          "Paint / galvanising",
+          "Labour time",
+          "Hourly rate",
+          "Total (excl. VAT)"
+        ],
+        "Enter a fallback price per kg, surface rate per m², labour time and hourly rate. Blank entries are excluded. Check the pre-tax summary and omissions."
+      ]
+    ]
+  },
+  {
+    "id": "quote",
+    "group": "Workshop, purchasing and customer",
+    "title": "Creating a dimensioned customer quote",
+    "steps": [
+      [
+        [
+          "Create quote",
+          "Customer",
+          "Client",
+          "Site",
+          "Project name",
+          "Project reference",
+          "Quote no.",
+          "Valid for (days)"
+        ],
+        "When the model is ready open the quote at the top. Try “Balcony A” for a sample client and “BA-01” for the reference. Review site, quote number and days of validity."
+      ],
+      [
+        [
+          "Your company (quote issuer)",
+          "Company name",
+          "Address",
+          "Phone",
+          "Email",
+          "Company / VAT no.",
+          "Website",
+          "Social media"
+        ],
+        "On a paid licence complete the issuer’s name, contacts and identification. Free and trial versions show sample issuer details. Check previous entries on shared devices."
+      ],
+      [
+        [
+          "Logo (image)",
+          "Remove logo",
+          "Profile section images (on the drawing, up to 3)",
+          "Section name"
+        ],
+        "Upload or remove the logo. Add and name up to three profile images for the technical sheet. Remove beside an image clears that image. Try another picture if unreadable."
+      ],
+      [
+        [
+          "Order details (on the drawing sheet)",
+          "Frame colour / code",
+          "Panel colour / code",
+          "Glass",
+          "LED",
+          "Composite / cladding",
+          "Motor / remote",
+          "Remotes",
+          "Packing",
+          "Sliding glass lock",
+          "Sliding glass centre lock"
+        ],
+        "Expand the order section. Fill in the options offered for this product. Complete relevant order fields. Separate system and panel codes. Check glass, lighting, cladding, motor, remote count, packaging and sliding locks. Clear values from previous jobs."
+      ],
+      [
+        [
+          "Fill from the take-off estimate",
+          "+ Add line",
+          "Remove line"
+        ],
+        "Fill from estimate replaces current price lines. Do this first. Then add any missing services or purchases. The × at a row’s end removes only that line."
+      ],
+      [
+        [
+          "Description",
+          "Quantity",
+          "Unit price (€)",
+          "Amount excl. VAT (€)",
+          "Total"
+        ],
+        "Add “Panel”, quantity 2 and unit price 125. Leave the amount blank and check for €250. A €50 delivery line brings these two lines to €300. Double-check any manually entered amount."
+      ],
+      [
+        [
+          "VAT",
+          "No VAT (total excl. VAT only)",
+          "Notes (lead time, validity, payment terms…)",
+          "Drawing dimension unit",
+          "Quote language"
+        ],
+        "Choose how to display tax. Omitting VAT shows the pre-tax total only. Enter delivery and payment notes. Choose mm or cm and document language. Write your own descriptions in that language too."
+      ],
+      [
+        [
+          "Download PDF",
+          "Close"
+        ],
+        "Use the fixed PDF button. The file name appears when the download starts. Free PDFs have a watermark. Check customer, total, views and units in the file. Close to return to the design."
+      ]
+    ]
+  },
+  {
+    "id": "print",
+    "group": "Workshop, purchasing and customer",
+    "title": "A3 printing and final review",
+    "steps": [
+      [
+        [
+          "Download PDF",
+          "Download PDF"
+        ],
+        "In versions with the A3 layout, quotes and cut lists use landscape A3. Check PDF properties for 420 × 297 mm. Check print preview if an older version produces another size."
+      ],
+      [
+        [
+          "Paper",
+          "A4 (every page A4)",
+          "A3 (large assemblies on A3)"
+        ],
+        "The fabrication pack has a separate paper choice. A4 applies throughout. A3 is used for large assemblies. Check page sizes individually in a mixed document."
+      ],
+      [
+        [
+          "Fabrication dossier",
+          "Download PDF"
+        ],
+        "Match paper and orientation. Check edges and final rows at 100% actual size in preview. Compare first and last marks with on-screen quantities. Rely on written dimensions."
+      ]
+    ]
+  },
+  {
+    "id": "draw",
+    "group": "Free CAD drawing",
+    "title": "First 2D drawing and files",
+    "steps": [
+      [
+        [
+          "CAD Drawing",
+          "New",
+          "Products"
+        ],
+        "Open CAD. New starts a blank drawing. Returning from Products keeps your drawing and undo history. In the free version refreshing or closing the tab clears the drawing."
+      ],
+      [
+        [
+          "Save",
+          "Open",
+          "DXF"
+        ],
+        "Ctrl+S saves dimensions and layers in .cimsdraw.json. Ctrl+O opens that format or DXF. Check skipped objects. DXF export uses millimetres and converts dimensions to lines and text."
+      ],
+      [
+        [
+          "Rectangle",
+          "Confirm (Enter)",
+          "Cancel (Esc)"
+        ],
+        "Type REC and press Enter. Enter 0,0 followed by @200,100, confirming each with Enter. This makes a 200 × 100 mm rectangle. Esc cancels an active command. Right-click acts as Enter."
+      ],
+      [
+        [
+          "Pan (hand)",
+          "Zoom extents",
+          "Full screen",
+          "Exit full screen"
+        ],
+        "Pan with the hand or middle button and zoom with the wheel. Double-click the middle button or use Z then E to fit the drawing. Toggle full screen with the same button."
+      ],
+      [
+        [
+          "Window",
+          "Extents",
+          "Zoom extents"
+        ],
+        "With Z choose Window and pick opposite corners to inspect a small detail. Extents returns to the entire drawing. Use the command line for typed coordinates."
+      ]
+    ],
+    "image": "draw"
+  },
+  {
+    "id": "entities",
+    "group": "Free CAD drawing",
+    "title": "Draw, label and dimension",
+    "steps": [
+      [
+        [
+          "Line",
+          "Polyline"
+        ],
+        "L creates separate lines and PL a connected polyline. After the first point, @100,0 moves 100 mm right and @100<30 moves 100 mm at 30°. Point before typing a distance. Enter finishes."
+      ],
+      [
+        [
+          "Close",
+          "Undo",
+          "Circle",
+          "Diameter"
+        ],
+        "Close returns a polyline to its start. Undo removes the last step. C takes centre and radius. Diameter takes full width. For diameter 20 mm use radius 10 mm."
+      ],
+      [
+        [
+          "Arc",
+          "Center",
+          "Text"
+        ],
+        "For A choose start, second point and end. Three collinear points cannot define an arc. Follow the prompts for the centre option. T takes insertion point, text height, angle and text."
+      ],
+      [
+        [
+          "Linear dim.",
+          "Aligned dim."
+        ],
+        "DLI takes two points and a dimension line position above or beside them. DAL measures true length along a slope. Verify the rectangle reads 200 horizontally and 100 mm vertically."
+      ],
+      [
+        [
+          "Radius dim.",
+          "Diameter dim.",
+          "Dimension scale",
+          "Text height"
+        ],
+        "DRA shows radius and DDI diameter. Select an arc or circle and place the dimension. Check dimension scale and text height for small labels. Recheck dimensions that lose association."
+      ]
+    ]
+  },
+  {
+    "id": "modify",
+    "group": "Free CAD drawing",
+    "title": "Editing objects",
+    "steps": [
+      [
+        [
+          "Move",
+          "Copy"
+        ],
+        "M moves and CO copies. Select objects, press Enter, pick base and target points. For copies pick further destinations and finish with Enter."
+      ],
+      [
+        [
+          "Rotate",
+          "Scale"
+        ],
+        "RO rotates a selection about a base point by an angle. SC scales about the base. Use 2 to double size or 0.5 to halve it."
+      ],
+      [
+        [
+          "Mirror",
+          "Yes",
+          "No"
+        ],
+        "MI uses two points for the mirror axis. At the erase-source prompt Yes removes the original and No keeps both."
+      ],
+      [
+        [
+          "Offset",
+          "Trim"
+        ],
+        "For O enter distance, object and side. An inward offset must fit the radius. TR removes the segment you click between intersections. Closed shapes need at least two intersections."
+      ],
+      [
+        [
+          "Erase",
+          "Erase selection (Del)",
+          "Undo",
+          "Redo"
+        ],
+        "E or Del erases the selection. Ctrl+Z undoes and Ctrl+Y restores. Check layer locks if selection fails. Recheck dimensions after moving a grip."
+      ]
+    ]
+  },
+  {
+    "id": "snap",
+    "group": "Free CAD drawing",
+    "title": "Snapping and tracking",
+    "steps": [
+      [
+        [
+          "GRID",
+          "SNAP",
+          "Grid step",
+          "ORTHO"
+        ],
+        "F7 displays the grid. F9 constrains points to its step. F8 restricts to horizontal or vertical. Check F8 first if angled lines are blocked."
+      ],
+      [
+        [
+          "OSNAP",
+          "Snap types",
+          "Endpoint",
+          "Midpoint",
+          "Center",
+          "Intersection"
+        ],
+        "F3 enables object snaps. Choose endpoint, halfway point, circle centre or intersection in the adjacent menu. Click once the intended marker appears."
+      ],
+      [
+        [
+          "Perpendicular",
+          "Quadrant",
+          "Tangent",
+          "Nearest"
+        ],
+        "Perpendicular finds the perpendicular foot, quadrant the four cardinal points, tangent the contact point on a curve and nearest the point closest to the pointer."
+      ],
+      [
+        [
+          "POLAR",
+          "Polar angle",
+          "OTRACK"
+        ],
+        "F10 tracks increments of 15, 30, 45 or 90°. With F11 pause over a snap point, then move into horizontal or vertical alignment."
+      ]
+    ]
+  },
+  {
+    "id": "holes",
+    "group": "Free CAD drawing",
+    "title": "Hole patterns and coordinates",
+    "steps": [
+      [
+        [
+          "Hole layout",
+          "Hole diameter",
+          "Custom Ø",
+          "Single"
+        ],
+        "With DELIK choose a bolt or custom diameter. Click the centre for a single hole. In the example rectangle use R to pick the bottom-left corner then type @20,20."
+      ],
+      [
+        [
+          "Grid",
+          "Rows",
+          "Columns",
+          "Spacing X",
+          "Spacing Y"
+        ],
+        "Try a fresh rectangle. Use 2 rows, 3 columns, X 60, Y 40 and first centre 20,20 for six centres. Negative spacing reverses direction."
+      ],
+      [
+        [
+          "Flange (PCD)",
+          "PCD (Ø)",
+          "Count",
+          "Start angle"
+        ],
+        "Set pitch circle diameter, count and starting angle, then pick the centre. Hole diameter and pitch circle diameter are distinct."
+      ],
+      [
+        [
+          "Along a line",
+          "Count",
+          "Edge distance",
+          "Finish (Esc)"
+        ],
+        "For placement along a line enter count and end margin then pick a line or polyline. Combined end margins must fit. Esc finishes."
+      ],
+      [
+        [
+          "Set R",
+          "Automatic",
+          "Hole numbers and R mark on the drawing",
+          "Ordinate dims",
+          "Hole table (CSV)"
+        ],
+        "Pick R to change origin or restore automatic lower left. Show hole tags. Ordinate dimensioning labels each distinct X and Y once. Download the table as CSV."
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "group": "Free CAD drawing",
+    "title": "Layers, sections and 3D",
+    "steps": [
+      [
+        [
+          "Layers",
+          "New layer",
+          "Add",
+          "Current layer (new objects go here)",
+          "Layer name",
+          "Colour (click: change)"
+        ],
+        "Type a layer name and add it. Click its name to activate or double-click to rename. The colour swatch sets line colour. New geometry goes to the current layer and dimensions to their own layer."
+      ],
+      [
+        [
+          "Visible",
+          "Locked (not selectable, not editable)",
+          "Delete empty layer",
+          "Layer"
+        ],
+        "The eye toggles visibility and the lock prevents edits. Activate another layer first. Delete requires an empty inactive layer other than 0. Reassign objects in the selection panel."
+      ],
+      [
+        [
+          "Work plane",
+          "Top (plan)",
+          "Front (elevation)",
+          "Side",
+          "Elevation",
+          "Thickness"
+        ],
+        "Choose XY top, XZ front or YZ side. Elevation changes placement. Without a section the outer loop becomes a plate of the layer thickness and an inner shape a hole."
+      ],
+      [
+        [
+          "Profile",
+          "Box section",
+          "Flat bar",
+          "Round tube",
+          "Solid square",
+          "Solid round",
+          "Rotate section 90°"
+        ],
+        "A section turns a line into a bar axis. Choose box, flat, tube or solid bar. The 90° control rotates the section. Arcs and circles appear as bends."
+      ],
+      [
+        [
+          "3D",
+          "Isometric",
+          "Top",
+          "Front",
+          "Side",
+          "Close"
+        ],
+        "Drag to rotate in isometric view. Check top, front and side placement. If empty close the loop or assign a profile. Toggle 3D again to return."
+      ],
+      [
+        [
+          "Cut list (CSV)",
+          "Length",
+          "Axis length",
+          "End angles",
+          "Bend R"
+        ],
+        "In CSV, length follows the long edge and axis length the centreline. Angles reference the axis. 90° is square and 45° a corner mitre. Weld and saw allowances are excluded."
+      ],
+      [
+        [
+          "Laser",
+          "Cut",
+          "Mark",
+          "None",
+          "Laser DXF"
+        ],
+        "Assign cut, mark or off per layer. Laser DXF includes closed cuts and marks. Text and dimensions are omitted. Join endpoints and export again if open contours are reported."
+      ]
+    ]
+  },
+  {
+    "id": "licence",
+    "group": "Licence and support",
+    "title": "Licence, trial and subscription",
+    "steps": [
+      [
+        [
+          "Free version",
+          "Trial",
+          "Licensed"
+        ],
+        "The licence badge opens licence details. Free use covers on-screen design and watermarked PDFs. Saving, opening projects and DXF, CSV or STL require a trial or licence."
+      ],
+      [
+        [
+          "Try it free for 14 days — no card needed",
+          "Close"
+        ],
+        "One trial is available per Google account. Check the end date. For a storage error, free space and select Retry."
+      ],
+      [
+        [
+          "License code",
+          "Apply code"
+        ],
+        "Paste the complete code and apply. Verify status and validity. For expired or rejected codes contact support without sharing the code."
+      ],
+      [
+        [
+          "Subscribe monthly",
+          "Subscribe yearly",
+          "Subscribe",
+          "Terms, refunds and privacy"
+        ],
+        "Monthly and yearly buttons open checkout for the selected term. Save current work before leaving. Review period, total and terms. Recheck current dimensions if you return from a cancelled checkout."
+      ],
+      [
+        [
+          "Manage subscription"
+        ],
+        "If verification fails, choose Retry in the same tab before making another payment. Contact support if it persists. Manage an active subscription to view invoices, change cards or cancel."
+      ],
+      [
+        [
+          "Licensed",
+          "Trial",
+          "License code"
+        ],
+        "After activation reopen in the same browser profile. If the licence does not return check connectivity and browser storage permissions. Back up files before clearing site data."
+      ]
+    ]
+  },
+  {
+    "id": "help",
+    "group": "Licence and support",
+    "title": "Reporting a problem and document limits",
+    "steps": [
+      [
+        [
+          "About",
+          "Version",
+          "Checked for this product",
+          "Not checked"
+        ],
+        "Open About at the top. Scope varies by product. Mechanical strength, weld sizing and anchorage calculations are excluded. Obtain professional verification before fabrication even if checks pass."
+      ],
+      [
+        [
+          "Terms of use and sale",
+          "Privacy policy",
+          "Report a bug / suggestion"
+        ],
+        "Terms and privacy open separate texts. For support note product, version, dimensions, steps and exact warning. Hide customer details. Use the report button or contact@ozerlabs.com."
+      ]
+    ]
+  }
+]

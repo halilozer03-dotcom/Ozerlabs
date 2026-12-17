@@ -87,6 +87,14 @@ const COUNTRY_LANG = {
   AF: 'fa',
 }
 
+// A shared guide link may specify a reading language without overwriting
+// the visitor's saved preference.
+function guideLang() {
+  if (!/^\/blog\/ozerlabs-cad-guide\/?$/.test(window.location.pathname)) return null
+  const code = new URLSearchParams(window.location.search).get('lang')
+  return ['tr', 'en', 'fr'].includes(code) ? code : null
+}
+
 function okuSecim() {
   try {
     const v = window.localStorage.getItem(STORAGE_KEY)
@@ -113,7 +121,7 @@ function tarayiciDili() {
    görünüp sonra değişmez. */
 export function baslangicDili() {
   if (typeof window === 'undefined') return 'fr'
-  return okuSecim() || tarayiciDili() || 'fr'
+  return guideLang() || okuSecim() || tarayiciDili() || 'fr'
 }
 
 export function preloadInitialLang() {
@@ -136,6 +144,11 @@ export function LanguageProvider({ children }) {
   // Açık seçim kalıcıdır ve ülke tespitini kalıcı olarak devre dışı bırakır.
   const setLang = (code) => {
     if (!SUPPORTED.includes(code)) return
+    if (guideLang()) {
+      const url = new URL(window.location.href)
+      url.searchParams.delete('lang')
+      window.history.replaceState(window.history.state, '', url)
+    }
     try {
       window.localStorage.setItem(STORAGE_KEY, code)
     } catch {
@@ -154,7 +167,7 @@ export function LanguageProvider({ children }) {
 
   // Ülkeye göre dil — yalnızca kullanıcı henüz kendi seçimini yapmadıysa.
   useEffect(() => {
-    if (okuSecim()) return
+    if (guideLang() || okuSecim()) return
 
     const controller = new AbortController()
 

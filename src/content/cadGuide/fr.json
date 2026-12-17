@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "start",
+    "group": "Prise en main",
+    "title": "Créer un premier projet",
+    "steps": [
+      [
+        [
+          "Produits",
+          "Garde-corps / Balcon"
+        ],
+        "Cliquez sur ▾ à côté du nom de l’ouvrage. Dans les garde-corps, choisissez le modèle de balcon. Cliquez à côté ou appuyez sur Échap pour fermer le menu."
+      ],
+      [
+        [
+          "Saisir les cotes",
+          "Largeur (faces extérieures des montants)"
+        ],
+        "Sélectionnez Saisir les cotes pour accéder au premier champ. Sur un tracé droit, saisissez 2400 puis quittez le champ. Ces 2400 mm représentent 2,4 m. En vue de face, contrôlez la distance hors tout entre poteaux."
+      ],
+      [
+        [
+          "Contrôle",
+          "Documents"
+        ],
+        "Cliquez sur le badge d’état. Examinez les alertes et complétez les données. Les sorties regroupent le dossier de fabrication et les exports adaptés au modèle."
+      ],
+      [
+        [
+          "Liste de débit",
+          "Métré / Devis"
+        ],
+        "Vérifiez les longueurs et quantités de pièces puis les barres à acheter et leur coût. Contrôlez les prix avant de créer le devis client."
+      ],
+      [
+        [
+          "Fermer",
+          "Langue"
+        ],
+        "La croix ferme l’aide de démarrage. La liste des langues change l’interface. Vérifiez séparément la langue du devis et celle du dossier."
+      ]
+    ],
+    "image": "main"
+  },
+  {
+    "id": "mobile",
+    "group": "Prise en main",
+    "title": "Où trouver les onglets sur téléphone ?",
+    "steps": [
+      [
+        [
+          "Produits",
+          "CAO"
+        ],
+        "Touchez le nom du produit sous le modèle et sélectionnez l’ouvrage. Le pliage figure dans le dernier groupe et le dessin libre dans CAO. Agrandissez le modèle en plein écran."
+      ],
+      [
+        [
+          "Dossier de fabrication",
+          "Créer le devis"
+        ],
+        "Touchez l’état pour afficher les contrôles. Dans Créer un devis, saisissez le client et le prix. Le bouton PDF reste en bas. Autres outils affiche les commandes de projet et de vue."
+      ],
+      [
+        [
+          "Contrôle",
+          "Documents",
+          "Liste de débit",
+          "Métré / Devis"
+        ],
+        "Sur ordinateur, placez le focus sur un onglet à droite. Utilisez les flèches gauche et droite. Début sélectionne le premier et Fin le dernier."
+      ]
+    ],
+    "image": "mobile"
+  },
+  {
+    "id": "project",
+    "group": "Prise en main",
+    "title": "Ouverture, sauvegarde et annulation",
+    "steps": [
+      [
+        [
+          "Autres outils",
+          "Enregistrer",
+          "Ouvrir"
+        ],
+        "Ouvrez d’abord Autres outils. Ctrl+S enregistre le projet au format .cims.json. Ctrl+O l’ouvre. Si des valeurs par défaut ont été rétablies, comparez les champs signalés à votre relevé."
+      ],
+      [
+        [
+          "Projets",
+          "Enregistrer ce travail dans la liste",
+          "Mettre à jour dans la liste"
+        ],
+        "La liste est propre à ce navigateur. Ajoutez une entrée ou ouvrez-la puis mettez-la à jour. Pour changer d’appareil ou si le stockage échoue, enregistrez un fichier."
+      ],
+      [
+        [
+          "Retirer de la liste",
+          "Valeurs par défaut"
+        ],
+        "La suppression retire l’entrée locale après confirmation. La réinitialisation remet les cotes et données de fabrication de l’ouvrage actif à leurs valeurs initiales. Faites une copie avant."
+      ],
+      [
+        [
+          "Annuler (Ctrl+Z)",
+          "Rétablir (Ctrl+Y)"
+        ],
+        "Annulez la dernière modification ou rétablissez une étape annulée. Une flèche grisée indique que l’historique est épuisé dans ce sens."
+      ]
+    ]
+  },
+  {
+    "id": "settings",
+    "group": "Prise en main",
+    "title": "Cotes, modèles et couleurs",
+    "steps": [
+      [
+        [
+          "Réglages détaillés",
+          "Modèle (design prêt)",
+          "Tout afficher",
+          "Masquer"
+        ],
+        "Dépliez les réglages avancés. Affichez tous les modèles ou repliez la liste. Certains champs dépendent du matériau, du montage ou du remplissage."
+      ],
+      [
+        [
+          "Choisir",
+          "Sélectionné",
+          "Fermer"
+        ],
+        "Cliquez sur l’image pour l’agrandir. Cliquez sur le nom ou validez dans l’aperçu pour appliquer les réglages. Vérifiez la sélection et les cotes modifiées. Fermer quitte l’aperçu."
+      ],
+      [
+        [
+          "Autres outils",
+          "Commande :",
+          "Appliquer"
+        ],
+        "Ouvrez d’abord Autres outils. Essayez « largeur 2200 » puis validez. Relisez la valeur retenue. Si le champ est indisponible, sélectionnez le modèle approprié. Le pliage et le dessin CAO ont leurs propres commandes."
+      ],
+      [
+        [
+          "Tube carré",
+          "Tube rectangulaire",
+          "Fer plat",
+          "Tube rond",
+          "Profilé",
+          "Épaisseur (mm)"
+        ],
+        "Choisissez la famille puis les dimensions extérieures. Sur un tube 40×20×2, la paroi mesure 2 mm. Vérifiez l’orientation de la largeur et de la profondeur sur le modèle."
+      ],
+      [
+        [
+          "Finition",
+          "Choisir dans le nuancier RAL",
+          "Toutes",
+          "Appliquer"
+        ],
+        "Choisissez une teinte ou filtrez le nuancier par famille. Toutes les teintes rétablit la liste. Essayez 7016 ou #383d42 puis appliquez. Les couleurs à l’écran sont indicatives."
+      ],
+      [
+        [
+          "Couleur des marches/caillebotis",
+          "Couleur des panneaux de toiture"
+        ],
+        "Réglez séparément la couleur des marches ou du panneau sandwich de pergola. Documentez aussi la finition réelle séparément."
+      ]
+    ],
+    "image": "types"
+  },
+  {
+    "id": "view",
+    "group": "Prise en main",
+    "title": "Navigation 3D et mesure entre deux points",
+    "steps": [
+      [
+        [
+          "3D",
+          "Face",
+          "Arrière",
+          "Dessus",
+          "Côté"
+        ],
+        "Faites glisser pour tourner en 3D. Contrôlez la symétrie de face et de dos, le plan de dessus, la saillie et la pente de côté. Zoomez à la molette ou à deux doigts."
+      ],
+      [
+        [
+          "⤢ Ajuster",
+          "⛶ Plein écran",
+          "✕ Fermer",
+          "Réessayer"
+        ],
+        "Recadrez le modèle par double-clic ou avec le bouton d’ajustement. Passez en plein écran puis fermez pour retrouver le panneau. Relancez la vue en cas d’échec."
+      ],
+      [
+        [
+          "Cotation",
+          "Soudures",
+          "Réaliste"
+        ],
+        "Activez les cotes. Cliquez sur une pièce interactive puis recliquez pour fermer le détail. Affichez les cordons de soudure. Le rendu réaliste masque les arêtes et le quadrillage."
+      ],
+      [
+        [
+          "📏 Mesurer"
+        ],
+        "Visez un sommet □, un milieu △, une arête ⧖ ou une face × puis cliquez sur deux points. Échap efface la mesure. Recliquez pour recommencer. Désactivez la mesure pour revenir à la sélection."
+      ]
+    ]
+  },
+  {
+    "id": "stairs",
+    "group": "Questions fréquentes",
+    "title": "Comment créer un escalier ?",
+    "steps": [
+      [
+        [
+          "Produits",
+          "Structures",
+          "Escalier"
+        ],
+        "Ouvrez le menu des produits et choisissez Escalier dans Structures. Pour une simple rampe en pente, utilisez la pente du garde-corps de balcon."
+      ],
+      [
+        [
+          "Hauteur à franchir",
+          "Hauteur de marche max"
+        ],
+        "Dans le panneau de gauche, indiquez la hauteur entre sols finis et la hauteur de marche maximale. L’exemple de 3432 mm et 156 mm donne 22 hauteurs. Il s’agit du pas vertical."
+      ],
+      [
+        [
+          "Giron",
+          "Emmarchement net (entre limons)"
+        ],
+        "Dans cet exemple, le giron est de 280 mm et le passage libre entre limons de 1500 mm. Lisez la hauteur obtenue dans le récapitulatif. Remplacez ces valeurs de démonstration par votre relevé."
+      ],
+      [
+        [
+          "Deux volées avec palier intermédiaire",
+          "Sens de rotation (en montant)",
+          "Nombre de hauteurs, volée basse"
+        ],
+        "Décochez le demi-tour pour une volée droite. Cochez-le pour deux volées et choisissez le sens en montant. Avec 11 hauteurs en bas, il en reste 11 en haut. Le recul inférieur vaut 10 girons × 280 = 2800 mm."
+      ],
+      [
+        [
+          "Profondeur du palier",
+          "Jour entre volées"
+        ],
+        "L’exemple prévoit un palier de 1450 mm de profondeur et un jour de 130 mm. Le profil de la rampe intérieure peut modifier le jour minimal. Quittez le champ et relisez la valeur retenue."
+      ],
+      [
+        [
+          "Plateforme d'arrivée (R+1)",
+          "Profondeur plateforme (sens de la volée)",
+          "Largeur plateforme",
+          "Porte du bâtiment / côté sortie"
+        ],
+        "Activez la plateforme d’arrivée si nécessaire. Saisissez sa profondeur dans le sens de la volée, sa largeur et le bord de sortie côté porte. Vérifiez l’ouverture en plan."
+      ],
+      [
+        [
+          "Hauteur du limon (tôle)",
+          "Épaisseur marche / caillebotis",
+          "Section poteau (carré)"
+        ],
+        "Réglez séparément la hauteur du limon, l’épaisseur de marche et la section du poteau porteur. Cette dernière laisse les montants de rampe inchangés."
+      ],
+      [
+        [
+          "Hauteur du garde-corps",
+          "Section du montant de garde-corps",
+          "Entraxe des montants (max)",
+          "Vide entre barreaux (max)"
+        ],
+        "Réglez la hauteur de protection, la section des montants, leur entraxe maximal et le vide de remplissage. Dépliez les réglages avancés pour l’entraxe. Cochez les garde-corps. Poursuivez par le test de marche et la vérification des fournitures."
+      ],
+      [
+        [
+          "Contrôle",
+          "Garde-corps",
+          "Liste de débit",
+          "Dossier complet"
+        ],
+        "Terminez en plan. Contrôlez le sens du palier et cochez toutes les parties. Comparez repères des volées, paliers et garde-corps entre liste de débit et dossier complet."
+      ]
+    ],
+    "image": "guide-stairs"
+  },
+  {
+    "id": "posts",
+    "group": "Questions fréquentes",
+    "title": "Où régler les poteaux du garde-corps ?",
+    "steps": [
+      [
+        [
+          "Garde-corps",
+          "Garde-corps / Balcon",
+          "Saisir les cotes"
+        ],
+        "Choisissez le garde-corps de balcon dans le menu. Saisir les cotes vous amène à la largeur."
+      ],
+      [
+        [
+          "Réglage des poteaux",
+          "Section du montant"
+        ],
+        "Cliquez sur Réglage des poteaux. Choisissez un tube carré, rectangulaire ou rond, ou un plat. Sur ordinateur, vous pouvez aussi cliquer sur un poteau du modèle."
+      ],
+      [
+        [
+          "Épaisseur (mm)",
+          "Section de la main courante",
+          "Section du barreau de remplissage"
+        ],
+        "Essayez un tube carré de 40×40. Indiquez la paroi réelle si le champ existe. Un plat plein n’en demande pas. La main courante est en haut et les barreaux remplissent le vide entre poteaux."
+      ],
+      [
+        [
+          "Entraxe des montants (max)",
+          "Vide entre barreaux (max)"
+        ],
+        "Saisissez un entraxe maximal à la place du nombre de poteaux. Essayez 3000 mm de long et 1200 mm d’entraxe maximal. Réduisez-le à longueur constante puis contrôlez les axes de face. Les jonctions de modules peuvent ajouter des poteaux. Le vide entre barreaux règle le remplissage."
+      ],
+      [
+        [
+          "Liste de débit",
+          "Profil",
+          "Qté"
+        ],
+        "Vérifiez les profils et quantités des poteaux. Contrôlez aussi l’orientation. Un 40×20 et un 20×40 sont orientés différemment. Si la section manque, évitez d’envoyer une section voisine en fabrication."
+      ],
+      [
+        [
+          "Projet enregistré (ancien)",
+          "Section du montant de garde-corps",
+          "Poteau de verre (tube inox)"
+        ],
+        "Un ancien profil peut rester visible à l’ouverture d’un fichier. Enregistrez une copie avant d’en changer s’il manque dans la liste actuelle. Pour le verre, choisissez les poteaux. Pour l’escalier, cherchez les montants de rampe."
+      ]
+    ],
+    "image": "guide-posts"
+  },
+  {
+    "id": "ferforje",
+    "group": "Questions fréquentes",
+    "title": "Comment choisir poteaux et décors en fer forgé ?",
+    "steps": [
+      [
+        [
+          "Garde-corps fer forgé",
+          "Modèle (design prêt)",
+          "Support"
+        ],
+        "Dans les garde-corps, choisissez le fer forgé. Sélectionnez un modèle et contrôlez l’appui sur dalle ou muret. Vérifiez la pente en escalier. Relisez les profils après tout changement de modèle."
+      ],
+      [
+        [
+          "Réglage des poteaux",
+          "Section du montant",
+          "Entraxe des montants (max)"
+        ],
+        "Ouvrez Réglage des poteaux. Choisissez la section et l’entraxe maximal. Contrôlez le sens et l’épaisseur du tube, puis sa ligne dans la liste de débit."
+      ],
+      [
+        [
+          "Barreau décoré (fer forgé)",
+          "Comme enregistré (nombre par travée)",
+          "Densité de barreaux décorés (décors par m²)"
+        ],
+        "Choisissez le barreau décoré et la méthode de comptage disponible. Dans les anciens fichiers, la quantité par travée se répète entre poteaux. Celle au m² varie selon la surface. Contrôlez la répartition de face."
+      ],
+      [
+        [
+          "Boule de finition (poteaux d'extrémité et d'angle)",
+          "Aucune",
+          "Boule sur socle (Déco Fer Forgé, à souder)"
+        ],
+        "Activez ou retirez la boule. Elle apparaît au-dessus de la main courante en bout et sur le poteau dans un angle."
+      ],
+      [
+        [
+          "Décor entre barreaux (fer forgé)",
+          "Décors par travée",
+          "Frise fer forgé (sous la lisse haute)"
+        ],
+        "Réglez séparément le décor intermédiaire, sa quantité et la frise sous la lisse haute. Si les volutes en S avec frise déclenchent un brouillon, lisez l’alerte sur les vides. Modifiez le décor et revérifiez."
+      ],
+      [
+        [
+          "Rampe d'escalier — barreaux à volutes",
+          "Garde-corps — volutes en S + frise",
+          "Garde-corps — un droit, un ondulé",
+          "Garde-corps — deux droits, un ondulé",
+          "Garde-corps — barreaux à grande volute",
+          "Sur muret — barreaux à motif vase"
+        ],
+        "Le modèle escalier illustre la pente, les S la frise, les deux motifs ondulés les répétitions de barreaux droits, la grande volute un décor de travée et le vase le support sur muret. Revérifiez mur et pente après sélection."
+      ]
+    ]
+  },
+  {
+    "id": "missing",
+    "group": "Questions fréquentes",
+    "title": "Manque-t-il des matériaux ou des pièces ?",
+    "steps": [
+      [
+        [
+          "Contrôle",
+          "Problèmes à corriger",
+          "Informations manquantes"
+        ],
+        "Ouvrez les contrôles par le badge d’état. Examinez les corrections puis les informations manquantes. Relevez la pièce et la cote. Si le modèle échoue, certaines sorties restent bloquées jusqu’à correction."
+      ],
+      [
+        [
+          "Épaisseurs de paroi",
+          "Épaisseurs fabriquées (EN 10219) :"
+        ],
+        "Si ce panneau apparaît, contrôlez les parois des tubes. Cliquez sur une épaisseur proposée. Un second clic retire le choix explicite. Vérifiez la valeur suggérée dans un champ vide. Une saisie incorrecte peut être rejetée."
+      ],
+      [
+        [
+          "Liste de débit",
+          "Pièces débitées / fabriquées",
+          "Achats / commande",
+          "Liste des soudures (cordons)"
+        ],
+        "Parcourez séparément les pièces à débiter, les achats et les soudures disponibles. Comparez repères ou codes, emplacement, quantité et état de commande. Revenez aux réglages en cas de produit manquant ou de longueur non vérifiée."
+      ],
+      [
+        [
+          "… article(s) hors calcul",
+          "Estimation de devis",
+          "Achats"
+        ],
+        "Comparez les exclusions au dossier d’achat. Les vitrages, fixations et produits achetés ont un coût. Complétez le devis par des lignes distinctes. Comptez à part le stock réel. Le logiciel ne fait pas d’inventaire."
+      ],
+      [
+        [
+          "Contrôles logiciels réussis",
+          "À propos",
+          "Non contrôlé"
+        ],
+        "Dépliez les points validés. Consultez les exclusions dans À propos. Pour un élément d’escalier absent, cochez aussi les cases des parties. Comparez identifiant et révision. Faites vérifier le projet avant fabrication."
+      ]
+    ]
+  },
+  {
+    "id": "slope",
+    "group": "Garde-corps et vitrages",
+    "title": "Comment tracer un garde-corps en angle ou en pente ?",
+    "steps": [
+      [
+        [
+          "Garde-corps / Balcon",
+          "Forme en plan"
+        ],
+        "Identifiez la vue où se trouve l’angle. Choisissez le tracé droit pour une pente unique, L ou U pour des retours horizontaux en plan et le tracé libre pour combiner les pentes."
+      ],
+      [
+        [
+          "Droit",
+          "Angle de pente (escalier, sens +/−)",
+          "Longueur horizontale de la volée (ligne des nez : du niveau bas au nez de palier)"
+        ],
+        "Choisissez le tracé droit et saisissez 32° de pente. La largeur devient la projection horizontale. Saisissez 3000, mesurés horizontalement du sol bas au nez du palier. Essayez 1000 mm de hauteur. Gardez à part la longueur inclinée de débit."
+      ],
+      [
+        [
+          "Face",
+          "Hauteur",
+          "Cotation"
+        ],
+        "Examinez la montée de face. Essayez −32 pour inverser le sens. La limite est de ±45°. À zéro, la largeur revient au hors-tout des poteaux. Réglez la hauteur et vérifiez le niveau d’origine des cotes."
+      ],
+      [
+        [
+          "En L (un angle)",
+          "Largeur (faces extérieures des montants)",
+          "Dernier côté (hors tout)",
+          "Sens des angles"
+        ],
+        "Pour un L horizontal, saisissez 3000 de largeur et 1200 pour le dernier côté. Choisissez droite ou gauche. Vérifiez le retour à 90° en vue de dessus. Le champ de pente disparaît dans ce mode."
+      ],
+      [
+        [
+          "En U (deux angles)",
+          "1er côté (hors tout)",
+          "Largeur (faces extérieures des montants)",
+          "Dernier côté (hors tout)"
+        ],
+        "Pour un U, saisissez 2000, 4000 puis 2000. Le premier et le dernier côté forment les retours. Contrôlez les cotes hors tout en plan. Entre deux murs, vérifiez aussi le dépassement des platines sur un tracé droit."
+      ],
+      [
+        [
+          "Plan libre",
+          "Plan (mm, R/L virage, @angle pente)"
+        ],
+        "2000 R 4000 R 2000 donne deux virages à droite. 3000@32 L 1200 L 3000@32 relie deux rampants par un palier horizontal. En pente, les longueurs sont d’axe en axe et la circulation est à droite dans le sens du parcours."
+      ],
+      [
+        [
+          "Plan (mm, R/L virage, @angle pente)",
+          "Dessus"
+        ],
+        "R et L tournent à 90° en plan. @32 règle la pente verticale et ne crée pas un angle de 32° en plan. Commencez et terminez par une longueur. Insérez 300 à 20000 mm entre virages. Corrigez la saisie avant d’utiliser la vue."
+      ],
+      [
+        [
+          "Fixation de la platine",
+          "Forme de la platine",
+          "Fer plat de jonction des modules"
+        ],
+        "Choisissez la pose. Si les champs existent, réglez la forme des platines et le plat de jonction. Contrôlez l’entraxe dans les réglages avancés et les poteaux près des angles."
+      ],
+      [
+        [
+          "Section de la main courante",
+          "Orientation de la main courante (profilé rectangulaire)",
+          "Position de la main courante (par rapport au poteau)"
+        ],
+        "Choisissez la main courante. Comparez les orientations à plat et sur chant du rectangle. L’alignement apparaît si les profondeurs diffèrent. Vérifiez la rive intérieure en plan."
+      ],
+      [
+        [
+          "Détails d'assemblage aux angles / changements d'étage",
+          "Télécharger CSV (détails d'assemblage)",
+          "Télécharger DXF (dessin des détails d'assemblage)"
+        ],
+        "Dans les sorties, examinez les assemblages. Comparez pentes entrante et sortante, pièce d’angle et coupes aux repères. Le CSV fournit le tableau et le DXF le dessin. Traitez les alertes et sauvegardez la révision."
+      ],
+      [
+        [
+          "Fixation de la platine",
+          "Dessus (au sol)",
+          "Latérale (en nez de dalle / limon)",
+          "Encastrée (scellée)"
+        ],
+        "Pour la pose sur dalle, regardez le dessus. Pour la pose latérale, observez la rive. En scellement, distinguez longueur visible et partie noyée. Notez le montage avant de comparer les débits."
+      ]
+    ],
+    "image": "guide-slope"
+  },
+  {
+    "id": "well",
+    "group": "Garde-corps et vitrages",
+    "title": "Une rampe sur plusieurs niveaux",
+    "steps": [
+      [
+        [
+          "Trémie d'escalier multi-niveaux",
+          "Niveaux desservis (RDC compris)",
+          "Hauteur d'étage"
+        ],
+        "Choisissez le tracé à plusieurs niveaux. Saisissez 3 niveaux et 2800 mm. Le rez-de-chaussée compte, d’où deux transitions. Pour l’escalier porteur complet, choisissez le produit Escalier."
+      ],
+      [
+        [
+          "Hauteur de marche",
+          "Giron",
+          "Largeur du jour"
+        ],
+        "Essayez 175 mm de hauteur, 280 mm de giron et 1000 mm de jour. Comparez la hauteur obtenue, les marches par volée, l’angle et la longueur. Examinez angles et paliers en élévation et en plan."
+      ]
+    ]
+  },
+  {
+    "id": "aluminium",
+    "group": "Garde-corps et vitrages",
+    "title": "Garde-corps aluminium et remplissage",
+    "steps": [
+      [
+        [
+          "Garde-corps Aluminium",
+          "Modèle (design prêt)",
+          "Forme en plan"
+        ],
+        "Créez un tracé droit de 2400 mm sous aluminium. Comparez deux modèles de même longueur. La liste des poteaux propose les sections aluminium propres au produit."
+      ],
+      [
+        [
+          "Fixation de la platine",
+          "Section de la main courante",
+          "Section du barreau de remplissage"
+        ],
+        "Réglez la pose, la main courante et le remplissage. Les tubes horizontaux ou câbles peuvent masquer la tôle pleine hauteur. Vérifiez le sens en vue et les sections au débit."
+      ],
+      [
+        [
+          "Panneau en tôle pleine hauteur (sans barreaux)",
+          "Hauteur du panneau bas en tôle (0 = aucun)",
+          "Motif du panneau en tôle (découpe laser)"
+        ],
+        "Pour un soubassement, désactivez la pleine hauteur et saisissez une hauteur positive. La pleine hauteur retire les barreaux. Sélectionnez un motif. Le format de tôle peut rapprocher les poteaux. Revérifiez quantités et métré."
+      ]
+    ]
+  },
+  {
+    "id": "glass",
+    "group": "Garde-corps et vitrages",
+    "title": "Garde-corps vitré et commande",
+    "steps": [
+      [
+        [
+          "Garde-corps en Verre",
+          "Système de fixation",
+          "Profilé U encastré",
+          "Fixation ponctuelle (spider)",
+          "Sur poteaux : poteaux inox + pinces à verre",
+          "Cadre acier : tube carré + pinces à verre"
+        ],
+        "Partez sur 3000 mm en ligne droite. Choisissez le rail de pied, les fixations ponctuelles, les poteaux ou le cadre acier. Observez le découpage du vitrage et les nouveaux champs après chaque changement."
+      ],
+      [
+        [
+          "Profilé de base",
+          "Poteau de verre (tube inox)",
+          "Profil du cadre (tube acier carré)",
+          "Extrémité contre un mur",
+          "Fixation du cadre"
+        ],
+        "Pour un rail, sélectionnez le profil de pied. Pour les poteaux, choisissez le tube. Pour le cadre, réglez section, extrémités contre mur et fixation. Vérifiez le côté mur en plan."
+      ],
+      [
+        [
+          "Type de verre",
+          "Teinte du verre",
+          "Section de la main courante"
+        ],
+        "Choisissez composition, teinte et profil supérieur si disponible. Cliquez sur un vitrage pour lire son repère, les jeux de rive et les intervalles. Contrôlez aussi les coordonnées et angles des vitrages inclinés."
+      ],
+      [
+        [
+          "Produit de fixation",
+          "Produit de fixation",
+          "Support (où se fixe la fixation)",
+          "Usage",
+          "Cheville"
+        ],
+        "Comparez le produit, le support et l’usage aux documents réels. Vérifiez le choix des ancrages et les alertes d’incompatibilité. Les valeurs d’attente ne suffisent pas pour commander."
+      ],
+      [
+        [
+          "Référence fabricant du produit de fixation (comme sur la fiche)",
+          "Cheville : fabricant + produit + dimension (ex. fischer RM II 10 + RG M10 × 130)",
+          "Ø perçage du verre",
+          "Ø perçage du béton",
+          "Profondeur de perçage",
+          "Profondeur d'ancrage",
+          "Couple de serrage"
+        ],
+        "En saisie manuelle, dépliez les réglages avancés. Distinguez référence, ancrage, trous du verre et du béton, profondeur de perçage, d’ancrage et couple. Vérifiez la fiche validée. La saisie manuelle reste en brouillon."
+      ],
+      [
+        [
+          "Commande de verre",
+          "Répartition",
+          "CSV liste des verres",
+          "DXF de découpe du verre"
+        ],
+        "Ouvrez la commande de verre dans les sorties. Comparez calepinage et repères. Contrôlez les trous depuis l’origine 0,0 en bas à gauche. Téléchargez le CSV des pièces et le DXF de découpe. Suspendez la commande si diamètre ou produit manque."
+      ]
+    ]
+  },
+  {
+    "id": "door",
+    "group": "Accès, fenêtres et clôtures",
+    "title": "Porte à deux vantaux",
+    "steps": [
+      [
+        [
+          "Porte / Portail",
+          "Type de porte",
+          "Largeur (hors tout dormant)",
+          "Hauteur (hors tout dormant)"
+        ],
+        "Sous les entrées, choisissez une porte de service. Saisissez 1800 × 2100 mm hors tout dormant. Cliquez sur le dormant pour comprendre la réduction du passage libre."
+      ],
+      [
+        [
+          "Nombre de vantaux",
+          "Répartition des vantaux (service / semi-fixe)",
+          "Sens d'ouverture (vu de l'extérieur)"
+        ],
+        "Choisissez deux vantaux. Le rapport fixe la part du vantail principal. Choisissez intérieur ou extérieur vu du dehors. En simple vantail, la même liste règle les paumelles. Si un vantail est trop étroit, rééquilibrez la répartition ou essayez un seul vantail."
+      ],
+      [
+        [
+          "Type de profil du dormant",
+          "Section dormant (face visible)",
+          "Profondeur du dormant (dans le mur)",
+          "Épaisseur du vantail",
+          "Section cadre intérieur du vantail (carré)"
+        ],
+        "Pour un dormant tubulaire, réglez face et profondeur dans les paramètres avancés. Distinguez épaisseur du vantail et section du cadre intérieur. Les profils prédéfinis imposent certaines cotes."
+      ],
+      [
+        [
+          "Type de remplissage",
+          "Vitrage",
+          "Niveau bas du vitrage (traverse, depuis le sol)",
+          "Type de verre",
+          "Hauteur de la bande haute ajourée"
+        ],
+        "Choisissez le remplissage. Pour le vitrage, réglez allège et composition. Réglez le bandeau haut si proposé. Les barreaux et motifs laser ont leurs propres champs."
+      ],
+      [
+        [
+          "Poignée extérieure",
+          "Système de fermeture",
+          "Hauteur poignée / barre anti-panique",
+          "Ouvrir la porte",
+          "Fermer la porte"
+        ],
+        "Choisissez poignée, serrure et hauteur de poignée. Ouvrez et fermez pour examiner la course. Testez chaque vantail. Contrôlez les conflits en plan et les alertes de quincaillerie."
+      ]
+    ]
+  },
+  {
+    "id": "gate",
+    "group": "Accès, fenêtres et clôtures",
+    "title": "Portails battants et coulissants",
+    "steps": [
+      [
+        [
+          "Type de porte",
+          "Passage (entre faces intérieures des poteaux)",
+          "Hauteur du portail (du sol au haut du vantail)",
+          "Jeu bas (sol – bas du vantail)"
+        ],
+        "Passez au portail dans l’onglet porte. Essayez 3500 mm de passage et 1700 mm du sol au haut du vantail. Mesurez entre faces intérieures. Vérifiez le jeu bas dans les réglages avancés."
+      ],
+      [
+        [
+          "Profil des poteaux",
+          "Pose des poteaux",
+          "Profil du cadre du vantail",
+          "Soubassement plein en tôle, depuis le bas du vantail (traverses comprises ; 0 = aucun)"
+        ],
+        "Réglez profil des piliers, fixation et cadre de vantail. Ajustez le soubassement plein si disponible. Cliquez sur un pilier pour lire hauteur et profondeur."
+      ],
+      [
+        [
+          "Profil des barreaux",
+          "Entraxe des barreaux",
+          "Motif de découpe laser",
+          "Zone du motif"
+        ],
+        "Pour les barreaux, réglez l’entraxe. Pour la découpe laser, précisez motif et zone. Agrandissez l’aperçu et examinez les bords pleins. Vérifiez la tôle au débit avant commande."
+      ],
+      [
+        [
+          "Motorisé (crémaillère + moteur + cellules + feu clignotant)",
+          "Ouverture",
+          "Vantail principal",
+          "Second vantail"
+        ],
+        "La motorisation ajoute des accessoires sur le coulissant. Testez la course au curseur et les deux vantaux séparément. Traitez les alertes de moteur, galets ou paumelles avant de télécharger la nomenclature."
+      ]
+    ]
+  },
+  {
+    "id": "storefront",
+    "group": "Accès, fenêtres et clôtures",
+    "title": "Devanture à trois travées",
+    "steps": [
+      [
+        [
+          "Devanture vitrée / Entrée",
+          "Nombre de travées (porte comprise)",
+          "Position de la porte",
+          "Largeur libre de la travée de porte",
+          "Hauteur de porte (sol → traverse d'imposte)"
+        ],
+        "Essayez 3200 × 2700 mm avec 3 travées, porte comprise. Placez au centre une porte de 1000 mm de passage sur 2100 mm de haut. Vérifiez l’ordre de gauche à droite en façade."
+      ],
+      [
+        [
+          "Profil du châssis",
+          "Face du profil de cadre",
+          "Profondeur du profil de cadre",
+          "Hauteur de l'imposte vitrée (0 = reste)"
+        ],
+        "Choisissez le châssis. Pour un profil réglable, saisissez face et profondeur. La valeur zéro affecte la hauteur restante à l’imposte. Incluez les traverses dans le contrôle du total."
+      ],
+      [
+        [
+          "Automatique",
+          "Manuel",
+          "Ajouter une travée",
+          "Retirer une travée"
+        ],
+        "Commencez par la répartition automatique. Passez en manuel pour des largeurs libres spécifiques. Ajoutez ou retirez des travées. En cas d’écart, corrigez les largeurs, montants compris, ou repassez en automatique."
+      ],
+      [
+        [
+          "Déplacer le montant vers la gauche",
+          "Déplacer le montant vers la droite",
+          "Traverse",
+          "Supprimer la traverse"
+        ],
+        "Les flèches déplacent le montant à largeur voisine totale constante. Ajoutez une traverse et saisissez son niveau. En cas de chevauchement, déplacez-la ou supprimez-la. Cliquez sur la vitre pour lire la nouvelle cote."
+      ],
+      [
+        [
+          "Sens d'ouverture (vu de l'extérieur)",
+          "Ouvrir la porte"
+        ],
+        "Réglez paumelles et ouverture. Si le vantail heurte la travée voisine, essayez un autre sens. Redistribuez les travées si le module est trop large. Comparez les nombres de modules dans le résumé et les sorties."
+      ],
+      [
+        [
+          "Hauteur de l'imposte vitrée (0 = reste)",
+          "Hauteur de porte (sol → traverse d'imposte)"
+        ],
+        "Une imposte positive calcule automatiquement la hauteur de porte. Ramenez l’imposte à 0 pour saisir la hauteur de porte. Vérifiez le résumé et le nombre de vitrages."
+      ]
+    ]
+  },
+  {
+    "id": "window",
+    "group": "Accès, fenêtres et clôtures",
+    "title": "Fenêtre et cloison vitrée",
+    "steps": [
+      [
+        [
+          "Fenêtre fixe / Verrière",
+          "Hauteur d'allège (du sol au bas du cadre)",
+          "Nombre de travées"
+        ],
+        "Commencez par 1600 × 1400 mm. Indiquez 900 mm entre le sol et le bas du dormant et choisissez deux travées. L’allège positionne la fenêtre en hauteur."
+      ],
+      [
+        [
+          "Ouverture des vantaux",
+          "Travées (de gauche à droite, largeur libre)",
+          "Fixe"
+        ],
+        "Vérifiez les parties fixes ou ouvrantes de chaque travée et le sens d’ouverture. Réglez montants et traverses comme en devanture. Élargissez une travée trop étroite. Cliquez sur le verre et comparez à la liste."
+      ]
+    ]
+  },
+  {
+    "id": "fence",
+    "group": "Accès, fenêtres et clôtures",
+    "title": "Clôture au sol ou sur muret",
+    "steps": [
+      [
+        [
+          "Grillage / Clôture",
+          "Longueur de clôture (entre axes des poteaux d'extrémité)",
+          "Hauteur (du sol au dessus de la lisse haute)"
+        ],
+        "Choisissez la clôture au sol. Les 6000 mm vont d’axe en axe des poteaux extrêmes. Les 1500 mm vont du sol au dessus de la lisse haute. Comparez plan et élévation."
+      ],
+      [
+        [
+          "Grille sur muret",
+          "Hauteur du muret",
+          "Épaisseur du muret",
+          "Hauteur (du dessus du muret au dessus de la lisse haute)"
+        ],
+        "Pour le muret, essayez 600 mm de hauteur et 200 mm d’épaisseur. Les 1100 mm de clôture partent du dessus du muret. Tenez compte des dépassements dans la hauteur totale."
+      ],
+      [
+        [
+          "Pose des poteaux",
+          "Entraxe des montants (max)"
+        ],
+        "Au sol, choisissez scellement ou platine. Ce choix disparaît sur muret. Après modification de l’entraxe maximal, relisez le nombre de poteaux et de travées."
+      ],
+      [
+        [
+          "Profil des poteaux",
+          "Dépassement du poteau au-dessus de la lisse haute",
+          "Plat des lisses (basse et haute)",
+          "Bord bas de la lisse basse (depuis la base)"
+        ],
+        "Réglez profil et dépassement des poteaux, plat des lisses et niveau de la lisse basse. Dépliez les réglages avancés pour les poteaux. Touchez une travée pour vérifier l’écart des lisses."
+      ],
+      [
+        [
+          "Profil des barreaux",
+          "Entraxe des barreaux (maxi)",
+          "Disposition des barreaux",
+          "Variante de disposition (roseaux)",
+          "Dépassement des têtes de barreaux au-dessus de la lisse haute (toutes au même niveau, 50 max.)",
+          "Dépassement des barreaux sous la lisse basse"
+        ],
+        "Indiquez le profil et l’entraxe maximal. Changez la variante du motif roseaux pour comparer les dispositions. Contrôlez les dépassements haut et bas et les longueurs obtenues au débit."
+      ],
+      [
+        [
+          "Fixe",
+          "Paumelles à gauche",
+          "Paumelles à droite",
+          "Ouvrir les vantaux",
+          "Fermer les vantaux"
+        ],
+        "La partie fixe reste immobile. Pour les autres, choisissez la paumelle gauche ou droite. Ouvrez et fermez les vantaux. Vérifiez le nombre d’ouvrants et de vitrages fixes dans le résumé."
+      ]
+    ]
+  },
+  {
+    "id": "mezzanine",
+    "group": "Structures, mouvements et tôlerie",
+    "title": "Mezzanine et protection des rives",
+    "steps": [
+      [
+        [
+          "Mezzanine",
+          "Largeur",
+          "Profondeur",
+          "Hauteur sous plancher"
+        ],
+        "Sous les structures, choisissez une mezzanine de 3000 × 2000 mm à 2400 mm de hauteur. Cliquez sur le plancher puis un poteau. Distinguez la sous-face de poutre et le niveau du plancher."
+      ],
+      [
+        [
+          "Système porteur",
+          "Côté arrière (côté mur)",
+          "Bord arrière",
+          "Fixation murale des jambes de force (sous la poutre)"
+        ],
+        "Sur poteaux, choisissez les appuis arrière ou la fixation murale. Indiquez la protection du fond. En console, vérifiez la descente de jambe de force. Comparez le mur modélisé au chantier."
+      ],
+      [
+        [
+          "Nombre de poteaux (avant)",
+          "Nombre de poteaux (par rangée, avant et arrière)",
+          "Entraxe des poteaux (max)",
+          "Entraxe des poteaux latéraux (max)"
+        ],
+        "Le nombre automatique dépend de l’entraxe maximal. En nombre imposé, vérifiez aussi les entraxes latéraux. Contrôlez axes des poteaux et platines en plan."
+      ],
+      [
+        [
+          "Section poutre principale (carré)",
+          "Section solive",
+          "Entraxe des solives (max)",
+          "Plancher",
+          "Épaisseur du plancher"
+        ],
+        "Réglez sections des poutres et solives et entraxe des solives. Choisissez type et épaisseur de plancher. Cliquez sur une poutre et comparez la longueur à la liste."
+      ],
+      [
+        [
+          "Garde-corps avant",
+          "Garde-corps latéraux",
+          "Hauteur du garde-corps",
+          "Mezzanine : protection des bords et dimensions du garde-corps (dimensions : NF P01-012, 07/1988)"
+        ],
+        "Activez séparément les garde-corps avant et latéraux. Saisissez leur hauteur. Consultez les rives ouvertes ou non vérifiées. La présence de poteaux ne valide pas la protection."
+      ]
+    ]
+  },
+  {
+    "id": "walk",
+    "group": "Structures, mouvements et tôlerie",
+    "title": "Parties d’escalier et test de marche",
+    "steps": [
+      [
+        [
+          "Pièces",
+          "Volée du 1ᵉʳ niveau",
+          "Palier du 1ᵉʳ niveau",
+          "Volée du 2ᵉ niveau",
+          "Palier du 2ᵉ niveau",
+          "Garde-corps"
+        ],
+        "La barre des parties près du modèle liste les éléments présents. Cliquez sur le nom pour sélectionner puis recliquez pour libérer. Lisez le nombre de hauteurs et le recul de la volée basse dans le bandeau."
+      ],
+      [
+        [
+          "Afficher / masquer (vue 3D, débit, DXF)",
+          "Désélectionner"
+        ],
+        "La case masque la partie en 3D, dans la liste de débit et le DXF. Le métré conserve l’ensemble. Recochez toutes les cases si des lignes manquent. Effacez la sélection pour quitter le détail."
+      ],
+      [
+        [
+          "Calques de cotation :",
+          "Cotes principales",
+          "Volées",
+          "Palier / plateforme",
+          "Axes des poteaux",
+          "Garde-corps",
+          "Angle de pente",
+          "Perçages"
+        ],
+        "Activez les cotes puis gardez les calques utiles. Utilisez les cotes générales pour l’encombrement, les volées pour le recul, le palier pour le niveau et les poteaux pour les axes. Isolez rampe, pente et trous."
+      ],
+      [
+        [
+          "🚶 Personne",
+          "▲ Monter",
+          "▼ Descendre",
+          "▶ Avancer",
+          "◀ Reculer",
+          "■ Arrêt",
+          "Position"
+        ],
+        "Activez le personnage si proposé. Montez et descendez sur l’escalier ou avancez et reculez sur le plat. Arrêtez puis déplacez le curseur de position pour examiner le palier de côté."
+      ],
+      [
+        [
+          "Essai de circulation",
+          "Contrôle"
+        ],
+        "Dépliez les résultats du test. Examinez échappée, obstacles, continuité du sol et de la main courante. Si une pièce manque, réaffichez volées et paliers. Faites vérifier séparément les points hors simulation."
+      ]
+    ]
+  },
+  {
+    "id": "pergola",
+    "group": "Structures, mouvements et tôlerie",
+    "title": "Pergola adossée",
+    "steps": [
+      [
+        [
+          "Pergola / Auvent",
+          "Type de pergola",
+          "Couverture"
+        ],
+        "Sous les structures, choisissez une pergola adossée à panneaux sandwich. En pose autoportée, vérifiez poteaux et face arrière. Les systèmes de marque masquent certains champs de charpente acier."
+      ],
+      [
+        [
+          "Largeur",
+          "Profondeur (du mur au bord du toit)",
+          "Hauteur libre (sous poutre avant)",
+          "Pente du toit",
+          "Débord avant (depuis la face du poteau)"
+        ],
+        "Essayez 4000 de large, 3000 de profondeur et 2500 mm sous poutre avant. Prenez 5° de pente et 150 mm de débord pour cet exemple. La profondeur va au bord du toit. Vérifiez bord et hauteur de côté."
+      ],
+      [
+        [
+          "Nombre de poteaux (avant)",
+          "Section du poteau",
+          "Section de la poutre",
+          "Section du chevron",
+          "Entraxe des chevrons (max)"
+        ],
+        "Laissez le nombre de poteaux automatique ou imposez-le. Vérifiez profils des poteaux, poutres et chevrons et entraxe dans les réglages avancés. Cliquez sur le toit pour comparer entraxe et longueur."
+      ],
+      [
+        [
+          "Épaisseur du panneau",
+          "Verre (feuilleté de sécurité)",
+          "Gouttière + descente d'eau",
+          "Côté de la descente d'eau"
+        ],
+        "Réglez l’épaisseur de panneau ou de verre selon la couverture. Activez la gouttière et choisissez le côté de descente. En polycarbonate, contrôlez pente et longueur des plaques. Revérifiez le débit après modification."
+      ]
+    ]
+  },
+  {
+    "id": "roof",
+    "group": "Structures, mouvements et tôlerie",
+    "title": "Toitures mobiles et fermetures",
+    "steps": [
+      [
+        [
+          "Nombre de modules (côte à côte)",
+          "Hauteur de passage (sous cadre)",
+          "Sens des lames",
+          "Sens d'ouverture des lames",
+          "Écart au mur (habillage composite, 0 = aucun)"
+        ],
+        "Pour une toiture système, réglez passage libre et modules. Corrigez largeur ou nombre si la limite est dépassée. Le sens de portée définit la distance franchie, celui d’ouverture le mouvement. Vérifiez le jeu au mur."
+      ],
+      [
+        [
+          "Ouvrir les lames",
+          "Fermer les lames",
+          "Angle des lames",
+          "Repliement",
+          "Replier la toile",
+          "Fermer la toile"
+        ],
+        "Ouvrez et fermez pour voir les positions extrêmes. Essayez un angle intermédiaire au curseur. Si bloqué, ramenez le repli à 0 %. Pour la toile, utilisez le repli et la fermeture."
+      ],
+      [
+        [
+          "Fermeture avant — module 1",
+          "Fermeture avant — module 2",
+          "Fermeture arrière — module 1",
+          "Fermeture arrière — module 2"
+        ],
+        "Avec deux modules, différenciez les fermetures avant 1 et 2. Vérifiez aussi l’arrière en pose autoportée. Les champs 3 et 4 apparaissent avec les modules correspondants."
+      ],
+      [
+        [
+          "Fermeture de la face avant",
+          "Fermeture du côté gauche",
+          "Fermeture du côté droit",
+          "Fermeture de la face arrière",
+          "Poteau intermédiaire (pour les fermetures)",
+          "Montant de partition latéral (50 × 50)"
+        ],
+        "Choisissez la fermeture de chaque face. Pour plusieurs modules, réglez séparément les faces avant et arrière disponibles par numéro. Poteaux intermédiaires et divisions latérales modifient le passage."
+      ],
+      [
+        [
+          "Ouvrir les fermetures",
+          "Fermer les fermetures",
+          "Fermeture avant",
+          "Fermeture gauche",
+          "Fermeture droite",
+          "Fermeture arrière"
+        ],
+        "Ouvrez et fermez pour simuler le mouvement général. Réglez une course partielle par face. Si une commande manque, vérifiez que la fermeture correspondante est mobile."
+      ],
+      [
+        [
+          "Ouvrir les lames",
+          "Fermer les lames",
+          "Ouverture des lames",
+          "Largeur maxi d'un vantail de lames (limite)",
+          "Classe de vent du volet roulant (EN 13659)",
+          "Verre de la guillotine"
+        ],
+        "Modifiez l’angle des lames latérales. Vérifiez la limite de travée ou la classe au vent, ou le verre pour une baie guillotine. Revoyez la face concernée en cas d’alerte."
+      ],
+      [
+        [
+          "Éclairage LED (sous la pergola)",
+          "Puissance LED (VENUS TC)"
+        ],
+        "Activez l’éclairage et choisissez la puissance si proposée. Comparez le système et la quantité aux lignes de commande."
+      ]
+    ]
+  },
+  {
+    "id": "custom",
+    "group": "Structures, mouvements et tôlerie",
+    "title": "Comment définir mon système à lames ?",
+    "steps": [
+      [
+        [
+          "Toit à lames — mon système (fabricant)",
+          "Nom du système (votre produit)",
+          "Section de poteau (carrée, mm)",
+          "Hauteur du cadre",
+          "Largeur de la poutre de cadre"
+        ],
+        "Choisissez la toiture personnelle. Reprenez nom, section du poteau, hauteur du cadre et largeur de poutre de la fiche fabricant. Revérifiez le nom au prochain projet car les réglages sont réutilisables dans le navigateur."
+      ],
+      [
+        [
+          "Largeur de lame",
+          "Épaisseur de lame",
+          "Lames par module (0 = selon la largeur)",
+          "Rotation maxi des lames"
+        ],
+        "Saisissez largeur, épaisseur, nombre de lames et angle maximal. Sélectionnez le toit et contrôlez l’entraxe calculé."
+      ],
+      [
+        [
+          "Largeur de module maxi",
+          "Profondeur maxi",
+          "Hauteur de passage maxi",
+          "Position du poteau intermédiaire",
+          "Poteau côté mur"
+        ],
+        "Indiquez les limites de largeur du module, profondeur et hauteur. Comparez les positions intermédiaires et arrière au plan du système."
+      ],
+      [
+        [
+          "Jeu du vitrage (largeur et hauteur)",
+          "Nombre de vantaux coulissants",
+          "Ouverture du coulissant"
+        ],
+        "Saisissez le jeu à déduire pour les vitrages coulissants. Choisissez nombre de panneaux et ouverture latérale ou centrale. Vérifiez le nombre de panneaux en façade."
+      ]
+    ]
+  },
+  {
+    "id": "sheet",
+    "group": "Structures, mouvements et tôlerie",
+    "title": "Pliage et développé",
+    "steps": [
+      [
+        [
+          "Tôle pliée (presse plieuse)",
+          "Forme",
+          "T — bande + patte pliée",
+          "L — un pli",
+          "U — deux plis même sens",
+          "Z — deux plis sens opposés"
+        ],
+        "Choisissez la forme. Le T crée une bande et une patte, le L un pli, le U deux plis dans le même sens et le Z deux plis opposés."
+      ],
+      [
+        [
+          "Épaisseur de tôle",
+          "Rayon intérieur de pliage (vide : référence outil)",
+          "Quantité",
+          "Longueur de bande (A)",
+          "Largeur de bande (B)",
+          "Largeur de patte (C)",
+          "Longueur de patte (D)"
+        ],
+        "Pour un T, essayez une pièce de 1 mm, bande 150 × 20 et patte 80 × 70 mm. Un rayon vide reprend la référence d’outil. Comparez-la à l’outil et au matériau réels."
+      ],
+      [
+        [
+          "Longueur de pli (W)",
+          "1re aile (A)",
+          "2e aile (B)",
+          "3e aile (C)",
+          "Angle de pliage (rotation, 90 = équerre)",
+          "Sens de pliage"
+        ],
+        "Pour un U, essayez W 200 et des ailes de 40, 60, 40 mm. Réglez 90° et le sens. Vérifiez le sens du pli en 3D."
+      ],
+      [
+        [
+          "Dessin libre (2D)",
+          "Dessin 2D",
+          "PL",
+          "Ortho",
+          "Ligne de commande"
+        ],
+        "En mode libre, tracez le contour en 2D. Le mode orthogonal limite aux horizontales et verticales. Donnez au moins trois points non alignés puis fermez au départ. Saisissez les coordonnées ou pointez et tapez une longueur."
+      ],
+      [
+        [
+          "PLI",
+          "Angle",
+          "Vers le haut",
+          "Vers le bas",
+          "Supprimer le pli"
+        ],
+        "Choisissez le pli et indiquez ses deux extrémités sur les bords. Cliquez sur le pli pour régler angle et sens. Supprimez le pli sélectionné. Retracez les plis qui se croisent."
+      ],
+      [
+        [
+          "Texte du dessin (commandes)",
+          "Développé",
+          "Pièce 3D",
+          "Fiche de pliage (PDF)"
+        ],
+        "Dans le texte du dessin, PL trace le contour et B définit un pli. Comparez développé et pièce finie. Corrigez aile trop courte et chevauchement. Consultez cotes extérieures, développé et tableau dans la fiche de pliage."
+      ]
+    ]
+  },
+  {
+    "id": "cut",
+    "group": "Atelier, achats et client",
+    "title": "Lire la liste de débit",
+    "steps": [
+      [
+        [
+          "Liste de débit",
+          "Rep.",
+          "Repère",
+          "Emplacement"
+        ],
+        "Ouvrez la liste de débit à droite. Repérez la pièce par son emplacement et son code. Distinguez les coupes d’extrémité différentes sur un même profil."
+      ],
+      [
+        [
+          "Longueur (mm)",
+          "Qté",
+          "Longueur totale (mm)",
+          "Qté ouvrage complet"
+        ],
+        "Par exemple 800 mm × 3 pièces donnent 2400 mm. Si la quantité de l’ensemble apparaît, tenez compte des parties masquées. Consultez le métré pour le nombre de barres."
+      ],
+      [
+        [
+          "Coupes d'extrémité (début / fin)",
+          "Perçages",
+          "Données manquantes",
+          "Vérification"
+        ],
+        "Examinez coupes initiale et finale, perçages et vérification. Une longueur absente reste inconnue. Consultez le plan de pièce et les informations manquantes."
+      ],
+      [
+        [
+          "Approvisionnement / opération",
+          "État de commande",
+          "prêt à commander",
+          "pas prêt à commander",
+          "produit au choix de l'atelier"
+        ],
+        "Distinguez débit atelier, achats et opérations dans la colonne de provenance. Repérez les lignes incomplètes et les choix laissés à l’atelier. Vérifiez aussi les références prêtes à commander."
+      ],
+      [
+        [
+          "Type / position",
+          "Pièces assemblées",
+          "Long. de cordon (mm / unité)",
+          "Cordon total (mm)",
+          "Gorge a"
+        ],
+        "Lisez les pièces assemblées et leur emplacement. Distinguez longueur par pièce et cumul des cordons. Les données de soudure manquantes restent à vérifier."
+      ],
+      [
+        [
+          "Télécharger CSV",
+          "Télécharger PDF"
+        ],
+        "Le CSV exporte les données et le PDF la liste imprimable. Attendez la fin des calculs si les boutons sont grisés. Réexportez après révision."
+      ]
+    ]
+  },
+  {
+    "id": "pack",
+    "group": "Atelier, achats et client",
+    "title": "Dossier de fabrication et lots",
+    "steps": [
+      [
+        [
+          "Dossier de fabrication",
+          "Référence projet",
+          "Nom du projet",
+          "Client",
+          "Chantier",
+          "Révision"
+        ],
+        "Utilisez le raccourci de fabrication en haut. Complétez les informations du projet dans les sorties. Distinguez la référence de l’ouvrage de son indice de révision."
+      ],
+      [
+        [
+          "Dossier complet",
+          "Débit",
+          "Perçage"
+        ],
+        "Le dossier complet réunit les lots. Le débit sélectionne les documents de coupe et le perçage les pages de trous. Les lots varient selon le projet."
+      ],
+      [
+        [
+          "Soudure / sous-ensembles",
+          "Montage sur site",
+          "Achats"
+        ],
+        "Le lot soudage rassemble les sous-ensembles, le lot chantier les documents de pose et le lot achats les commandes. Combinez plusieurs lots. Retirer le dernier lot rétablit le dossier complet."
+      ],
+      [
+        [
+          "Familles de pièces",
+          "tout sélectionner",
+          "Langue du dossier",
+          "Télécharger le PDF"
+        ],
+        "Cliquez sur un groupe. ✓ l’inclut et ○ l’exclut. Rétablissez le tout par la sélection complète. La langue modifie les libellés et le nom du fichier. Téléchargez après calcul du nombre de pages."
+      ]
+    ]
+  },
+  {
+    "id": "modules",
+    "group": "Atelier, achats et client",
+    "title": "Transport et plan des modules",
+    "steps": [
+      [
+        [
+          "Plan de modules",
+          "Modules",
+          "Assemblages sur site",
+          "Ordre de montage",
+          "Contrôles"
+        ],
+        "Pour les garde-corps compatibles, ouvrez le plan des modules dans les sorties. Examinez gabarits, codes de jonction, séquence de pose et résultats des contrôles."
+      ],
+      [
+        [
+          "Limites de transport et d'accès",
+          "Longueur maxi du module (développée, retours compris)",
+          "Largeur maxi du module",
+          "Hauteur maxi du module",
+          "Poids maxi du module"
+        ],
+        "Dépliez les limites de longueur, largeur, hauteur et poids par module. Si aucun découpage ne convient, recherchez la contrainte en cause dans les contrôles."
+      ],
+      [
+        [
+          "Surface de chargement",
+          "Longueur",
+          "Largeur",
+          "Hauteur",
+          "Largeur d'ouverture",
+          "Hauteur d'ouverture"
+        ],
+        "Renseignez séparément volume utile et ouverture libre de chargement. Un module peut tenir à l’intérieur sans passer la porte."
+      ],
+      [
+        [
+          "Moyen de manutention",
+          "Manutention manuelle",
+          "Nombre de personnes",
+          "Charge par personne",
+          "Grue / chariot élévateur",
+          "Capacité"
+        ],
+        "En manutention manuelle, indiquez effectif et limite individuelle. Pour le levage, renseignez la capacité indiquée. Vérifiez à part tout poids incertain."
+      ],
+      [
+        [
+          "Accès au chantier (dans l'ordre de passage)",
+          "Ajouter",
+          "Retirer",
+          "Porte",
+          "Couloir en angle",
+          "Palier d'escalier",
+          "Ascenseur"
+        ],
+        "Ajoutez les passages dans l’ordre réel. Renseignez baie de porte, largeurs avant et après virage, palier, cabine et porte d’ascenseur. Retirer supprime le passage. Un trajet vide ne valide pas l’accès."
+      ],
+      [
+        [
+          "Documents des modules (CSV)",
+          "DXF"
+        ],
+        "Le CSV réunit les documents des modules. Le DXF de chaque module fournit son dessin. Comparez les références."
+      ],
+      [
+        [
+          "Épaisseur — …",
+          "Limite de poids",
+          "Accès au chantier",
+          "Modèle = débit = documents"
+        ],
+        "Si une paroi manque, vérifiez le champ ou le réglage de profil partagé. M-02 contrôle le poids, M-03 l’accès et M-12 la cohérence entre modèle et documents. Un contrôle non vérifié reste en attente."
+      ]
+    ]
+  },
+  {
+    "id": "export",
+    "group": "Atelier, achats et client",
+    "title": "Fichiers DXF, STL et laser",
+    "steps": [
+      [
+        [
+          "Télécharger DXF (vue de face 2D)",
+          "Télécharger DXF (vue en plan 2D)",
+          "Télécharger STL (modèle 3D, mm)"
+        ],
+        "Dans les sorties, téléchargez élévation ou plan disponible en DXF 2D. Le STL en mm demande le chargement du modèle 3D. Contrôlez une cote connue à l’ouverture."
+      ],
+      [
+        [
+          "Fichier DXF",
+          "Code (comme CIMS-3040)",
+          "Nom (facultatif)",
+          "Ajouter",
+          "Retirer"
+        ],
+        "Dans les motifs, choisissez un DXF autorisé. Indiquez un code unique comme CIMS-3040 et un nom facultatif. Ajoutez-le à la bibliothèque du navigateur ou retirez l’entrée. Raccordez les extrémités si des chaînes restent ouvertes."
+      ],
+      [
+        [
+          "DXF découpe laser (tôle seule)",
+          "… repères, un fichier chacun",
+          "Télécharger DXF (tôles de fermeture)"
+        ],
+        "Cliquez sur un repère pour son fichier de contours. L’export groupé crée un fichier par repère. Comparez les téléchargements aux quantités dans les noms. Sélectionnez séparément le DXF des tôles de fermeture."
+      ]
+    ]
+  },
+  {
+    "id": "takeoff",
+    "group": "Atelier, achats et client",
+    "title": "Métré, stock et plan de coupe",
+    "steps": [
+      [
+        [
+          "Métré / Devis",
+          "poids net",
+          "surface extérieure à peindre / galvaniser",
+          "barres"
+        ],
+        "Lisez poids net, surface et barres à acheter à droite. Le calcul retient les deux faces des tôles et l’extérieur des profils. Les rayons d’angle négligés peuvent créer des écarts au catalogue."
+      ],
+      [
+        [
+          "Réglages (source du tarif, longueur de barre, trait de scie)",
+          "Longueur de barre",
+          "Trait de scie"
+        ],
+        "Renseignez longueur commerciale et trait de scie dans les réglages. Par exemple 3000 + 3000 occupent déjà une barre de 6000 mm. Il ne reste rien pour le trait de scie."
+      ],
+      [
+        [
+          "Total par section",
+          "Rendement",
+          "Plan de coupe",
+          "chute",
+          "Télécharger CSV"
+        ],
+        "Dépliez le plan par section. Examinez pièces, chute et rendement de chaque barre. Isolez les longueurs excessives. Utilisez le CSV de cet onglet pour comparer coûts et plans."
+      ]
+    ],
+    "image": "metre"
+  },
+  {
+    "id": "prices",
+    "group": "Atelier, achats et client",
+    "title": "Tarifs fournisseur",
+    "steps": [
+      [
+        [
+          "Tarif fournisseur",
+          "Charger un fichier",
+          "Coller",
+          "Appliquer le tarif"
+        ],
+        "Choisissez un fichier ou collez les colonnes section, prix, unité et longueur. Utilisez la barre, le mètre ou le kg et les longueurs en mm. Appliquez puis examinez les lignes ignorées."
+      ],
+      [
+        [
+          "Lien du tarif (CSV / JSON, ex. Google Sheets publié)",
+          "Mettre à jour les prix",
+          "€/barre"
+        ],
+        "Actualisez depuis le lien CSV ou JSON indiqué. Sans lien, choisissez un fichier. Une erreur d’accès peut conserver les anciens prix. Contrôlez source, date et nombre de sections."
+      ],
+      [
+        [
+          "Prix matière général (hors tarif)",
+          "Peinture / galva",
+          "Temps de main-d'œuvre",
+          "Taux horaire",
+          "Total HT"
+        ],
+        "Indiquez le prix au kg par défaut, le prix au m², les heures et le tarif horaire. Les champs vides sont exclus. Contrôlez le total hors taxes et les omissions."
+      ]
+    ]
+  },
+  {
+    "id": "quote",
+    "group": "Atelier, achats et client",
+    "title": "Créer un devis client coté",
+    "steps": [
+      [
+        [
+          "Créer le devis",
+          "Client",
+          "Client",
+          "Chantier",
+          "Nom du projet",
+          "Référence projet",
+          "Devis n°",
+          "Validité (jours)"
+        ],
+        "Une fois le modèle prêt, ouvrez le devis en haut. Essayez « Balcon A » et la référence « BA-01 ». Vérifiez chantier, numéro de devis et durée de validité."
+      ],
+      [
+        [
+          "Votre entreprise (émetteur du devis)",
+          "Raison sociale",
+          "Adresse",
+          "Téléphone",
+          "E-mail",
+          "SIRET / n° TVA",
+          "Site web",
+          "Réseaux sociaux"
+        ],
+        "Avec une licence payante, renseignez société émettrice, coordonnées et identifiants. Les versions gratuite et d’essai utilisent les données d’exemple. Vérifiez les anciennes saisies sur un appareil partagé."
+      ],
+      [
+        [
+          "Logo (image)",
+          "Retirer le logo",
+          "Images de coupes de profils (sur le plan, 3 maxi)",
+          "Nom de la coupe"
+        ],
+        "Chargez ou retirez le logo. Ajoutez et nommez jusqu’à trois images de profils pour la fiche. Le retrait à côté d’une image enlève celle-ci. Essayez une autre image en cas d’erreur."
+      ],
+      [
+        [
+          "Informations de commande (sur la fiche)",
+          "Couleur / code structure",
+          "Couleur / code panneaux",
+          "Vitrage",
+          "LED",
+          "Composite / habillage",
+          "Moteur / commande",
+          "Télécommandes",
+          "Emballage",
+          "Verrou vitrage coulissant",
+          "Verrou central du coulissant"
+        ],
+        "Dépliez la commande et complétez les options proposées pour cet ouvrage. Renseignez les champs utiles. Séparez références du système et du panneau. Contrôlez vitrage, éclairage, habillage, moteur, télécommandes, emballage et serrures coulissantes. Effacez les anciennes valeurs."
+      ],
+      [
+        [
+          "Remplir depuis l'estimation du métré",
+          "+ Ajouter une ligne",
+          "Supprimer la ligne"
+        ],
+        "Le remplissage depuis le métré remplace les lignes de prix. Faites-le en premier. Ajoutez ensuite prestations ou achats manquants. La croix en fin de ligne retire cette ligne."
+      ],
+      [
+        [
+          "Désignation",
+          "Quantité",
+          "Prix unitaire HT (€)",
+          "Montant HT (€)",
+          "Total"
+        ],
+        "Ajoutez « Panneau », quantité 2 et prix unitaire 125. Laissez le montant vide et vérifiez les 250 €. Avec une livraison de 50 €, ces deux lignes donnent 300 €. Vérifiez tout montant saisi à la main."
+      ],
+      [
+        [
+          "TVA",
+          "Sans TVA (total HT seul)",
+          "Notes (délai, validité, conditions de paiement…)",
+          "Unité des cotes (plan)",
+          "Langue du devis"
+        ],
+        "Choisissez la présentation de la taxe. Sans mention de TVA, seul le total hors taxes apparaît. Indiquez livraison et paiement. Choisissez mm ou cm et langue du devis. Rédigez vos libellés dans cette langue."
+      ],
+      [
+        [
+          "Télécharger le PDF",
+          "Fermer"
+        ],
+        "Utilisez le bouton PDF fixe. Le nom du fichier apparaît au lancement du téléchargement. Le PDF gratuit porte un filigrane. Vérifiez le client, le total, les vues et l’unité. Fermez pour revenir au dessin."
+      ]
+    ]
+  },
+  {
+    "id": "print",
+    "group": "Atelier, achats et client",
+    "title": "Impression A3 et vérification finale",
+    "steps": [
+      [
+        [
+          "Télécharger PDF",
+          "Télécharger le PDF"
+        ],
+        "Dans les versions avec mise en page A3, devis et listes de débit sont en A3 paysage. Vérifiez les 420 × 297 mm dans les propriétés. Contrôlez l’aperçu si une ancienne version utilise un autre format."
+      ],
+      [
+        [
+          "Format",
+          "A4 (toutes les pages en A4)",
+          "A3 (grands ensembles en A3)"
+        ],
+        "Le dossier de fabrication a son propre réglage. A4 s’applique partout. A3 sert aux grands assemblages. Contrôlez chaque format dans un dossier mixte."
+      ],
+      [
+        [
+          "Dossier de fabrication",
+          "Télécharger PDF"
+        ],
+        "Choisissez papier et orientation adaptés. Vérifiez les marges et dernières lignes à 100 % en taille réelle. Comparez les premiers et derniers repères aux quantités affichées. Fiez-vous aux cotes inscrites."
+      ]
+    ]
+  },
+  {
+    "id": "draw",
+    "group": "Dessin CAO libre",
+    "title": "Premier dessin 2D et fichiers",
+    "steps": [
+      [
+        [
+          "Dessin CAO",
+          "Nouveau",
+          "Produits"
+        ],
+        "Ouvrez CAO. Nouveau crée un dessin vide. Un aller-retour dans les produits conserve le dessin et l’historique. En version gratuite, fermer ou recharger l’onglet efface le dessin."
+      ],
+      [
+        [
+          "Enregistrer",
+          "Ouvrir",
+          "DXF"
+        ],
+        "Ctrl+S conserve cotes et calques en .cimsdraw.json. Ctrl+O ouvre ce format ou un DXF. Vérifiez les objets ignorés. L’export DXF utilise le mm et convertit les cotes en traits et textes."
+      ],
+      [
+        [
+          "Rectangle",
+          "Valider (Entrée)",
+          "Annuler (Échap)"
+        ],
+        "Tapez REC puis Entrée. Saisissez 0,0 puis @200,100, en validant chaque fois par Entrée. Vous obtenez un rectangle de 200 × 100 mm. Échap annule la commande. Le clic droit équivaut à Entrée."
+      ],
+      [
+        [
+          "Panoramique (main)",
+          "Zoom étendu",
+          "Plein écran",
+          "Quitter le plein écran"
+        ],
+        "Déplacez la vue avec la main ou le bouton central et zoomez à la molette. Double-clic central ou Z puis E recadre tout. Le même bouton quitte le plein écran."
+      ],
+      [
+        [
+          "Fenêtre",
+          "Étendu",
+          "Zoom étendu"
+        ],
+        "Avec Z, choisissez la fenêtre et indiquez deux coins opposés pour examiner un détail. Étendue réaffiche l’ensemble. Saisissez les coordonnées dans la ligne de commande."
+      ]
+    ],
+    "image": "draw"
+  },
+  {
+    "id": "entities",
+    "group": "Dessin CAO libre",
+    "title": "Tracer, annoter et coter",
+    "steps": [
+      [
+        [
+          "Ligne",
+          "Polyligne"
+        ],
+        "L crée des segments et PL une polyligne. Après le premier point, @100,0 avance de 100 mm à droite et @100<30 de 100 mm à 30°. Pointez avant de saisir une longueur. Entrée termine."
+      ],
+      [
+        [
+          "Clore",
+          "Annuler",
+          "Cercle",
+          "Diamètre"
+        ],
+        "Fermez la polyligne pour revenir au départ. Retour retire le dernier pas. C demande centre et rayon. Le diamètre prend la largeur totale. Pour Ø20 mm, le rayon vaut 10 mm."
+      ],
+      [
+        [
+          "Arc",
+          "Centre",
+          "Texte"
+        ],
+        "Pour A, indiquez départ, point intermédiaire et fin. Trois points alignés ne donnent pas d’arc. Suivez les invites de l’option centre. T demande insertion, hauteur, angle et texte."
+      ],
+      [
+        [
+          "Cote linéaire",
+          "Cote alignée"
+        ],
+        "DLI demande deux points et la position de la cote au-dessus ou à côté. DAL mesure la longueur réelle en pente. Vérifiez 200 à l’horizontale et 100 mm à la verticale."
+      ],
+      [
+        [
+          "Cote rayon",
+          "Cote diamètre",
+          "Échelle de cotation",
+          "Hauteur de texte"
+        ],
+        "DRA affiche le rayon et DDI le diamètre. Sélectionnez l’arc ou le cercle et placez la cote. Ajustez échelle de cotation et hauteur du texte. Revérifiez les cotes dissociées."
+      ]
+    ]
+  },
+  {
+    "id": "modify",
+    "group": "Dessin CAO libre",
+    "title": "Modifier les objets",
+    "steps": [
+      [
+        [
+          "Déplacer",
+          "Copier"
+        ],
+        "M déplace et CO copie. Sélectionnez, validez, indiquez base et destination. Pour plusieurs copies, indiquez les destinations puis validez."
+      ],
+      [
+        [
+          "Rotation",
+          "Échelle"
+        ],
+        "RO tourne la sélection autour du point de base selon un angle. SC applique un facteur autour de la base. 2 double la taille et 0.5 la divise par deux."
+      ],
+      [
+        [
+          "Miroir",
+          "Oui",
+          "Non"
+        ],
+        "MI définit l’axe miroir par deux points. À la suppression de la source, Oui retire l’original et Non conserve les deux."
+      ],
+      [
+        [
+          "Décaler",
+          "Ajuster"
+        ],
+        "Pour O indiquez distance, objet et côté. Vérifiez le rayon pour un décalage intérieur. TR retire la portion cliquée entre intersections. Une forme fermée exige au moins deux intersections."
+      ],
+      [
+        [
+          "Effacer",
+          "Effacer la sélection (Suppr)",
+          "Annuler",
+          "Rétablir"
+        ],
+        "E ou Suppr efface la sélection. Ctrl+Z annule et Ctrl+Y rétablit. Vérifiez le verrouillage du calque en cas de problème. Contrôlez les cotes après déplacement d’une poignée."
+      ]
+    ]
+  },
+  {
+    "id": "snap",
+    "group": "Dessin CAO libre",
+    "title": "Accrochage et repérage",
+    "steps": [
+      [
+        [
+          "GRILLE",
+          "RÉSOL",
+          "Pas de grille",
+          "ORTHO"
+        ],
+        "F7 affiche la grille. F9 impose le pas. F8 impose horizontales et verticales. Vérifiez F8 si vous ne pouvez pas tracer en biais."
+      ],
+      [
+        [
+          "ACCROBJ",
+          "Types d'accrochage",
+          "Extrémité",
+          "Milieu",
+          "Centre",
+          "Intersection"
+        ],
+        "F3 active l’accrochage. Choisissez extrémité, milieu, centre ou intersection dans le menu voisin. Cliquez quand le repère voulu apparaît."
+      ],
+      [
+        [
+          "Perpendiculaire",
+          "Quadrant",
+          "Tangente",
+          "Proche"
+        ],
+        "Perpendiculaire trouve le pied de la normale, quadrant les quatre points cardinaux, tangente le contact avec la courbe et proche le point le plus près du curseur."
+      ],
+      [
+        [
+          "POLAIRE",
+          "Angle polaire",
+          "REPÉROBJ"
+        ],
+        "F10 suit des pas de 15, 30, 45 ou 90°. Avec F11, marquez une pause sur un point d’accrochage puis alignez-vous horizontalement ou verticalement."
+      ]
+    ]
+  },
+  {
+    "id": "holes",
+    "group": "Dessin CAO libre",
+    "title": "Perçages et coordonnées",
+    "steps": [
+      [
+        [
+          "Perçages",
+          "Diamètre du trou",
+          "Ø libre",
+          "Unique"
+        ],
+        "Avec DELIK, choisissez boulon ou diamètre personnalisé. Cliquez au centre pour un trou simple. Dans le rectangle, utilisez R au coin inférieur gauche puis tapez @20,20."
+      ],
+      [
+        [
+          "Grille",
+          "Rangées",
+          "Colonnes",
+          "Entraxe X",
+          "Entraxe Y"
+        ],
+        "Sur un nouveau rectangle, utilisez 2 rangées, 3 colonnes, X 60, Y 40 et le premier centre 20,20 pour six centres. Un pas négatif inverse le sens."
+      ],
+      [
+        [
+          "Bride (PCD)",
+          "PCD (Ø)",
+          "Nombre",
+          "Angle de départ"
+        ],
+        "Indiquez diamètre du cercle de répartition, nombre et angle initial puis choisissez le centre. Distinguez diamètre de perçage et diamètre de répartition."
+      ],
+      [
+        [
+          "Le long d'une ligne",
+          "Nombre",
+          "Distance au bord",
+          "Terminer (Échap)"
+        ],
+        "Pour une répartition linéaire, saisissez nombre et marge puis choisissez ligne ou polyligne. Les deux marges doivent tenir dans la longueur. Échap termine."
+      ],
+      [
+        [
+          "Choisir R",
+          "Automatique",
+          "Numéros des trous et repère R sur le dessin",
+          "Cotation ordonnée",
+          "Tableau des perçages (CSV)"
+        ],
+        "Choisissez R pour changer l’origine ou rétablissez le coin inférieur gauche automatique. Affichez les numéros. La cotation par coordonnées indique chaque X et Y distinct une fois. Exportez le tableau CSV."
+      ]
+    ]
+  },
+  {
+    "id": "layers",
+    "group": "Dessin CAO libre",
+    "title": "Calques, profils et 3D",
+    "steps": [
+      [
+        [
+          "Calques",
+          "Nouveau calque",
+          "Ajouter",
+          "Calque courant (les nouveaux objets y vont)",
+          "Nom du calque",
+          "Couleur (clic : changer)"
+        ],
+        "Nommez et ajoutez un calque. Cliquez pour l’activer et double-cliquez pour le renommer. La pastille règle la couleur. La géométrie va au calque courant et les cotes à leur calque."
+      ],
+      [
+        [
+          "Visible",
+          "Verrouillé (non sélectionnable, non modifiable)",
+          "Supprimer le calque vide",
+          "Calque"
+        ],
+        "L’œil règle la visibilité et le cadenas empêche les modifications. Activez d’abord un autre calque. Seul un calque vide, inactif et différent de 0 peut être supprimé. Réaffectez les objets dans la sélection."
+      ],
+      [
+        [
+          "Plan de travail",
+          "Dessus (plan)",
+          "Face (élévation)",
+          "Côté",
+          "Cote de niveau",
+          "Épaisseur"
+        ],
+        "Choisissez XY dessus, XZ face ou YZ côté. Le niveau change la position. Sans profil, le contour fermé devient une plaque de l’épaisseur du calque et la forme intérieure un trou."
+      ],
+      [
+        [
+          "Profilé",
+          "Tube carré / rectangulaire",
+          "Fer plat",
+          "Tube rond",
+          "Carré plein",
+          "Rond plein",
+          "Tourner la section de 90°"
+        ],
+        "Un profil transforme la ligne en axe de barre. Choisissez tube, plat ou barre pleine. La rotation de 90° oriente la section. Arcs et cercles apparaissent cintrés."
+      ],
+      [
+        [
+          "3D",
+          "Isométrique",
+          "Dessus",
+          "Face",
+          "Côté",
+          "Fermer"
+        ],
+        "Tournez en vue isométrique. Vérifiez dessus, face et côté. Si la vue est vide, fermez le contour ou affectez un profil. Réutilisez le bouton 3D pour revenir."
+      ],
+      [
+        [
+          "Liste de débit (CSV)",
+          "Longueur",
+          "Longueur à l'axe",
+          "Angles de coupe",
+          "Cintrage R"
+        ],
+        "Dans le CSV, longueur désigne le bord long et longueur d’axe la ligne médiane. Les angles se réfèrent à l’axe. 90° indique une coupe droite et 45° un onglet. Les surépaisseurs de soudure et le trait de scie sont exclus."
+      ],
+      [
+        [
+          "Laser",
+          "Couper",
+          "Marquer",
+          "Aucun",
+          "DXF laser"
+        ],
+        "Affectez découpe, marquage ou exclusion par calque. Le DXF laser inclut découpes fermées et repères. Textes et cotes sont exclus. Raccordez les contours ouverts puis réexportez."
+      ]
+    ]
+  },
+  {
+    "id": "licence",
+    "group": "Licence et assistance",
+    "title": "Licence, essai et abonnement",
+    "steps": [
+      [
+        [
+          "Version gratuite",
+          "Essai",
+          "Licence active"
+        ],
+        "Le badge ouvre les informations de licence. Conception à l’écran et PDF filigrané sont gratuits. Sauvegarde, ouverture de projet et DXF, CSV ou STL demandent un essai ou une licence."
+      ],
+      [
+        [
+          "Essayez 14 jours gratuitement — sans carte bancaire",
+          "Fermer"
+        ],
+        "Un seul essai est disponible par compte Google. Vérifiez la date de fin. En cas d’erreur de stockage, libérez de la place et cliquez sur Réessayer."
+      ],
+      [
+        [
+          "Code de licence",
+          "Appliquer le code"
+        ],
+        "Collez le code entier et appliquez-le. Vérifiez état et durée. Pour un code refusé ou expiré, contactez l’assistance sans communiquer le code."
+      ],
+      [
+        [
+          "Abonnement mensuel",
+          "Abonnement annuel",
+          "S'abonner",
+          "Conditions, remboursement et confidentialité"
+        ],
+        "Les boutons mensuel et annuel ouvrent le paiement correspondant. Sauvegardez avant de partir. Vérifiez période, montant et conditions. Contrôlez à nouveau les cotes après annulation du paiement."
+      ],
+      [
+        [
+          "Gérer l'abonnement"
+        ],
+        "En cas d’échec de vérification, cliquez sur Réessayer dans le même onglet avant tout nouveau paiement. Si nécessaire, contactez le support. La gestion de l’abonnement permet de consulter les factures, modifier la carte ou résilier."
+      ],
+      [
+        [
+          "Licence active",
+          "Essai",
+          "Code de licence"
+        ],
+        "Après activation, rouvrez le même profil du navigateur. Si la licence manque, vérifiez connexion et autorisations de stockage. Sauvegardez vos fichiers avant d’effacer les données du site."
+      ]
+    ]
+  },
+  {
+    "id": "help",
+    "group": "Licence et assistance",
+    "title": "Signaler un problème et limites des documents",
+    "steps": [
+      [
+        [
+          "À propos",
+          "Version",
+          "Contrôlé pour ce produit",
+          "Non contrôlé"
+        ],
+        "Ouvrez À propos en haut. La couverture dépend de l’ouvrage. Résistance mécanique, dimensionnement des soudures et ancrages restent hors calcul. Faites valider avant fabrication même si les contrôles passent."
+      ],
+      [
+        [
+          "Conditions d'utilisation et de vente",
+          "Politique de confidentialité",
+          "Signaler un problème / une idée"
+        ],
+        "Conditions et confidentialité sont distinctes. Préparez ouvrage, version, cotes, étapes et alerte exacte. Masquez les données client. Utilisez le bouton de signalement ou contact@ozerlabs.com."
+      ]
+    ]
+  }
+]
