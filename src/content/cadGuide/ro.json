@@ -8,7 +8,7 @@
         [
           "Conectează-te cu Google"
         ],
-        "Conectează-te cu Google. În modul gratuit poți regla lățimea și înălțimea balconului și îl poți vedea în 3D. Perioada de probă de 14 zile nu necesită card. Modul gratuit și perioada de probă au o limită comună pe cont de 3 fișiere DXF, 3 PDF-uri, 3 liste de debitare (CSV și PDF la un loc) și 3 oferte. Abonamentul elimină aceste limite."
+        "Conectează-te cu Google. Rămâi conectat când redeschizi aplicația. Din meniul Cont te poți deconecta sau conecta cu alt cont. În modul gratuit poți regla lățimea și înălțimea balconului și îl poți vedea în 3D. Perioada de probă de 14 zile nu necesită card. Modul gratuit și perioada de probă au o limită zilnică comună per cont Google de 1 DXF, 1 PDF, 1 listă de debitare și 1 ofertă. Listele de debitare în CSV și PDF folosesc aceeași limită. Se reînnoiește la miezul nopții, ora Parisului. Abonamentul elimină aceste limite."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Atelier, achizitie si client",
+    "title": "De unde descarc PDF-ul?",
+    "steps": [
+      [
+        [
+          "Gratuit",
+          "PDF",
+          "Listă de debitare · PDF"
+        ],
+        "În versiunea gratuită introdu lățimea și înălțimea. Apasă PDF sub dimensiuni pentru dosarul de fabricație. Lista de debitare are un buton separat pe rândul următor."
+      ],
+      [
+        [
+          "Dosar de fabricație",
+          "Descarcă PDF"
+        ],
+        "Deschide dosarul de fabricație în bara de sus. Derulează panoul de ieșiri, verifică datele proiectului și apasă butonul albastru PDF când apare numărul de pagini."
+      ],
+      [
+        [
+          "Listă de debitare",
+          "Descarcă PDF"
+        ],
+        "Deschide lista de debitare în dreapta. Apasă PDF lângă CSV deasupra tabelului."
+      ],
+      [
+        [
+          "Creează ofertă",
+          "Descarcă PDF"
+        ],
+        "Creează o ofertă din bara de sus. Introdu clientul și prețurile, apoi apasă PDF în dreapta jos în fereastră."
+      ],
+      [
+        [
+          "Unde sunt filele de pe un telefon?",
+          "Dosar de fabricație"
+        ],
+        "Pe telefon, atinge dosarul de fabricație de sub model. Derulează sub datele proiectului și atinge PDF."
+      ],
+      [
+        [
+          "Bent sheet (press brake)",
+          "Fișă de îndoire (PDF)"
+        ],
+        "Alege îndoirea tablei în meniul de produse și apasă fișa de îndoire PDF din bara de sus."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Atelier, achizitie si client",
     "title": "Citirea listei tăiate",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Desen CAD gratuit",
+    "title": "Modificarea cotelor în desene DXF și vederi STEP",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "În SolidWorks, salvați desenul în format DXF ASCII la scara 1:1 sau piesa ori ansamblul în format STEP. Fișierele SLDPRT, SLDASM și SLDDRW nu se deschid direct."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Apăsați Ctrl+O. Pentru DXF verificați unitatea, o cotă cunoscută și elementele omise. Pentru STEP alegeți vederea din față, de sus sau din dreapta. Se importă în 2D doar muchiile vizibile."
+      ],
+      [
+        [
+          "Redimensionare",
+          "Cotă de referință"
+        ],
+        "Dacă există mai multe vederi, selectați vederea dorită împreună cu cotele ei. Alegeți dimensiunea totală sau o cotă orizontală ori verticală. Fără selecție, se modifică toate obiectele vizibile și deblocate."
+      ],
+      [
+        [
+          "Număr de spații",
+          "Cotă nouă (mm)",
+          "Ctrl+Z"
+        ],
+        "Așezați liniile portocalii în spațiile libere. De exemplu, trecerea de la 2440 la 2640 mm pe 5 spații adaugă 40 mm fiecăruia. Verificați profilele și textele fixe. Ctrl+Z anulează modificarea."
+      ],
+      [
+        [
+          "DI · Distanță",
+          "J · Unire",
+          "AP · Dispunere circulară"
+        ],
+        "DI măsoară distanța dintre două puncte. J unește linii din același strat cu capete comune. Pentru AP selectați obiectele, introduceți numărul total inclusiv originalul și indicați centrul."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Salvați în format .cimsdraw.json pentru a păstra cotele editabile. Exportul DXF transformă cotele în linii și text. Modelul 3D inițial și constrângerile ansamblului rămân neschimbate."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Desen CAD gratuit",
     "title": "Desenați, etichetați și cotați",
@@ -2029,7 +2132,7 @@
           "Probă",
           "Licențiat"
         ],
-        "Doar balustradă de balcon și dimensiuni de bază. PDF cu filigran. Versiunea gratuită și proba împart 3 DXF, 3 PDF, 3 liste de debitare și 3 oferte pe cont Google. Doar balustradă de balcon și dimensiuni de bază. PDF cu filigran."
+        "Doar balustradă de balcon și dimensiuni de bază. PDF cu filigran. Modul gratuit și perioada de probă au o limită zilnică comună per cont Google de 1 DXF, 1 PDF, 1 listă de debitare și 1 ofertă."
       ],
       [
         [

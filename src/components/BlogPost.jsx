@@ -66,8 +66,8 @@ export default function BlogPost() {
           ) : (
             <>
               {['ozerlabs-cad-interface-visite-guidee', 'ozerlabs-cad-logiciel-cao-metallerie', 'liste-de-debit-plan-de-coupe-chutes'].includes(slug) && (
-                <Link to={`/blog/${CAD_GUIDE}`} className="btn btn--secondary" style={{ marginBottom: 'var(--space-6)' }}>
-                  {guideTitle[cl]} →
+                <Link to={`/blog/${CAD_GUIDE}?lang=${manuals[lang] ? lang : cl}`} lang={manuals[lang] ? lang : cl} dir="auto" className="btn btn--secondary" style={{ marginBottom: 'var(--space-6)' }}>
+                  {manuals[lang]?.strings[0] || guideTitle[cl]} →
                 </Link>
               )}
               <div className="prose" dangerouslySetInnerHTML={{ __html: marked.parse(localized.content) }} />

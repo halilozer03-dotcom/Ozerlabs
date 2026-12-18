@@ -8,7 +8,7 @@
         [
           "Connectez-vous avec Google"
         ],
-        "Connectez-vous avec Google. En mode gratuit, réglez la largeur et la hauteur du balcon et examinez le modèle en 3D. L’essai de 14 jours est sans carte bancaire. Le mode gratuit et l’essai partagent un quota par compte de 3 DXF, 3 PDF, 3 listes de débit (CSV et PDF confondus) et 3 devis. L’abonnement lève ces limites."
+        "Connectez-vous avec Google. Votre session reste ouverte lorsque vous relancez l’application. Le menu Compte permet de vous déconnecter ou de choisir un autre compte. En mode gratuit, réglez la largeur et la hauteur du balcon et examinez le modèle en 3D. L’essai de 14 jours est sans carte bancaire. Le mode gratuit et l’essai partagent un quota quotidien par compte Google de 1 DXF, 1 PDF, 1 liste de débit et 1 devis. Les listes de débit CSV et PDF utilisent le même quota. Il se renouvelle à minuit, heure de Paris. L’abonnement lève ces limites."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Atelier, achats et client",
+    "title": "Où télécharger le PDF ?",
+    "steps": [
+      [
+        [
+          "Version gratuite",
+          "PDF",
+          "Liste de débit · PDF"
+        ],
+        "En version gratuite, saisissez la largeur et la hauteur. Sous les dimensions, cliquez sur PDF pour le dossier de fabrication. La liste de débit a son propre bouton juste en dessous."
+      ],
+      [
+        [
+          "Dossier de fabrication",
+          "Télécharger le PDF"
+        ],
+        "Dans la barre du haut, ouvrez le dossier de fabrication. Faites défiler le panneau des sorties et vérifiez le projet. Cliquez sur le bouton PDF bleu dès que le nombre de pages apparaît."
+      ],
+      [
+        [
+          "Liste de débit",
+          "Télécharger PDF"
+        ],
+        "Ouvrez la liste de débit à droite. Au-dessus du tableau, cliquez sur le bouton PDF à côté de CSV."
+      ],
+      [
+        [
+          "Créer le devis",
+          "Télécharger le PDF"
+        ],
+        "Créez un devis en haut de l’écran. Renseignez le client et les prix, puis cliquez sur le bouton PDF en bas à droite de la fenêtre."
+      ],
+      [
+        [
+          "Où trouver les onglets sur téléphone ?",
+          "Dossier de fabrication"
+        ],
+        "Sur téléphone, touchez le dossier de fabrication sous le modèle. Descendez sous les données du projet et touchez le bouton PDF."
+      ],
+      [
+        [
+          "Tôle pliée (presse plieuse)",
+          "Fiche de pliage (PDF)"
+        ],
+        "Sélectionnez le pliage de tôle dans les produits, puis cliquez sur la fiche de pliage PDF dans la barre du haut."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Atelier, achats et client",
     "title": "Lire la liste de débit",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Dessin CAO libre",
+    "title": "Modifier les cotes d’un DXF ou d’une vue STEP",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "Dans SolidWorks, enregistrez le plan en DXF ASCII à l’échelle 1:1 ou la pièce ou l’assemblage en STEP. Les fichiers SLDPRT, SLDASM et SLDDRW ne s’ouvrent pas directement."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Appuyez sur Ctrl+O. Pour un DXF, vérifiez l’unité, une cote connue et les éléments ignorés. Pour un STEP, choisissez la vue de face, de dessus ou de droite. Seules les arêtes visibles sont reprises en 2D."
+      ],
+      [
+        [
+          "Redimensionner",
+          "Cote de référence"
+        ],
+        "Si le fichier contient plusieurs vues, sélectionnez la vue voulue et ses cotes. Choisissez la cote hors tout ou une cote horizontale ou verticale. Sans sélection, tous les objets visibles non verrouillés sont concernés."
+      ],
+      [
+        [
+          "Nombre d’intervalles",
+          "Nouvelle cote (mm)",
+          "Ctrl+Z"
+        ],
+        "Placez les lignes orange dans les espaces libres. Par exemple, passer de 2440 à 2640 mm sur 5 intervalles ajoute 40 mm par intervalle. Vérifiez les profilés et les textes fixes. Ctrl+Z annule la modification."
+      ],
+      [
+        [
+          "DI · Distance",
+          "J · Joindre",
+          "AP · Réseau polaire"
+        ],
+        "DI mesure la distance entre deux points. J joint des lignes du même calque dont les extrémités coïncident. Pour AP, sélectionnez les objets, indiquez le nombre total, original compris, puis le centre."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Enregistrez en .cimsdraw.json pour garder les cotes modifiables. L’export DXF transforme les cotes en lignes et textes. Le modèle 3D d’origine et les contraintes d’assemblage restent inchangés."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Dessin CAO libre",
     "title": "Tracer, annoter et coter",
@@ -2029,7 +2132,7 @@
           "Essai",
           "Licence active"
         ],
-        "Version gratuite limitée au garde-corps de balcon et aux dimensions de base. PDF avec filigrane. Version gratuite et essai partagent les mêmes quotas par compte Google. 3 DXF, 3 PDF, 3 listes de débit et 3 devis. Enregistrer le projet nécessite un abonnement (ou l'essai gratuit)."
+        "Version gratuite limitée au garde-corps de balcon et aux dimensions de base. PDF avec filigrane. Le mode gratuit et l’essai partagent un quota quotidien par compte Google de 1 DXF, 1 PDF, 1 liste de débit et 1 devis. Enregistrer le projet nécessite un abonnement (ou l'essai gratuit)."
       ],
       [
         [

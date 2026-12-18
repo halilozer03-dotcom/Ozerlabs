@@ -1,3 +1,5 @@
+import { CAD_GUIDE } from '../content/blog.js'
+import manuals from '../content/cadGuide/interface.json'
 /**
  * Blog sayfalarinin paylastigi parcalar.
  * Ana sayfadaki blog onizleme bolumu kaldirildi (ziyaretciyi donusumden
@@ -10,15 +12,16 @@ import { contentLang } from '../i18n/locales.js'
 
 export { BLOG_LABELS }
 
-/* Yazılar yalnız fr/en/tr: ek dilde İngilizcesi gösterilir; başlık ve özet
+/* Genel yazılar yalnız fr/en/tr: ek dilde İngilizcesi gösterilir; başlık ve özet
    kendi dil etiketini taşır (ekran okuyucu doğru telaffuz etsin). Kart
    altındaki "tüm yazılar" ziyaretçinin dilinde kalır. */
 export function PostCard({ post, lang }) {
-  const cl = contentLang(lang)
-  const localized = post[cl] || post.en
+  const manual = post.slug === CAD_GUIDE && manuals[lang]?.strings
+  const cl = manual ? lang : contentLang(lang)
+  const localized = manual ? { title: manual[0], excerpt: manual[17] } : post[cl] || post.en
 
   return (
-    <Link to={`/blog/${post.slug}`} className="card card--interactive">
+    <Link to={`/blog/${post.slug}${manual ? "?lang=" + lang : ""}`} className="card card--interactive">
       <time className="post-card__date" dateTime={post.date}>
         {post.date}
       </time>

@@ -8,7 +8,7 @@
         [
           "Accede con Google"
         ],
-        "Inicia sesión con Google. En el modo gratuito puedes ajustar el ancho y la altura del balcón y verlo en 3D. La prueba de 14 días no requiere tarjeta. El modo gratuito y la prueba comparten un límite total por cuenta de 3 DXF, 3 PDF, 3 listas de corte (CSV y PDF en conjunto) y 3 presupuestos. La suscripción elimina estos límites."
+        "Inicia sesión con Google. La sesión se mantiene al volver a abrir la aplicación. En el menú Cuenta puedes cerrar sesión o iniciar sesión con otra cuenta. En el modo gratuito puedes ajustar el ancho y la altura del balcón y verlo en 3D. La prueba de 14 días no requiere tarjeta. La versión gratuita y la prueba comparten un cupo diario de 1 DXF, 1 PDF, 1 lista de corte y 1 presupuesto por cuenta de Google. Las listas de corte CSV y PDF comparten el mismo cupo. Se renueva a medianoche, hora de París. La suscripción elimina estos límites."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Taller, compras y cliente.",
+    "title": "¿Dónde descargo el PDF?",
+    "steps": [
+      [
+        [
+          "Gratis",
+          "PDF",
+          "Lista de corte · PDF"
+        ],
+        "En la versión gratuita, introduce el ancho y la altura. Pulsa PDF debajo de las medidas para el expediente de fabricación. La lista de corte tiene su propio botón en la fila siguiente."
+      ],
+      [
+        [
+          "Dossier de fabricación",
+          "Descargar PDF"
+        ],
+        "Abre el expediente de fabricación en la barra superior. Baja por el panel de salidas, revisa el proyecto y pulsa el botón azul de PDF cuando aparezca el número de páginas."
+      ],
+      [
+        [
+          "Lista de corte",
+          "Descargar PDF"
+        ],
+        "Abre la lista de corte a la derecha. Pulsa PDF junto a CSV encima de la tabla."
+      ],
+      [
+        [
+          "Crear presupuesto",
+          "Descargar PDF"
+        ],
+        "Crea un presupuesto en la barra superior. Introduce el cliente y los precios, y pulsa PDF abajo a la derecha de la ventana."
+      ],
+      [
+        [
+          "¿Dónde están las pestañas de un teléfono?",
+          "Dossier de fabricación"
+        ],
+        "En el móvil, toca el expediente de fabricación bajo el modelo. Baja hasta el final de los datos del proyecto y toca PDF."
+      ],
+      [
+        [
+          "Bent sheet (press brake)",
+          "Ficha de plegado (PDF)"
+        ],
+        "Selecciona el plegado de chapa en los productos y pulsa la ficha de plegado PDF en la barra superior."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Taller, compras y cliente.",
     "title": "Leyendo la lista de cortes",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Dibujo CAD gratuito",
+    "title": "Cambiar medidas en dibujos DXF y vistas STEP",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "En SolidWorks, guarde el plano como DXF ASCII a escala 1:1 o la pieza o el ensamblaje como STEP. Los archivos SLDPRT, SLDASM y SLDDRW no se abren directamente."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Pulse Ctrl+O. En DXF compruebe la unidad, una cota conocida y los elementos omitidos. En STEP elija la vista frontal, superior o derecha. Solo se importan las aristas visibles en 2D."
+      ],
+      [
+        [
+          "Redimensionar",
+          "Cota de referencia"
+        ],
+        "Si hay varias vistas, seleccione la que le interese y sus cotas. Elija la medida exterior o una cota horizontal o vertical. Sin selección se modifican todos los objetos visibles y desbloqueados."
+      ],
+      [
+        [
+          "Número de huecos",
+          "Nueva medida (mm)",
+          "Ctrl+Z"
+        ],
+        "Coloque las líneas naranjas en los huecos. Por ejemplo, al pasar de 2440 a 2640 mm en 5 huecos, cada uno aumenta 40 mm. Revise los perfiles y los textos fijos. Ctrl+Z deshace el cambio."
+      ],
+      [
+        [
+          "DI · Distancia",
+          "J · Unir",
+          "AP · Matriz polar"
+        ],
+        "DI mide la distancia entre dos puntos. J une líneas de la misma capa con extremos coincidentes. Para AP, seleccione los objetos, indique el total incluido el original y marque el centro."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Guarde en .cimsdraw.json para conservar las cotas editables. La exportación DXF convierte las cotas en líneas y texto. El modelo 3D original y las relaciones de ensamblaje se mantienen intactos."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Dibujo CAD gratuito",
     "title": "Dibujar, etiquetar y acotar",
@@ -2029,7 +2132,7 @@
           "Prueba",
           "Con licencia"
         ],
-        "Solo barandilla de balcón y medidas básicas. PDF con marca de agua. La versión gratuita y la prueba comparten 3 DXF, 3 PDF, 3 listas de corte y 3 presupuestos por cuenta de Google. Solo barandilla de balcón y medidas básicas. PDF con marca de agua."
+        "Solo barandilla de balcón y medidas básicas. PDF con marca de agua. La versión gratuita y la prueba comparten un cupo diario de 1 DXF, 1 PDF, 1 lista de corte y 1 presupuesto por cuenta de Google."
       ],
       [
         [

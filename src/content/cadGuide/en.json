@@ -8,7 +8,7 @@
         [
           "Sign in with Google"
         ],
-        "Sign in with Google. In free mode, adjust the balcony width and height and inspect it in 3D. The 14-day trial requires no card. Free mode and the trial share a total allowance per account of 3 DXF files, 3 PDFs, 3 cut lists (CSV and PDF combined) and 3 quotes. A subscription removes these limits."
+        "Sign in with Google. You stay signed in when you reopen the app. Use the Account menu to sign out or sign in with another account. In free mode, adjust the balcony width and height and inspect it in 3D. The 14-day trial requires no card. Free mode and the trial share a daily allowance of 1 DXF, 1 PDF, 1 cut list and 1 quote per Google account. CSV and PDF cut lists share one allowance. It resets at midnight Paris time. A subscription removes these limits."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Workshop, purchasing and customer",
+    "title": "Where do I download a PDF?",
+    "steps": [
+      [
+        [
+          "Free version",
+          "PDF",
+          "Cut List · PDF"
+        ],
+        "In the free version, enter the width and height. Click PDF below the dimensions for the fabrication dossier. The cut list has a separate button on the next row."
+      ],
+      [
+        [
+          "Fabrication dossier",
+          "Download PDF"
+        ],
+        "Open the fabrication dossier in the top bar. Scroll down in the outputs panel, check the project details and click the blue PDF button when the page count appears."
+      ],
+      [
+        [
+          "Cut list",
+          "Download PDF"
+        ],
+        "Open the cut list tab on the right. Click the PDF button next to CSV above the table."
+      ],
+      [
+        [
+          "Create quote",
+          "Download PDF"
+        ],
+        "Create a quote from the top bar. Enter the customer and prices, then click the PDF button at the bottom right of the window."
+      ],
+      [
+        [
+          "Where are the tabs on a phone?",
+          "Fabrication dossier"
+        ],
+        "On a phone, tap the fabrication dossier below the model. Scroll past the project details and tap the PDF button."
+      ],
+      [
+        [
+          "Bent sheet (press brake)",
+          "Bending sheet (PDF)"
+        ],
+        "Select sheet metal bending from the product menu, then click the bending sheet PDF button in the top bar."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Workshop, purchasing and customer",
     "title": "Reading the cut list",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Free CAD drawing",
+    "title": "Resize DXF drawings and STEP views",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "In SolidWorks, save the drawing as a 1:1 ASCII DXF or the part or assembly as STEP. SLDPRT, SLDASM and SLDDRW files cannot be opened directly."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Press Ctrl+O. For DXF, check the unit, a known dimension and any skipped items. For STEP, choose the front, top or right view. Only visible edges become editable 2D geometry."
+      ],
+      [
+        [
+          "Resize",
+          "Reference dimension"
+        ],
+        "If the file contains several views, select one view and its dimensions. Choose the overall size or a horizontal or vertical dimension. With no selection, all visible, unlocked objects are affected."
+      ],
+      [
+        [
+          "Number of gaps",
+          "New size (mm)",
+          "Ctrl+Z"
+        ],
+        "Place the orange lines in the gaps. For example, changing 2440 mm to 2640 mm across 5 gaps adds 40 mm per gap. Check profiles and fixed text. Press Ctrl+Z to undo."
+      ],
+      [
+        [
+          "DI · Distance",
+          "J · Join",
+          "AP · Polar array"
+        ],
+        "Use DI to measure between two points. J joins lines with matching endpoints on the same layer. For AP, select the objects, enter the total count including the original and pick the center."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Save as .cimsdraw.json to keep dimensions editable. DXF export turns dimensions into lines and text. The source 3D model and assembly constraints stay unchanged."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Free CAD drawing",
     "title": "Draw, label and dimension",
@@ -2029,7 +2132,7 @@
           "Trial",
           "Licensed"
         ],
-        "Free mode includes balcony railings and basic dimensions only. PDFs are watermarked. Free mode and trial share 3 DXFs, 3 PDFs, 3 cut lists and 3 quotes per Google account. Saving the project needs a subscription (or the free trial)."
+        "Free mode includes balcony railings and basic dimensions only. PDFs are watermarked. Free mode and the trial share a daily allowance of 1 DXF, 1 PDF, 1 cut list and 1 quote per Google account. Saving the project needs a subscription (or the free trial)."
       ],
       [
         [

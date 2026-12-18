@@ -1,3 +1,4 @@
+import manuals from '../content/cadGuide/interface.json'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
@@ -89,7 +90,7 @@ export default function CadPage() {
               <OutLink href={CAD_STORE} className="btn btn--secondary">
                 {p.hero.ctaStore}
               </OutLink>
-              <Link to={`/blog/${CAD_GUIDE}`} className="btn btn--ghost">{guideTitle[cl]} →</Link>
+              <Link to={`/blog/${CAD_GUIDE}?lang=${manuals[lang] ? lang : cl}`} lang={manuals[lang] ? lang : cl} dir="auto" className="btn btn--ghost">{manuals[lang]?.strings[0] || guideTitle[cl]} →</Link>
             </div>
 
             <ul className="bq-trust">

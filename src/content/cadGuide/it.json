@@ -8,7 +8,7 @@
         [
           "Accedi con Google"
         ],
-        "Accedi con Google. In modalità gratuita puoi regolare la larghezza e l’altezza del balcone e visualizzarlo in 3D. La prova di 14 giorni non richiede una carta. La modalità gratuita e la prova condividono un limite per account di 3 DXF, 3 PDF, 3 distinte di taglio (CSV e PDF in totale) e 3 preventivi. L’abbonamento elimina questi limiti."
+        "Accedi con Google. La sessione resta attiva alla riapertura dell’app. Dal menu Account puoi uscire o accedere con un altro account. In modalità gratuita puoi regolare la larghezza e l’altezza del balcone e visualizzarlo in 3D. La prova di 14 giorni non richiede una carta. La versione gratuita e la prova condividono un limite giornaliero per account Google di 1 DXF, 1 PDF, 1 distinta di taglio e 1 preventivo. Le distinte di taglio CSV e PDF usano lo stesso limite. Si rinnova a mezzanotte, ora di Parigi. L’abbonamento elimina questi limiti."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Officina, acquisti e cliente",
+    "title": "Dove scarico il PDF?",
+    "steps": [
+      [
+        [
+          "Gratis",
+          "PDF",
+          "Distinta di taglio · PDF"
+        ],
+        "Nella versione gratuita inserisci larghezza e altezza. Per il fascicolo di produzione fai clic su PDF sotto le misure. La distinta di taglio ha un pulsante nella riga successiva."
+      ],
+      [
+        [
+          "Fascicolo di produzione",
+          "Scarica PDF"
+        ],
+        "Apri il fascicolo di produzione in alto. Scorri il pannello delle uscite, verifica i dati del progetto e premi il pulsante PDF blu quando appare il numero di pagine."
+      ],
+      [
+        [
+          "Distinta di taglio",
+          "Scarica PDF"
+        ],
+        "Apri la distinta di taglio a destra. Premi PDF accanto a CSV sopra la tabella."
+      ],
+      [
+        [
+          "Crea preventivo",
+          "Scarica PDF"
+        ],
+        "Crea un preventivo dalla barra superiore. Inserisci cliente e prezzi, quindi premi PDF in basso a destra nella finestra."
+      ],
+      [
+        [
+          "Dove sono le schede su un telefono?",
+          "Fascicolo di produzione"
+        ],
+        "Sul telefono tocca il fascicolo di produzione sotto il modello. Scorri oltre i dati del progetto e tocca PDF."
+      ],
+      [
+        [
+          "Bent sheet (press brake)",
+          "Scheda di piega (PDF)"
+        ],
+        "Scegli la piegatura della lamiera tra i prodotti e premi la scheda di piegatura PDF in alto."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Officina, acquisti e cliente",
     "title": "Lettura della distinta di taglio",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Disegno CAD gratuito",
+    "title": "Modificare le quote di disegni DXF e viste STEP",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "In SolidWorks, salvate il disegno come DXF ASCII in scala 1:1 oppure la parte o l’assieme come STEP. I file SLDPRT, SLDASM e SLDDRW non si aprono direttamente."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Premete Ctrl+O. Per il DXF controllate l’unità, una quota nota e gli elementi omessi. Per lo STEP scegliete la vista frontale, superiore o destra. Vengono importati in 2D solo gli spigoli visibili."
+      ],
+      [
+        [
+          "Ridimensiona",
+          "Quota di riferimento"
+        ],
+        "Se ci sono più viste, selezionate solo quella desiderata e le sue quote. Scegliete l’ingombro totale o una quota orizzontale o verticale. Senza selezione si modificano tutti gli oggetti visibili e sbloccati."
+      ],
+      [
+        [
+          "Numero di spazi",
+          "Nuova misura (mm)",
+          "Ctrl+Z"
+        ],
+        "Posizionate le linee arancioni negli spazi liberi. Ad esempio, passando da 2440 a 2640 mm su 5 spazi, ciascuno aumenta di 40 mm. Verificate i profili e i testi fissi. Ctrl+Z annulla la modifica."
+      ],
+      [
+        [
+          "DI · Distanza",
+          "J · Unisci",
+          "AP · Serie polare"
+        ],
+        "DI misura la distanza tra due punti. J unisce linee dello stesso livello con estremi coincidenti. Per AP selezionate gli oggetti, inserite il totale compreso l’originale e indicate il centro."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Salvate in .cimsdraw.json per mantenere le quote modificabili. L’esportazione DXF trasforma le quote in linee e testo. Il modello 3D originale e i vincoli dell’assieme restano invariati."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Disegno CAD gratuito",
     "title": "Disegna, etichetta e quota",
@@ -2029,7 +2132,7 @@
           "Prova",
           "Con licenza"
         ],
-        "Solo ringhiera del balcone e misure di base. PDF con filigrana. Versione gratuita e prova condividono 3 DXF, 3 PDF, 3 liste di taglio e 3 preventivi per account Google. Solo ringhiera del balcone e misure di base. PDF con filigrana."
+        "Solo ringhiera del balcone e misure di base. PDF con filigrana. La versione gratuita e la prova condividono un limite giornaliero per account Google di 1 DXF, 1 PDF, 1 distinta di taglio e 1 preventivo."
       ],
       [
         [

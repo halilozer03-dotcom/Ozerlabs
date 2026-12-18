@@ -8,7 +8,7 @@
         [
           "Zaloguj się przez Google"
         ],
-        "Zaloguj się przez Google. W trybie bezpłatnym możesz zmieniać szerokość i wysokość balkonu oraz oglądać go w 3D. Test przez 14 dni nie wymaga karty. Tryb bezpłatny i okres próbny mają wspólny limit na konto — 3 pliki DXF, 3 pliki PDF, 3 listy cięć (CSV i PDF łącznie) i 3 oferty. Subskrypcja znosi te limity."
+        "Zaloguj się przez Google. Po ponownym otwarciu aplikacji nadal jesteś zalogowany. W menu Konto możesz się wylogować lub zalogować na inne konto. W trybie bezpłatnym możesz zmieniać szerokość i wysokość balkonu oraz oglądać go w 3D. Test przez 14 dni nie wymaga karty. Tryb bezpłatny i okres próbny mają wspólny dzienny limit na konto Google: 1 DXF, 1 PDF, 1 lista cięcia i 1 oferta. Listy cięcia w CSV i PDF korzystają z tego samego limitu. Odnowi się o północy czasu paryskiego. Subskrypcja znosi te limity."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Warsztat, zakupy i klient",
+    "title": "Gdzie pobrać PDF?",
+    "steps": [
+      [
+        [
+          "Bezpłatna",
+          "PDF",
+          "Wykaz cięć · PDF"
+        ],
+        "W wersji bezpłatnej wpisz szerokość i wysokość. Kliknij PDF pod wymiarami, aby pobrać dokumentację produkcyjną. Lista cięcia ma osobny przycisk niżej."
+      ],
+      [
+        [
+          "Dokumentacja warsztatowa",
+          "Pobierz PDF"
+        ],
+        "Otwórz dokumentację produkcyjną na górnym pasku. Przewiń panel wyników, sprawdź dane projektu i kliknij niebieski przycisk PDF, gdy pojawi się liczba stron."
+      ],
+      [
+        [
+          "Wykaz cięć",
+          "Pobierz PDF"
+        ],
+        "Otwórz listę cięcia po prawej. Nad tabelą kliknij PDF obok CSV."
+      ],
+      [
+        [
+          "Utwórz ofertę",
+          "Pobierz PDF"
+        ],
+        "Utwórz ofertę na górnym pasku. Wpisz dane klienta i ceny, a następnie kliknij PDF w prawym dolnym rogu okna."
+      ],
+      [
+        [
+          "Gdzie są zakładki w telefonie?",
+          "Dokumentacja warsztatowa"
+        ],
+        "Na telefonie dotknij dokumentacji produkcyjnej pod modelem. Przewiń poniżej danych projektu i dotknij PDF."
+      ],
+      [
+        [
+          "Bent sheet (press brake)",
+          "Karta gięcia (PDF)"
+        ],
+        "Wybierz gięcie blachy z menu produktów i kliknij kartę gięcia PDF na górnym pasku."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Warsztat, zakupy i klient",
     "title": "Czytanie listy cięć",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Bezpłatny rysunek CAD",
+    "title": "Zmiana wymiarów rysunku DXF i widoku STEP",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "W SolidWorks zapisz rysunek jako DXF ASCII w skali 1:1, a część lub złożenie jako STEP. Plików SLDPRT, SLDASM i SLDDRW nie można otworzyć bezpośrednio."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Naciśnij Ctrl+O. W DXF sprawdź jednostkę, znany wymiar i pominięte elementy. W STEP wybierz widok z przodu, z góry lub z prawej. Do rysunku 2D trafią tylko widoczne krawędzie."
+      ],
+      [
+        [
+          "Zmień rozmiar",
+          "Wymiar odniesienia"
+        ],
+        "Jeśli rysunek ma kilka widoków, zaznacz właściwy widok wraz z wymiarami. Wybierz wymiar zewnętrzny, poziomy lub pionowy. Bez zaznaczenia zmiana obejmie wszystkie widoczne, odblokowane obiekty."
+      ],
+      [
+        [
+          "Liczba odstępów",
+          "Nowy wymiar (mm)",
+          "Ctrl+Z"
+        ],
+        "Umieść pomarańczowe linie w odstępach. Przykładowo zmiana z 2440 na 2640 mm przy 5 odstępach zwiększy każdy o 40 mm. Sprawdź profile i stałe napisy. Ctrl+Z cofa zmianę."
+      ],
+      [
+        [
+          "DI · Odległość",
+          "J · Połącz",
+          "AP · Szyk kołowy"
+        ],
+        "DI mierzy odległość między punktami. J łączy linie na tej samej warstwie o wspólnych końcach. Dla AP zaznacz obiekty, podaj łączną liczbę wraz z oryginałem i wskaż środek."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Zapisz w formacie .cimsdraw.json, aby zachować edytowalne wymiary. Eksport DXF zamienia wymiary na linie i tekst. Model 3D i wiązania złożenia pozostają bez zmian."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Bezpłatny rysunek CAD",
     "title": "Rysuj, etykietuj i wymiaruj",
@@ -2029,7 +2132,7 @@
           "Wersja próbna",
           "Licencja aktywna"
         ],
-        "Tylko balustrada balkonowa i podstawowe wymiary. PDF ze znakiem wodnym. Wersje darmowa i próbna mają wspólny limit na konto Google. 3 DXF, 3 PDF, 3 listy cięcia i 3 oferty. Tylko balustrada balkonowa i podstawowe wymiary. PDF ze znakiem wodnym."
+        "Tylko balustrada balkonowa i podstawowe wymiary. PDF ze znakiem wodnym. Tryb bezpłatny i okres próbny mają wspólny dzienny limit na konto Google: 1 DXF, 1 PDF, 1 lista cięcia i 1 oferta."
       ],
       [
         [

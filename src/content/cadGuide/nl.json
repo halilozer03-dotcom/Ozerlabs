@@ -8,7 +8,7 @@
         [
           "Meld je aan met Google"
         ],
-        "Log in met Google. In de gratis modus kunt u de breedte en hoogte van het balkon aanpassen en het in 3D bekijken. Probeer 14 dagen zonder betaalkaart. De gratis modus en de proefperiode delen per account een limiet van 3 DXF-bestanden, 3 pdf’s, 3 zaaglijsten (CSV en PDF samen) en 3 offertes. Met een abonnement vervallen deze limieten."
+        "Log in met Google. Je blijft ingelogd wanneer je de app opnieuw opent. Via het menu Account kun je uitloggen of met een ander account inloggen. In de gratis modus kunt u de breedte en hoogte van het balkon aanpassen en het in 3D bekijken. Probeer 14 dagen zonder betaalkaart. De gratis versie en proefperiode delen per Google-account een daglimiet van 1 DXF, 1 PDF, 1 zaaglijst en 1 offerte. Zaaglijsten in CSV en PDF gebruiken dezelfde limiet. De limiet wordt om middernacht Parijse tijd vernieuwd. Met een abonnement vervallen deze limieten."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Werkplaats, inkoop en klant",
+    "title": "Waar download ik de pdf?",
+    "steps": [
+      [
+        [
+          "Gratis",
+          "PDF",
+          "Zaaglijst · PDF"
+        ],
+        "Vul in de gratis versie de breedte en hoogte in. Klik onder de maten op PDF voor het productiedossier. De zaaglijst heeft een aparte knop op de volgende rij."
+      ],
+      [
+        [
+          "Werkplaatsdossier",
+          "PDF downloaden"
+        ],
+        "Open het productiedossier in de bovenste balk. Scrol in het uitvoerpaneel omlaag, controleer de projectgegevens en klik op de blauwe PDF-knop zodra het aantal pagina’s verschijnt."
+      ],
+      [
+        [
+          "Zaaglijst",
+          "PDF downloaden"
+        ],
+        "Open rechts de zaaglijst. Klik boven de tabel naast CSV op PDF."
+      ],
+      [
+        [
+          "Offerte maken",
+          "PDF downloaden"
+        ],
+        "Maak bovenaan een offerte. Vul de klantgegevens en prijzen in en klik rechtsonder in het venster op PDF."
+      ],
+      [
+        [
+          "Waar zijn de tabbladen op een telefoon?",
+          "Werkplaatsdossier"
+        ],
+        "Tik op de telefoon onder het model op het productiedossier. Scrol voorbij de projectgegevens en tik op PDF."
+      ],
+      [
+        [
+          "Bent sheet (press brake)",
+          "Buigstaat (PDF)"
+        ],
+        "Kies plaatbuigen in het productmenu en klik bovenaan op de knop voor het buigblad als pdf."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Werkplaats, inkoop en klant",
     "title": "Het lezen van de kniplijst",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Gratis CAD-tekening",
+    "title": "Afmetingen in DXF-tekeningen en STEP-aanzichten wijzigen",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "Sla de tekening in SolidWorks op als ASCII-DXF op schaal 1:1, of het onderdeel of de samenstelling als STEP. SLDPRT, SLDASM en SLDDRW kunnen niet rechtstreeks worden geopend."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Druk op Ctrl+O. Controleer bij DXF de eenheid, een bekende maat en overgeslagen onderdelen. Kies bij STEP het voor-, boven- of rechteraanzicht. Alleen zichtbare randen worden overgenomen in 2D."
+      ],
+      [
+        [
+          "Maat wijzigen",
+          "Referentiemaat"
+        ],
+        "Selecteer bij meerdere aanzichten het gewenste aanzicht met de bijbehorende maten. Kies de buitenmaat of een horizontale of verticale maat. Zonder selectie wijzigt u alle zichtbare, ontgrendelde objecten."
+      ],
+      [
+        [
+          "Aantal openingen",
+          "Nieuwe maat (mm)",
+          "Ctrl+Z"
+        ],
+        "Zet de oranje lijnen in de openingen. Bij een wijziging van 2440 naar 2640 mm over 5 openingen wordt elke opening 40 mm breder. Controleer profielen en vaste tekst. Met Ctrl+Z maakt u de wijziging ongedaan."
+      ],
+      [
+        [
+          "DI · Afstand",
+          "J · Samenvoegen",
+          "AP · Cirkelpatroon"
+        ],
+        "DI meet de afstand tussen twee punten. J voegt lijnen op dezelfde laag met gelijke eindpunten samen. Selecteer voor AP de objecten, voer het totale aantal inclusief het origineel in en kies het middelpunt."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Sla op als .cimsdraw.json om de maten bewerkbaar te houden. DXF-export zet maten om in lijnen en tekst. Het oorspronkelijke 3D-model en de relaties in de samenstelling blijven ongewijzigd."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Gratis CAD-tekening",
     "title": "Teken, label en dimensie",
@@ -2029,7 +2132,7 @@
           "Proefversie",
           "Licentie actief"
         ],
-        "Alleen balkonhek en basismaten. PDF met watermerk. Gratis versie en proefperiode delen per Google-account 3 DXF, 3 PDF, 3 zaaglijsten en 3 offertes. Alleen balkonhek en basismaten. PDF met watermerk."
+        "Alleen balkonhek en basismaten. PDF met watermerk. De gratis versie en proefperiode delen per Google-account een daglimiet van 1 DXF, 1 PDF, 1 zaaglijst en 1 offerte."
       ],
       [
         [

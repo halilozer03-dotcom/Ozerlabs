@@ -185,11 +185,14 @@
   }
 }
 
-/* 18 dil: görünen yüz (küre + kod) ve üstünde saydam yerel <select>.
-   Tıklama/dokunma doğrudan kutuya gider; odak halkası yüze çizilir. */
 .lang {
   position: relative;
   display: inline-flex;
+}
+
+.lang__trigger {
+  display: flex;
+  width: 100%;
   align-items: center;
   gap: var(--space-1);
   height: 36px;
@@ -207,24 +210,26 @@
   transition: color var(--dur-fast) var(--ease-out);
 }
 
-.nav[data-solid='false'] .lang {
+.nav[data-solid='false'] .lang__trigger {
   border-color: rgba(255, 255, 255, 0.18);
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
 
-.lang:hover {
+.lang__trigger:hover {
   color: var(--nav-fg-strong);
 }
 
-.lang:focus-within {
+.lang__trigger:focus-visible {
   outline: 2px solid var(--ring);
   outline-offset: 3px;
 }
 
-.lang__globe {
+.lang__flag {
   flex: 0 0 auto;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(130, 155, 175, 0.4);
 }
 
 .lang__chev {
@@ -233,20 +238,63 @@
   opacity: 0.7;
 }
 
-/* 16 px: iOS Safari daha küçük yazılı alana odaklanınca sayfayı büyütür. */
-.lang__select {
+.lang__menu {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: pointer;
-  font-size: 16px;
-  appearance: none;
+  z-index: 1;
+  inset-inline-end: 0;
+  top: calc(100% + 10px);
+  width: min(244px, 85vw);
+  max-height: min(440px, 100dvh - 100px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  background: #101e30;
+  border: 1px solid #395169;
+  border-radius: 14px;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.4);
+  scrollbar-color: #6987a2 transparent;
+  scrollbar-width: thin;
 }
 
-/* Çekmecede tam genişlik, dilin kendi adıyla. */
-.lang--wide {
+.lang__menu button {
+  display: flex;
+  width: 100%;
+  min-height: 42px;
+  gap: 12px;
+  padding: 8px 12px;
+  align-items: center;
+  font: 500 15px/1.4 var(--font-body);
+  color: #f3f8ff;
+  background: #101e30;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.lang__menu button:hover,
+.lang__menu button:focus-visible {
+  outline: 2px solid #56bcff;
+  outline-offset: -2px;
+  background: #223b52;
+}
+
+.lang__menu button[aria-checked='true'] {
+  background: #124874;
+  color: #fff;
+}
+
+.lang__menu button span {
+  margin-inline-start: auto;
+  color: #87dcff;
+}
+
+.lang--wide .lang__menu {
+  top: auto;
+  bottom: calc(100% + 8px);
+  width: 100%;
+  max-height: min(420px, 55dvh);
+}
+
+.lang--wide .lang__trigger {
   justify-content: flex-start;
   height: 48px;
   padding-inline: var(--space-4);
@@ -1430,7 +1478,7 @@ a.contact-detail:hover {
     font-size: 1rem;
   }
 
-  .nav__right .lang {
+  .nav__right .lang__trigger {
     padding-inline: var(--space-2);
   }
 }

@@ -8,7 +8,7 @@
         [
           "Mit Google anmelden"
         ],
-        "Melden Sie sich mit Google an. Im kostenlosen Modus können Sie Breite und Höhe des Balkons ändern und ihn in 3D ansehen. Für den 14-tägigen Test ist keine Zahlungskarte nötig. Kostenloser Modus und Test teilen sich pro Konto ein Kontingent von 3 DXF-Dateien, 3 PDFs, 3 Zuschnittlisten (CSV und PDF zusammen) und 3 Angeboten. Mit einem Abo entfallen diese Grenzen."
+        "Melden Sie sich mit Google an. Beim erneuten Öffnen der App bleiben Sie angemeldet. Im Menü Konto können Sie sich abmelden oder mit einem anderen Konto anmelden. Im kostenlosen Modus können Sie Breite und Höhe des Balkons ändern und ihn in 3D ansehen. Für den 14-tägigen Test ist keine Zahlungskarte nötig. Kostenlose Version und Test teilen je Google-Konto ein Tageskontingent von 1 DXF, 1 PDF, 1 Zuschnittliste und 1 Angebot. CSV- und PDF-Zuschnittlisten nutzen dasselbe Kontingent. Es wird um Mitternacht Pariser Zeit erneuert. Mit einem Abo entfallen diese Grenzen."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Werkstatt, Einkauf und Kunde",
+    "title": "Wo kann ich das PDF herunterladen?",
+    "steps": [
+      [
+        [
+          "Kostenlos",
+          "PDF",
+          "Zuschnittliste · PDF"
+        ],
+        "In der kostenlosen Version Breite und Höhe eingeben. Unter den Maßen auf PDF klicken. Die Zuschnittliste hat eine eigene Schaltfläche darunter."
+      ],
+      [
+        [
+          "Fertigungsunterlagen",
+          "PDF herunterladen"
+        ],
+        "Oben die Fertigungsunterlagen öffnen. Im Ausgabebereich nach unten scrollen, Projektdaten prüfen und auf die blaue PDF-Schaltfläche klicken, sobald die Seitenzahl erscheint."
+      ],
+      [
+        [
+          "Zuschnittliste",
+          "PDF herunterladen"
+        ],
+        "Rechts die Zuschnittliste öffnen. Über der Tabelle neben CSV auf PDF klicken."
+      ],
+      [
+        [
+          "Angebot erstellen",
+          "PDF herunterladen"
+        ],
+        "Oben ein Angebot erstellen. Kundendaten und Preise eingeben und unten rechts im Fenster auf PDF klicken."
+      ],
+      [
+        [
+          "Wo sind die Tabs auf einem Telefon?",
+          "Fertigungsunterlagen"
+        ],
+        "Am Handy unter dem Modell die Fertigungsunterlagen antippen. Bis unter die Projektdaten scrollen und PDF antippen."
+      ],
+      [
+        [
+          "Bent sheet (press brake)",
+          "Biegeblatt (PDF)"
+        ],
+        "Im Produktmenü Blechbiegen wählen und oben auf das Biegeblatt im PDF-Format klicken."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Werkstatt, Einkauf und Kunde",
     "title": "Lesen der Schnittliste",
@@ -1726,6 +1776,59 @@
     "image": "draw"
   },
   {
+    "id": "resize",
+    "group": "Kostenlose CAD-Zeichnung",
+    "title": "Maße in DXF-Zeichnungen und STEP-Ansichten ändern",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "Speichern Sie in SolidWorks die Zeichnung als ASCII-DXF im Maßstab 1:1 oder das Teil bzw. die Baugruppe als STEP. SLDPRT, SLDASM und SLDDRW lassen sich nicht direkt öffnen."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Drücken Sie Ctrl+O. Prüfen Sie bei DXF die Einheit, ein bekanntes Maß und ausgelassene Elemente. Wählen Sie bei STEP die Vorderansicht, Draufsicht oder rechte Seitenansicht. Nur sichtbare Kanten werden in 2D übernommen."
+      ],
+      [
+        [
+          "Größe ändern",
+          "Bezugsmaß"
+        ],
+        "Wählen Sie bei mehreren Ansichten nur die gewünschte Ansicht samt Bemaßung aus. Wählen Sie das Außenmaß oder ein horizontales oder vertikales Maß. Ohne Auswahl sind alle sichtbaren, entsperrten Objekte betroffen."
+      ],
+      [
+        [
+          "Anzahl der Zwischenräume",
+          "Neues Maß (mm)",
+          "Ctrl+Z"
+        ],
+        "Legen Sie die orangefarbenen Linien in die Zwischenräume. Bei einer Änderung von 2440 auf 2640 mm über 5 Zwischenräume wächst jeder um 40 mm. Prüfen Sie Profile und feste Texte. Ctrl+Z macht die Änderung rückgängig."
+      ],
+      [
+        [
+          "DI · Abstand",
+          "J · Verbinden",
+          "AP · Polare Anordnung"
+        ],
+        "DI misst den Abstand zweier Punkte. J verbindet Linien derselben Ebene mit gemeinsamen Endpunkten. Wählen Sie für AP die Objekte aus, geben Sie die Gesamtzahl einschließlich Original ein und bestimmen Sie den Mittelpunkt."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Speichern Sie als .cimsdraw.json, damit Maße bearbeitbar bleiben. Beim DXF-Export werden Maße zu Linien und Text. Das ursprüngliche 3D-Modell und die Baugruppenbeziehungen bleiben unverändert."
+      ]
+    ]
+  },
+  {
     "id": "entities",
     "group": "Kostenlose CAD-Zeichnung",
     "title": "Zeichnen, beschriften und bemaßen",
@@ -2029,7 +2132,7 @@
           "Testversion",
           "Lizenziert"
         ],
-        "Kostenlos nur Balkongeländer und Grundmaße. PDF mit Wasserzeichen. Kostenlose Version und Test teilen je Google-Konto 3 DXF, 3 PDF, 3 Zuschnittlisten und 3 Angebote. Kostenlos nur Balkongeländer und Grundmaße. PDF mit Wasserzeichen."
+        "Kostenlos nur Balkongeländer und Grundmaße. PDF mit Wasserzeichen. Kostenlose Version und Test teilen je Google-Konto ein Tageskontingent von 1 DXF, 1 PDF, 1 Zuschnittliste und 1 Angebot."
       ],
       [
         [

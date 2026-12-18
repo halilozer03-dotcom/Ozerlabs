@@ -26,8 +26,21 @@
 .manual-tools span, .manual-no { color: var(--data); font-variant-numeric: tabular-nums; }
 .manual h2 { font-size: clamp(1.55rem, 3vw, 2.1rem); line-height: 1.2; margin-bottom: 1.35rem; }
 .manual h2 a { color: var(--text); }
-.manual-shot { text-align: center; display: block; width: 100%; font-size: .9rem; }
-.manual-shot img { margin: 0 auto .45rem; border-radius: .65rem; border: 1px solid var(--border); max-height: 420px; width: 100%; height: auto; object-fit: contain; }
+.manual nav a[aria-current] { color: var(--brand-400); font-weight: 700; border-inline-start: 3px solid currentColor; padding-inline-start: .55rem; background: var(--brand-tint); }
+.manual-shot { display: block; width: 100%; max-width: 760px; margin: .75rem auto; font-size: .9rem; border: 1px solid var(--border-strong); border-radius: .8rem; background: var(--surface); cursor: zoom-in; text-align: start; padding: .65rem; }
+.manual-shot:hover { border-color: var(--brand-400); }
+.manual-frame { position: relative; display: block; width: 100%; }
+.manual .manual-frame img { display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: .35rem; }
+.manual-frame svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.manual-frame svg > * { fill: none; stroke: white; stroke-width: 6; vector-effect: non-scaling-stroke; }
+.manual-frame svg > :last-child { stroke: #e11d32; stroke-width: 3; }
+.manual-caption, .manual-caption strong { display: flex; align-items: center; gap: .5rem; }
+.manual-caption { margin-top: .75rem; flex-wrap: wrap; justify-content: space-between; line-height: 1.4; }
+.manual-caption strong { color: var(--text); }
+.manual-caption b { display: grid; place-items: center; height: 1.65rem; min-width: 1.65rem; border-radius: 50%; color: white; background: #be123c; }
+.manual-sequence { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 315px), 1fr)); gap: .75rem; margin-block: 1rem; align-items: start; }
+.manual-sequence .manual-shot { margin: 0 auto; max-width: 620px; }
+.manual li > div { min-width: 0; }
 .manual li { display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); gap: .85rem; padding-block: 1rem; }
 .manual li:target { background: var(--brand-tint); border-radius: .65rem; }
 .manual-no { display: grid; place-items: center; height: 2.1rem; background: var(--surface-2); border-radius: 50%; }
@@ -37,11 +50,14 @@
 .manual-related { display: flex; flex-wrap: wrap; gap: .75rem 1.4rem; margin-block: .8rem 1.2rem; }
 .manual-related a { font-size: .94rem; font-weight: 600; }
 .manual-top { font-size: .9rem; }
-.manual dialog { background: var(--bg); margin: auto; width: fit-content; max-width: 96vw; max-height: 96dvh; border: 1px solid var(--border); border-radius: .7rem; }
+.manual dialog { background: var(--bg); margin: auto; width: min(96vw, 1180px); max-width: 96vw; max-height: 96dvh; border: 1px solid var(--border); border-radius: .7rem; }
 .manual dialog::backdrop { background: rgba(0,0,0,.8); }
 .manual dialog button { display: block; margin-left: auto; padding: .7rem 1.25rem; }
-.manual dialog div { overflow: auto; max-height: 82dvh; }
-.manual dialog img { max-width: none; }
+.manual dialog > strong { display: block; padding: 0 1rem; color: var(--text); }
+.manual-zoom { padding: 1rem; overflow: auto; max-height: 73dvh; }
+.manual-zoom .manual-window { min-width: 680px; }
+.manual-zoom .manual-window:is(:has(img[width="420"]), :has(img[width="340"]), :has(img[width="379"])) { max-width: 720px; margin-inline: auto; }
+.manual-shot:has(img[width="420"]) { max-width: 450px; }
 @media (max-width: 820px) {
   .manual-grid { display: block; }
   .manual aside { position: static; max-height: none; margin-bottom: 1.25rem; }
@@ -51,13 +67,14 @@
   .manual-no { height: 1.8rem; }
 }
 @media print {
-  .manual :is(aside, .manual-top, .manual-quick, .manual-tools button, .manual-languages, .manual-shot span) { display:none; }
+  .manual :is(aside, .manual-top, .manual-quick, .manual-tools button, .manual-languages, .manual-caption > span) { display:none; }
   .manual-grid { display:block; }
   .manual * { color: black !important; background:white !important; }
   .manual li { break-inside:avoid; }
   .manual h2 { break-after:avoid; }
 }
- .manual [id] { scroll-margin-top: 88px; }
+/* The page already reserves 96 px for the fixed header. */
+.manual [id] { scroll-margin-top: 0; }
 .manual .manual-languages { flex: 0 1 auto; gap: .85rem; }
 .manual-language { display: inline-flex; gap: .6rem; align-items: center; border: 1px solid var(--border-strong); border-radius: .6rem; padding-inline: .75rem; }
 .manual-language img { width: 24px; height: 18px; object-fit: cover; border-radius: 2px; }
@@ -84,3 +101,29 @@
 @media print { .manual :is(.manual-mark input, .manual-progress, .manual-nav) { display:none; } }
 .manual-examples { display:flex; flex-wrap:wrap; gap:.6rem; margin-block:.6rem; }
 .manual-examples code { background:var(--surface-inset); color:var(--brand-400); border:1px solid var(--border); border-radius:6px; padding:.45rem .7rem; user-select:all; font-size:1rem; }
+.manual-window { display: block; position: relative; overflow: hidden; border-radius: .35rem; }
+.manual-window .manual-frame { position: absolute; max-width: none; }
+.manual-window .manual-frame img { max-width: none; }
+.manual-grid { row-gap: 1.4rem; }
+.manual-grid aside { grid-row: 1 / span 2; }
+.manual-body, .manual-match { min-width: 0; grid-column: 2; }
+.manual-match { padding: 1.1rem; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--surface); }
+.manual-match-head { display: flex; flex-direction: column; gap: .3rem; }
+.manual-match-head span { font-size: .92rem; color: var(--text-soft); }
+.manual-match-head a { font-size: 1.15rem; font-weight: 700; }
+.manual-match .manual-shot, .manual-shot[data-target="selected"] { max-width: 580px; }
+.manual-match p { margin: .65rem 0 0; }
+.manual-match .manual-caption strong { display: none; }
+.manual-match .manual-caption { justify-content: flex-end; margin-top: .35rem; }
+.manual-zoom .manual-window { overflow: visible; }
+@media (max-width: 820px) {
+  .manual-grid:has(.manual-match) { display: flex; flex-direction: column; gap: .8rem; align-items: stretch; }
+  .manual-grid:has(.manual-match) aside { display: contents; }
+  .manual-grid:has(.manual-match) nav { order: 2; margin-top: 0; }
+  .manual-grid:has(.manual-match) .manual-body { order: 3; }
+  .manual-grid:has(.manual-match) .manual-input input { margin-block: 0; }
+  .manual-grid:has(.manual-match) aside p { margin: 0; }
+  .manual-match { padding: .7rem; }
+  .manual-match .manual-shot { padding: .35rem; }
+}
+@media print { .manual-match { display:none; } }

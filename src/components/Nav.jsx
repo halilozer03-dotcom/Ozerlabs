@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { LOCALES, localeOf } from '../i18n/locales.js'
@@ -25,8 +25,111 @@ const SECTION_IDS = NAV_ITEMS.filter((i) => i.section).map((i) => i.section)
 const toTarget = (item) =>
   item.path ? item.path : { pathname: '/', hash: `#${item.section}` }
 
-export default function Nav() {
+function Flag({ code }) {
+  return <img className="lang__flag" src={`/cad/flags/${code}.svg`} alt="" width="20" height="15" />
+}
+
+// Sistem seçim listesi bazı tarayıcılarda bayrakları göstermez ve başlığın
+// beyaz yazısını devralır. İki menü de aynı klavye ve odak davranışını kullanır.
+function LanguageMenu({ wide = false }) {
   const { lang, setLang, t } = useLanguage()
+  const [expanded, setExpanded] = useState(false)
+  const root = useRef(null)
+  const trigger = useRef(null)
+  const menu = useRef(null)
+  const id = useId()
+  const current = localeOf(lang)
+
+  useEffect(() => {
+    if (!expanded) return
+    menu.current.querySelector('[aria-checked="true"]')?.focus()
+    const outside = (e) => {
+      if (!root.current?.contains(e.target)) setExpanded(false)
+    }
+    document.addEventListener('pointerdown', outside)
+    return () => document.removeEventListener('pointerdown', outside)
+  }, [expanded])
+
+  function close() {
+    setExpanded(false)
+    trigger.current.focus()
+  }
+
+  function onKey(e) {
+    if (e.key === 'Escape' && expanded) {
+      e.stopPropagation()
+      close()
+      return
+    }
+    if (!expanded) {
+      if (['ArrowDown', 'ArrowUp'].includes(e.key)) {
+        e.preventDefault()
+        setExpanded(true)
+      }
+      return
+    }
+    const items = Array.from(menu.current.children)
+    const i = items.indexOf(e.target)
+    const next = { ArrowDown: i + 1, ArrowUp: i - 1, Home: 0, End: items.length - 1 }[e.key]
+    if (next != null) {
+      e.preventDefault()
+      items[(next + items.length) % items.length].focus()
+    } else if (e.key.length === 1 && e.key !== ' ' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      const ordered = [...items.slice(i + 1), ...items.slice(0, i + 1)]
+      ordered.find((el) => el.textContent.toLowerCase().startsWith(e.key.toLowerCase()))?.focus()
+    }
+  }
+
+  return (
+    <div
+      ref={root}
+      className={`lang${wide ? ' lang--wide' : ''}`}
+      onKeyDown={onKey}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setExpanded(false)
+      }}
+    >
+      <button
+        type="button"
+        ref={trigger}
+        className="lang__trigger"
+        aria-label={`${t.nav.language} · ${current.label}`}
+        aria-expanded={expanded}
+        aria-controls={expanded ? id : undefined}
+        aria-haspopup="menu"
+        onClick={() => setExpanded(!expanded)}
+      >
+        <Flag code={lang} />
+        <span className="lang__current">{wide ? current.label : lang.toUpperCase()}</span>
+        <Icon name="chevron-right" size={14} className="lang__chev" />
+      </button>
+      {expanded && (
+        <div ref={menu} className="lang__menu" id={id} role="menu" aria-label={t.nav.language}>
+          {LOCALES.map((l) => (
+            <button
+              type="button"
+              role="menuitemradio"
+              aria-checked={lang === l.code}
+              tabIndex={-1}
+              key={l.code}
+              onClick={() => {
+                close()
+                setLang(l.code)
+              }}
+            >
+              <Flag code={l.code} />
+              <bdi lang={l.html}>{l.label}</bdi>
+              {lang === l.code && <span aria-hidden="true">✓</span>}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
+export default function Nav() {
+  const { t } = useLanguage()
   const location = useLocation()
   const scrolled = useScrolled()
   const [open, setOpen] = useState(false)
@@ -61,32 +164,6 @@ export default function Nav() {
   const isCurrent = (item) =>
     item.path ? location.pathname.startsWith(item.path) : isHome && activeSection === item.section
 
-  /* 18 dil (locales.js): düğme dizisi sığmaz, yerel seçim kutusu kullanılır —
-     telefonda işletim sisteminin kendi listesi açılır, klavye ve ekran okuyucu
-     desteği hazır gelir. Görünen yüz: küre + dil kodu (başlıkta) ya da dilin
-     kendi adı (çekmecede); kutu bu yüzün üstünde görünmez durur. */
-  const langSwitch = (wide) => (
-    <label className={`lang${wide ? ' lang--wide' : ''}`}>
-      <Icon name="globe" size={15} className="lang__globe" />
-      <span className="lang__current" aria-hidden="true">
-        {wide ? localeOf(lang).label : lang.toUpperCase()}
-      </span>
-      <Icon name="chevron-right" size={14} className="lang__chev" />
-      <select
-        className="lang__select"
-        value={lang}
-        onChange={(e) => setLang(e.target.value)}
-        aria-label={t.nav.language}
-      >
-        {LOCALES.map((l) => (
-          <option key={l.code} value={l.code} lang={l.html}>
-            {l.label}
-          </option>
-        ))}
-      </select>
-    </label>
-  )
-
   return (
     <>
       <header className="nav" data-solid={String(solid)}>
@@ -109,7 +186,7 @@ export default function Nav() {
           </nav>
 
           <div className="nav__right">
-            {langSwitch(false)}
+            <LanguageMenu />
 
             <Link
               to={{ pathname: '/', hash: '#iletisim' }}
@@ -168,7 +245,7 @@ export default function Nav() {
             ))}
 
             <div className="drawer__foot">
-              {langSwitch(true)}
+              <LanguageMenu wide />
               <Link
                 to={{ pathname: '/', hash: '#iletisim' }}
                 className="btn btn--primary btn--full"

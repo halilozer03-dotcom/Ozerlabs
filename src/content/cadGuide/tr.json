@@ -8,7 +8,7 @@
         [
           "Google ile giriş yapın"
         ],
-        "Google ile giriş yapın. Ücretsiz modda balkon genişliğini ve yüksekliğini değiştirip modeli 3B inceleyebilirsiniz. 14 günlük deneme kart gerektirmez. Ücretsiz mod ve deneme aynı kotayı paylaşır. Hesap başına 3 DXF, 3 PDF, 3 kesim listesi (CSV ve PDF birlikte) ve 3 teklif alabilirsiniz. Abonelikte bu sınırlar kalkar."
+        "Google ile giriş yapın. Uygulamayı yeniden açtığınızda oturumunuz korunur. Hesap menüsünden çıkış yapabilir veya farklı bir hesapla giriş yapabilirsiniz. Ücretsiz modda balkon genişliğini ve yüksekliğini değiştirip modeli 3B inceleyebilirsiniz. 14 günlük deneme kart gerektirmez. Ücretsiz mod ve deneme, Google hesabı başına günlük 1 DXF, 1 PDF, 1 kesim listesi ve 1 teklif hakkını paylaşır. CSV ve PDF kesim listeleri aynı hakkı kullanır. Kota Paris saatiyle gece yarısında yenilenir. Abonelikte bu sınırlar kalkar."
       ],
       [
         [
@@ -1272,6 +1272,56 @@
     ]
   },
   {
+    "id": "pdf",
+    "group": "Atölye, satın alma ve müşteri",
+    "title": "PDF nerede, nasıl indirilir?",
+    "steps": [
+      [
+        [
+          "Ücretsiz sürüm",
+          "PDF",
+          "Kesim Listesi · PDF"
+        ],
+        "Ücretsiz sürümde genişliği ve yüksekliği girin. İmalat dosyası için ölçülerin altındaki PDF düğmesine bir kez tıklayın. Kesim listesi için hemen alt sıradaki ayrı düğmeyi kullanın."
+      ],
+      [
+        [
+          "İmalat dosyası",
+          "PDF indir"
+        ],
+        "Üst çubukta İmalat dosyası’na tıklayın. Çıktılar panelini aşağı kaydırın. Proje bilgilerini kontrol edin ve sayfa sayısı göründüğünde mavi PDF indir düğmesine tıklayın."
+      ],
+      [
+        [
+          "Kesim listesi",
+          "PDF indir"
+        ],
+        "Sağ panelde Kesim listesi sekmesine tıklayın. Listenin üstünde, CSV indir’in yanındaki PDF indir’e tıklayın."
+      ],
+      [
+        [
+          "Teklif oluştur",
+          "PDF'i indir"
+        ],
+        "Üstte Teklif oluştur’a tıklayın. Müşteri bilgilerini ve fiyatları girin. Pencerenin sağ altındaki PDF’i indir’e tıklayın."
+      ],
+      [
+        [
+          "Telefonda sekmeler nerede?",
+          "İmalat dosyası"
+        ],
+        "Telefonda modelin altındaki İmalat dosyası’na dokunun. Açılan bölümde proje bilgilerinin altına kaydırıp PDF indir’e dokunun."
+      ],
+      [
+        [
+          "Sac büküm (abkant)",
+          "Büküm föyü (PDF)"
+        ],
+        "Ürün listesinden Sac büküm’ü seçin. Üst çubuktaki Büküm föyü (PDF) düğmesine tıklayın."
+      ]
+    ]
+  },
+  {
     "id": "cut",
     "group": "Atölye, satın alma ve müşteri",
     "title": "Kesim listesini okuma",
@@ -1328,7 +1378,7 @@
           "CSV indir",
           "PDF indir"
         ],
-        "CSV tablo verisini, PDF yazdırılabilir listeyi verir. Hesap sırasında soluk düğmelerin etkinleşmesini bekleyin. Yeni revizyonda dosyaları yeniden alın."
+        "Kesim listesi sekmesinde tablonun üstüne bakın. Yazdırmak için CSV indir’in sağındaki PDF indir’e tıklayın. Düğme soluksa hesabın bitmesini bekleyin. Ölçüleri değiştirdiyseniz dosyayı yeniden indirin."
       ]
     ]
   },
@@ -1371,7 +1421,7 @@
           "Dosya dili",
           "PDF indir"
         ],
-        "Gruba tıklayın. ✓ dahil, ○ hariçtir. Hepsini seç ile kapsamı geri alın. Dil parça adları ve dosya adını değiştirir. Hesap bitince sayfa sayılı düğmeyle indirin."
+        "Parça gruplarında ✓ dahil, ○ hariç anlamına gelir. Tüm gruplar için Hepsini seç’e tıklayın. Dosya dilini seçin. Sağdaki paneli aşağı kaydırın ve Revizyon alanının altındaki mavi PDF indir düğmesine tıklayın. Parantez içindeki sayı sayfa adedidir."
       ]
     ]
   },
@@ -1643,7 +1693,7 @@
           "PDF'i indir",
           "Kapat"
         ],
-        "Alttaki PDF düğmesine basın. İndirme başlayınca dosya adı formda görünür. Ücretsiz PDF filigranlıdır. Müşteri, toplam, görünüş ve birimi dosyada kontrol edin. Kapat ile tasarıma dönün."
+        "Teklif penceresinin sağ altındaki PDF’i indir’e tıklayın. İndirme başlayınca dosya adı formda görünür. Ücretsiz PDF filigranlıdır. Müşteriyi, toplamı, görünüşleri ve birimi kontrol edin. Kapat ile tasarıma dönün."
       ]
     ]
   },
@@ -1724,6 +1774,59 @@
       ]
     ],
     "image": "draw"
+  },
+  {
+    "id": "resize",
+    "group": "Serbest CAD çizimi",
+    "title": "DXF ve STEP dosyalarında ölçü değiştirme",
+    "steps": [
+      [
+        [
+          "SolidWorks",
+          "DXF",
+          "STEP"
+        ],
+        "SolidWorks’te teknik resmi 1:1 ASCII DXF, parçayı veya montajı STEP olarak kaydedin. SLDPRT, SLDASM ve SLDDRW doğrudan açılmaz."
+      ],
+      [
+        [
+          "Ctrl+O",
+          "DXF",
+          "STEP"
+        ],
+        "Ctrl+O ile dosyayı açın. DXF’te birimi, bilinen bir ölçüyü ve atlanan öğeleri kontrol edin. STEP’te ön, üst veya sağ görünüşü seçin. Yalnız görünür kenarlar 2B çizime aktarılır."
+      ],
+      [
+        [
+          "Ölçü değiştir",
+          "Referans ölçü"
+        ],
+        "Birden çok görünüş varsa yalnız istediğiniz görünüşü ve ölçülerini seçin. Dış ölçüyü veya yatay ya da dikey bir ölçüyü seçin. Seçim yoksa görünür, kilitsiz çizimin tamamı etkilenir."
+      ],
+      [
+        [
+          "Aralık sayısı",
+          "Yeni ölçü (mm)",
+          "Ctrl+Z"
+        ],
+        "Turuncu çizgileri boşluklara getirin. Örneğin 2440 mm’yi 2640 mm yaparken 5 aralık seçerseniz her biri 40 mm genişler. Profilleri ve sabit yazıları kontrol edin. Ctrl+Z ile geri alın."
+      ],
+      [
+        [
+          "DI · Mesafe",
+          "J · Birleştir",
+          "AP · Dairesel dizi"
+        ],
+        "DI ile iki nokta arasını ölçün. J aynı katmanda uçları çakışan çizgileri birleştirir. AP için nesneleri seçin, asıl dahil toplam adedi girin ve merkezi gösterin."
+      ],
+      [
+        [
+          ".cimsdraw.json",
+          "DXF"
+        ],
+        "Düzenlenebilir ölçüleri korumak için .cimsdraw.json olarak kaydedin. DXF çıktısında ölçüler çizgi ve metne dönüşür. Kaynak 3B model ve montaj ilişkileri değişmez."
+      ]
+    ]
   },
   {
     "id": "entities",
@@ -2029,7 +2132,7 @@
           "Deneme",
           "Lisanslı"
         ],
-        "Ücretsiz modda yalnız balkon korkuluğu ve temel ölçüler açık. PDF’ler filigranlı. Ücretsiz mod ve deneme aynı hakları paylaşır. Google hesabı başına 3 DXF, 3 PDF, 3 kesim listesi ve 3 teklif. Projeyi kaydetmek abonelik (ya da ücretsiz deneme) gerektirir."
+        "Ücretsiz modda yalnız balkon korkuluğu ve temel ölçüler açık. PDF’ler filigranlı. Ücretsiz mod ve deneme, Google hesabı başına günlük 1 DXF, 1 PDF, 1 kesim listesi ve 1 teklif hakkını paylaşır. Projeyi kaydetmek abonelik (ya da ücretsiz deneme) gerektirir."
       ],
       [
         [
