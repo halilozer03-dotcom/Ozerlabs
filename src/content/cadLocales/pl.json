@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD dla branży metalowej",
+    "description": "Wprowadź wymiary, sprawdź model 3D i przygotuj ofertę według własnych cen. Wypróbuj bezpłatnie przez 14 dni."
+  },
+  "hero": {
+    "launch": "Cena na start · 19 € / Miesiąc",
+    "eyebrow": "CAD dla branży metalowej",
+    "title": "Od pomiaru do produkcji",
+    "accent": "bez ponownego rysowania",
+    "sub": "Wprowadź wymiary, sprawdź model 3D i przygotuj ofertę według własnych cen.",
+    "cta": "Wypróbuj bezpłatnie przez 14 dni",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Logowanie przez Google bez karty",
+      "W przeglądarce na komputerze i telefonie",
+      "16 języków"
+    ],
+    "shotAlt": "OzerLabs CAD · Zwymiarowany model i lista cięcia · 3D"
+  },
+  "value": {
+    "eyebrow": "Korzyści",
+    "title": "Jeden pomiar dla całej dokumentacji",
+    "sub": "Wprowadź wymiary, sprawdź model 3D i przygotuj ofertę według własnych cen.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "Model 3D",
+        "text": "Zmień szerokość lub rozstaw prętów, aby zaktualizować model i wykaz części."
+      },
+      {
+        "icon": "list",
+        "title": "Lista cięcia",
+        "text": "Pobierz oznaczenie, profil, długość w mm i liczbę sztuk w PDF lub CSV."
+      },
+      {
+        "icon": "zap",
+        "title": "Mniej odpadów",
+        "text": "Plan rozkroju rozmieszcza części na prętach z uwzględnieniem szerokości rzazu."
+      },
+      {
+        "icon": "file-text",
+        "title": "Wycena",
+        "text": "Uwzględnij własne ceny materiałów, wykończenia i robocizny."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Dla kogo",
+    "title": "CAD dla branży metalowej",
+    "roles": [
+      {
+        "who": "Wycena",
+        "title": "Ślusarz",
+        "text": "Uwzględnij własne ceny materiałów, wykończenia i robocizny."
+      },
+      {
+        "who": "Lista cięcia",
+        "title": "Kierownik warsztatu",
+        "text": "Pobierz oznaczenie, profil, długość w mm i liczbę sztuk w PDF lub CSV."
+      },
+      {
+        "who": "Rysowanie swobodne",
+        "title": "Kreślarz",
+        "text": "Rysuj profile i otwory w 2D, sprawdzaj w 3D i eksportuj do DXF."
+      },
+      {
+        "who": "Na budowie",
+        "title": "Montaż i sprzedaż",
+        "text": "W przeglądarce na komputerze i telefonie"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Zobacz interfejs",
+    "sub": "Balustrady, bramy, schody, pergole i elementy z blachy.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Zwymiarowany model i lista cięcia",
+        "points": [
+          "Zmień szerokość lub rozstaw prętów, aby zaktualizować model i wykaz części.",
+          "Pobierz oznaczenie, profil, długość w mm i liczbę sztuk w PDF lub CSV."
+        ],
+        "alt": "OzerLabs CAD · Zwymiarowany model i lista cięcia"
+      },
+      {
+        "shot": "types",
+        "title": "Rodzaje projektów",
+        "points": [
+          "Balustrady, bramy, schody, pergole i elementy z blachy."
+        ],
+        "alt": "OzerLabs CAD · Rodzaje projektów"
+      },
+      {
+        "shot": "metre",
+        "title": "Wycena",
+        "points": [
+          "Uwzględnij własne ceny materiałów, wykończenia i robocizny.",
+          "Plan rozkroju rozmieszcza części na prętach z uwzględnieniem szerokości rzazu."
+        ],
+        "alt": "OzerLabs CAD · Wycena"
+      },
+      {
+        "shot": "draw",
+        "title": "Rysowanie swobodne",
+        "points": [
+          "Rysuj profile i otwory w 2D, sprawdzaj w 3D i eksportuj do DXF."
+        ],
+        "alt": "OzerLabs CAD · Rysowanie swobodne"
+      }
+    ],
+    "mobile": {
+      "title": "Na budowie",
+      "text": "W przeglądarce na komputerze i telefonie",
+      "alt": "OzerLabs CAD · Na budowie · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Ceny",
+    "tag": "Cena na start",
+    "title": "Wypróbuj bezpłatnie przez 14 dni",
+    "sub": "Logowanie przez Google bez karty",
+    "plans": [
+      {
+        "name": "Miesiąc",
+        "price": "19 €",
+        "per": "/ Miesiąc"
+      },
+      {
+        "name": "Rok",
+        "price": "190 €",
+        "per": "/ Rok",
+        "note": "Dwa miesiące gratis"
+      }
+    ],
+    "free": "Po okresie próbnym projektowanie i PDF ze znakiem wodnym pozostają bezpłatne. Zapis i eksport DXF, CSV lub STL wymagają abonamentu.",
+    "cta": "Wypróbuj bezpłatnie przez 14 dni",
+    "compareTitle": "Porównanie abonamentów",
+    "cols": [
+      "Program",
+      "Miesiąc",
+      "Rok"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Publiczne ceny we Francji. Zakres funkcji jest różny. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Przed produkcją",
+    "items": [
+      "Dokumentację musi sprawdzić fachowiec. Program nie oblicza wytrzymałości ani zakotwień.",
+      "Projekty pozostają w przeglądarce. Aby zmienić urządzenie, zapisz i przenieś plik."
+    ]
+  },
+  "faq": {
+    "title": "Częste pytania",
+    "items": [
+      {
+        "q": "Czy muszę znać AutoCAD?",
+        "a": "Nie. Wybierz szablon i podaj wymiary."
+      },
+      {
+        "q": "Co po 14 dniach?",
+        "a": "Po okresie próbnym projektowanie i PDF ze znakiem wodnym pozostają bezpłatne. Zapis i eksport DXF, CSV lub STL wymagają abonamentu."
+      },
+      {
+        "q": "Gdzie są moje projekty?",
+        "a": "Projekty pozostają w przeglądarce. Aby zmienić urządzenie, zapisz i przenieś plik."
+      }
+    ]
+  },
+  "final": {
+    "title": "Wypróbuj przy następnym zleceniu",
+    "sub": "Wypróbuj bezpłatnie przez 14 dni · Logowanie przez Google bez karty",
+    "cta": "Otwórz OzerLabs CAD",
+    "contact": "Kontakt"
+  }
+}

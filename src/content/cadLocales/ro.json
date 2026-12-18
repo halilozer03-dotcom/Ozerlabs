@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD pentru confecții metalice",
+    "description": "Introdu dimensiunile, verifică modelul 3D și pregătește oferta cu prețurile tale. Încearcă gratuit 14 zile."
+  },
+  "hero": {
+    "launch": "Preț de lansare · 19 € / Lună",
+    "eyebrow": "CAD pentru confecții metalice",
+    "title": "De la măsurători la fabricație",
+    "accent": "fără să redesenezi",
+    "sub": "Introdu dimensiunile, verifică modelul 3D și pregătește oferta cu prețurile tale.",
+    "cta": "Încearcă gratuit 14 zile",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Acces cu Google fără card",
+      "În browser pe calculator sau telefon",
+      "16 limbi"
+    ],
+    "shotAlt": "OzerLabs CAD · Model cotat și listă de debitare · 3D"
+  },
+  "value": {
+    "eyebrow": "Avantaje",
+    "title": "O singură măsurare pentru toate documentele",
+    "sub": "Introdu dimensiunile, verifică modelul 3D și pregătește oferta cu prețurile tale.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "Model 3D",
+        "text": "Schimbă lățimea sau distanța dintre bare pentru a actualiza modelul și lista de piese."
+      },
+      {
+        "icon": "list",
+        "title": "Listă de debitare",
+        "text": "Exportă reperul, profilul, lungimea în mm și cantitatea în PDF sau CSV."
+      },
+      {
+        "icon": "zap",
+        "title": "Mai puține pierderi",
+        "text": "Planul distribuie piesele pe bare ținând cont de lățimea tăieturii."
+      },
+      {
+        "icon": "file-text",
+        "title": "Deviz",
+        "text": "Aplică prețurile proprii pentru materiale, finisaje și manoperă."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Cui se adresează",
+    "title": "CAD pentru confecții metalice",
+    "roles": [
+      {
+        "who": "Deviz",
+        "title": "Lăcătuș",
+        "text": "Aplică prețurile proprii pentru materiale, finisaje și manoperă."
+      },
+      {
+        "who": "Listă de debitare",
+        "title": "Șef de atelier",
+        "text": "Exportă reperul, profilul, lungimea în mm și cantitatea în PDF sau CSV."
+      },
+      {
+        "who": "Desen liber",
+        "title": "Desenator tehnic",
+        "text": "Desenează profile și găuri în 2D, verifică în 3D și exportă în DXF."
+      },
+      {
+        "who": "Pe șantier",
+        "title": "Montaj și vânzări",
+        "text": "În browser pe calculator sau telefon"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Descoperă interfața",
+    "sub": "Balustrade, porți, scări, pergole și piese din tablă.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Model cotat și listă de debitare",
+        "points": [
+          "Schimbă lățimea sau distanța dintre bare pentru a actualiza modelul și lista de piese.",
+          "Exportă reperul, profilul, lungimea în mm și cantitatea în PDF sau CSV."
+        ],
+        "alt": "OzerLabs CAD · Model cotat și listă de debitare"
+      },
+      {
+        "shot": "types",
+        "title": "Tipuri de lucrări",
+        "points": [
+          "Balustrade, porți, scări, pergole și piese din tablă."
+        ],
+        "alt": "OzerLabs CAD · Tipuri de lucrări"
+      },
+      {
+        "shot": "metre",
+        "title": "Deviz",
+        "points": [
+          "Aplică prețurile proprii pentru materiale, finisaje și manoperă.",
+          "Planul distribuie piesele pe bare ținând cont de lățimea tăieturii."
+        ],
+        "alt": "OzerLabs CAD · Deviz"
+      },
+      {
+        "shot": "draw",
+        "title": "Desen liber",
+        "points": [
+          "Desenează profile și găuri în 2D, verifică în 3D și exportă în DXF."
+        ],
+        "alt": "OzerLabs CAD · Desen liber"
+      }
+    ],
+    "mobile": {
+      "title": "Pe șantier",
+      "text": "În browser pe calculator sau telefon",
+      "alt": "OzerLabs CAD · Pe șantier · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Prețuri",
+    "tag": "Preț de lansare",
+    "title": "Încearcă gratuit 14 zile",
+    "sub": "Acces cu Google fără card",
+    "plans": [
+      {
+        "name": "Lună",
+        "price": "19 €",
+        "per": "/ Lună"
+      },
+      {
+        "name": "An",
+        "price": "190 €",
+        "per": "/ An",
+        "note": "Două luni gratuite"
+      }
+    ],
+    "free": "După probă, proiectarea și PDF-ul cu filigran rămân gratuite. Salvarea și exportul DXF, CSV sau STL necesită abonament.",
+    "cta": "Încearcă gratuit 14 zile",
+    "compareTitle": "Comparația abonamentelor",
+    "cols": [
+      "Program",
+      "Lună",
+      "An"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Prețuri publice în Franța. Funcțiile diferă între programe. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Înainte de fabricație",
+    "items": [
+      "Este necesară verificarea de către un specialist. Programul nu calculează rezistența sau ancorajele.",
+      "Proiectele rămân în browser. Salvează și transferă fișierul pentru a schimba dispozitivul."
+    ]
+  },
+  "faq": {
+    "title": "Întrebări frecvente",
+    "items": [
+      {
+        "q": "Trebuie să cunosc AutoCAD?",
+        "a": "Nu. Alege un model și introdu dimensiunile."
+      },
+      {
+        "q": "Ce se întâmplă după 14 zile?",
+        "a": "După probă, proiectarea și PDF-ul cu filigran rămân gratuite. Salvarea și exportul DXF, CSV sau STL necesită abonament."
+      },
+      {
+        "q": "Unde rămân proiectele?",
+        "a": "Proiectele rămân în browser. Salvează și transferă fișierul pentru a schimba dispozitivul."
+      }
+    ]
+  },
+  "final": {
+    "title": "Încearcă la următoarea lucrare",
+    "sub": "Încearcă gratuit 14 zile · Acces cu Google fără card",
+    "cta": "Deschide OzerLabs CAD",
+    "contact": "Contact"
+  }
+}

@@ -57,6 +57,9 @@ function pageHtml(shell, { url, title, description }) {
   out = swapOnce(out, /<title>[^<]*<\/title>/, `<title>${t}</title>`, 'title')
   out = swapOnce(out, /<link rel="canonical" href="[^"]*" \/>/, `<link rel="canonical" href="${url}" />`, 'canonical')
   out = swapOnce(out, /<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${d}" />`, 'description')
+  if (url === `${ORIGIN}${CAD_PATH}`) {
+    out = out.replaceAll('https://ozerlabs.com/og-image.jpg', 'https://ozerlabs.com/cad/vitrine/partage.jpg')
+  }
   out = swapOnce(out, /<meta property="og:url" content="[^"]*" \/>/, `<meta property="og:url" content="${url}" />`, 'og:url')
   out = swapOnce(out, /<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${t}" />`, 'og:title')
   out = swapOnce(out, /<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${d}" />`, 'og:description')

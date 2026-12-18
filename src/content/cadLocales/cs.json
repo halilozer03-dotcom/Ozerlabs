@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD pro kovovýrobu",
+    "description": "Zadejte rozměry, zkontrolujte model ve 3D a sestavte nabídku s vlastními cenami. Vyzkoušet zdarma na 14 dní."
+  },
+  "hero": {
+    "launch": "Zaváděcí cena · 19 € / Měsíc",
+    "eyebrow": "CAD pro kovovýrobu",
+    "title": "Od zaměření do výroby",
+    "accent": "bez překreslování",
+    "sub": "Zadejte rozměry, zkontrolujte model ve 3D a sestavte nabídku s vlastními cenami.",
+    "cta": "Vyzkoušet zdarma na 14 dní",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Přihlášení přes Google bez platební karty",
+      "V prohlížeči na počítači i telefonu",
+      "16 jazyků"
+    ],
+    "shotAlt": "OzerLabs CAD · Kótovaný model a nářezový list · 3D"
+  },
+  "value": {
+    "eyebrow": "Výhody",
+    "title": "Jedno zaměření pro všechny podklady",
+    "sub": "Zadejte rozměry, zkontrolujte model ve 3D a sestavte nabídku s vlastními cenami.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "3D model",
+        "text": "Změňte šířku nebo rozteč tyčí a model i kusovník se aktualizují."
+      },
+      {
+        "icon": "list",
+        "title": "Nářezový list",
+        "text": "Stáhněte označení, profil, délku v mm a počet kusů v PDF nebo CSV."
+      },
+      {
+        "icon": "zap",
+        "title": "Méně odpadu",
+        "text": "Nářezový plán rozloží díly na tyče a zohlední šířku řezu."
+      },
+      {
+        "icon": "file-text",
+        "title": "Cenová nabídka",
+        "text": "Použijte vlastní ceny materiálu, povrchové úpravy a práce."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Pro koho",
+    "title": "CAD pro kovovýrobu",
+    "roles": [
+      {
+        "who": "Cenová nabídka",
+        "title": "Zámečník",
+        "text": "Použijte vlastní ceny materiálu, povrchové úpravy a práce."
+      },
+      {
+        "who": "Nářezový list",
+        "title": "Vedoucí dílny",
+        "text": "Stáhněte označení, profil, délku v mm a počet kusů v PDF nebo CSV."
+      },
+      {
+        "who": "Volné kreslení",
+        "title": "Konstruktér",
+        "text": "Nakreslete profily a otvory ve 2D, zkontrolujte je ve 3D a exportujte do DXF."
+      },
+      {
+        "who": "Na stavbě",
+        "title": "Montáž a prodej",
+        "text": "V prohlížeči na počítači i telefonu"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Prohlídka aplikace",
+    "sub": "Zábradlí, brány, schodiště, pergoly a plechové díly.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Kótovaný model a nářezový list",
+        "points": [
+          "Změňte šířku nebo rozteč tyčí a model i kusovník se aktualizují.",
+          "Stáhněte označení, profil, délku v mm a počet kusů v PDF nebo CSV."
+        ],
+        "alt": "OzerLabs CAD · Kótovaný model a nářezový list"
+      },
+      {
+        "shot": "types",
+        "title": "Druhy zakázek",
+        "points": [
+          "Zábradlí, brány, schodiště, pergoly a plechové díly."
+        ],
+        "alt": "OzerLabs CAD · Druhy zakázek"
+      },
+      {
+        "shot": "metre",
+        "title": "Cenová nabídka",
+        "points": [
+          "Použijte vlastní ceny materiálu, povrchové úpravy a práce.",
+          "Nářezový plán rozloží díly na tyče a zohlední šířku řezu."
+        ],
+        "alt": "OzerLabs CAD · Cenová nabídka"
+      },
+      {
+        "shot": "draw",
+        "title": "Volné kreslení",
+        "points": [
+          "Nakreslete profily a otvory ve 2D, zkontrolujte je ve 3D a exportujte do DXF."
+        ],
+        "alt": "OzerLabs CAD · Volné kreslení"
+      }
+    ],
+    "mobile": {
+      "title": "Na stavbě",
+      "text": "V prohlížeči na počítači i telefonu",
+      "alt": "OzerLabs CAD · Na stavbě · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Ceny",
+    "tag": "Zaváděcí cena",
+    "title": "Vyzkoušet zdarma na 14 dní",
+    "sub": "Přihlášení přes Google bez platební karty",
+    "plans": [
+      {
+        "name": "Měsíc",
+        "price": "19 €",
+        "per": "/ Měsíc"
+      },
+      {
+        "name": "Rok",
+        "price": "190 €",
+        "per": "/ Rok",
+        "note": "Dva měsíce zdarma"
+      }
+    ],
+    "free": "Po zkušební době zůstává návrh a PDF s vodoznakem zdarma. Ukládání a export DXF, CSV nebo STL vyžadují předplatné.",
+    "cta": "Vyzkoušet zdarma na 14 dní",
+    "compareTitle": "Srovnání předplatného",
+    "cols": [
+      "Program",
+      "Měsíc",
+      "Rok"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Veřejné ceny ve Francii. Funkce programů se liší. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Před výrobou",
+    "items": [
+      "Podklady musí prověřit odborník. Program nepočítá únosnost ani kotvení.",
+      "Projekty zůstávají v prohlížeči. Pro změnu zařízení uložte a přeneste soubor."
+    ]
+  },
+  "faq": {
+    "title": "Časté dotazy",
+    "items": [
+      {
+        "q": "Musím umět AutoCAD?",
+        "a": "Ne. Vyberte šablonu a zadejte rozměry."
+      },
+      {
+        "q": "Co se stane po 14 dnech?",
+        "a": "Po zkušební době zůstává návrh a PDF s vodoznakem zdarma. Ukládání a export DXF, CSV nebo STL vyžadují předplatné."
+      },
+      {
+        "q": "Kde jsou mé projekty?",
+        "a": "Projekty zůstávají v prohlížeči. Pro změnu zařízení uložte a přeneste soubor."
+      }
+    ]
+  },
+  "final": {
+    "title": "Vyzkoušejte další zakázku",
+    "sub": "Vyzkoušet zdarma na 14 dní · Přihlášení přes Google bez platební karty",
+    "cta": "Otevřít OzerLabs CAD",
+    "contact": "Kontakt"
+  }
+}

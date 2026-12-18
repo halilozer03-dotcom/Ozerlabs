@@ -2446,3 +2446,29 @@ a.contact-detail:hover {
 [dir='rtl'] .btn__icon {
   transform: scaleX(-1);
 }
+
+/* Product showcase. The first row is equally divided between the apps. */
+.product-intro.hero { padding-top: clamp(100px, 9vw, 130px); }
+.product-intro .hero__inner { grid-template-columns: minmax(0, 1fr); }
+.product-intro .hero__copy { max-width: 860px; }
+.product-intro .hero__title { font-size: min(52px, 9cqi); }
+.product-showcase { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(16px, 2vw, 32px); }
+.product-preview {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  padding: clamp(16px, 2vw, 26px);
+  gap: 18px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-xl);
+  background: linear-gradient(140deg, #182f47, #0d1926);
+  color: #fff;
+  text-decoration: none;
+  transition: border-color .2s ease;
+}
+.product-preview strong { font-size: clamp(21px, 2vw, 30px); letter-spacing: -.025em; }
+.product-preview img { width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: contain; border-radius: var(--r-md); background: #101923; }
+.product-preview span { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 600; }
+.product-preview svg { flex: none; color: #6bd4ff; }
+[dir=rtl] .product-preview svg { transform: rotate(180deg); }
+.product-preview:hover, .product-preview:focus-visible { border-color: #6bd4ff; }
+@media (max-width: 759px) { .product-showcase { grid-template-columns: minmax(0,1fr); } }

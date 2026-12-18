@@ -33,6 +33,8 @@ export const CAD_PATH = '/cad'
 export const CAD_APP = 'https://cad.ozerlabs.com/'
 export const CAD_STORE = 'https://apps.microsoft.com/detail/9PBHXL4R1L81'
 
+// The site's four extra languages use the English application screenshots.
+export const cadImageLang = lang => ['fa','cs','id','az'].includes(lang) ? 'en' : lang
 export const CAD_SHOTS = ['main', 'types', 'metre', 'draw']
 export const cadShot = (lang, key) => `/cad/${lang}/${key}.webp`
 export const CAD_SHOT_W = 1200

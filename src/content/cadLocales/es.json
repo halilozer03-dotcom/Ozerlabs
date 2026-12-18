@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD para carpintería metálica",
+    "description": "Introduce las medidas, revisa el modelo 3D y prepara el presupuesto con tus precios. Prueba gratis durante 14 días."
+  },
+  "hero": {
+    "launch": "Precio de lanzamiento · 19 € / Mes",
+    "eyebrow": "CAD para carpintería metálica",
+    "title": "De las medidas al taller",
+    "accent": "sin volver a dibujar",
+    "sub": "Introduce las medidas, revisa el modelo 3D y prepara el presupuesto con tus precios.",
+    "cta": "Prueba gratis durante 14 días",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Accede con Google sin tarjeta",
+      "En el navegador del ordenador o del móvil",
+      "16 idiomas"
+    ],
+    "shotAlt": "OzerLabs CAD · Modelo acotado y lista de corte · 3D"
+  },
+  "value": {
+    "eyebrow": "Ventajas",
+    "title": "Unas medidas para todos los documentos",
+    "sub": "Introduce las medidas, revisa el modelo 3D y prepara el presupuesto con tus precios.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "Modelo 3D",
+        "text": "Cambia la anchura o la separación entre barrotes y se actualizarán el modelo y el despiece."
+      },
+      {
+        "icon": "list",
+        "title": "Lista de corte",
+        "text": "Descarga la referencia, el perfil, la longitud en mm y la cantidad en PDF o CSV."
+      },
+      {
+        "icon": "zap",
+        "title": "Aprovecha las barras",
+        "text": "El plan distribuye las piezas entre las barras y tiene en cuenta el ancho de corte."
+      },
+      {
+        "icon": "file-text",
+        "title": "Presupuesto",
+        "text": "Aplica tus precios al material, al acabado y a la mano de obra."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "A quién va dirigido",
+    "title": "CAD para carpintería metálica",
+    "roles": [
+      {
+        "who": "Presupuesto",
+        "title": "Profesional de la cerrajería",
+        "text": "Aplica tus precios al material, al acabado y a la mano de obra."
+      },
+      {
+        "who": "Lista de corte",
+        "title": "Jefe de taller",
+        "text": "Descarga la referencia, el perfil, la longitud en mm y la cantidad en PDF o CSV."
+      },
+      {
+        "who": "Dibujo libre",
+        "title": "Delineante",
+        "text": "Dibuja perfiles y taladros en 2D, comprueba el resultado en 3D y exporta a DXF."
+      },
+      {
+        "who": "En obra",
+        "title": "Instalación y ventas",
+        "text": "En el navegador del ordenador o del móvil"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Así funciona la aplicación",
+    "sub": "Barandillas, portones, escaleras, pérgolas y piezas de chapa.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Modelo acotado y lista de corte",
+        "points": [
+          "Cambia la anchura o la separación entre barrotes y se actualizarán el modelo y el despiece.",
+          "Descarga la referencia, el perfil, la longitud en mm y la cantidad en PDF o CSV."
+        ],
+        "alt": "OzerLabs CAD · Modelo acotado y lista de corte"
+      },
+      {
+        "shot": "types",
+        "title": "Catálogo de trabajos",
+        "points": [
+          "Barandillas, portones, escaleras, pérgolas y piezas de chapa."
+        ],
+        "alt": "OzerLabs CAD · Catálogo de trabajos"
+      },
+      {
+        "shot": "metre",
+        "title": "Presupuesto",
+        "points": [
+          "Aplica tus precios al material, al acabado y a la mano de obra.",
+          "El plan distribuye las piezas entre las barras y tiene en cuenta el ancho de corte."
+        ],
+        "alt": "OzerLabs CAD · Presupuesto"
+      },
+      {
+        "shot": "draw",
+        "title": "Dibujo libre",
+        "points": [
+          "Dibuja perfiles y taladros en 2D, comprueba el resultado en 3D y exporta a DXF."
+        ],
+        "alt": "OzerLabs CAD · Dibujo libre"
+      }
+    ],
+    "mobile": {
+      "title": "En obra",
+      "text": "En el navegador del ordenador o del móvil",
+      "alt": "OzerLabs CAD · En obra · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Precios",
+    "tag": "Precio de lanzamiento",
+    "title": "Prueba gratis durante 14 días",
+    "sub": "Accede con Google sin tarjeta",
+    "plans": [
+      {
+        "name": "Mes",
+        "price": "19 €",
+        "per": "/ Mes"
+      },
+      {
+        "name": "Año",
+        "price": "190 €",
+        "per": "/ Año",
+        "note": "Dos meses gratis"
+      }
+    ],
+    "free": "Después podrás seguir diseñando y generar PDF con marca de agua gratis. Guardar y exportar a DXF, CSV o STL requiere suscripción.",
+    "cta": "Prueba gratis durante 14 días",
+    "compareTitle": "Comparación de suscripciones",
+    "cols": [
+      "Programa",
+      "Mes",
+      "Año"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Precios públicos en Francia. Las funciones varían según el programa. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Antes de fabricar",
+    "items": [
+      "Se requiere revisión profesional. No se calcula la resistencia ni los anclajes.",
+      "Los proyectos quedan en el navegador. Guarda y transfiere el archivo para cambiar de equipo."
+    ]
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Necesito saber usar AutoCAD?",
+        "a": "No. Elige un modelo e introduce las medidas."
+      },
+      {
+        "q": "¿Qué pasa después de 14 días?",
+        "a": "Después podrás seguir diseñando y generar PDF con marca de agua gratis. Guardar y exportar a DXF, CSV o STL requiere suscripción."
+      },
+      {
+        "q": "¿Dónde se guardan mis proyectos?",
+        "a": "Los proyectos quedan en el navegador. Guarda y transfiere el archivo para cambiar de equipo."
+      }
+    ]
+  },
+  "final": {
+    "title": "Prueba con tu próximo trabajo",
+    "sub": "Prueba gratis durante 14 días · Accede con Google sin tarjeta",
+    "cta": "Abrir OzerLabs CAD",
+    "contact": "Contacto"
+  }
+}

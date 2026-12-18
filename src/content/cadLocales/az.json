@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — Metal konstruksiyalar üçün CAD",
+    "description": "Ölçüləri daxil edin, 3D modeli yoxlayın və öz qiymətlərinizlə təklif hazırlayın. 14 gün pulsuz sınayın."
+  },
+  "hero": {
+    "launch": "Təqdimat qiyməti · 19 € / Ay",
+    "eyebrow": "Metal konstruksiyalar üçün CAD",
+    "title": "Ölçüdən istehsala",
+    "accent": "yenidən çəkmədən",
+    "sub": "Ölçüləri daxil edin, 3D modeli yoxlayın və öz qiymətlərinizlə təklif hazırlayın.",
+    "cta": "14 gün pulsuz sınayın",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Ödəniş kartı olmadan Google ilə giriş",
+      "Kompüter və telefon brauzerində",
+      "16 dil"
+    ],
+    "shotAlt": "OzerLabs CAD · Ölçülü model və kəsim siyahısı · 3D"
+  },
+  "value": {
+    "eyebrow": "Üstünlüklər",
+    "title": "Bütün sənədlər üçün bir ölçü dəsti",
+    "sub": "Ölçüləri daxil edin, 3D modeli yoxlayın və öz qiymətlərinizlə təklif hazırlayın.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "3D model",
+        "text": "Eni və ya çubuqlar arasındakı məsafəni dəyişdikdə model və hissələrin siyahısı yenilənir."
+      },
+      {
+        "icon": "list",
+        "title": "Kəsim siyahısı",
+        "text": "Hissə kodunu, profili, mm ilə uzunluğu və sayı PDF və ya CSV formatında alın."
+      },
+      {
+        "icon": "zap",
+        "title": "Daha az tullantı",
+        "text": "Kəsim planı mişar kəsiyinin enini nəzərə alaraq hissələri çubuqlar üzrə bölüşdürür."
+      },
+      {
+        "icon": "file-text",
+        "title": "Qiymət təklifi",
+        "text": "Material, örtük və əmək üçün öz qiymətlərinizi daxil edin."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Kimlər üçün",
+    "title": "Metal konstruksiyalar üçün CAD",
+    "roles": [
+      {
+        "who": "Qiymət təklifi",
+        "title": "Metal ustası",
+        "text": "Material, örtük və əmək üçün öz qiymətlərinizi daxil edin."
+      },
+      {
+        "who": "Kəsim siyahısı",
+        "title": "Sex rəhbəri",
+        "text": "Hissə kodunu, profili, mm ilə uzunluğu və sayı PDF və ya CSV formatında alın."
+      },
+      {
+        "who": "Sərbəst çertyoj",
+        "title": "Çertyojçu",
+        "text": "Profilləri və deşikləri 2D-də çəkin, 3D-də yoxlayın və DXF formatında ixrac edin."
+      },
+      {
+        "who": "Obyektdə",
+        "title": "Quraşdırma və satış",
+        "text": "Kompüter və telefon brauzerində"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Proqramın interfeysi",
+    "sub": "Məhəccərlər, darvazalar, pilləkənlər, perqolalar və təbəqə metal hissələri.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Ölçülü model və kəsim siyahısı",
+        "points": [
+          "Eni və ya çubuqlar arasındakı məsafəni dəyişdikdə model və hissələrin siyahısı yenilənir.",
+          "Hissə kodunu, profili, mm ilə uzunluğu və sayı PDF və ya CSV formatında alın."
+        ],
+        "alt": "OzerLabs CAD · Ölçülü model və kəsim siyahısı"
+      },
+      {
+        "shot": "types",
+        "title": "İş növləri",
+        "points": [
+          "Məhəccərlər, darvazalar, pilləkənlər, perqolalar və təbəqə metal hissələri."
+        ],
+        "alt": "OzerLabs CAD · İş növləri"
+      },
+      {
+        "shot": "metre",
+        "title": "Qiymət təklifi",
+        "points": [
+          "Material, örtük və əmək üçün öz qiymətlərinizi daxil edin.",
+          "Kəsim planı mişar kəsiyinin enini nəzərə alaraq hissələri çubuqlar üzrə bölüşdürür."
+        ],
+        "alt": "OzerLabs CAD · Qiymət təklifi"
+      },
+      {
+        "shot": "draw",
+        "title": "Sərbəst çertyoj",
+        "points": [
+          "Profilləri və deşikləri 2D-də çəkin, 3D-də yoxlayın və DXF formatında ixrac edin."
+        ],
+        "alt": "OzerLabs CAD · Sərbəst çertyoj"
+      }
+    ],
+    "mobile": {
+      "title": "Obyektdə",
+      "text": "Kompüter və telefon brauzerində",
+      "alt": "OzerLabs CAD · Obyektdə · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Qiymətlər",
+    "tag": "Təqdimat qiyməti",
+    "title": "14 gün pulsuz sınayın",
+    "sub": "Ödəniş kartı olmadan Google ilə giriş",
+    "plans": [
+      {
+        "name": "Ay",
+        "price": "19 €",
+        "per": "/ Ay"
+      },
+      {
+        "name": "İl",
+        "price": "190 €",
+        "per": "/ İl",
+        "note": "İki ay pulsuz"
+      }
+    ],
+    "free": "Sınaqdan sonra layihələndirmə və su nişanlı PDF pulsuz qalır. Yadda saxlamaq və DXF, CSV və ya STL ixracı üçün abunə lazımdır.",
+    "cta": "14 gün pulsuz sınayın",
+    "compareTitle": "Abunə qiymətlərinin müqayisəsi",
+    "cols": [
+      "Proqram",
+      "Ay",
+      "İl"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Fransada elan edilmiş qiymətlər. Proqramların funksiyaları fərqlidir. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "İstehsaldan əvvəl",
+    "items": [
+      "Sənədləri mütəxəssis yoxlamalıdır. Proqram möhkəmliyi və ankerləri hesablamır.",
+      "Layihələr cihazın brauzerində qalır. Başqa cihaz üçün faylı yadda saxlayıb köçürün."
+    ]
+  },
+  "faq": {
+    "title": "Tez-tez verilən suallar",
+    "items": [
+      {
+        "q": "AutoCAD bilmək lazımdır?",
+        "a": "Xeyr. Şablonu seçin və ölçüləri daxil edin."
+      },
+      {
+        "q": "14 gündən sonra nə olur?",
+        "a": "Sınaqdan sonra layihələndirmə və su nişanlı PDF pulsuz qalır. Yadda saxlamaq və DXF, CSV və ya STL ixracı üçün abunə lazımdır."
+      },
+      {
+        "q": "Layihələrim harada qalır?",
+        "a": "Layihələr cihazın brauzerində qalır. Başqa cihaz üçün faylı yadda saxlayıb köçürün."
+      }
+    ]
+  },
+  "final": {
+    "title": "Növbəti işinizdə sınayın",
+    "sub": "14 gün pulsuz sınayın · Ödəniş kartı olmadan Google ilə giriş",
+    "cta": "OzerLabs CAD-i açın",
+    "contact": "Əlaqə"
+  }
+}

@@ -33,8 +33,9 @@ export default function Hero() {
   ]
 
   return (
-    <section className="hero dot-grid" data-surface="void" aria-labelledby="hero-title">
+    <section className="hero dot-grid product-intro" data-surface="void" aria-labelledby="hero-title">
       <div className="container hero__inner">
+        <HeroVisual />
         <div className="hero__copy">
           <span className="tag tag--brand hero__badge">
             <Icon name="sparkles" size={13} />
@@ -117,7 +118,6 @@ export default function Hero() {
           </ul>
         </div>
 
-        <HeroVisual />
       </div>
     </section>
   )

@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD per la carpenteria metallica",
+    "description": "Inserisci le misure, verifica il modello 3D e prepara il preventivo con i tuoi prezzi. Prova gratis per 14 giorni."
+  },
+  "hero": {
+    "launch": "Prezzo di lancio · 19 € / Mese",
+    "eyebrow": "CAD per la carpenteria metallica",
+    "title": "Dal rilievo all’officina",
+    "accent": "senza ridisegnare",
+    "sub": "Inserisci le misure, verifica il modello 3D e prepara il preventivo con i tuoi prezzi.",
+    "cta": "Prova gratis per 14 giorni",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Accesso con Google senza carta di credito",
+      "Nel browser del computer o dello smartphone",
+      "16 lingue"
+    ],
+    "shotAlt": "OzerLabs CAD · Modello quotato e distinta di taglio · 3D"
+  },
+  "value": {
+    "eyebrow": "Vantaggi",
+    "title": "Un solo rilievo per tutti i documenti",
+    "sub": "Inserisci le misure, verifica il modello 3D e prepara il preventivo con i tuoi prezzi.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "Modello 3D",
+        "text": "Modifica la larghezza o la distanza tra le barre per aggiornare il modello e la distinta."
+      },
+      {
+        "icon": "list",
+        "title": "Distinta di taglio",
+        "text": "Esporta posizione, profilo, lunghezza in mm e quantità in PDF o CSV."
+      },
+      {
+        "icon": "zap",
+        "title": "Riduci gli sfridi",
+        "text": "Il piano distribuisce i pezzi sulle barre tenendo conto dello spessore di taglio."
+      },
+      {
+        "icon": "file-text",
+        "title": "Preventivo",
+        "text": "Applica i tuoi prezzi a materiali, finiture e manodopera."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "A chi si rivolge",
+    "title": "CAD per la carpenteria metallica",
+    "roles": [
+      {
+        "who": "Preventivo",
+        "title": "Fabbro",
+        "text": "Applica i tuoi prezzi a materiali, finiture e manodopera."
+      },
+      {
+        "who": "Distinta di taglio",
+        "title": "Responsabile di officina",
+        "text": "Esporta posizione, profilo, lunghezza in mm e quantità in PDF o CSV."
+      },
+      {
+        "who": "Disegno libero",
+        "title": "Disegnatore tecnico",
+        "text": "Disegna profili e fori in 2D, verifica in 3D ed esporta in DXF."
+      },
+      {
+        "who": "In cantiere",
+        "title": "Montaggio e vendita",
+        "text": "Nel browser del computer o dello smartphone"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Dentro l’applicazione",
+    "sub": "Parapetti, cancelli, scale, pergole ed elementi in lamiera.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Modello quotato e distinta di taglio",
+        "points": [
+          "Modifica la larghezza o la distanza tra le barre per aggiornare il modello e la distinta.",
+          "Esporta posizione, profilo, lunghezza in mm e quantità in PDF o CSV."
+        ],
+        "alt": "OzerLabs CAD · Modello quotato e distinta di taglio"
+      },
+      {
+        "shot": "types",
+        "title": "Tipi di lavorazione",
+        "points": [
+          "Parapetti, cancelli, scale, pergole ed elementi in lamiera."
+        ],
+        "alt": "OzerLabs CAD · Tipi di lavorazione"
+      },
+      {
+        "shot": "metre",
+        "title": "Preventivo",
+        "points": [
+          "Applica i tuoi prezzi a materiali, finiture e manodopera.",
+          "Il piano distribuisce i pezzi sulle barre tenendo conto dello spessore di taglio."
+        ],
+        "alt": "OzerLabs CAD · Preventivo"
+      },
+      {
+        "shot": "draw",
+        "title": "Disegno libero",
+        "points": [
+          "Disegna profili e fori in 2D, verifica in 3D ed esporta in DXF."
+        ],
+        "alt": "OzerLabs CAD · Disegno libero"
+      }
+    ],
+    "mobile": {
+      "title": "In cantiere",
+      "text": "Nel browser del computer o dello smartphone",
+      "alt": "OzerLabs CAD · In cantiere · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Prezzi",
+    "tag": "Prezzo di lancio",
+    "title": "Prova gratis per 14 giorni",
+    "sub": "Accesso con Google senza carta di credito",
+    "plans": [
+      {
+        "name": "Mese",
+        "price": "19 €",
+        "per": "/ Mese"
+      },
+      {
+        "name": "Anno",
+        "price": "190 €",
+        "per": "/ Anno",
+        "note": "Due mesi gratis"
+      }
+    ],
+    "free": "Dopo la prova restano gratuiti il disegno e i PDF con filigrana. Per salvare ed esportare DXF, CSV o STL serve un abbonamento.",
+    "cta": "Prova gratis per 14 giorni",
+    "compareTitle": "Confronto degli abbonamenti",
+    "cols": [
+      "Software",
+      "Mese",
+      "Anno"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Prezzi pubblici in Francia. Le funzionalità variano tra i programmi. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Prima della produzione",
+    "items": [
+      "Occorre una verifica professionale. Non si calcolano resistenza e ancoraggi.",
+      "I progetti restano nel browser. Per cambiare dispositivo salva e trasferisci il file."
+    ]
+  },
+  "faq": {
+    "title": "Domande frequenti",
+    "items": [
+      {
+        "q": "Devo conoscere AutoCAD?",
+        "a": "No. Scegli un modello e inserisci le misure."
+      },
+      {
+        "q": "Cosa succede dopo 14 giorni?",
+        "a": "Dopo la prova restano gratuiti il disegno e i PDF con filigrana. Per salvare ed esportare DXF, CSV o STL serve un abbonamento."
+      },
+      {
+        "q": "Dove rimangono i progetti?",
+        "a": "I progetti restano nel browser. Per cambiare dispositivo salva e trasferisci il file."
+      }
+    ]
+  },
+  "final": {
+    "title": "Prova con il prossimo lavoro",
+    "sub": "Prova gratis per 14 giorni · Accesso con Google senza carta di credito",
+    "cta": "Apri OzerLabs CAD",
+    "contact": "Contattaci"
+  }
+}

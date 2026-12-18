@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD para serralheria",
+    "description": "Insira as medidas, confira o modelo 3D e monte o orçamento com seus preços. Teste grátis por 14 dias."
+  },
+  "hero": {
+    "launch": "Preço de lançamento · 19 € / Mês",
+    "eyebrow": "CAD para serralheria",
+    "title": "Das medidas à fabricação",
+    "accent": "sem redesenhar",
+    "sub": "Insira as medidas, confira o modelo 3D e monte o orçamento com seus preços.",
+    "cta": "Teste grátis por 14 dias",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Entre com o Google sem cartão de crédito",
+      "No navegador do computador ou celular",
+      "16 idiomas"
+    ],
+    "shotAlt": "OzerLabs CAD · Modelo cotado e lista de corte · 3D"
+  },
+  "value": {
+    "eyebrow": "Vantagens",
+    "title": "Uma medição para todos os documentos",
+    "sub": "Insira as medidas, confira o modelo 3D e monte o orçamento com seus preços.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "Modelo 3D",
+        "text": "Altere a largura ou o espaçamento das barras para atualizar o modelo e a lista de peças."
+      },
+      {
+        "icon": "list",
+        "title": "Lista de corte",
+        "text": "Exporte referência, perfil, comprimento em mm e quantidade em PDF ou CSV."
+      },
+      {
+        "icon": "zap",
+        "title": "Reduza as sobras",
+        "text": "O plano distribui as peças nas barras e considera a largura do corte."
+      },
+      {
+        "icon": "file-text",
+        "title": "Orçamento",
+        "text": "Aplique seus preços aos materiais, acabamentos e mão de obra."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Para quem",
+    "title": "CAD para serralheria",
+    "roles": [
+      {
+        "who": "Orçamento",
+        "title": "Serralheiro",
+        "text": "Aplique seus preços aos materiais, acabamentos e mão de obra."
+      },
+      {
+        "who": "Lista de corte",
+        "title": "Chefe de oficina",
+        "text": "Exporte referência, perfil, comprimento em mm e quantidade em PDF ou CSV."
+      },
+      {
+        "who": "Desenho livre",
+        "title": "Desenhista técnico",
+        "text": "Desenhe perfis e furos em 2D, confira em 3D e exporte em DXF."
+      },
+      {
+        "who": "Na obra",
+        "title": "Instalação e vendas",
+        "text": "No navegador do computador ou celular"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Conheça a interface",
+    "sub": "Guarda-corpos, portões, escadas, pergolados e peças de chapa.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Modelo cotado e lista de corte",
+        "points": [
+          "Altere a largura ou o espaçamento das barras para atualizar o modelo e a lista de peças.",
+          "Exporte referência, perfil, comprimento em mm e quantidade em PDF ou CSV."
+        ],
+        "alt": "OzerLabs CAD · Modelo cotado e lista de corte"
+      },
+      {
+        "shot": "types",
+        "title": "Tipos de projeto",
+        "points": [
+          "Guarda-corpos, portões, escadas, pergolados e peças de chapa."
+        ],
+        "alt": "OzerLabs CAD · Tipos de projeto"
+      },
+      {
+        "shot": "metre",
+        "title": "Orçamento",
+        "points": [
+          "Aplique seus preços aos materiais, acabamentos e mão de obra.",
+          "O plano distribui as peças nas barras e considera a largura do corte."
+        ],
+        "alt": "OzerLabs CAD · Orçamento"
+      },
+      {
+        "shot": "draw",
+        "title": "Desenho livre",
+        "points": [
+          "Desenhe perfis e furos em 2D, confira em 3D e exporte em DXF."
+        ],
+        "alt": "OzerLabs CAD · Desenho livre"
+      }
+    ],
+    "mobile": {
+      "title": "Na obra",
+      "text": "No navegador do computador ou celular",
+      "alt": "OzerLabs CAD · Na obra · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Preços",
+    "tag": "Preço de lançamento",
+    "title": "Teste grátis por 14 dias",
+    "sub": "Entre com o Google sem cartão de crédito",
+    "plans": [
+      {
+        "name": "Mês",
+        "price": "19 €",
+        "per": "/ Mês"
+      },
+      {
+        "name": "Ano",
+        "price": "190 €",
+        "per": "/ Ano",
+        "note": "Dois meses grátis"
+      }
+    ],
+    "free": "Após o teste, o desenho e o PDF com marca-d’água continuam gratuitos. Salvar e exportar DXF, CSV ou STL exige assinatura.",
+    "cta": "Teste grátis por 14 dias",
+    "compareTitle": "Comparação de assinaturas",
+    "cols": [
+      "Software",
+      "Mês",
+      "Ano"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Preços públicos na França. Os recursos variam entre os programas. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Antes de fabricar",
+    "items": [
+      "É necessária revisão profissional. O programa não calcula resistência nem ancoragens.",
+      "Os projetos ficam no navegador. Salve e transfira o arquivo para mudar de dispositivo."
+    ]
+  },
+  "faq": {
+    "title": "Dúvidas frequentes",
+    "items": [
+      {
+        "q": "Preciso conhecer o AutoCAD?",
+        "a": "Não. Escolha um modelo e informe as medidas."
+      },
+      {
+        "q": "O que acontece após 14 dias?",
+        "a": "Após o teste, o desenho e o PDF com marca-d’água continuam gratuitos. Salvar e exportar DXF, CSV ou STL exige assinatura."
+      },
+      {
+        "q": "Onde ficam meus projetos?",
+        "a": "Os projetos ficam no navegador. Salve e transfira o arquivo para mudar de dispositivo."
+      }
+    ]
+  },
+  "final": {
+    "title": "Teste no seu próximo projeto",
+    "sub": "Teste grátis por 14 dias · Entre com o Google sem cartão de crédito",
+    "cta": "Abrir OzerLabs CAD",
+    "contact": "Fale conosco"
+  }
+}

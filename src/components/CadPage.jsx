@@ -2,9 +2,8 @@ import manuals from '../content/cadGuide/interface.json'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
-import { contentLang } from '../i18n/locales.js'
 import {
-  cadPage,
+  cadPage, cadImageLang,
   CAD_APP,
   CAD_STORE,
   cadShot,
@@ -58,20 +57,21 @@ function Points({ items }) {
  */
 export default function CadPage() {
   const { lang, t } = useLanguage()
-  const cl = contentLang(lang)
-  const p = cadPage[cl]
-  const note = cl !== lang ? t.metaliq?.pageNote : ''
+  const cl = cadImageLang(lang)
+  const p = cadPage[lang] || cadPage[cl]
+  const guideFallback = { cs: 'Příručka (EN)', az: 'Təlimat (EN)', fa: 'راهنما (EN)', id: 'Panduan (EN)' }
+  const models = [['garde','verre'], ['escalier','escalier'], ['pergola','pergola'], ['forge','ferforge']]
 
   // Başlığın sahibi rota (bkz. hooks/useDocumentMeta.js).
   useDocumentMeta(p.meta?.title, p.meta?.description)
 
   return (
-    <main id="main" className="bq cad" lang={cl !== lang ? 'en' : undefined} dir={cl !== lang ? 'ltr' : undefined}>
+    <main id="main" className="bq cad" lang={lang}>
       {/* ---------- Hero ---------- */}
       <section className="hero bq-hero cad-hero" data-surface="void" aria-labelledby="cad-title">
         <div className="container hero__inner cad-hero__inner">
           <div className="hero__copy">
-            {note && <p className="cad-langnote" lang={lang} dir="auto">{note}</p>}
+            <img className="cad-wordmark" src="/cad/vitrine/logo.svg" alt="OzerLabs CAD" width="272" height="60" />
             <a href="#prix" className="tag tag--brand bq-news">
               <Icon name="sparkles" size={13} />
               {p.hero.launch}
@@ -87,10 +87,13 @@ export default function CadPage() {
               <OutLink href={CAD_APP} className="btn btn--primary">
                 {p.hero.cta}
               </OutLink>
+              <OutLink href="https://snapcraft.io/ozerlabs-cad" className="btn btn--secondary">
+                Linux · Snap Store
+              </OutLink>
               <OutLink href={CAD_STORE} className="btn btn--secondary">
                 {p.hero.ctaStore}
               </OutLink>
-              <Link to={`/blog/${CAD_GUIDE}?lang=${manuals[lang] ? lang : cl}`} lang={manuals[lang] ? lang : cl} dir="auto" className="btn btn--ghost">{manuals[lang]?.strings[0] || guideTitle[cl]} →</Link>
+              <Link to={`/blog/${CAD_GUIDE}?lang=${manuals[lang] ? lang : cl}`} lang={lang} dir="auto" className="btn btn--ghost">{manuals[lang]?.strings[0] || guideFallback[lang] || guideTitle.en} →</Link>
             </div>
 
             <ul className="bq-trust">
@@ -104,6 +107,7 @@ export default function CadPage() {
           </div>
 
           <figure className="cad-shot cad-hero__shot">
+            <a href={cadShot(cl, 'main')} target="_blank" rel="noopener noreferrer">
             <img
               src={cadShot(cl, 'main')}
               alt={p.hero.shotAlt}
@@ -113,14 +117,23 @@ export default function CadPage() {
               fetchpriority="high"
               decoding="async"
             />
+            </a>
           </figure>
+        </div>
+        <div className="container cad-samples">
+          {models.map(([file, label]) => (
+            <a key={file} href={`/cad/vitrine/${file}.webp`} target="_blank" rel="noopener noreferrer">
+              <img src={`/cad/vitrine/${file}.webp`} alt="" width="360" height="200" />
+              <span>{t.metaliq.types.items[label]}</span>
+            </a>
+          ))}
         </div>
       </section>
 
       {/* ---------- Ne kazanırsınız ---------- */}
       <section className="section" data-surface="raise" aria-labelledby="cad-value">
         <div className="container">
-          <SectionHead id="cad-value" eyebrow={p.value.eyebrow} title={p.value.title} sub={p.value.sub} />
+          <SectionHead id="cad-value" eyebrow={p.value.eyebrow} title={p.value.title} sub={p.value.sub === p.hero.sub ? undefined : p.value.sub} />
           <ul className="grid grid--4">
             {p.value.items.map((c, i) => (
               <Reveal as="li" key={c.title} delay={(i % 4) * 70}>
@@ -301,6 +314,9 @@ export default function CadPage() {
             <div className="hero__actions bq-final__actions">
               <OutLink href={CAD_APP} className="btn btn--primary">
                 {p.final.cta}
+              </OutLink>
+              <OutLink href="https://snapcraft.io/ozerlabs-cad" className="btn btn--secondary">
+                Linux · Snap Store
               </OutLink>
               <OutLink href={CAD_STORE} className="btn btn--secondary">
                 {p.hero.ctaStore}

@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD untuk fabrikasi logam",
+    "description": "Masukkan ukuran, periksa model 3D dan buat penawaran dengan harga Anda sendiri. Coba gratis selama 14 hari."
+  },
+  "hero": {
+    "launch": "Harga peluncuran · 19 € / Bulan",
+    "eyebrow": "CAD untuk fabrikasi logam",
+    "title": "Dari pengukuran hingga produksi",
+    "accent": "tanpa menggambar ulang",
+    "sub": "Masukkan ukuran, periksa model 3D dan buat penawaran dengan harga Anda sendiri.",
+    "cta": "Coba gratis selama 14 hari",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Masuk dengan Google tanpa kartu kredit",
+      "Di peramban komputer dan ponsel",
+      "16 bahasa"
+    ],
+    "shotAlt": "OzerLabs CAD · Model berdimensi dan daftar potong · 3D"
+  },
+  "value": {
+    "eyebrow": "Manfaat",
+    "title": "Satu set ukuran untuk semua dokumen",
+    "sub": "Masukkan ukuran, periksa model 3D dan buat penawaran dengan harga Anda sendiri.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "Model 3D",
+        "text": "Ubah lebar atau jarak antarbatang untuk memperbarui model dan daftar komponen."
+      },
+      {
+        "icon": "list",
+        "title": "Daftar potong",
+        "text": "Ekspor kode komponen, profil, panjang dalam mm dan jumlah ke PDF atau CSV."
+      },
+      {
+        "icon": "zap",
+        "title": "Kurangi sisa potongan",
+        "text": "Rencana pemotongan menempatkan komponen pada batang dengan memperhitungkan lebar potongan gergaji."
+      },
+      {
+        "icon": "file-text",
+        "title": "Penawaran harga",
+        "text": "Tentukan sendiri harga bahan, pelapisan dan tenaga kerja."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Pengguna",
+    "title": "CAD untuk fabrikasi logam",
+    "roles": [
+      {
+        "who": "Penawaran harga",
+        "title": "Perajin logam",
+        "text": "Tentukan sendiri harga bahan, pelapisan dan tenaga kerja."
+      },
+      {
+        "who": "Daftar potong",
+        "title": "Kepala bengkel",
+        "text": "Ekspor kode komponen, profil, panjang dalam mm dan jumlah ke PDF atau CSV."
+      },
+      {
+        "who": "Gambar bebas",
+        "title": "Juru gambar",
+        "text": "Gambar profil dan lubang dalam 2D, periksa dalam 3D dan ekspor ke DXF."
+      },
+      {
+        "who": "Di lokasi proyek",
+        "title": "Pemasangan dan penjualan",
+        "text": "Di peramban komputer dan ponsel"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Tampilan aplikasi",
+    "sub": "Pagar pengaman, gerbang, tangga, pergola dan komponen pelat logam.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Model berdimensi dan daftar potong",
+        "points": [
+          "Ubah lebar atau jarak antarbatang untuk memperbarui model dan daftar komponen.",
+          "Ekspor kode komponen, profil, panjang dalam mm dan jumlah ke PDF atau CSV."
+        ],
+        "alt": "OzerLabs CAD · Model berdimensi dan daftar potong"
+      },
+      {
+        "shot": "types",
+        "title": "Jenis pekerjaan",
+        "points": [
+          "Pagar pengaman, gerbang, tangga, pergola dan komponen pelat logam."
+        ],
+        "alt": "OzerLabs CAD · Jenis pekerjaan"
+      },
+      {
+        "shot": "metre",
+        "title": "Penawaran harga",
+        "points": [
+          "Tentukan sendiri harga bahan, pelapisan dan tenaga kerja.",
+          "Rencana pemotongan menempatkan komponen pada batang dengan memperhitungkan lebar potongan gergaji."
+        ],
+        "alt": "OzerLabs CAD · Penawaran harga"
+      },
+      {
+        "shot": "draw",
+        "title": "Gambar bebas",
+        "points": [
+          "Gambar profil dan lubang dalam 2D, periksa dalam 3D dan ekspor ke DXF."
+        ],
+        "alt": "OzerLabs CAD · Gambar bebas"
+      }
+    ],
+    "mobile": {
+      "title": "Di lokasi proyek",
+      "text": "Di peramban komputer dan ponsel",
+      "alt": "OzerLabs CAD · Di lokasi proyek · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Harga",
+    "tag": "Harga peluncuran",
+    "title": "Coba gratis selama 14 hari",
+    "sub": "Masuk dengan Google tanpa kartu kredit",
+    "plans": [
+      {
+        "name": "Bulan",
+        "price": "19 €",
+        "per": "/ Bulan"
+      },
+      {
+        "name": "Tahun",
+        "price": "190 €",
+        "per": "/ Tahun",
+        "note": "Gratis dua bulan"
+      }
+    ],
+    "free": "Setelah masa uji coba, desain dan PDF berwatermark tetap gratis. Penyimpanan dan ekspor DXF, CSV atau STL memerlukan langganan.",
+    "cta": "Coba gratis selama 14 hari",
+    "compareTitle": "Perbandingan biaya langganan",
+    "cols": [
+      "Perangkat lunak",
+      "Bulan",
+      "Tahun"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Harga publik di Prancis. Fitur setiap produk berbeda. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Sebelum produksi",
+    "items": [
+      "Dokumen harus ditinjau tenaga ahli. Aplikasi tidak menghitung kekuatan struktur atau angkur.",
+      "Proyek tetap di peramban perangkat Anda. Simpan dan pindahkan berkas untuk berganti perangkat."
+    ]
+  },
+  "faq": {
+    "title": "Pertanyaan umum",
+    "items": [
+      {
+        "q": "Apakah saya perlu menguasai AutoCAD?",
+        "a": "Tidak. Pilih templat dan masukkan ukuran."
+      },
+      {
+        "q": "Apa yang terjadi setelah 14 hari?",
+        "a": "Setelah masa uji coba, desain dan PDF berwatermark tetap gratis. Penyimpanan dan ekspor DXF, CSV atau STL memerlukan langganan."
+      },
+      {
+        "q": "Di mana proyek saya disimpan?",
+        "a": "Proyek tetap di peramban perangkat Anda. Simpan dan pindahkan berkas untuk berganti perangkat."
+      }
+    ]
+  },
+  "final": {
+    "title": "Coba pada proyek berikutnya",
+    "sub": "Coba gratis selama 14 hari · Masuk dengan Google tanpa kartu kredit",
+    "cta": "Buka OzerLabs CAD",
+    "contact": "Hubungi kami"
+  }
+}

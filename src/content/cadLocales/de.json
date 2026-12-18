@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "OzerLabs CAD — CAD für den Metallbau",
+    "description": "Maße eingeben, das 3D-Modell prüfen und mit eigenen Preisen ein Angebot erstellen. 14 Tage kostenlos testen."
+  },
+  "hero": {
+    "launch": "Einführungspreis · 19 € / Monat",
+    "eyebrow": "CAD für den Metallbau",
+    "title": "Vom Aufmaß zur Fertigung",
+    "accent": "ohne neu zu zeichnen",
+    "sub": "Maße eingeben, das 3D-Modell prüfen und mit eigenen Preisen ein Angebot erstellen.",
+    "cta": "14 Tage kostenlos testen",
+    "ctaStore": "Microsoft Store",
+    "trust": [
+      "Google-Anmeldung ohne Kreditkarte",
+      "Im Browser am Computer und auf dem Smartphone",
+      "16 Sprachen"
+    ],
+    "shotAlt": "OzerLabs CAD · Bemaßtes Modell mit Zuschnittliste · 3D"
+  },
+  "value": {
+    "eyebrow": "Vorteile",
+    "title": "Ein Aufmaß für alle Unterlagen",
+    "sub": "Maße eingeben, das 3D-Modell prüfen und mit eigenen Preisen ein Angebot erstellen.",
+    "items": [
+      {
+        "icon": "layers",
+        "title": "3D-Modell",
+        "text": "Ändern Sie die Breite oder den Stababstand. Modell und Stückliste passen sich an."
+      },
+      {
+        "icon": "list",
+        "title": "Zuschnittliste",
+        "text": "Position, Profil, Länge in mm und Stückzahl als PDF oder CSV ausgeben."
+      },
+      {
+        "icon": "zap",
+        "title": "Verschnitt reduzieren",
+        "text": "Der Schnittplan verteilt die Teile auf Handelslängen und berücksichtigt die Schnittbreite."
+      },
+      {
+        "icon": "file-text",
+        "title": "Angebot",
+        "text": "Material, Oberfläche und Arbeitszeit mit eigenen Preisen kalkulieren."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Für wen?",
+    "title": "CAD für den Metallbau",
+    "roles": [
+      {
+        "who": "Angebot",
+        "title": "Metallbauer",
+        "text": "Material, Oberfläche und Arbeitszeit mit eigenen Preisen kalkulieren."
+      },
+      {
+        "who": "Zuschnittliste",
+        "title": "Werkstattleitung",
+        "text": "Position, Profil, Länge in mm und Stückzahl als PDF oder CSV ausgeben."
+      },
+      {
+        "who": "Freies Zeichnen",
+        "title": "Technisches Zeichnen",
+        "text": "Profile und Bohrungen in 2D zeichnen, in 3D prüfen und als DXF ausgeben."
+      },
+      {
+        "who": "Auf der Baustelle",
+        "title": "Montage und Vertrieb",
+        "text": "Im Browser am Computer und auf dem Smartphone"
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "OzerLabs CAD",
+    "title": "Ein Blick in die Anwendung",
+    "sub": "Geländer, Tore, Treppen, Pergolen und Blechteile.",
+    "steps": [
+      {
+        "shot": "main",
+        "title": "Bemaßtes Modell mit Zuschnittliste",
+        "points": [
+          "Ändern Sie die Breite oder den Stababstand. Modell und Stückliste passen sich an.",
+          "Position, Profil, Länge in mm und Stückzahl als PDF oder CSV ausgeben."
+        ],
+        "alt": "OzerLabs CAD · Bemaßtes Modell mit Zuschnittliste"
+      },
+      {
+        "shot": "types",
+        "title": "Bauteile auswählen",
+        "points": [
+          "Geländer, Tore, Treppen, Pergolen und Blechteile."
+        ],
+        "alt": "OzerLabs CAD · Bauteile auswählen"
+      },
+      {
+        "shot": "metre",
+        "title": "Angebot",
+        "points": [
+          "Material, Oberfläche und Arbeitszeit mit eigenen Preisen kalkulieren.",
+          "Der Schnittplan verteilt die Teile auf Handelslängen und berücksichtigt die Schnittbreite."
+        ],
+        "alt": "OzerLabs CAD · Angebot"
+      },
+      {
+        "shot": "draw",
+        "title": "Freies Zeichnen",
+        "points": [
+          "Profile und Bohrungen in 2D zeichnen, in 3D prüfen und als DXF ausgeben."
+        ],
+        "alt": "OzerLabs CAD · Freies Zeichnen"
+      }
+    ],
+    "mobile": {
+      "title": "Auf der Baustelle",
+      "text": "Im Browser am Computer und auf dem Smartphone",
+      "alt": "OzerLabs CAD · Auf der Baustelle · 3D"
+    }
+  },
+  "price": {
+    "eyebrow": "Preise",
+    "tag": "Einführungspreis",
+    "title": "14 Tage kostenlos testen",
+    "sub": "Google-Anmeldung ohne Kreditkarte",
+    "plans": [
+      {
+        "name": "Monat",
+        "price": "19 €",
+        "per": "/ Monat"
+      },
+      {
+        "name": "Jahr",
+        "price": "190 €",
+        "per": "/ Jahr",
+        "note": "Zwei Monate gratis"
+      }
+    ],
+    "free": "Danach bleiben Entwurf und PDF mit Wasserzeichen kostenlos. Speichern und DXF-, CSV- oder STL-Export erfordern dann ein Abo.",
+    "cta": "14 Tage kostenlos testen",
+    "compareTitle": "Abopreise im Vergleich",
+    "cols": [
+      "Software",
+      "Monat",
+      "Jahr"
+    ],
+    "rows": [
+      [
+        "OzerLabs CAD",
+        "19 €",
+        "190 €"
+      ],
+      [
+        "AutoCAD LT",
+        "72 €",
+        "582 €"
+      ],
+      [
+        "AutoCAD",
+        "276 €",
+        "2 226 €"
+      ]
+    ],
+    "compareNote": "Öffentliche Preise in Frankreich. Der Funktionsumfang unterscheidet sich. · autodesk.com/fr · 15.12.2026"
+  },
+  "limits": {
+    "title": "Vor der Fertigung",
+    "items": [
+      "Fachkundige Prüfung erforderlich. Keine Berechnung von Tragfähigkeit oder Verankerung.",
+      "Projekte bleiben lokal im Browser. Für einen Gerätewechsel die Datei speichern und übertragen."
+    ]
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Brauche ich AutoCAD-Kenntnisse?",
+        "a": "Nein. Wählen Sie eine Vorlage und geben Sie die Maße ein."
+      },
+      {
+        "q": "Was passiert nach 14 Tagen?",
+        "a": "Danach bleiben Entwurf und PDF mit Wasserzeichen kostenlos. Speichern und DXF-, CSV- oder STL-Export erfordern dann ein Abo."
+      },
+      {
+        "q": "Wo liegen meine Projekte?",
+        "a": "Projekte bleiben lokal im Browser. Für einen Gerätewechsel die Datei speichern und übertragen."
+      }
+    ]
+  },
+  "final": {
+    "title": "Testen Sie Ihr nächstes Projekt",
+    "sub": "14 Tage kostenlos testen · Google-Anmeldung ohne Kreditkarte",
+    "cta": "OzerLabs CAD öffnen",
+    "contact": "Kontakt"
+  }
+}
