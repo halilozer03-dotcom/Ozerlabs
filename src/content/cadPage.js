@@ -33,8 +33,13 @@ export const CAD_PATH = '/cad'
 export const CAD_APP = 'https://cad.ozerlabs.com/'
 export const CAD_STORE = 'https://apps.microsoft.com/detail/9PBHXL4R1L81'
 
-// The site's four extra languages use the English application screenshots.
-export const cadImageLang = lang => ['fa','cs','id','az'].includes(lang) ? 'en' : lang
+// Preview translations are limited to the marketing screenshots.
+export const cadPreviewNotes = {
+  cs: 'Náhled českého rozhraní. Čeština zatím není v aplikaci dostupná.',
+  id: 'Pratinjau antarmuka bahasa Indonesia. Bahasa ini belum tersedia di aplikasi.',
+  az: 'Azərbaycan dilində interfeysin önizləməsi. Bu dil hələ tətbiqdə mövcud deyil.',
+  fa: 'پیش‌نمایش رابط فارسی. زبان فارسی هنوز در برنامه در دسترس نیست.',
+}
 export const CAD_SHOTS = ['main', 'types', 'metre', 'draw']
 export const cadShot = (lang, key) => `/cad/${lang}/${key}.webp`
 export const CAD_SHOT_W = 1200

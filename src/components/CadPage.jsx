@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
 import {
-  cadPage, cadImageLang,
+  cadPage, cadPreviewNotes,
   CAD_APP,
   CAD_STORE,
   cadShot,
@@ -57,8 +57,8 @@ function Points({ items }) {
  */
 export default function CadPage() {
   const { lang, t } = useLanguage()
-  const cl = cadImageLang(lang)
-  const p = cadPage[lang] || cadPage[cl]
+  const previewNote = cadPreviewNotes[lang]
+  const p = cadPage[lang] || cadPage.en
   const guideFallback = { cs: 'Příručka (EN)', az: 'Təlimat (EN)', fa: 'راهنما (EN)', id: 'Panduan (EN)' }
   const models = [['garde','verre'], ['escalier','escalier'], ['pergola','pergola'], ['forge','ferforge']]
 
@@ -93,7 +93,7 @@ export default function CadPage() {
               <OutLink href={CAD_STORE} className="btn btn--secondary">
                 {p.hero.ctaStore}
               </OutLink>
-              <Link to={`/blog/${CAD_GUIDE}?lang=${manuals[lang] ? lang : cl}`} lang={lang} dir="auto" className="btn btn--ghost">{manuals[lang]?.strings[0] || guideFallback[lang] || guideTitle.en} →</Link>
+              <Link to={`/blog/${CAD_GUIDE}?lang=${manuals[lang] ? lang : 'en'}`} lang={lang} dir="auto" className="btn btn--ghost">{manuals[lang]?.strings[0] || guideFallback[lang] || guideTitle.en} →</Link>
             </div>
 
             <ul className="bq-trust">
@@ -107,9 +107,9 @@ export default function CadPage() {
           </div>
 
           <figure className="cad-shot cad-hero__shot">
-            <a href={cadShot(cl, 'main')} target="_blank" rel="noopener noreferrer">
+            <a href={cadShot(lang, 'main')} target="_blank" rel="noopener noreferrer">
             <img
-              src={cadShot(cl, 'main')}
+              src={cadShot(lang, 'main')}
               alt={p.hero.shotAlt}
               width={CAD_SHOT_W}
               height={CAD_SHOT_H}
@@ -118,6 +118,7 @@ export default function CadPage() {
               decoding="async"
             />
             </a>
+          {previewNote && <figcaption className="cad-preview-note">{previewNote}</figcaption>}
           </figure>
         </div>
         <div className="container cad-samples">
@@ -176,9 +177,9 @@ export default function CadPage() {
             {p.tour.steps.map((s, i) => (
               <Reveal as="li" className="cad-tour__step" key={s.shot}>
                 <figure className="cad-shot">
-                  <a href={cadShot(cl, s.shot)} target="_blank" rel="noopener noreferrer">
+                  <a href={cadShot(lang, s.shot)} target="_blank" rel="noopener noreferrer">
                     <img
-                      src={cadShot(cl, s.shot)}
+                      src={cadShot(lang, s.shot)}
                       alt={s.alt}
                       width={CAD_SHOT_W}
                       height={CAD_SHOT_H}
@@ -197,7 +198,7 @@ export default function CadPage() {
             <Reveal as="li" className="cad-tour__step cad-tour__step--mobile">
               <figure className="cad-shot cad-shot--phone">
                 <img
-                  src={cadShot(cl, 'mobile')}
+                  src={cadShot(lang, 'mobile')}
                   alt={p.tour.mobile.alt}
                   width={CAD_MOBILE_W}
                   height={CAD_MOBILE_H}
