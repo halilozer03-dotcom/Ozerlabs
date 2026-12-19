@@ -1,0 +1,275 @@
+# Kılavuz iskeleti: bölüm | grup no | resim; altında her satır bir adım, virgülle uygulamanın çeviri anahtarları.
+# "=" ile başlayan ad çevrilmez (dosya biçimi, kısayol); "@" başka bir bölümün başlığıdır.
+start|0|main
+quota.login, account.menu, account.switch, account.logout
+lic.chip.free, product.railing, lic.trialTitle
+desk.products, desk.group.railings, product.railing
+ux.measure, f.railWidth
+desk.tab.check, desk.tab.outputs
+desk.tab.cut, desk.tab.metraj, qd.btn
+app.language, guide.close
+mobile|0|mobile
+desk.products, draw.entry, view.fullscreen
+desk.cta, qd.btn, ux.more
+desk.tab.check, desk.tab.outputs, desk.tab.cut, desk.tab.metraj
+project|0|
+ux.more, proj.save, proj.open
+plist.button, plist.save, plist.update
+plist.delete, desk.reset
+proj.undo, proj.redo
+settings|0|types
+field.advanced, f.model, opt.showAll, opt.hide
+opt.apply, opt.selected, opt.close
+ux.more, cmd.prompt, cmd.apply
+f.profileGroup.square, f.profileGroup.rect, f.profileGroup.flat, f.profileGroup.round, f.profileGroup.shaped, f.wall
+finish.title, finish.ralToggle, finish.ralAll, finish.apply
+finish.gratingTitle, finish.panelTitle
+view|0|
+view.iso, view.front, view.back, view.top, view.side
+view.fit, view.fullscreen, view.close, view.retry
+view.dimensions, view.welds, view.realistic
+view.measure
+stairs|1|guide-stairs
+desk.products, desk.group.structures, product.staircase
+splan.type, splan.plan.straight, splan.plan.U
+f.totalRise, f.maxRiserHeight
+f.treadDepth, f.stairWidth
+f.turn, f.flight1Risers
+f.landingDepth, f.wellGap
+f.hasTopPlatform, f.topPlatformDepth, f.topPlatformWidth, f.topExit
+f.stringerSection, f.treadThickness, f.columnSection
+f.guardHeight, f.guardPostProfile, f.guardPostSpacingMax, f.guardBarGapMax
+desk.tab.check, desk.tab.cut, desk.cta, fab.pkg.all
+plans|1|
+splan.type, splan.plan.straight, splan.plan.split, splan.plan.L, splan.plan.U, splan.plan.C, splan.plan.S, splan.plan.fanL, splan.plan.fanU, splan.plan.fanC, splan.plan.fanS, splan.plan.spiral, splan.plan.open
+splan.plan.straight, splan.plan.U
+splan.plan.split, splan.plan.L, splan.plan.C, splan.plan.S
+splan.plan.fanL, splan.plan.fanU, splan.plan.fanC, splan.plan.fanS, splan.plan.spiral, splan.plan.open
+splan.guard, splan.guard.steel, splan.guard.glass, splan.guard.forged
+splan.f.first, splan.f.corner, splan.f.wedge, splan.f.angle, splan.f.walk
+sections.title, splan.sketch, desk.tab.check
+slaser.title, slaser.width, slaser.height, slaser.edge, slaser.gap, slaser.pdf
+posts|1|guide-posts
+product.railing, ux.measure
+ux.posts, f.postProfile
+f.wall, f.handrailProfile, f.barProfile
+f.postSpacingMax, f.barGapMax
+desk.tab.cut, cut.section, cut.qty
+f.profileGroup.legacy, f.guardPostProfile, f.glassPostProfile
+ferforje|1|
+product.ferforje, f.model, f.railBase
+ux.posts, f.postProfile, f.postSpacingMax
+f.ferBaluster, o.ferPerBayLegacy, f.ferBalusterPerM2
+f.postCap, o.capNone, o.capBall
+f.ferBetween, f.ferBetweenPerBay, f.ferFrieze
+model.ferStair, model.ferBalcony, model.ferWavy, model.ferWavy2, model.ferScroll, model.ferWall
+missing|1|
+desk.tab.check, status.group.fix, status.group.missing
+mfg.wallTitle, mfg.wall.catalog
+desk.tab.cut, cut.sec.parts, cut.sec.buy
+mt.skipped, desk.cta, fab.pkg.order
+status.group.passed, about.button, about.unchecked
+slope|2|guide-slope
+product.railing, f.planShape
+o.planStraight, f.slopeAngle, f.runWidth
+view.front, f.height, view.dimensions
+o.planL, f.railWidth, f.sideB, f.turnDir
+o.planU, f.sideA, f.railWidth, f.sideB
+o.planCustom, f.planText
+f.planText, view.top
+f.plateMount, o.mountTop, o.mountSide, o.mountEmbedded, f.plateShape, f.jointFlat
+f.handrailProfile, f.handrailOrientation, f.handrailAlign
+jn.title, jn.csv, jn.dxf
+well|2|
+o.planStairwell, f.floorCount, f.floorHeight
+f.stepRise, f.stepGoing, f.wellWidth
+aluminium|2|
+product.aluminum_railing, f.model, f.planShape
+f.plateMount, f.handrailProfile, f.barProfile
+f.panelFull, f.panelHeight, f.panelPattern
+glass|2|
+product.glass_railing, f.fixationType, o.fixChannel, o.fixClamp, o.fixPost, o.fixFrame
+f.glassBaseProfile, f.glassPostProfile, f.glassFrameProfile, f.frameWall, f.glassFrameFix
+f.glassType, f.glassTint, f.glassHandrailProfile
+f.substrate, f.fixProduct, f.anchorSet
+f.fixProductCode, f.fixAnchorSpec, f.fixGlassHole, f.fixConcreteHole, f.fixDrillDepth, f.fixEmbedDepth, f.fixTorque
+glass.title, glass.layout, glass.csv, glass.dxf
+door|3|
+product.door, f.doorKind, f.doorWidth, f.doorHeight
+f.leafCount, f.leafRatio, f.opening
+f.doorFrame, f.casingFace, f.casingDepth, f.leafThickness, f.frameSection
+f.infillType, f.glazing, f.glassSill, f.doorGlassType, f.topBandHeight
+f.handleType, f.lockType, f.handleHeight, door.open, door.close
+gate|3|
+f.doorKind, f.gateWidth, f.gateHeight, f.gateClearance
+f.gatePostProfile, f.gatePostMount, f.gateFrameProfile, f.gatePlinth
+f.doorBarProfile, f.barSpacing, f.laserPattern, f.laserZone
+f.gateMotor, door.slide, door.leafMain, door.leafSecond
+storefront|3|
+product.storefront, f.sfBayCount, f.sfDoorPos, f.sfDoorWidth, f.sfDoorHeight
+f.sfFrame, f.sfFrameFace, f.sfFrameDepth
+f.sfTransomHeight, f.sfDoorHeight
+sf.auto, sf.manual, sf.addBay, sf.removeBay
+sf.moveLeft, sf.moveRight, sf.addTransom, sf.removeTransom
+f.opening, door.open
+window|3|
+product.window, f.winSill, f.winBayCount
+f.winSwing, sf.bays, win.open.fixed
+fence|3|
+product.fence, f.fenceWidth, f.fenceHeight
+product.wall_fence, f.fenceWallHeight, f.fenceWallThickness, f.fenceHeightWall
+f.gatePostMount, f.postSpacingMax
+f.fencePostProfile, f.fencePostOver, f.fenceRailProfile, f.fenceRailBottom
+f.fenceBarProfile, f.fenceBarSpacing, f.fenceBarStyle, f.fenceSeed, f.fenceBarOverTop, f.fenceBarOverBottom
+win.open.fixed, win.open.left, win.open.right, sash.open, sash.close
+mezzanine|4|
+product.mezzanine, f.width, f.depth, f.mezzHeight
+f.supportType, f.mzRearSupport, f.mzRearEdge, f.strutDrop
+f.pgPostCountRows, f.pgPostCount, mz.auto, mz.add, mz.pitch
+o.mzRearWall, mz.auto, mz.add, o.mzRearColumns
+f.mainBeamSection, f.secondaryBeamSection, f.secondarySpacingMax, f.deckType, f.deckThickness
+f.guardFront, f.guardSides, f.railingHeight, desk.tab.check
+walk|4|
+sections.title, section.kol1, section.sahanlik1, section.kol2, section.sahanlik2, section.korkuluk
+sections.showTitle, stairInfo.clear
+layers.title, layer.genel, layer.kollar, layer.sahanlik, layer.kolon, layer.korkuluk, layer.aci, layer.delik
+view.human, walk.up, walk.down, walk.forward, walk.back, walk.stop, walk.pos
+walk.title, desk.tab.check
+pergola|4|
+product.pergola, f.pergolaType, f.roofType
+f.width, f.pgDepth, f.frontHeight, f.roofAngle, f.overhang
+f.pgPostCount, f.pgPostProfile, f.pgBeamProfile, f.pgRafterProfile, f.rafterSpacingMax
+f.panelThickness, f.glassThickness, f.gutter, f.downspoutSide
+roof|4|
+f.sysModules, f.passageHeight, f.roofBladeSpan, f.bladeOpenDir, f.sysWallGap
+roof.open, roof.close, roof.rot, roof.stack, roof.fabricOpen, roof.fabricClose
+f.closeFrontM1, f.closeFrontM2, f.closeBackM1, f.closeBackM2
+f.closeFront, f.closeLeft, f.closeRight, f.closeBack, f.sysMidPosts, f.sysSideSplit
+screen.up, screen.down, screen.face.front, screen.face.left, screen.face.right, screen.face.back
+louver.open, louver.close, louver.angle, f.louverBayMax, f.rollerWind, f.guillotineGlass
+f.led, f.ledPower
+custom|4|
+o.roofLouverCustom, f.sysName, f.sysPost, f.sysFrameH, f.sysFrameW
+f.sysBladeW, f.sysBladeT, f.sysBladeCount, f.sysRotMax
+f.sysModWMax, f.sysDepthMax, f.sysHeightMax, f.sysMidAt, f.sysRearPost
+f.sysGlassGap, f.sysSlidePanels, f.sysSlideCenter
+sheet|4|
+product.sheet, f.sheetShape, o.sheetShape.T, o.sheetShape.L, o.sheetShape.U, o.sheetShape.Z
+f.sheetThickness, f.sheetRadius, f.sheetQty, f.sheetTW, f.sheetTD, f.sheetTabW, f.sheetTabL
+f.sheetWidth, f.sheetLegA, f.sheetLegB, f.sheetLegC, f.sheetAngle, f.sheetDir
+o.sheetShape.free, sk.view2d, sk.line, sk.ortho
+sk.bend, sk.angle, o.sheetDir.up, o.sheetDir.down, sk.erase
+f.sheetSketch, sk.view3d, sp.button, export.dxfLaser
+cut|5|
+desk.tab.cut, cut.code, cut.part, cut.section, cut.cutLength, cut.qty
+cut.total, cut.fullQty
+cut.ends, cut.holes
+cut.sec.parts, cut.sec.buy, cut.source
+cut.notesTitle, desk.cta
+cut.csv, cut.pdf
+pdf|5|
+lic.chip.free, =PDF, cut.title
+desk.cta, fab.download
+desk.tab.cut, cut.pdf
+qd.btn, qd.download
+@mobile, desk.cta, fab.download
+product.sheet, sp.button
+pack|5|
+desk.cta, fab.meta.ref, fab.meta.name, fab.meta.client, fab.meta.site, fab.meta.rev
+fab.packages, fab.pkg.all, fab.pkg.cut, fab.pkg.drill
+fab.pkg.weld, fab.pkg.site, fab.pkg.order
+fab.parts, fab.allParts, fab.download, app.language
+modules|5|
+mod.title, mod.sec.modules, mod.sec.connections, mod.sec.sequence, mod.sec.checks
+mod.sec.limits, mod.f.maxLength, mod.f.maxWidth, mod.f.maxHeight, mod.f.maxWeight
+mod.f.vehicle, mod.f.vehLength, mod.f.vehWidth, mod.f.vehHeight, mod.f.vehDoorW, mod.f.vehDoorH
+mod.f.equipment, mod.eq.manual, mod.f.persons, mod.f.perPerson, mod.eq.lift, mod.f.capacity
+mod.f.route, mod.route.add, mod.route.remove, mod.route.door, mod.route.corridor, mod.route.stair, mod.route.lift
+mod.csvBtn, mod.dxfBtn
+mod.result.unverified, mod.check.M-02, mod.check.M-03, mod.check.M-12
+export|5|
+export.dxfFront, export.dxfPlan, export.stl
+laser.import.title, laser.import.pick, laser.import.code, laser.import.name, laser.import.add, laser.import.remove
+export.dxfLaser, export.laserAll, export.dxfFillers
+takeoff|5|metre
+desk.tab.metraj, mt.kg, mt.m2, mt.barsKpi
+fy.settings, mt.stock, mt.kerf
+mt.bars.head, mt.col.util, mt.rest, cut.csv
+prices|5|
+fy.head, fy.settings, fy.file, fy.paste, fy.apply
+fy.url, fy.update, fy.col.perBar
+mt.q.perKg, mt.q.perM2, mt.q.hours, mt.q.perHour, mt.q.total
+quote|5|
+qd.btn, fab.meta.client, fab.meta.site, fab.meta.name, fab.meta.ref, qpdf.no, qd.validity
+qd.fromEstimate, qd.addLine, qd.remove
+qd.label, qd.qty, qd.unit, qd.amount, mt.q.total
+qd.vat, qd.vatNone, qd.notes
+qd.order, qorder.system, qorder.panel, qorder.glass, qorder.led, qorder.cladding, qorder.motor, qorder.remotes, qorder.packing, qorder.lock, qorder.lockMid
+qd.sections, qd.sectionName
+qd.firm, qd.firm.name, qd.firm.address, qd.firm.phone, qd.firm.email, qd.firm.id, qd.firm.web, qd.firm.social, qd.firm.logo
+qd.dimUnit, qd.download
+print|5|
+cut.pdf, qd.download
+fab.paper, fab.paperA4, fab.paperA3
+desk.cta, fab.download
+draw|6|draw
+draw.entry, draw.f.new, draw.back
+draw.f.save, draw.f.open, draw.f.dxf
+draw.c.rect, draw.enter, draw.esc
+draw.c.pan, draw.c.zoomExt, draw.full, draw.fullExit
+draw.o.window, draw.o.extents
+resize|6|
+=SolidWorks, =DXF, =STEP
+draw.f.open, draw.io.unit, draw.io.front, draw.io.top, draw.io.right, draw.io.import
+draw.c.resize, draw.size.reference
+draw.size.gaps, draw.size.split, draw.size.target, draw.size.apply
+draw.f.save, draw.f.dxf
+entities|6|
+draw.c.line, draw.c.pline
+draw.o.close, draw.o.undo, draw.c.circle, draw.o.diameter
+draw.c.arc, draw.o.center, draw.c.text
+draw.c.dim, draw.c.dimali
+draw.c.dimrad, draw.c.dimdia, draw.set.dimScale, draw.set.textH
+modify|6|
+draw.c.move, draw.c.copy
+draw.c.rotate, draw.c.scale
+draw.c.mirror, draw.o.yes, draw.o.no
+draw.c.offset, draw.c.trim
+draw.c.erase, draw.sel.erase, draw.c.undo, draw.c.redo
+draw.c.polygon, draw.c.area
+draw.c.array, draw.c.arraypolar, draw.c.explode
+draw.c.extend, draw.c.fillet, draw.c.chamfer
+draw.c.join, draw.c.dist
+snap|6|
+draw.mode.grid, draw.mode.snap, draw.set.snapStep, draw.mode.ortho
+draw.mode.osnap, draw.snapKinds, draw.snap.end, draw.snap.mid, draw.snap.cen, draw.snap.int
+draw.snap.per, draw.snap.qua, draw.snap.tan, draw.snap.nea
+draw.mode.polar, draw.polarInc, draw.mode.otrack
+holes|6|
+draw.c.hole, draw.hole.size, draw.hole.custom, draw.hole.k.single
+draw.hole.k.rect, draw.hole.rows, draw.hole.cols, draw.hole.dx, draw.hole.dy
+draw.hole.k.pcd, draw.hole.pcd, draw.hole.n, draw.hole.a0
+draw.hole.k.line, draw.hole.count, draw.hole.edge, draw.hole.done
+draw.hole.setRef, draw.hole.tags, draw.hole.ord, draw.hole.csv
+layers|6|
+draw.layers, draw.layer.new, draw.layer.add, draw.layer.current, draw.layer.color
+draw.layer.visible, draw.layer.lock, draw.layer.delete, draw.sel.layer
+draw.lp.plane, draw.plane.xy, draw.plane.xz, draw.plane.yz, draw.lp.z, draw.layer.thick
+draw.lp.profile, draw.profGroup.box, draw.profGroup.flat, draw.profGroup.tube, draw.profGroup.barSq, draw.profGroup.barRd, draw.lp.rot
+draw.3d.btn, draw.3d.iso, draw.3d.top, draw.3d.front, draw.3d.side
+draw.cut.csv, draw.cut.len, draw.cut.axis, draw.cut.ends, draw.cut.bend
+draw.layer.laser, draw.laser.cut, draw.laser.mark, draw.laser.off, draw.f.laser
+licence|7|
+lic.chip.free, lic.chip.trial, lic.chip.licensed
+lic.trialTitle
+lic.subscribeMonth, lic.subscribeYear, lic.termsLink
+lic.code, lic.apply, lic.copyCode
+lic.manage
+view.retry, lic.chip.licensed
+help|7|
+ux.more, about.button, about.version, about.checked, about.unchecked
+about.terms, about.privacy, about.report
+display|8|
+@project
+@view, view.dimensions, view.welds
+@help

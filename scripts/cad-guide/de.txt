@@ -1,0 +1,275 @@
+i: Ozerlabs CAD Anleitung | Anleitung durchsuchen | Pfosten, Treppe, DXF… | Inhalt | Kein Treffer. Versuchen Sie ein kürzeres Wort. | Link kopieren | Kopiert | Bild vergrößern | Schließen | Suche löschen | Treffer | CAD öffnen | Sprache | Erledigte Schritte | Häkchen entfernen | Vorheriges Kapitel | Nächstes Kapitel | Suchen Sie ein Produkt oder eine Schaltfläche und haken Sie erledigte Schritte ab. Namen in Anführungszeichen stehen genauso auf dem Bildschirm. | Die Beispielmaße dienen zum Üben. Prüfen Sie vor der Fertigung die Maße auf der Baustelle, die Herstellerdaten und den Dokumentstand. | Einige Schaltflächen in diesem Kapitel sind in der App noch auf Englisch. Die Anleitung nennt sie so, wie sie auf dem Bildschirm stehen.
+g: Einstieg und Bildschirm | Häufige Fragen | Geländer und Glas | Türen, Fenster und Zäune | Tragwerke, Bewegung und Blech | Werkstatt, Einkauf und Kunde | Freies CAD-Zeichnen | Lizenz und Hilfe | Anzeigeprobleme
+#start Das erste Projekt Schritt für Schritt
+Die App öffnet sich mit einem Google-Konto. Die Anmeldung bleibt nach dem Schließen des Browsers bestehen. Im Menü {2} wechseln Sie das Konto oder melden sich ab. Bei ungespeicherter Arbeit fragt die App vorher.
+Die kostenlose Version enthält nur das Balkongeländer, dort ändern Sie Breite und Höhe. Für die übrigen Produkte, das Speichern und das CAD-Zeichnen klicken Sie auf {3} oder schließen ein Abo ab.
+Klicken Sie oben auf den Produktnamen. Wählen Sie unter {2} das {3}. Ein Klick daneben oder Esc schließt das Menü.
+{1} führt zum ersten Maßfeld. Tippen Sie bei geradem Grundriss 2400 und drücken Sie Enter. Alle Maße sind in mm: 2,4 Meter werden als 2400 eingegeben. Ein ungültiger Wert wird abgelehnt, der Grund steht unter dem Feld.
+Die Statusschaltfläche oben öffnet den Reiter {1}. Lesen Sie die Hinweise und beheben Sie sie. Die Schaltflächen zum Herunterladen stehen im Reiter {2}.
+Der Reiter {1} zeigt Längen und Stückzahlen. Der Reiter {2} zeigt die zu kaufenden Stangen und die Kosten. Für das Kundendokument klicken Sie auf {3}.
+Die Sprachliste oben ändert Bildschirm und Dokumente: PDF, CSV und DXF erscheinen in der gerade gewählten Sprache. Eine eigene Dokumentsprache gibt es nicht.
+#mobile Wo sind die Schaltflächen auf dem Telefon?
+Tippen Sie unter dem Modell auf den Produktnamen und wählen Sie aus der Liste. {2} steht ganz oben, das Blechbiegen ganz unten. {3} vergrößert das Modell.
+Unter dem Produktnamen stehen der Status, {2} und {1}. Speichern, Öffnen und Rückgängig finden Sie unter {3}.
+Am Computer sind das die Reiter der rechten Leiste. In der Reiterzeile wechseln Sie mit den Pfeiltasten links und rechts. Auf dem Telefon stehen dieselben Abschnitte untereinander unter den Maßen, scrollen Sie nach unten.
+#project Speichern, Öffnen und Rückgängig
+Klicken Sie auf {1}. {2} (Strg+S) schreibt die Arbeit in eine .cims.json-Datei, {3} (Strg+O) öffnet sie wieder. Speichern und Öffnen erfordern ein Abo oder die Testversion. Wurde beim Öffnen ein Wert durch den Standard ersetzt, meldet die App das. Prüfen Sie diese Felder.
+Die Liste {1} liegt nur in diesem Browser. {2} legt einen neuen Eintrag an, {3} überschreibt die offene Arbeit. Für ein anderes Gerät speichern Sie in eine Datei.
+{1} entfernt den Eintrag nach Rückfrage. {2} löscht alle Maße dieses Produkts. Speichern Sie vorher in eine Datei.
+{1} nimmt die letzte Änderung zurück, {2} führt sie wieder aus. Ein grauer Pfeil bedeutet, dass es in dieser Richtung keinen Schritt mehr gibt.
+#settings Maße, Modell und Farbe ändern
+Selten benutzte Felder stehen unter {1}. {3} öffnet alle Modelle, {4} klappt sie zu. Manche Felder erscheinen erst nach der passenden Auswahl.
+Ein Klick auf das Bild vergrößert es, {1} übernimmt das Modell. Ein Modell ändert mehrere Maße. Lesen Sie die Maße danach noch einmal.
+Klicken Sie auf {1}. Tippen Sie in die Zeile {2} den englischen Befehl „width 2200“ und klicken Sie auf {3}. Daneben steht, welcher Wert übernommen wurde. Blechbiegen und CAD-Zeichnen haben eigene Befehle.
+Wählen Sie zuerst Profilart und Außenmaß, dann {6}. Beispiel: Rohr 40×20, Wand 2 mm. Prüfen Sie am Modell, wie ein Rechteckprofil gedreht ist.
+Wählen Sie eine fertige Farbe oder öffnen Sie {2}. {3} hebt den Filter auf. Tippen Sie 7016 oder #383d42 in das Codefeld und klicken Sie auf {4}. Die Bildschirmfarbe entspricht nicht genau der Farbkarte.
+Treppenstufen und das Sandwichpaneel der Pergola haben eine eigene Farbe. Diese Felder gibt es nur bei diesen Produkten.
+#view Modell drehen und zwischen zwei Punkten messen
+In {1} drehen Sie durch Ziehen und zoomen mit dem Mausrad oder zwei Fingern. Mit den festen Ansichten prüfen Sie Vorderseite, Draufsicht und Seite einzeln.
+{1} oder ein Doppelklick zeigt das ganze Modell. {2} vergrößert, {3} führt zurück. Lädt die Ansicht nicht, klicken Sie auf {4}.
+{1} zeigt die Maßlinien, {2} die Schweißnähte. {3} blendet Kantenlinien und Bodenraster aus. Ein Klick auf eine Seite oder ein Teil zeigt dessen Einzelmaße.
+Klicken Sie auf {1} und dann auf zwei Punkte. Die Zeichen: □ Ecke, △ Kantenmitte, ⧖ auf der Kante, × Fläche. Esc löscht die Messung. Schalten Sie die Schaltfläche danach aus.
+#stairs Wie erstelle ich eine Treppe?
+Wählen Sie im Produktmenü unter {2} die {3}. Brauchen Sie nur ein geneigtes Geländer, geben Sie beim Balkongeländer einen Neigungswinkel ein.
+Klicken Sie unter {1} auf eines der Bilder. {2} und {3} liefern alle Dokumente. Die Grenzen der übrigen zehn Typen stehen im nächsten Kapitel.
+Geben Sie die Höhe von Fertigfußboden zu Fertigfußboden und die größte erlaubte Steigung ein. Beispiel: 3432 mm und 156 mm ergeben 22 Steigungen. Eine Steigung ist die senkrechte Höhe einer Stufe.
+Geben Sie die Auftrittstiefe und die lichte Breite zwischen den beiden Wangen ein. Im Beispiel 280 und 1500 mm. Die tatsächliche Steigung steht in der Infozeile.
+Beim U-Typ wählen Sie die Drehrichtung beim Hinaufgehen auf dem unteren Lauf. Bei 11 Steigungen unten bleiben von 22 noch 11 oben. Der untere Lauf ist dann 10 Stufen × 280 = 2800 mm lang im Grundriss.
+Geben Sie die Podesttiefe und den Abstand zwischen den Läufen ein. Im Beispiel 1450 und 130 mm. Das Geländerprofil kann den kleinsten Abstand verändern.
+Gibt es oben eine Plattform, haken Sie {1} an und geben Tiefe und Breite ein. {4} ist die offene Kante vor der Tür. Prüfen Sie das in der Draufsicht.
+Geben Sie die Höhe des Wangenblechs, die Stufendicke und das Profil der tragenden Stütze ein. Das Stützenprofil ändert die Geländerpfosten nicht.
+Geben Sie Geländerhöhe, Pfostenprofil, größten Pfostenabstand und größten lichten Stababstand ein.
+Beheben Sie die Hinweise und vergleichen Sie die Zeilen unter {2} mit dem Modell. Klicken Sie dann auf {3} und laden Sie das Paket {4} herunter.
+#plans Die 12 Treppentypen und ihre Dokumente
+Unter {1} stehen 12 Bilder. Ein Klick baut die Maße für diesen Typ neu auf. Speichern Sie Ihre Arbeit vor dem Wechsel.
+Diese zwei Typen liefern Zuschnittliste, Mengen, Fertigungsunterlagen, Angebot, DXF und STL.
+Diese vier Typen liefern Zuschnittliste, Mengen, DXF und STL. Fertigungsunterlagen und Angebot: NOCH NICHT VERFÜGBAR.
+Diese sechs Typen liefern nur DXF und STL. Fertigungsunterlagen, Angebot, Zuschnittliste und Mengen: NOCH NICHT VERFÜGBAR. Die Bogenlängen am Bildschirm sind auf der Mittellinie gemessen, ohne Biegezugabe und Endschnitte. Schneiden Sie danach kein Material zu.
+{3} und {4} sind reine 3D-Vorschauen. Die Auswahl sperrt die Fertigungsdokumente. Für Dokumente wählen Sie {2}.
+Diese Felder erscheinen je nach Typ. Ein Feld mit 0 berechnet die App selbst. Lesen Sie nach einer Änderung die Normhinweise und die Wangenhöhe erneut.
+Die zehn Typen tragen den Vermerk {2}: nicht fertigen, bevor Verbindungen und Tragfähigkeit geprüft sind. Ein in der Zeile {1} ausgeblendeter Abschnitt fehlt in DXF und STL. Den Gehtest gibt es bei diesen Typen nicht.
+Hier werden Randbleche und Platten der Podeste auf Lagertafeln verteilt. Geben Sie Tafelmaß, Rand und Abstand ein und nehmen Sie dann DXF oder {6}. Steht dort Prüfentwurf, nicht zum Schneiden geben.
+#posts Wo sind die Pfosten des Balkongeländers?
+Wählen Sie im Produktmenü {1}. Mit {2} geben Sie die Breite ein.
+{1} führt zur Liste der Pfostenprofile. Wählen Sie Kastenrohr, Flachstahl oder Rundrohr. Am Computer öffnet auch ein Klick auf einen Pfosten im Modell diese Liste.
+Geben Sie bei Rohren unter {1} die wirkliche Wanddicke Ihres Profils ein. Massiver Flachstahl hat dieses Feld nicht. Der Handlauf ist oben der Griff, der Füllstab ist der dünne Stab zwischen zwei Pfosten.
+Eingegeben wird der größte Abstand, nicht die Anzahl. Die App verteilt die Pfosten gleichmäßig. Probieren Sie 3000 mm Länge und 1200 mm Abstand in der Vorderansicht. {2} betrifft nur die Stäbe.
+Prüfen Sie Profil und Stückzahl in der Pfostenzeile. 40×20 und 20×40 sind verschieden gedreht. Fehlt Ihr Profil in der Liste, nehmen Sie kein ähnliches.
+Ein altes Projekt kann unter {1} ein Profil zeigen, das nicht mehr angeboten wird. Kopieren Sie die Datei vor dem Wechsel. Bei Treppen gilt {2}, bei Glasgeländern {3}.
+#ferforje Wie wähle ich Schmiedestäbe und Zierteile?
+Wählen Sie bei den Geländern {1} und übernehmen Sie ein Modell. Unter {3} wählen Sie Decke oder Mauer. Lesen Sie die Profile nach einem Modellwechsel neu.
+Mit {1} stellen Sie Profil und größten Abstand ein. Das Ergebnis steht in der Pfostenzeile der Zuschnittliste.
+Wählen Sie den Zierstab und die Zahl der Zierteile je m². In alten Projekten behält {2} die alte Anzahl. Prüfen Sie die Verteilung von vorn.
+{3} setzt die Kugel auf End- und Eckpfosten, {2} entfernt sie.
+Wählen Sie das Zierteil zwischen zwei Stäben, die Anzahl je Feld und den Fries unter dem Obergurt einzeln. Erscheint ein Hinweis zur Öffnung, nehmen Sie ein anderes Zierteil.
+Fertige Modelle: geneigter Treppenlauf, S-Voluten mit Fries, gewellte Stäbe, große S-Volute und Vasenstäbe auf Mauer. Geben Sie danach Ihre Neigung und Ihre Mauermaße ein.
+#missing Fehlt ein Maß oder ein Teil?
+Öffnen Sie den Reiter {1}. Lesen Sie zuerst die Fehler, dann die fehlenden Angaben. Ein Klick auf eine Zeile führt zum Feld. Ohne gültiges Modell bleiben die Ausgaben gesperrt.
+Dieser Abschnitt erscheint nur, wenn eine Wanddicke nötig ist. Klicken Sie auf einen lieferbaren Wert, ein zweiter Klick hebt ihn auf. Ein leeres Feld nutzt den grau angezeigten Standardwert. Steht dort ein Fragezeichen, geben Sie den Wert selbst ein.
+Zuschnittteile und Kaufteile stehen in getrennten Tabellen. Schrauben, Anker und Schweißnähte stehen nicht in dieser Kurzliste, sondern in den Fertigungsunterlagen.
+{1} nennt Glas, fertige Produkte und Verbindungsmittel, die nicht eingerechnet sind. Lesen Sie sie im Paket {3} unter {2} nach und tragen Sie sie selbst ins Angebot ein. Einen Lagerbestand führt das Programm nicht.
+Öffnen und lesen Sie die Liste der bestandenen Prüfungen. Im Fenster {2} nennt die Zeile {3}, was nicht geprüft wird: Tragfähigkeit, Schweißnähte und Anker. Lassen Sie den Auftrag vor der Fertigung von einer Fachperson freigeben.
+#slope Wie mache ich ein Geländer mit Neigung oder Ecke?
+Wählen Sie zuerst den Grundriss. Gerade für einen ansteigenden Lauf, L oder U für ein waagerechtes Geländer mit Ecken, freier Grundriss zum Verbinden verschiedener Abschnitte.
+Bei {1} tippen Sie 32 in {2}. Das Breitenfeld heißt nun {3}. Geben Sie dort die waagerechte Länge ein, zum Beispiel 3000. Nicht die schräge Handlauflänge eingeben, die berechnet die App.
+Schauen Sie von vorn. Steigt der Lauf zur falschen Seite, tippen Sie −32. Die Grenze ist ±45°. Bei 0 gilt die Breite wieder zwischen den Außenseiten der Pfosten.
+Für {1} geben Sie 3000 als Breite und 1200 als letzte Seite ein und wählen die Drehrichtung. Prüfen Sie die 90°-Ecke in der Draufsicht. L und U haben kein Neigungsfeld.
+Für {1} geben Sie nacheinander 2000, 4000 und 2000 ein. Erster und letzter Wert sind die Seiten. Alle Maße sind Außenmaße.
+Das erste Beispiel ist waagerecht mit zwei Rechtsecken. Im zweiten treffen zwei geneigte Läufe auf ein waagerechtes Podest. Bei Neigung gelten die Längen von Achse zu Achse. Die Gehseite liegt rechts der Laufrichtung.
+R dreht 90° nach rechts, L nach links. @32 ist die Neigung und macht im Grundriss keine Ecke. Der Text beginnt und endet mit einer Länge. Jede Länge liegt zwischen 300 und 20000 mm. Fehlerhafter Text wird nicht übernommen, der letzte gültige Grundriss bleibt.
+Wählen Sie, wo der Pfosten befestigt wird. Beim Einbetonieren reicht er in den Beton, die Schnittlänge ändert sich. {6} erscheint nur bei langen Geländern mit Modulstoß.
+Wählen Sie das Handlaufprofil. {2} erscheint nur bei Rechteckprofilen, {3} nur bei verschiedenen Tiefen. Prüfen Sie die Innenkante von oben.
+Bei Grundrissen mit Ecken steht dieser Abschnitt unten in den Ausgaben. Er nennt für jede Ecke Endschnitt und Winkel. Die Tabelle gibt es als CSV, die Zeichnung als DXF.
+#well Geländer im Treppenauge über mehrere Geschosse
+Wählen Sie {1} als Grundriss. Das Erdgeschoss zählt mit: 3 ergibt zwei Geschossübergänge. Dieses Produkt liefert nur das Geländer. Für die Treppe nehmen Sie das Produkt Treppe.
+Geben Sie Steigung, Auftritt und Breite des Treppenauges ein. Beispiel: 175, 280 und 1000 mm. Tatsächliche Steigung, Winkel und Lauflänge stehen in der Infozeile.
+#aluminium Aluminiumgeländer und Blechfüllung
+Wählen Sie {1}. Die Listen enthalten nur Aluminiumprofile und die Modelle dieses Produkts. Die Grundrisse sind wie beim Stahlgeländer.
+Wählen Sie Montage von oben, an der Stirnseite, einbetoniert oder an der Wand. Stellen Sie Handlauf und Füllung ein. Prüfen Sie bei waagerechter Füllung die Richtung am Modell.
+{1} entfernt alle Stäbe und setzt ein Blech in voller Höhe ein. Für ein Blech nur unten lassen Sie das Feld leer und geben in {2} einen Wert über null ein. Danach wählen Sie das Muster. Passt das Blech nicht, rücken die Pfosten zusammen. Lesen Sie die Stückzahl neu.
+#glass Glasgeländer und Glasbestellung
+Wählen Sie {1}. Unter {2} legen Sie Bodenprofil, Punkthalter, Pfosten oder Stahlrahmen fest. Die Felder darunter ändern sich mit dem System.
+Wählen Sie das Bodenprofil, das Rohr der Pfosten oder beim Rahmen das Kastenprofil und das Wandende. Links und rechts gelten von vorn gesehen.
+Wählen Sie Glasart, Tönung und Handlauf. Ein Klick auf eine Scheibe zeigt Kennung, Maße und Randabstände.
+Wählen Sie zuerst den Untergrund der Verschraubung, dann Befestigung und Anker. Bestellen Sie nicht, solange eine Zeile auf eine Auswahl wartet.
+Mit der Expertenauswahl geben Sie Produktcode, Anker und Bohrungen selbst ein. Nehmen Sie die Werte aus dem Datenblatt des Herstellers. Mit eigenen Werten bleiben die Dokumente Entwurf.
+Lesen Sie in den Ausgaben Kennungen, Maße und Löcher. Löcher werden von der unteren linken Glasecke bemaßt. {3} liefert die Liste, {4} die Schneidzeichnung. Fehlt ein Lochdurchmesser, halten Sie die Bestellung zurück.
+#door Zweiflügelige Tür
+Wählen Sie {1} und lassen Sie unter {2} die Servicetür stehen. Breite und Höhe gelten außen an der Zarge, zum Beispiel 1800 × 2100 mm. Der lichte Durchgang ist kleiner. Klicken Sie auf die Zarge, um ihn zu lesen.
+Wählen Sie die Flügelzahl und den Anteil des Gangflügels. Die Öffnungsrichtung gilt von außen gesehen. Bei einem Flügel legt dieselbe Liste auch die Bandseite fest.
+Bei der Kastenzarge stehen Ansichtsbreite und Tiefe in den erweiterten Einstellungen. Beim Rohr mit Steg kommen diese Maße vom Profil. Prüfen Sie den Innenrahmen des Flügels gesondert.
+Wählen Sie die Füllung. Bei halber Verglasung geben Sie die Unterkante des Glases ein. Die Höhe des offenen Streifens oben steht in den erweiterten Einstellungen.
+Wählen Sie Griff, Schloss und Griffhöhe. Bewegen Sie den Flügel mit {4} und {5}. Prüfen Sie von oben, dass nichts anstößt.
+#gate Gartentor und Schiebetor
+Wählen Sie unter {1} das Gartentor oder das Schiebetor. Messen Sie den Durchgang zwischen den Innenseiten der Pfosten, zum Beispiel 3500 mm. Die Höhe reicht vom Boden bis zur Oberkante des Flügels, zum Beispiel 1700 mm.
+Pfostenprofil, Pfostenmontage, Flügelrahmen und die geschlossene Zone unten stehen in den erweiterten Einstellungen. Mit 0 entfällt die geschlossene Zone.
+Bei Stäben gilt der Abstand von Mitte zu Mitte. Bei Laserblech wählen Sie Muster und Bereich.
+{1} gibt es nur beim Schiebetor und ergänzt den Antrieb in der Liste. Mit dem Regler {2} bewegen Sie den Flügel. Bei zwei Flügeln hat jeder einen eigenen Regler.
+#storefront Schaufenster mit drei Feldern
+Wählen Sie {1}. Beispiel: 3200 × 2700 mm, 3 Felder mit Tür, Tür in der Mitte, lichte Breite 1000, Höhe 2100 mm. Gezählt wird von links nach rechts.
+Wählen Sie das Rahmenprofil. Ansicht und Tiefe geben Sie nur beim Kastenprofil von Hand ein.
+Bei {1} überlässt 0 die Resthöhe über der Tür dem Glas. Geben Sie dort ein Maß ein, wird die Türhöhe berechnet. Um die Tür selbst festzulegen, setzen Sie wieder 0.
+{1} teilt die Felder gleich auf. Für eigene Breiten wählen Sie {2}. Stimmt die Summe nicht, steht die Differenz da. Korrigieren Sie die Breiten.
+Die Pfeile verschieben einen Pfosten, die Summe der beiden Nachbarfelder bleibt gleich. Fügen Sie {3} hinzu und geben Sie die Höhe ein. Löschen oder verschieben Sie einen Riegel, der stört.
+Wählen Sie Bandseite und Öffnungsrichtung und öffnen Sie die Tür zur Probe. Ein Rahmen über 4000 mm wird in Transportmodule geteilt, die Zahl steht in der Infozeile.
+#window Fenster und Glastrennwand
+Wählen Sie {1}. Beispiel: 1600 × 1400 mm, 2 Felder. {2} gilt vom Boden bis zur Unterkante des Rahmens, zum Beispiel 900 mm.
+Die Flügel öffnen nach innen oder außen. Stellen Sie jedes Feld auf {3} oder auf eine Bandseite. Ist ein Flügel zu schmal, erscheint ein Hinweis. Machen Sie das Feld breiter.
+#fence Zaun auf dem Boden oder auf einer Mauer
+Wählen Sie {1}. Die Länge gilt zwischen den Achsen der Endpfosten, zum Beispiel 6000 mm. Die Höhe reicht vom Boden bis zur Oberkante des Obergurts, zum Beispiel 1500 mm.
+Geben Sie bei {1} zuerst Höhe und Dicke der Mauer ein, zum Beispiel 600 und 200 mm. Die Zaunhöhe gilt ab Mauerkrone.
+Auf dem Boden wird der Pfosten einbetoniert oder mit einer Platte befestigt. Auf der Mauer entfällt diese Auswahl. Lesen Sie nach einer Änderung des Abstands Pfosten- und Feldzahl neu.
+Geben Sie Pfostenprofil, Überstand über den Obergurt, Flachstahl der Gurte und Höhe des Untergurts ein.
+Geben Sie Stabprofil und größten Achsabstand ein. Im Schilfmuster ändert {4} die Anordnung. Die Stäbe sind verschieden lang. Nehmen Sie die Längen aus der Zuschnittliste.
+Jedes Feld kann fest oder beweglich sein. Probieren Sie die Flügel mit {4} und {5}.
+#mezzanine Zwischendecke und Randgeländer
+Wählen Sie {1}. Beispiel: 3000 × 2000 mm, Höhe bis zum Boden 2400 mm. Klicken Sie auf die Decke und eine Stütze, um deren Maße zu lesen.
+Wählen Sie Stützen oder Wandstreben als Tragsystem. Schließt keine Wand die hintere Kante, geben Sie das an. {4} erscheint nur bei Wandstreben.
+{3} setzt die Stützen im Abstand von 3 bis 5 m. {4} fügt eine hinzu. Der wirkliche Abstand steht bei {5}, unter 3 m kommt ein Hinweis.
+Bei 3000 mm Breite ergibt {2} vorn 2 Stützen mit 2600 mm Abstand. Mit {3} werden es 3 bei 1300 mm. Mit {4} kommt die hintere Reihe dazu, automatisch sind es dann 4 Stützen. Das ist keine statische Berechnung.
+Geben Sie die Profile von Haupt- und Nebenträger, den Abstand der Nebenträger sowie Art und Dicke des Belags ein.
+Schalten Sie vorderes und seitliches Geländer einzeln ein und geben Sie die Höhe ein. Der Reiter {4} nennt ungesicherte Kanten. Eine Stütze sichert keine Kante.
+#walk Treppenteile auswählen und Gehtest
+Die Zeile {1} über dem Modell zeigt nur vorhandene Abschnitte. Ein Klick auf den Namen zeigt dessen Maße, ein zweiter hebt die Auswahl auf.
+Das Kästchen neben dem Namen blendet den Abschnitt in 3D, Zuschnittliste und DXF aus. Mengen und Fertigungsunterlagen gelten immer für die ganze Treppe. Fehlen Zeilen, haken Sie alles wieder an.
+Sichtbar bei eingeschalteter Bemaßung. Wählen Sie die nötige Ebene: Lauflänge, Podesthöhe, Stützenachsen, Geländer, Neigung oder Bohrungen.
+{1} stellt eine Person ins Modell. Auf der Treppe gehen Sie mit {2} und {3}, am waagerechten Geländer mit {4} und {5}. Ziehen Sie {7} an die gewünschte Stelle.
+Ein Klick auf die Ergebniszeile öffnet die Prüfungen: Kopfhöhe, Teile im Weg, Trittfläche, durchgehender Handlauf. Hat die Fläche Lücken, blenden Sie zuerst versteckte Abschnitte ein. Der Test ist keine Festigkeitsrechnung.
+#pergola Pergola an der Wand
+Wählen Sie {1}, dann Typ und Dacheindeckung. Der freistehende Typ hat auch hintere Stützen. Bei einem fertigen System entfallen die Felder des Stahlrahmens.
+Beispiel: Breite 4000, Tiefe 3000, unter dem Träger 2500, Neigung 5°, Überstand vorn 150 mm. Die Tiefe gilt von der Wand bis zur Dachkante. Prüfen Sie das von der Seite.
+Die Stützenzahl kann automatisch bleiben. Die Profile stehen in den erweiterten Einstellungen. {5} erscheint nur bei Eindeckungen, die es brauchen.
+Wählen Sie Paneel- oder Glasdicke. Schalten Sie die Rinne ein und wählen Sie die Seite des Fallrohrs. Lesen Sie bei Polycarbonat die Hinweise zu Neigung und Plattenlänge.
+#roof Bewegliches Dach und seitliche Abschlüsse
+Geben Sie beim fertigen System Durchgangshöhe und Modulzahl ein. Ist ein Modul breiter als zulässig, erscheint ein Hinweis. {3} ändert die Spannweite der Lamellen.
+{1} und {2} zeigen die Endstellungen, {3} einen Winkel dazwischen. Ist der Winkel gesperrt, stellen Sie {4} auf 0 %. Stoffdächer zeigen {5} und {6}.
+Diese Felder erscheinen ab 2 Modulen. Jedes Modul kann einen eigenen Abschluss haben. Die hinteren Felder gibt es nur bei freistehenden Pergolen.
+Wählen Sie je Seite den Abschluss: Rollladen, Screen, Insektenschutz oder Glas. {5} und {6} teilen breite Öffnungen nach der Produktgrenze.
+{1} und {2} bewegen alle Abschlüsse. Mit den Reglern senken Sie eine Seite teilweise ab. Fehlt ein Regler, hat diese Seite kein bewegliches Produkt.
+Bewegen Sie die Lamellenläden mit {1} und {2}. Breitengrenze und Windklasse stehen in den erweiterten Einstellungen. Bei Guillotine-Glas wählen Sie auch das Glas.
+Haken Sie {1} an und wählen Sie die Leistung, falls angeboten. System und Menge stehen in der Infozeile.
+#custom Mein eigenes Lamellendach
+Wählen Sie {1} als Dach. Geben Sie Produktname, Stützen- und Rahmenmaße aus dem Herstellerblatt ein. Die Werte bleiben in diesem Browser, prüfen Sie sie beim nächsten Auftrag.
+Geben Sie Breite und Dicke der Lamelle, Anzahl je Modul und größte Drehung ein. Bei 0 wird die Anzahl aus der Breite berechnet.
+Geben Sie die größte zulässige Modulbreite, Tiefe und Durchgangshöhe ein. Wählen Sie den Platz der Zwischenstütze und der Stütze an der Wand.
+Wählen Sie beim Schiebeglas das Spiel, die Scheibenzahl und die Öffnung. Prüfen Sie die Scheibenzahl von vorn.
+#sheet Blech biegen und Abwicklung
+Wählen Sie {1} und die Form: T Streifen mit Lasche, L eine Biegung, U zwei Biegungen gleich gerichtet, Z zwei Biegungen entgegengesetzt.
+Beispiel T: Dicke 1, Anzahl 1, Streifen 150 × 20, Lasche 80 × 70 mm. Ohne Radius gilt der Werkzeugwert der App. Vergleichen Sie ihn mit Ihrem Werkzeug.
+Beispiel U: Biegelänge 200, Schenkel 40, 60 und 40 mm. 90° ist rechtwinklig. Prüfen Sie die Richtung am 3D-Teil. Schenkelmaße sind Außenmaße.
+Wählen Sie {1} und wechseln Sie zu {2}. Klicken Sie mit {3} den Umriss und schließen Sie ihn am ersten Punkt. {4} hält Linien waagerecht oder senkrecht. Sie können die Richtung zeigen und die Länge tippen.
+Zeigen Sie mit {1} beide Enden der Biegelinie auf den Kanten. Klicken Sie auf die Linie, um Winkel und Richtung zu ändern. {5} entfernt die gewählte Biegung.
+Im Text ist PL der Umriss und B eine Biegung. {3} liefert Maße, Abwicklung und Biegetabelle. {4} liefert den Schnittumriss der Abwicklung.
+#cut Zuschnittliste lesen
+Jede Zeile nennt Code, Teil, Profil, Schnittlänge und Stückzahl. Darunter steht der Einbauort. Der Code ist derselbe wie auf der Teilezeichnung in den Fertigungsunterlagen.
+Die Gesamtlänge steht in CSV und PDF: 800 mm × 3 Stück = 2400 mm. Haben Sie Treppenabschnitte ausgeblendet, steht „sichtbar / gesamt“. Die Zahl der zu kaufenden Stangen steht bei den Mengen.
+Schräge Enden und Löcher stehen unter der Zeile. „≠“ kennzeichnet ein gleich aussehendes Teil mit anderen Löchern oder anderer Form. Nicht verwechseln.
+Oben stehen Teile aus der Werkstatt, unten Kaufteile. In CSV und PDF steht das in der Spalte {3}.
+Die Hinweise erklären die Messung: lange Seite bei schrägen Enden, Breite × Länge × Dicke bei Blech. Schweißnähte, Schrauben und Anker stehen in {2}.
+Die Schaltflächen stehen über der Liste. {1} liefert die Tabelle, {2} eine Liste in A3 quer. Ist eine Schaltfläche grau, wird noch gerechnet. Laden Sie nach einer Maßänderung neu herunter.
+#pdf Wo lade ich das PDF herunter?
+In der kostenlosen Version stehen unter den Maßen zwei Schaltflächen: {2} für die Fertigungsunterlagen und {3} für die Zuschnittliste. Beide PDF tragen ein Wasserzeichen.
+Klicken Sie oben auf {1}. Sobald im geöffneten Abschnitt die Seitenzahl steht, klicken Sie auf {2}.
+Öffnen Sie rechts den Reiter {1}. {2} steht über der Liste.
+Klicken Sie oben auf {1} und geben Sie Kunde und Preise ein. {2} steht unten im Fenster.
+Tippen Sie auf dem Telefon unter dem Produktnamen auf {2}. Im geöffneten Abschnitt tippen Sie auf {3}.
+Wählen Sie das Produkt {1}. {2} oben führt zur Schaltfläche zum Herunterladen.
+#pack Fertigungsunterlagen und Pakete
+{1} oben öffnet den Abschnitt. Tragen Sie darunter Referenz, Kunde, Baustelle und Stand ein. Ändert sich ein Maß, ändern Sie auch den Stand.
+{2} enthält alles. {3} wählt die Zuschnittseiten, {4} die Bohrseiten.
+{1} liefert die Baugruppen, {2} die Montage vor Ort, {3} die Einkaufsliste. Sie können mehrere Pakete wählen.
+Bei den Teilegruppen kommt ✓ in die Datei, ○ nicht. {2} schaltet alle wieder ein. Die Datei erscheint in der Sprache der Liste {4}. Die Zahl auf der Schaltfläche zum Herunterladen ist die Seitenzahl.
+#modules Transport und Modulplan
+Bei Stahl- und Aluminiumgeländern in den Ausgaben. Lesen Sie Maße und Gewicht der Module, Stöße vor Ort, Montagefolge und Prüfungen.
+Geben Sie größte Länge, Breite, Höhe und Gewicht eines Moduls ein. Die Länge ist mit 3000 mm vorbelegt und schließt Eckschenkel ein.
+Geben Sie Innenmaße des Fahrzeugs und Ladeöffnung getrennt ein. Ohne Angaben wird das Fahrzeug nicht geprüft.
+Beim Tragen von Hand geben Sie Personenzahl und Last je Person ein, bei Kran oder Stapler die Tragkraft.
+Fügen Sie die Engstellen vor Ort der Reihe nach mit Maßen hinzu. Ein leerer Weg oder ein fehlendes Maß wird nicht geprüft.
+{1} liefert alle Modullisten in einer Datei. {2} neben einem Modul lädt dessen Zeichnung herunter.
+{1} heißt nicht bestanden. Für {2} ergänzen Sie die Wanddicken, für {3} den Weg. {4} prüft, ob Zeichnungen und Listen aus demselben Modell stammen.
+#export DXF-, STL- und Laserdateien
+DXF-Dateien sind in mm. Eine Draufsicht gibt es nur bei Treppe, Pergola, Schaufenster und Fenster. {3} liefert das Modell in 3D. Prüfen Sie im Zielprogramm ein bekanntes Maß.
+Öffnen Sie {1} unter dem Musterfeld. Wählen Sie eine DXF, die Sie verwenden dürfen, tippen Sie einen Code wie CIMS-3040 und klicken Sie auf {5}. Das Muster bleibt in diesem Browser. Offene Linien werden nicht übernommen.
+Die Laserdatei enthält nur die Schnittlinien des Blechs. Jede Position ist eine eigene Datei, Code und Stückzahl stehen im Dateinamen. Die Testversion erlaubt eine DXF pro Tag, deshalb kommt nur die erste Position.
+#takeoff Mengen und Zuschnittplan der Stangen
+Lesen Sie im Reiter {1} Nettogewicht, Beschichtungsfläche und Zahl der zu kaufenden Stangen. Der Eckradius von Hohlprofilen bleibt unberücksichtigt, das Gewicht liegt etwa 3 % über dem Katalog.
+Geben Sie unter {1} Ihre Stangenlänge und Ihren Sägeschnitt ein. 3000 + 3000 passt nicht in eine Stange von 6000 mm, für den Schnitt bleibt nichts übrig.
+Klicken Sie in der Tabelle auf ein Profil, um die Teile je Stange zu sehen. {3} ist das Reststück. Teile, die länger als die Stange sind, stehen gesondert. {4} liefert die Mengentabelle.
+#prices Lieferantenpreise
+Laden Sie unter {2} eine Datei oder fügen Sie aus Excel ein und klicken Sie auf {5}. Spalten: Profil, Preis, Einheit (Stange, m oder kg), Länge (mm). Die Zahl unlesbarer Zeilen wird angezeigt.
+Mit einem CSV- oder JSON-Link holt {2} die Preise von dort, sonst fragt die App nach einer Datei. Ist der Link nicht lesbar, bleiben die alten Preise. Achten Sie auf das Alter der Liste.
+Geben Sie kg-Preis für Material ohne Listenpreis, m²-Preis für die Oberfläche sowie Stunden und Stundensatz ein. Leere Felder zählen nicht. Glas, fertige Produkte und Verbindungsmittel sind nicht enthalten.
+#quote Kundenangebot mit Maßen
+Klicken Sie oben auf {1}. Geben Sie Kunde, Baustelle, Projekt, Referenz, Nummer und Gültigkeit ein. Für Blechbiegen und die zehn neuen Treppentypen gibt es kein Angebot.
+{1} erzeugt die Zeilen aus den Mengen und ersetzt Ihre Eingaben, klicken Sie deshalb zuerst darauf. Ergänzen Sie dann mit {2}. Das ✕ am Zeilenende löscht die Zeile.
+Geben Sie Menge 2 und Einzelpreis 125 ein. Bleibt {4} leer, werden 250 € berechnet. Ein eingetippter Betrag ersetzt die Berechnung.
+Wählen Sie den Steuersatz. {2} zeigt nur die Summe ohne Steuer. Schreiben Sie Lieferzeit und Zahlung in die Notizen.
+Es erscheinen nur Felder, die zum Produkt passen. Geben Sie Farben, Glas, Licht, Motor, Verpackung und Schlösser ein. Sie stehen auf dem Zeichnungsblatt.
+Laden Sie bis zu drei Profilbilder und benennen Sie sie. Sie erscheinen auf dem Zeichnungsblatt.
+Name, Kontakt und Logo Ihrer Firma sind nur mit Abo möglich. In der kostenlosen Version und im Test trägt das Angebot die Angaben von Ozerlabs.
+Wählen Sie mm oder cm für die Zeichnung und klicken Sie auf {2}. Fehlt ein Preis, lesen Sie den Hinweis neben der Schaltfläche. Das Angebot ist A3 quer und in der Sprache der App.
+#print Drucken und letzte Kontrolle
+Zuschnittliste und Angebot sind A3 quer (420 × 297 mm). Wählen Sie am Drucker A3.
+Bei den Fertigungsunterlagen wählen Sie das Papier. {2} setzt alle Seiten auf A4, {3} große Baugruppen auf A3.
+Drucken Sie mit 100 %. Messen Sie nicht mit dem Lineal in der Zeichnung, es gilt das geschriebene Maß. Vergleichen Sie die Stückzahlen mit der Liste am Bildschirm.
+#draw Die erste 2D-Zeichnung
+{1} öffnet den Zeichenbildschirm. {2} beginnt eine leere Zeichnung, {3} führt zu den Produkten zurück. Die Zeichnung bleibt automatisch in diesem Browser. Dieser Bildschirm erfordert ein Abo oder die Testversion.
+{1} (Strg+S) schreibt eine .cimsdraw.json-Datei mit änderbaren Maßen. {2} (Strg+O) öffnet diese Datei, eine DXF oder eine STEP. {3} macht in der exportierten Datei aus Maßen Linien und Text.
+Tippen Sie REC und Enter. Dann 0,0 und Enter, danach @200,100 und Enter. Es entsteht ein Rechteck von 200 × 100 mm. Rechtsklick gilt als Enter, Esc bricht ab.
+Verschieben Sie mit {1} oder der mittleren Taste, zoomen Sie mit dem Rad. Ein Doppelklick mit der mittleren Taste oder {2} zeigt die ganze Zeichnung.
+Tippen Sie Z und Enter. Für {1} zeigen Sie zwei Ecken, {2} führt zur ganzen Zeichnung zurück.
+#resize Maß in einer DXF- oder STEP-Datei ändern
+Speichern Sie in SolidWorks die Zeichnung als ASCII-DXF 1:1, Teil oder Baugruppe als STEP. SLDPRT, SLDASM und SLDDRW lassen sich nicht direkt öffnen.
+Wählen Sie die Datei mit {1}. Prüfen Sie bei DXF die Einheit und ein bekanntes Maß. Bei STEP wählen Sie Ansicht von vorn, oben oder rechts, nur sichtbare Kanten werden zur 2D-Zeichnung. {6} ersetzt die aktuelle Zeichnung, Strg+Z holt sie zurück.
+Bei mehreren Ansichten wählen Sie zuerst die gewünschte aus, sonst ändert sich die ganze Zeichnung. Klicken Sie auf {1}. Nehmen Sie das Gesamtmaß oder ein waagerechtes oder senkrechtes Maß als Bezug.
+Setzen Sie die orange Linie in eine Lücke. Von 2440 auf 2640 mm mit 5 Lücken wächst jede um 40 mm. Die Linie darf keinen Kreis schneiden. Prüfen Sie danach feste Texte.
+Wollen Sie Maße später ändern, sichern Sie mit {1} als .cimsdraw.json. In einer {2}-Datei sind Maße Linien und Text. Das 3D-Original ändert sich nicht.
+#entities Zeichnen, beschriften und bemaßen
+L zeichnet einzelne Linien, PL einen zusammenhängenden Linienzug. @100,0 geht 100 mm nach rechts, @100<30 geht 100 mm unter 30°. Sie können auch die Richtung zeigen und nur die Länge tippen. Enter beendet.
+Im Linienzug führt {1} zum ersten Punkt zurück, {2} nimmt den letzten Schritt weg. Für einen Kreis tippen Sie C, dann Mitte und Radius. Für den Durchmesser klicken Sie auf {4}: 20 mm Durchmesser sind 10 mm Radius.
+Zeigen Sie mit A Anfang, Zwischenpunkt und Ende des Bogens. Drei Punkte auf einer Geraden ergeben keinen Bogen. {2} beginnt an der Mitte. Mit T geben Sie Ort, Höhe, Winkel und Text ein.
+DLI schreibt den waagerechten oder senkrechten Abstand, DAL die wahre Länge einer schrägen Seite. Am Beispielrechteck müssen 200 und 100 stehen.
+DRA schreibt den Radius, DDI den Durchmesser. Ist der Text zu klein, erhöhen Sie {3} oder {4}. Prüfen Sie Maße, die ihren Bezug zum Objekt verloren haben.
+#modify Objekte bearbeiten
+M verschiebt, CO kopiert. Wählen Sie die Objekte, drücken Sie Enter und zeigen Sie Basispunkt und Ziel. Beim Kopieren können Sie weitere Ziele zeigen, Enter beendet.
+RO dreht die Auswahl um einen Basispunkt. SC skaliert: 2 verdoppelt, 0.5 halbiert.
+Geben Sie für MI die Spiegellinie mit zwei Punkten an. Auf die Frage nach dem Original löscht {2} die erste Form, {3} behält beide.
+Tippen Sie für O den Abstand und zeigen Sie Objekt und Seite. Mit TR klicken Sie auf das Stück, das weg soll. Eine geschlossene Form braucht mindestens zwei Schnittpunkte.
+E oder Entf löscht die Auswahl. Strg+Z nimmt zurück, Strg+Y wiederholt. Lässt sich ein Objekt nicht wählen, ist sein Layer gesperrt.
+Tippen Sie POL, dann 6, 0,0 und 100: ein Sechseck mit Ecken 100 mm von der Mitte. Mit AA klicken Sie eine geschlossene Form an und lesen Fläche und Umfang.
+Tippen Sie AR, dann ALL für alles und noch einmal Enter. Geben Sie 3 Spalten, 2 Reihen, 220 und 240 mm ein: 6 Objekte mit dem Original. AP ordnet um eine Mitte an, die Gesamtzahl enthält das Original. X zerlegt einen Linienzug.
+EX verlängert das angeklickte Linienende bis zur Grenze. F fragt nach dem Eckradius, CHA nach dem gleichen Abstand auf beiden Seiten. Klicken Sie jede Linie auf der Seite an, die bleibt.
+J verbindet Linien eines Layers, deren Enden sich berühren. DI zeigt Abstand, X- und Y-Differenz und Winkel zwischen zwei Punkten.
+#snap Fangen und Ausrichten
+F7 zeigt das Raster. F9 hält den Cursor auf dem Rasterschritt. F8 zeichnet nur waagerecht und senkrecht. Geht keine schräge Linie, schalten Sie F8 aus.
+F3 schaltet den Objektfang ein. Der Pfeil daneben legt fest, welche Punkte gefangen werden. Warten Sie vor dem Klick auf das Zeichen.
+{1} findet den Fußpunkt des Lots, {2} die vier Hauptpunkte eines Kreises, {3} den Berührpunkt, {4} den Punkt am nächsten zum Cursor.
+F10 hält den Cursor auf Vielfachen von 15, 30, 45 oder 90°. Warten Sie mit F11 kurz auf einem Fangpunkt und richten Sie sich dann waagerecht oder senkrecht aus.
+#holes Lochbilder und Koordinatentabelle
+Tippen Sie HOLE. Wählen Sie eine Schraube oder mit {3} einen eigenen Durchmesser. Zum Messen ab einer Ecke tippen Sie R, zeigen die Ecke und tippen @20,20.
+Geben Sie 2 Reihen, 3 Spalten, 60 und 40 mm ein, erste Mitte @20,20: sechs Löcher. Das Bild wächst nach rechts und oben, ein Minuswert kehrt die Richtung um.
+{2} ist der Durchmesser des Lochkreises, nicht des Lochs. Geben Sie Anzahl und ersten Winkel ein und zeigen Sie die Mitte.
+Geben Sie Anzahl und Randabstand ein und wählen Sie die Linie. Die Löcher beginnen an beiden Enden gleich weit innen. Ist die Linie zu kurz, werden keine gesetzt.
+{1} legt die Ecke fest, ab der gemessen wird. {2} zeigt die Nummern, {3} schreibt X- und Y-Maße, {4} lädt die Tabelle herunter.
+#layers Layer, Profile und 3D
+Tippen Sie den Namen des neuen Layers und klicken Sie auf {3}. Ein Klick auf den Namen macht ihn aktuell, ein Doppelklick benennt ihn um. Neue Linien kommen auf den aktuellen Layer, Maße auf den Maßlayer.
+Das Auge blendet den Layer aus, das Schloss sperrt ihn. Löschen geht nur bei leeren Layern. Über die Liste {4} verschieben Sie ein gewähltes Objekt.
+Wählen Sie Ebene und Höhe des Layers. Ohne Profil wird eine geschlossene Form zum Blech mit der Dicke {6}, eine Form darin zum Loch.
+Auf einem Layer mit Profil ist jede Linie die Achse eines Stabs. Wählen Sie den Querschnitt und drehen Sie ihn mit {7}. Bögen und Kreise gelten als gebogene Stäbe.
+{1} zeigt die Zeichnung als Körper, ziehen Sie zum Drehen. Erscheint nichts, schließen Sie die Form oder geben dem Layer ein Profil.
+{2} ist die lange Seite, {3} die Mittellinie. Winkel gelten zur Achse: 90° ist gerade, 45° ein Gehrungsschnitt. Schweiß- und Sägezugabe sind nicht enthalten.
+Geben Sie jedem Layer eine Aufgabe: {2} wird geschnitten, {3} nur markiert, {4} bleibt weg. Texte und Maße kommen nie in die Laserdatei. Bei offenen Linien verbinden Sie die Enden.
+#licence Testversion, Abo und Lizenzcode
+Die Schaltfläche oben zeigt Ihren Stand. Kostenlose Version und Test erlauben pro Tag und Google-Konto 1 DXF, 1 PDF, 1 Zuschnittliste und 1 Angebot. CSV und PDF der Zuschnittliste zählen zusammen. Neu gezählt wird um Mitternacht Pariser Zeit. Im Abo gibt es keine Grenze.
+Der Test dauert 14 Tage, ohne Karte, einmal je Konto. Er öffnet alle Produkte, das Speichern und das CAD-Zeichnen und entfernt das Wasserzeichen. Die Tagesgrenze gilt weiter.
+Lesen Sie Preis und Laufzeit. Bezahlt wird auf einer Stripe-Seite, das Abo startet bei der Rückkehr von selbst. Kündigen können Sie jederzeit.
+Fügen Sie den Code auf einem anderen Computer in {1} ein und klicken Sie auf {2}. Im Abo kopieren Sie Ihren Code mit {3}. Bewahren Sie ihn auf.
+Karte, Rechnungen und Kündigung verwalten Sie über diese Schaltfläche bei Stripe. Ihre Projekte werden beim Aboende nicht gelöscht.
+Wurde die Zahlung nicht bestätigt, zahlen Sie nicht erneut, klicken Sie auf {1}. Ohne Internet öffnet sich nur eine bezahlte Lizenz, die in diesem Browser schon geprüft wurde.
+#help Problem melden und Grenzen der Prüfung
+Klicken Sie auf {1}, dann auf {2}. Dort steht, was beim Produkt geprüft wird. Tragfähigkeit, Schweißnähte und Anker werden bei keinem Produkt berechnet.
+{3} öffnet eine E-Mail mit Version und Dokumentcode im Betreff. Ergänzen Sie Maße, Ihre Schritte und den Hinweistext. Adresse: contact@ozerlabs.com.
+#display 3D-Ansicht langsam oder Boden schwarz
+Speichern Sie zuerst. In der kostenlosen Version beginnen die Maße nach dem Neuladen der Seite von vorn.
+Schließen Sie andere aufwendige Programme. Schalten Sie {2} und {3} aus und drehen Sie das Modell erneut.
+Bleibt das Problem, laden Sie die Seite neu und öffnen Ihr Projekt. Hilft das nicht, melden Sie es und verdecken Sie Kundendaten auf dem Bild.

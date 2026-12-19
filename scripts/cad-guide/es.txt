@@ -1,0 +1,275 @@
+i: Guía de uso de Ozerlabs CAD | Buscar en la guía | Poste, escalera, DXF… | Contenido | Sin resultados. Pruebe una palabra más corta. | Copiar enlace | Copiado | Ampliar imagen | Cerrar | Borrar búsqueda | Resultados | Abrir CAD | Idioma | Pasos hechos | Quitar marcas | Capítulo anterior | Capítulo siguiente | Busque un producto o un botón y marque los pasos hechos. Los nombres entre comillas son los mismos que ve en pantalla. | Las medidas de ejemplo sirven para practicar. Antes de fabricar, compruebe las medidas en obra, los datos del fabricante y la revisión del documento. | Algunos botones de este capítulo siguen en inglés en la aplicación. La guía los escribe como aparecen en pantalla.
+g: Inicio y pantalla | Preguntas frecuentes | Barandillas y vidrio | Puertas, ventanas y vallas | Estructuras, movimiento y chapa | Taller, compras y cliente | Dibujo CAD libre | Licencia y ayuda | Problemas de imagen
+#start Cree su primer proyecto paso a paso
+La aplicación se abre con una cuenta de Google. La sesión sigue abierta aunque cierre el navegador. En el menú {2} puede cambiar de cuenta o salir. Si hay trabajo sin guardar, la aplicación pregunta antes.
+La versión gratuita solo incluye la barandilla de balcón, donde cambia el ancho y la altura. Para los demás productos, guardar y dibujar en CAD, pulse {3} o suscríbase.
+Pulse el nombre del producto arriba. En {2} elija {3}. Un clic fuera o Esc cierra el menú.
+{1} le lleva a la primera casilla de medida. Con planta recta escriba 2400 y pulse Intro. Todas las medidas van en mm: 2,4 metros se escriben 2400. Un valor no válido se rechaza y el motivo aparece debajo.
+El botón de estado de arriba abre la pestaña {1}. Lea los avisos y corríjalos. Los botones de descarga están en la pestaña {2}.
+La pestaña {1} da longitudes y cantidades. La pestaña {2} da las barras que hay que comprar y el coste. Para el documento del cliente pulse {3}.
+La lista de idiomas de arriba cambia la pantalla y los documentos: PDF, CSV y DXF salen en el idioma elegido en ese momento. No hay un ajuste aparte para los documentos.
+#mobile ¿Dónde están los botones en el teléfono?
+Toque el nombre del producto bajo el modelo y elija en la lista. {2} está arriba del todo y el plegado de chapa abajo. {3} amplía el modelo.
+Bajo el nombre del producto están el estado, {2} y {1}. Guardar, abrir y deshacer están en {3}.
+En el ordenador son las pestañas del panel derecho. Con las flechas izquierda y derecha pasa de una a otra. En el teléfono las mismas secciones van seguidas bajo las medidas: desplácese hacia abajo.
+#project Guardar, abrir y deshacer
+Pulse {1}. {2} (Ctrl+S) guarda el trabajo en un archivo .cims.json, {3} (Ctrl+O) lo vuelve a abrir. Guardar y abrir exigen suscripción o la prueba. Si al abrir un valor se cambió por el predeterminado, la aplicación lo avisa. Revise esos campos.
+La lista {1} queda solo en este navegador. {2} añade una entrada, {3} sobrescribe el trabajo abierto. Para seguir en otro dispositivo, guarde en un archivo.
+{1} quita la entrada tras confirmar. {2} borra todas las medidas de este producto. Guarde antes en un archivo.
+{1} deshace el último cambio, {2} lo repite. Una flecha gris indica que no quedan pasos en ese sentido.
+#settings Cambiar medidas, modelo y color
+Los campos que se cambian poco están en {1}. {3} abre todos los modelos, {4} cierra la lista. Algunos campos solo aparecen tras la elección correspondiente.
+Pulse una imagen para ampliarla, {1} aplica el modelo. Un modelo cambia varias medidas: léalas de nuevo después.
+Pulse {1}. En la línea {2} escriba la orden en inglés “width 2200” y pulse {3}. Al lado aparece el valor aplicado. El plegado y el dibujo CAD tienen sus propias órdenes.
+Elija primero el tipo de perfil y la medida exterior, luego {6}. Ejemplo: tubo 40×20, pared 2 mm. Compruebe en el modelo hacia dónde queda un perfil rectangular.
+Elija un color listo o abra {2}. {3} quita el filtro. Escriba 7016 o #383d42 en la casilla del código y pulse {4}. El color de pantalla no es idéntico a la carta.
+Los peldaños y el panel sándwich de la pérgola tienen su propio color. Estos campos solo existen en esos productos.
+#view Girar el modelo y medir entre dos puntos
+En {1} arrastre para girar y use la rueda o dos dedos para acercar. Con las vistas fijas revise por separado el alzado, la planta y el lateral.
+{1} o un doble clic muestra todo el modelo. {2} lo amplía, {3} vuelve. Si la vista no carga, pulse {4}.
+{1} muestra las cotas, {2} los cordones de soldadura. {3} oculta las aristas y la cuadrícula del suelo. Pulse un lado o una pieza para ver sus medidas.
+Pulse {1} y después dos puntos. Marcas: □ esquina, △ punto medio, ⧖ sobre la arista, × cara. Esc borra la medición. Al terminar, desactive el botón.
+#stairs ¿Cómo hago una escalera?
+En el menú de productos elija {3} en {2}. Si solo necesita una barandilla inclinada, ponga un ángulo de pendiente en la barandilla de balcón.
+Pulse una de las imágenes de {1}. {2} y {3} dan todos los documentos. Los límites de los otros diez tipos están en el capítulo siguiente.
+Escriba la altura de suelo acabado a suelo acabado y la contrahuella máxima permitida. Ejemplo: 3432 mm y 156 mm dan 22 contrahuellas. La contrahuella es la altura vertical de un peldaño.
+Escriba la huella y el ancho libre entre las dos zancas. En el ejemplo, 280 y 1500 mm. Lea la contrahuella real en la línea de información.
+En el tipo en U elija el giro tal como se ve al subir el tramo inferior. Con 11 contrahuellas abajo quedan 11 de 22 arriba. El tramo inferior mide entonces 10 peldaños × 280 = 2800 mm en planta.
+Escriba el fondo del rellano y la separación entre tramos. En el ejemplo, 1450 y 130 mm. El perfil de la barandilla puede cambiar la separación mínima.
+Si arriba hay una plataforma, marque {1} y escriba fondo y ancho. {4} es el lado abierto, delante de la puerta. Compruébelo en la vista superior.
+Escriba la altura de la chapa de zanca, el grosor del peldaño y el perfil de la columna portante. Este perfil no cambia los postes de la barandilla.
+Escriba la altura de la barandilla, el perfil de los postes, su separación máxima y el hueco máximo entre barrotes.
+Resuelva los avisos y compare las filas de {2} con el modelo. Después pulse {3} y descargue el paquete {4}.
+#plans Los 12 tipos de escalera y sus documentos
+En {1} hay 12 imágenes. Al pulsar una, las medidas se rehacen para ese tipo. Guarde su trabajo antes de cambiar.
+Estos dos tipos dan lista de corte, mediciones, dossier de fabricación, presupuesto, DXF y STL.
+Estos cuatro tipos dan lista de corte, mediciones, DXF y STL. Dossier de fabricación y presupuesto: TODAVÍA NO DISPONIBLES.
+Estos seis tipos dan solo DXF y STL. Dossier de fabricación, presupuesto, lista de corte y mediciones: TODAVÍA NO DISPONIBLES. Las longitudes curvas de la pantalla se miden en el eje, sin margen de curvado ni cortes de extremo. No corte material con ellas.
+{3} y {4} son solo vistas previas 3D. Al elegirlas se cierran los documentos de fabricación. Para obtenerlos elija {2}.
+Estos campos aparecen según el tipo. La aplicación calcula el campo que está a 0. Tras un cambio, lea otra vez los avisos de norma y la altura de la zanca.
+Los diez tipos llevan el aviso {2}: no fabrique hasta verificar uniones y resistencia. Una parte oculta en la línea {1} no entra en el DXF ni en el STL. La prueba de paso no existe en estos tipos.
+Aquí se reparten las chapas de borde y las placas de los rellanos en chapas de almacén. Escriba formato, margen y separación, y tome el DXF o {6}. Si pone borrador de control, no lo mande a cortar.
+#posts ¿Dónde están los postes de la barandilla de balcón?
+Elija {1} en el menú de productos. Con {2} escribe el ancho.
+{1} le lleva a la lista de perfiles de poste. Elija tubo, pletina o redondo. En el ordenador, pulsar un poste del modelo abre la misma lista.
+En los tubos escriba en {1} el espesor real del perfil que va a usar. La pletina maciza no tiene este campo. El pasamanos es el agarre superior y el barrote es la barra fina entre dos postes.
+Se escribe la separación máxima, no el número de postes: la aplicación los reparte. Pruebe 3000 mm de largo y 1200 mm de separación y mire de frente. {2} solo afecta a los barrotes.
+Revise el perfil y la cantidad en la fila de postes. 40×20 y 20×40 son dos posiciones distintas. Si el perfil no está en la lista, no use uno parecido.
+Un proyecto antiguo puede mostrar en {1} un perfil que ya no se ofrece. Copie el archivo antes de cambiar. En la escalera use {2}, en la barandilla de vidrio {3}.
+#ferforje ¿Cómo elijo barrotes y adornos de forja?
+En barandillas elija {1} y aplique un modelo. En {3} indique losa o muro. Lea de nuevo los perfiles tras cambiar de modelo.
+Con {1} ajusta el perfil y la separación máxima. El resultado está en la fila de postes de la lista de corte.
+Elija el barrote decorativo y los adornos por m². En un proyecto antiguo, {2} conserva el número anterior. Revise el reparto de frente.
+{3} pone la bola en los postes de extremo y esquina, {2} la quita.
+Elija por separado el adorno entre dos barrotes, la cantidad por vano y el friso bajo el larguero superior. Si sale un aviso de hueco, cambie el adorno.
+Modelos listos: tramo inclinado, volutas en S con friso, barrotes ondulados, voluta grande en S y barrotes de jarrón sobre muro. Después escriba su pendiente y las medidas de su muro.
+#missing ¿Falta una medida o una pieza?
+Abra la pestaña {1}. Lea primero lo que hay que corregir y luego los datos que faltan. Al pulsar una fila va al campo. Sin modelo válido, las salidas están cerradas.
+Esta sección solo aparece si hace falta un espesor. Pulse un valor fabricado; otro clic lo quita. Un campo vacío usa el valor estándar en gris. Si muestra un signo de interrogación, escríbalo usted.
+Las piezas para cortar y los artículos para comprar van en tablas separadas. Tornillos, anclajes y soldaduras no están en esta lista corta, sino en el dossier de fabricación.
+{1} nombra el vidrio, los productos acabados y los herrajes fuera del cálculo. Léalos en el paquete {3} de {2} y añádalos usted al presupuesto. El programa no lleva el almacén.
+Abra y lea la lista de controles superados. En {2}, la línea {3} dice lo que queda fuera: resistencia, soldaduras y anclajes. Haga aprobar el trabajo por un técnico antes de fabricar.
+#slope ¿Cómo hago una barandilla inclinada o con esquina?
+Elija primero la planta. Recta para un tramo que sube, L o U para una barandilla horizontal con esquinas, planta libre para unir tramos distintos.
+Con {1} escriba 32 en {2}. El campo de ancho pasa a ser {3}. Escriba ahí la longitud horizontal, por ejemplo 3000. No ponga la longitud inclinada del pasamanos: la calcula la aplicación.
+Mire de frente. Si sube hacia el lado contrario, escriba −32. El límite es ±45°. Con 0, el ancho vuelve a ser entre caras exteriores de los postes.
+Para {1} ponga 3000 de ancho y 1200 en el último lado, y elija el giro. Compruebe la esquina de 90° desde arriba. Las plantas L y U no tienen campo de pendiente.
+Para {1} ponga por orden 2000, 4000 y 2000. El primer y el último valor son los lados. Todas las medidas son exteriores.
+El primer ejemplo es horizontal con dos giros a la derecha. En el segundo, dos tramos inclinados se unen a un rellano. Con pendiente, las longitudes van de eje a eje. El lado de paso queda a la derecha del avance.
+R gira 90° a la derecha y L a la izquierda. @32 es la pendiente y no hace esquina en planta. Se empieza y se termina con una longitud. Cada longitud va de 300 a 20000 mm. Un texto erróneo no se aplica y queda la última planta válida.
+Elija dónde se fija el poste. Empotrado entra en el hormigón y cambia su longitud de corte. {6} solo aparece en barandillas largas con unión de módulos.
+Elija el perfil del pasamanos. {2} solo aparece en perfiles rectangulares y {3} solo si las profundidades son distintas. Revise el borde interior desde arriba.
+En plantas con esquinas esta sección está al final de las salidas. Da el corte y el ángulo de cada esquina. Tome la tabla en CSV y el dibujo en DXF.
+#well Barandilla del hueco de escalera en varias plantas
+Elija {1} como planta. La planta baja cuenta: 3 da dos pasos de planta. Este producto solo da la barandilla. Para la escalera use el producto escalera.
+Escriba contrahuella, huella y ancho del hueco. Ejemplo: 175, 280 y 1000 mm. La contrahuella real, el ángulo y el largo del tramo están en la línea de información.
+#aluminium Barandilla de aluminio y relleno de chapa
+Elija {1}. Las listas solo tienen perfiles de aluminio y los modelos de este producto. Las plantas son como en la barandilla de acero.
+Elija montaje sobre losa, en el canto, empotrado o en pared. Ajuste pasamanos y relleno. Con relleno horizontal, revise la dirección en el modelo.
+{1} quita todos los barrotes y pone una chapa a toda altura. Para chapa solo abajo, deje la casilla vacía y escriba un valor en {2}. Luego elija el dibujo. Si la chapa no cabe, los postes pueden acercarse: lea otra vez la cantidad.
+#glass Barandilla de vidrio y pedido de vidrio
+Elija {1}. En {2} indique perfil inferior, fijación puntual, postes o marco de acero. Los campos de debajo cambian con el sistema.
+Elija el perfil inferior, el tubo de los postes o, en el marco, el tubo y el extremo contra la pared. Izquierda y derecha se leen de frente.
+Elija vidrio, tono y pasamanos. Pulse un vidrio del modelo para ver código, medidas y holguras.
+Elija primero el soporte donde se atornilla, después la fijación y el anclaje. No haga el pedido mientras una línea espere elección.
+Con la opción experta escribe usted el código, el anclaje y los taladros. Tome los valores de la ficha del fabricante. Con valores a mano los documentos quedan en borrador.
+En las salidas lea códigos, medidas y taladros. Los taladros se acotan desde la esquina inferior izquierda del vidrio. {3} da la lista, {4} el dibujo de corte. Si falta un diámetro, pare el pedido.
+#door Puerta de dos hojas
+Elija {1} y deje la puerta de servicio en {2}. Ancho y alto son por fuera del marco, por ejemplo 1800 × 2100 mm. El paso libre es menor: pulse el marco para leerlo.
+Elija el número de hojas y la parte de la hoja principal. El sentido de apertura se mira desde fuera. Con una hoja, la misma lista fija el lado de las bisagras.
+En marco de tubo, la cara vista y la profundidad están en los ajustes avanzados. En tubo con aleta esas medidas vienen del perfil. Revise aparte el marco interior de la hoja.
+Elija el relleno. Con medio vidrio escriba el nivel inferior del vidrio. La altura de la banda abierta superior está en los ajustes avanzados.
+Elija manilla, cerradura y altura. Mueva la hoja con {4} y {5}. Mire desde arriba que nada choque.
+#gate Puerta de jardín y puerta corredera
+En {1} elija la puerta de jardín o la corredera. Mida el paso entre las caras interiores de los postes, por ejemplo 3500 mm. La altura va del suelo al borde superior de la hoja, por ejemplo 1700 mm.
+Perfil y montaje de los postes, marco de la hoja y zona ciega inferior están en los ajustes avanzados. Ponga 0 si no quiere zona ciega.
+Con barrotes la separación va de eje a eje. Con chapa láser elija el dibujo y la zona.
+{1} solo aparece en la corredera y añade el motor a la lista. El control {2} mueve la hoja. Con dos hojas cada una tiene su control.
+#storefront Escaparate de tres vanos
+Elija {1}. Ejemplo: 3200 × 2700 mm, 3 vanos con la puerta, puerta en el centro, ancho libre 1000, alto 2100 mm. Los vanos se cuentan de izquierda a derecha.
+Elija el perfil del bastidor. La cara y la profundidad solo se escriben a mano con tubo.
+En {1}, 0 deja al vidrio la altura que sobra sobre la puerta. Si escribe un valor, se calcula la altura de la puerta. Para fijar usted la puerta, vuelva a 0.
+{1} reparte los vanos por igual. Para anchos propios elija {2}. Si la suma no cuadra, aparece la diferencia: corrija los anchos.
+Las flechas mueven un montante sin cambiar la suma de los dos vanos vecinos. Añada {3} y escriba su nivel. Borre o mueva un travesaño que estorbe.
+Elija lado de bisagras y apertura, y abra la puerta para probar. Un bastidor de más de 4000 mm se divide en módulos de transporte; su número está en la línea de información.
+#window Ventana y mampara
+Elija {1}. Ejemplo: 1600 × 1400 mm, 2 vanos. {2} va del suelo a la parte inferior del marco, por ejemplo 900 mm.
+Las hojas abren hacia dentro o hacia fuera. Ponga cada vano en {3} o con bisagras. Si una hoja es muy estrecha sale un aviso: ensanche el vano.
+#fence Valla en el suelo o sobre muro
+Elija {1}. El largo va entre ejes de los postes extremos, por ejemplo 6000 mm. La altura va del suelo a la parte superior del larguero, por ejemplo 1500 mm.
+En {1} escriba primero la altura y el grosor del muro, por ejemplo 600 y 200 mm. La altura de la valla se mide desde la coronación.
+En el suelo el poste se empotra o se fija con placa. Sobre muro no hay esa elección. Al cambiar la separación, lea otra vez postes y vanos.
+Escriba el perfil del poste, lo que sobresale, la pletina de los largueros y el nivel del larguero inferior.
+Escriba el perfil y la separación máxima entre ejes de los barrotes. En el diseño de cañas, {4} cambia la colocación. Los barrotes tienen largos distintos: tómelos de la lista de corte.
+Cada vano puede ser fijo o practicable. Pruebe las hojas con {4} y {5}.
+#mezzanine Entreplanta y barandilla de borde
+Elija {1}. Ejemplo: 3000 × 2000 mm, altura al suelo 2400 mm. Pulse el piso y una columna para leer sus medidas.
+Elija columnas o tornapuntas a la pared. Si ningún muro cierra el borde trasero, indíquelo. {4} solo aparece con tornapuntas.
+{3} separa las columnas de 3 a 5 m. {4} añade una. La separación real está junto a {5}, con aviso por debajo de 3 m.
+Con 3000 mm de ancho, {2} da 2 columnas delante a 2600 mm. Con {3} son 3, a 1300 mm. Con {4} se suma la fila trasera: 4 columnas en automático. No es un cálculo de cargas.
+Escriba los perfiles de vigas y viguetas, la separación de viguetas y el tipo y grosor del piso.
+Active por separado las barandillas delantera y laterales y escriba la altura. La pestaña {4} nombra los bordes sin protección. Una columna no protege un borde.
+#walk Elegir partes de la escalera y prueba de paso
+La línea {1} sobre el modelo solo muestra partes que existen. Pulse un nombre para ver sus medidas y otra vez para soltarlo.
+La casilla junto al nombre oculta la parte en 3D, en la lista de corte y en el DXF. Las mediciones y el dossier cubren siempre toda la escalera. Si faltan filas, marque todo.
+Se ve con las cotas activadas. Active la capa que necesite: largo del tramo, nivel del rellano, ejes de columnas, barandilla, pendiente o taladros.
+{1} pone una persona en el modelo. En la escalera camine con {2} y {3}, en una barandilla horizontal con {4} y {5}. Arrastre {7} para llevarla al punto deseado.
+Pulse la línea del resultado para abrir los controles: altura libre, piezas en el paso, superficie pisable, pasamanos continuo. Si la superficie se corta, muestre antes las partes ocultas. No es un cálculo de resistencia.
+#pergola Pérgola adosada
+Elija {1}, el tipo y la cubierta. El tipo independiente tiene también columnas traseras. Con un sistema comercial desaparecen los campos de la estructura de acero.
+Ejemplo: ancho 4000, fondo 3000, bajo viga 2500, pendiente 5°, voladizo delantero 150 mm. El fondo va del muro al borde del techo. Revíselo de lado.
+El número de columnas puede quedar automático. Los perfiles están en los ajustes avanzados. {5} solo aparece en cubiertas que lo necesitan.
+Elija el grosor del panel o del vidrio. Active el canalón y el lado de la bajante. Con policarbonato lea los avisos de pendiente y largo de placa.
+#roof Techo móvil y cierres laterales
+En un sistema comercial escriba la altura de paso y el número de módulos. Sale un aviso si un módulo supera el límite del producto. {3} cambia la luz de las lamas.
+{1} y {2} muestran las posiciones finales, {3} un ángulo intermedio. Si el ángulo está bloqueado, ponga {4} a 0 %. Un techo de tela muestra {5} y {6}.
+Estos campos aparecen desde 2 módulos. Cada módulo puede tener su cierre. Los campos traseros solo existen en la pérgola independiente.
+Elija el cierre de cada lado: persiana, estor, mosquitera o vidrio. {5} y {6} dividen un hueco ancho según el límite del producto.
+{1} y {2} mueven todos los cierres. Con los controles baja un solo lado en parte. Sin control, ese lado no tiene producto móvil.
+Mueva las lamas con {1} y {2}. El límite de ancho y la clase de viento están en los ajustes avanzados. En el vidrio guillotina elija también el vidrio.
+Marque {1} y elija la potencia si se ofrece. El sistema y la cantidad están en la línea de información.
+#custom Mi propio sistema de lamas
+Elija {1} como cubierta. Escriba el nombre del producto y las medidas de columna y marco de la ficha del fabricante. Los valores quedan en este navegador: revíselos en el siguiente trabajo.
+Escriba ancho y grosor de lama, cantidad por módulo y giro máximo. Con 0, la cantidad se calcula por el ancho.
+Escriba el ancho de módulo, el fondo y el paso máximos del producto. Elija dónde va la columna intermedia y la del lado del muro.
+En el vidrio corredero elija holgura, número de paneles y apertura. Revise los paneles de frente.
+#sheet Plegado de chapa y desarrollo
+Elija {1} y la forma: T tira con pestaña, L un pliegue, U dos pliegues hacia el mismo lado, Z dos pliegues opuestos.
+Ejemplo T: espesor 1, cantidad 1, tira 150 × 20, pestaña 80 × 70 mm. Sin radio se usa la referencia de la herramienta. Compárela con su herramienta.
+Ejemplo U: largo de pliegue 200, alas 40, 60 y 40 mm. 90° es a escuadra. Revise la dirección en la pieza 3D. Las alas son medidas exteriores.
+Elija {1} y pase a {2}. Con {3} marque el contorno y ciérrelo en el primer punto. {4} mantiene las líneas horizontales o verticales. Puede señalar la dirección y escribir el largo.
+Con {1} marque los dos extremos del pliegue en los bordes. Pulse la línea para cambiar ángulo y dirección. {5} quita el pliegue elegido.
+En el texto, PL es el contorno y B un pliegue. {3} da medidas, desarrollo y tabla de pliegues. {4} da el contorno de corte del desarrollo.
+#cut Leer la lista de corte
+Cada fila da código, pieza, perfil, longitud de corte y cantidad. Debajo está la ubicación. El código es el mismo del plano de pieza en el dossier de fabricación.
+La longitud total está en el CSV y el PDF: 800 mm × 3 piezas = 2400 mm. Si ocultó partes de la escalera, la cantidad pone “visible / total”. Las barras que hay que comprar están en las mediciones.
+Los cortes en ángulo y los taladros van debajo de la fila. “≠” señala una pieza que parece igual pero tiene otros taladros u otra forma. No las mezcle.
+Arriba van las piezas del taller y abajo las compras. En el CSV y el PDF lo dice la columna {3}.
+Las notas explican la medida: lado largo en cortes inclinados, ancho × largo × grosor en chapa. Soldaduras, tornillos y anclajes están en {2}.
+Los botones están sobre la lista. {1} da la tabla, {2} una lista A3 horizontal. Un botón gris significa que aún se calcula. Descargue otra vez tras cambiar una medida.
+#pdf ¿Dónde descargo el PDF?
+En la versión gratuita hay dos botones bajo las medidas: {2} para el dossier de fabricación y {3} para la lista de corte. Los dos PDF llevan marca de agua.
+Pulse {1} arriba. Cuando aparezca el número de páginas en la sección abierta, pulse {2}.
+Abra la pestaña {1} a la derecha. {2} está sobre la lista.
+Pulse {1} arriba y escriba cliente y precios. {2} está al pie de la ventana.
+En el teléfono toque {2} bajo el nombre del producto. En la sección abierta toque {3}.
+Elija el producto {1}. {2} arriba le lleva al botón de descarga.
+#pack Dossier de fabricación y paquetes
+{1} arriba abre la sección. Escriba debajo referencia, cliente, obra y revisión. Si cambia una medida, cambie también la revisión.
+{2} lo contiene todo. {3} elige las hojas de corte, {4} las de taladrado.
+{1} da los subconjuntos, {2} el montaje en obra, {3} la lista de compras. Puede elegir varios paquetes.
+En los grupos de piezas, ✓ entra en el archivo y ○ no. {2} los activa todos. El archivo sale en el idioma de la lista {4}. El número del botón de descarga son las páginas.
+#modules Transporte y plano de módulos
+En las salidas de las barandillas de acero y aluminio. Lea medidas y peso de los módulos, uniones en obra, orden de montaje y controles.
+Escriba largo, ancho, alto y peso máximos de un módulo. El largo inicial es 3000 mm e incluye los retornos de esquina.
+Escriba por separado las medidas interiores del vehículo y su hueco de carga. Si lo deja vacío, no se comprueba.
+Para llevarlo a mano escriba personas y carga por persona; con grúa o carretilla, la capacidad.
+Añada los pasos de la obra en orden y con sus medidas. Un recorrido vacío o una medida que falta no se comprueba.
+{1} da todas las listas de módulos en un archivo. {2} junto a un módulo descarga su dibujo.
+{1} no significa superado. Para {2} complete los espesores, para {3} el recorrido. {4} comprueba que dibujos y listas salen del mismo modelo.
+#export Archivos DXF, STL y láser
+Los DXF van en mm. La planta solo existe en escalera, pérgola, escaparate y ventana. {3} da el modelo en 3D. Compruebe una medida conocida en el programa que lo abra.
+Abra {1} bajo el campo del dibujo. Elija un DXF que pueda usar, escriba un código como CIMS-3040 y pulse {5}. El dibujo queda en este navegador. Las líneas abiertas no se importan.
+El archivo láser solo lleva las líneas de corte de la chapa. Cada posición es un archivo con su código y cantidad en el nombre. La prueba permite un DXF al día: solo baja la primera posición.
+#takeoff Mediciones y plan de corte de barras
+En la pestaña {1} lea el peso neto, la superficie que tratar y las barras que comprar. No se cuenta el radio de esquina de los tubos: el peso sale un 3 % por encima del catálogo.
+En {1} escriba su largo de barra y su corte de sierra. 3000 + 3000 no sale de una barra de 6000 mm: no queda sitio para el corte.
+Pulse un perfil de la tabla para ver qué piezas salen de cada barra. {3} es el resto. Las piezas más largas que la barra van aparte. {4} da la tabla de mediciones.
+#prices Precios del proveedor
+En {2} cargue un archivo o pegue desde Excel y pulse {5}. Columnas: perfil, precio, unidad (barra, m o kg), largo (mm). Se indica cuántas filas no se leyeron.
+Con un enlace CSV o JSON, {2} toma los precios de ahí; si no, pide un archivo. Si el enlace falla, quedan los precios antiguos. Mire la antigüedad de la lista.
+Escriba el precio por kg del material sin lista, por m² de la superficie, y horas y tarifa de mano de obra. Los campos vacíos no suman. No incluye vidrio, productos acabados ni herrajes.
+#quote Presupuesto para el cliente con medidas
+Pulse {1} arriba. Escriba cliente, obra, proyecto, referencia, número y validez. El plegado y los diez tipos nuevos de escalera no tienen presupuesto.
+{1} crea las líneas con las mediciones y sustituye lo escrito: púlselo primero. Después añada lo que falta con {2}. La ✕ al final borra la línea.
+Escriba cantidad 2 y precio 125. Si {4} queda vacío, se calculan 250 €. Un importe escrito a mano sustituye al cálculo.
+Elija el tipo de IVA. {2} muestra solo el total sin IVA. Añada plazo y forma de pago en las notas.
+Solo aparecen los campos útiles para el producto. Escriba colores, vidrio, luz, motor, embalaje y cierres. Salen en la hoja de dibujo.
+Cargue hasta tres imágenes de perfiles y póngales nombre. Salen en la hoja de dibujo.
+El nombre, los datos y el logotipo de su empresa exigen suscripción. En la versión gratuita y en la prueba, el presupuesto lleva los datos de Ozerlabs.
+Elija mm o cm para el dibujo y pulse {2}. Si falta un precio, lea el aviso junto al botón. El presupuesto es A3 horizontal y sale en el idioma de la aplicación.
+#print Impresión y último control
+La lista de corte y el presupuesto son A3 horizontal (420 × 297 mm). Elija A3 en la impresora.
+En el dossier de fabricación usted elige el papel. {2} pone todas las páginas en A4, {3} los conjuntos grandes en A3.
+Imprima al 100 %. No mida con regla sobre el dibujo: vale la cota escrita. Compare las cantidades con la lista de la pantalla.
+#draw Primer dibujo 2D
+{1} abre la pantalla de dibujo. {2} empieza un dibujo vacío, {3} vuelve a los productos. El dibujo se guarda solo en este navegador. Esta pantalla exige suscripción o la prueba.
+{1} (Ctrl+S) escribe un archivo .cimsdraw.json con cotas editables. {2} (Ctrl+O) abre ese archivo, un DXF o un STEP. {3} convierte las cotas en líneas y texto en el archivo exportado.
+Escriba REC y pulse Intro. Escriba 0,0 e Intro, después @200,100 e Intro. Sale un rectángulo de 200 × 100 mm. El clic derecho vale como Intro, Esc cancela.
+Mueva con {1} o el botón central y acerque con la rueda. Un doble clic central o {2} muestra todo el dibujo.
+Escriba Z y pulse Intro. Para {1} marque dos esquinas, {2} vuelve al dibujo entero.
+#resize Cambiar una medida en un DXF o STEP
+En SolidWorks guarde el plano como DXF ASCII 1:1 y la pieza o el conjunto como STEP. Los archivos SLDPRT, SLDASM y SLDDRW no se abren directamente.
+Elija el archivo con {1}. En DXF compruebe la unidad y una medida conocida. En STEP elija vista frontal, superior o derecha: solo las aristas visibles pasan a 2D. {6} sustituye el dibujo actual, Ctrl+Z lo recupera.
+Si hay varias vistas, seleccione primero la que va a cambiar. Sin selección cambia todo el dibujo. Pulse {1}. Tome como referencia la medida total o una cota horizontal o vertical.
+Ponga la línea naranja en un hueco. De 2440 a 2640 mm con 5 huecos, cada uno crece 40 mm. La línea no debe cortar un círculo. Revise después los textos fijos.
+Si va a cambiar cotas más tarde, guarde con {1} como .cimsdraw.json. En un archivo {2} las cotas son líneas y texto. El modelo 3D original no cambia.
+#entities Dibujar, escribir y acotar
+L dibuja líneas sueltas, PL líneas unidas. @100,0 va 100 mm a la derecha, @100<30 va 100 mm a 30°. También puede señalar la dirección y escribir solo el largo. Intro termina.
+En una línea unida, {1} vuelve al primer punto y {2} quita el último paso. Para un círculo escriba C, el centro y el radio. Para el diámetro pulse {4}: 20 mm de diámetro son 10 mm de radio.
+Con A marque inicio, punto intermedio y final del arco. Tres puntos alineados no dan arco. {2} empieza por el centro. Con T dé posición, altura, ángulo y texto.
+DLI escribe la distancia horizontal o vertical, DAL el largo real de un lado inclinado. En el rectángulo de ejemplo debe leer 200 y 100.
+DRA escribe el radio, DDI el diámetro. Si el texto es pequeño, suba {3} o {4}. Revise una cota que haya perdido su unión con el objeto.
+#modify Editar objetos
+M mueve, CO copia. Seleccione los objetos, pulse Intro y marque punto base y destino. Al copiar puede marcar más destinos, Intro termina.
+RO gira la selección alrededor de un punto base. SC escala: 2 duplica, 0.5 reduce a la mitad.
+Para MI dé el eje con dos puntos. A la pregunta sobre el original, {2} borra la primera forma y {3} conserva las dos.
+Para O escriba la distancia y marque objeto y lado. Con TR pulse el trozo que sobra. Una forma cerrada necesita al menos dos intersecciones.
+E o Supr borra la selección. Ctrl+Z deshace, Ctrl+Y repite. Si un objeto no se puede elegir, su capa está bloqueada.
+Escriba POL, luego 6, 0,0 y 100: un hexágono con vértices a 100 mm del centro. Con AA pulse una forma cerrada y lea área y perímetro.
+Escriba AR, luego ALL para elegir todo, e Intro otra vez. Ponga 3 columnas, 2 filas, 220 y 240 mm: 6 objetos con el original. AP reparte alrededor de un centro; el total incluye el original. X descompone una polilínea.
+EX alarga el extremo pulsado hasta el límite. F pide el radio de la esquina, CHA la distancia igual en los dos lados. Pulse cada línea por el lado que queda.
+J une líneas de la misma capa cuyos extremos se tocan. DI da la distancia, las diferencias X e Y y el ángulo entre dos puntos.
+#snap Referencias y alineación
+F7 muestra la cuadrícula. F9 fija el cursor al paso. F8 dibuja solo en horizontal y vertical. Si no puede dibujar inclinado, desactive F8.
+F3 activa la referencia a objetos. La flecha de al lado decide qué puntos se capturan. Espere la marca antes de pulsar.
+{1} halla el pie de la perpendicular, {2} los cuatro puntos principales del círculo, {3} el punto tangente, {4} el punto más próximo al cursor.
+F10 fija el cursor a múltiplos de 15, 30, 45 o 90°. Con F11 espere un momento en un punto capturado y alinéese en horizontal o vertical.
+#holes Repartir taladros y tabla de coordenadas
+Escriba HOLE. Elija un tornillo o su propio diámetro con {3}. Para medir desde una esquina escriba R, marque la esquina y escriba @20,20.
+Ponga 2 filas, 3 columnas, 60 y 40 mm, con el primer centro en @20,20: seis taladros. Crece hacia la derecha y arriba; un valor negativo invierte el sentido.
+{2} es el diámetro del círculo de taladros, no el del taladro. Ponga cantidad y primer ángulo y marque el centro.
+Ponga cantidad y distancia al borde y elija la línea. Los taladros empiezan a igual distancia de ambos extremos. En una línea corta no se colocan.
+{1} fija la esquina desde la que se mide. {2} muestra los números, {3} escribe las cotas X e Y, {4} descarga la tabla.
+#layers Capas, perfiles y 3D
+Escriba el nombre de la capa y pulse {3}. Un clic en el nombre la hace actual, un doble clic la renombra. Las líneas nuevas van a la capa actual y las cotas a la de cotas.
+El ojo oculta la capa, el candado impide editarla. Solo se borra una capa vacía. Con la lista {4} pasa un objeto elegido a otra capa.
+Elija el plano y el nivel de la capa. Sin perfil, una forma cerrada es una chapa del grosor {6} y una forma interior es un taladro.
+En una capa con perfil, cada línea es el eje de una barra. Elija la sección y gírela con {7}. Arcos y círculos cuentan como barras curvadas.
+{1} muestra el dibujo como piezas sólidas, arrastre para girar. Si no sale nada, cierre la forma o dé un perfil a la capa.
+{2} es el lado largo, {3} el eje. Los ángulos van respecto al eje: 90° es recto, 45° un inglete. No se suman soldadura ni corte de sierra.
+Dé una función a cada capa: {2} se corta, {3} solo se marca, {4} queda fuera. Textos y cotas nunca entran en el archivo láser. Si hay líneas abiertas, una sus extremos.
+#licence Prueba, suscripción y código de licencia
+El botón de arriba muestra su estado. La versión gratuita y la prueba dan al día y por cuenta de Google 1 DXF, 1 PDF, 1 lista de corte y 1 presupuesto. La lista en CSV y en PDF cuentan juntas. Se renueva a medianoche, hora de París. La suscripción no tiene límite.
+La prueba dura 14 días, sin tarjeta, una vez por cuenta. Abre todos los productos, guardar y el dibujo CAD, y quita la marca de agua. El límite diario sigue vigente.
+Lea el precio y el periodo. Se paga en una página de Stripe y la suscripción empieza sola al volver. Puede cancelar cuando quiera.
+En otro ordenador pegue el código en {1} y pulse {2}. Con suscripción copie su código con {3} y guárdelo.
+Tarjeta, facturas y cancelación se gestionan en Stripe con este botón. Sus proyectos no se borran al terminar la suscripción.
+Si el pago no se pudo verificar, no pague otra vez: pulse {1}. Sin internet solo se abre una licencia de pago ya verificada en este navegador.
+#help Avisar de un problema y límites de los controles
+Pulse {1} y después {2}. Ahí pone qué se comprueba en el producto. En ningún producto se calculan resistencia, soldaduras ni anclajes.
+{3} abre un correo con la versión y el código del documento en el asunto. Añada las medidas, los pasos y el texto del aviso. Dirección: contact@ozerlabs.com.
+#display Vista 3D lenta o suelo negro
+Guarde primero. En la versión gratuita las medidas vuelven al inicio al recargar la página.
+Cierre otros programas pesados. Desactive {2} y {3} y gire otra vez el modelo.
+Si el problema sigue, recargue la página y abra su proyecto. Si no se arregla, avise y tape los datos del cliente en la captura.
