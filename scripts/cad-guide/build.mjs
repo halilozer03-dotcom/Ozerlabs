@@ -45,7 +45,7 @@ export async function outline() {
   return chapters
 }
 
-// Uygulamanın sözlüğü: çevrilmemiş anahtar ekranda İngilizce görünür (i18n.js makeT) — kılavuz da öyle yazar.
+// Yeni sözlükte eksik çeviri varsa eski adlarla kitap yayımlama.
 async function appLabels(chapters) {
   const url = p => pathToFileURL(join(app, 'src', p)).href
   const { STRINGS } = await import(url('i18n.js'))
@@ -57,9 +57,8 @@ async function appLabels(chapters) {
     labels[lang] = {}
     for (const key of keys) {
       const own = STRINGS[lang][key]
-      const shown = own ?? (['tr', 'fr'].includes(lang) ? null : STRINGS.en[key])
-      if (!shown) throw new Error(`Uygulamada yok: ${key} (${lang})`)
-      labels[lang][key] = own == null ? { en: clean(shown) } : clean(shown)
+      if (!own || !clean(own)) throw new Error(lang + ' uygulama çevirisi eksik: ' + key)
+      labels[lang][key] = clean(own)
     }
   }
   return labels
@@ -95,11 +94,45 @@ export async function source(lang) {
 }
 
 // Arapça paragrafta ölçü, işlem ve komut soldan sağa kalsın: "10 × 280 = 2800" ters dönmesin.
-const isolate = s => s.replace(/(?:[@±−]?\d[\d.,]*|[A-Z]{2,}[\w-]*|\.[a-z]+(?:\.[a-z]+)+|#[0-9a-f]{6}|Ctrl)(?:(?:\s*[×+=:–<@,/-]\s*|\s(?=[RL]\b|\d))(?:[@±−]?[\d.,]+°?|[A-Z][\w]*))*[°%]?/g,
+const isolate = s => s.replace(/(?:[@±−]?\d[\d.,]*|[A-Z]{2,}[\w-]*|\.[a-z]+(?:\.[a-z]+)+|#[0-9a-fA-F]{6}|Ctrl)(?:(?:\s*[×+=:–<@,/-]\s*|\s(?=[RL]\b|\d))(?:[@±−]?[\d.,]+°?|[A-Z][\w]*))*[°%]?/g,
   m => (/^\d+$/.test(m) ? m : '\u2066' + m + '\u2069'))
 
-export async function build(lang, chapters, labels) {
+const caption = s => s.replace(/\s*[:：]$/, '')
+const slots = s => (s.match(/\{\d+\}/g) || []).sort().join(',')
+
+// Dosya biçimleri, komutlar ve metinde sıradan sözcük olarak geçen eşsesliler.
+// Bunlar da tırnak içinde düğme adı olarak yazılamaz.
+const prose = {
+  fr: ['Visible'],
+  de: ['Version', 'Profile', 'Text', 'Code', 'Position', 'Layer', 'Layers'],
+  es: ['No'], pt: ['No'], pl: ['Profile', 'VAT'], nl: ['Open'],
+}
+const escapeRx = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+export function controlCheck(lang, labels, previous = labels) {
+  // Eski önbellekte çevrilmemiş adlar { en: … } biçimindedir.
+  const names = dict => Object.values(dict || {}).map(v => caption(v.en ?? v))
+  const old = new Set([...names(previous.en), ...names(labels.en), ...Object.values(previous[lang] || {}).filter(v => v.en).map(v => caption(v.en))])
+  const quoted = new Set([...old, ...names(previous[lang]), ...names(labels[lang])])
+  for (const word of ['DXF', 'PL', '3D', 'LED', ...(prose[lang] || [])]) old.delete(word)
+  const terms = [...old].filter(s => /[a-z]/i.test(s)).sort((a, b) => b.length - a.length)
+  const stale = lang !== 'en' && terms.length
+    ? new RegExp('(?<![\\p{Script=Latin}\\d])(?:' + terms.map(escapeRx).join('|') + ')(?![\\p{Script=Latin}\\d])', 'u')
+    : null
+  return (body, ref) => {
+    const raw = body.replace(/[\u2066-\u2069]/g, '').replace(/\s+/g, ' ')
+    const fail = name => { throw new Error(lang + ' ' + ref + ' elle yazılmış düğme adı: ' + name) }
+    for (const [, name] of raw.matchAll(/["„“«「]([^"”“»」]+)["”“»」]/gu)) {
+      if (quoted.has(name.trim())) fail(name)
+    }
+    const hit = stale?.exec(raw)
+    if (hit) fail(hit[0])
+  }
+}
+
+export async function build(lang, chapters, labels, previous = labels) {
   const src = await source(lang)
+  const reference = lang === 'tr' ? src : await source('tr')
+  const verify = controlCheck(lang, labels, previous)
   const [open, close] = QUOTES[lang] || ['“', '”']
   const say = key => key[0] === '=' ? key.slice(1) : key[0] === '@' ? src.chapters.get(key.slice(1)).title : labels[lang][key].en ?? labels[lang][key]
   if (src.chapters.size !== chapters.length) throw new Error(`${lang}: ${src.chapters.size} bölüm, beklenen ${chapters.length}`)
@@ -108,14 +141,31 @@ export async function build(lang, chapters, labels) {
     if (!own || own.steps.length !== steps.length) throw new Error(`${lang} ${id}: ${own?.steps.length} adım, beklenen ${steps.length}`)
     return {
       id, group: src.groups[group], title: own.title, ...(image ? { image } : {}),
-      ...(steps.flat().some(k => labels[lang][k]?.en) ? { english: true } : {}),
       steps: own.steps.map((body, i) => {
+        const ref = id + '/' + (i + 1)
+        verify(body, ref)
+        if (slots(body) !== slots(reference.chapters.get(id).steps[i])) {
+          throw new Error(lang + ' ' + ref + ' düğme yer tutucuları Türkçe ile eşleşmiyor')
+        }
         const names = steps[i].map(say)
+        const quote = name => open + (lang === 'ar' ? '\u2068' + name + '\u2069' : name) + close
         const full = (lang === 'ar' ? isolate(body) : body).replace(/\{(\d+)\}/g, (m, n) => {
           if (!names[n - 1]) throw new Error(`${lang} ${id}-${i + 1}: ${m} karşılığı yok`)
-          const name = names[n - 1].replace(/\s*[:：]$/, '')
-          return open + (lang === 'ar' ? '\u2068' + name + '\u2069' : name) + close
+          return quote(caption(names[n - 1]))
         })
+        // --app: yeni adın her kullanımını ve eski yedekten kalan tırnaklı adları say.
+        if (previous !== labels) {
+          const counts = new Map()
+          for (const [, slot] of body.matchAll(/\{(\d+)\}/g)) {
+            const old = previous[lang]?.[steps[i][slot - 1]]?.en
+            if (old && !counts.has(caption(old))) counts.set(caption(old), 0)
+            const name = caption(names[slot - 1])
+            counts.set(name, (counts.get(name) ?? 0) + 1)
+          }
+          for (const [name, count] of counts) {
+            if (full.split(quote(name)).length - 1 !== count) throw new Error(lang + ' ' + ref + ' düğme tekrarı: ' + name)
+          }
+        }
         return [names, full]
       }),
     }
@@ -143,7 +193,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     }
   }
   for (const lang of LANGS) {
-    files.push([join(out, lang + '.json'), json(await build(lang, chapters, labels))])
+    files.push([join(out, lang + '.json'), json(await build(lang, chapters, labels, stored))])
     ui[lang] = { name: NAMES[lang], strings: (await source(lang)).ui }
   }
   files.push([join(out, 'interface.json'), json(ui)])

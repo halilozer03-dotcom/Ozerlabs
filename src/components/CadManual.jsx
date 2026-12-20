@@ -30,7 +30,7 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
   const [copied, setCopied] = useState('')
   const [zoom, setZoom] = useState(null)
   const dialog = useRef(null)
-  const [, find, hint, index, none, copy, done, enlarge, close, clear, count, launch, languageTitle, completed, reset, prev, next, , practice, untranslated] = languages[lang].strings
+  const [, find, hint, index, none, copy, done, enlarge, close, clear, count, launch, languageTitle, completed, reset, prev, next, , practice] = languages[lang].strings
   const examples = typed(lang)
   const results = chapterLinks(book, search, lang)
   const shot = (image) => images?.[lang]?.[image] || '/cad/' + lang + '/' + image + '.webp'
@@ -108,7 +108,7 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
           <div className="manual-quick">
             {quick.map(id => <a href={'#' + id} key={id}>{book.find(c => c.id === id).title} {rtl ? "←" : "→"}</a>)}
           </div>
-          {book.map(({ id, title, group, image, english, steps }, n) => (
+          {book.map(({ id, title, group, image, steps }, n) => (
             <section key={id} id={id} tabIndex={-1} aria-labelledby={id + '-heading'}>
               <div className="manual-tools">
                 <span>{String(n + 1).padStart(2, '0')} / {group}</span>
@@ -124,7 +124,6 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
                 </button>
               )}
               {id === 'start' && <p className="manual-notice">{practice}</p>}
-              {english && <p className="manual-notice">{untranslated}</p>}
               <div className="manual-progress">
                 <span aria-live="polite">{completed} · {steps.filter((_, i) => checked.has(id + '-' + (i + 1))).length} / {steps.length}</span>
                 {steps.some((_, i) => checked.has(id + '-' + (i + 1))) &&

@@ -35,7 +35,7 @@
      "Introduceți cote",
      "Lățime (fețele exterioare ale montanților)"
     ],
-    "„Introduceți cote” vă duce la prima casetă de cotă. La planul drept scrieți 2400 și apăsați Enter. Toate cotele sunt în mm: 2,4 metri se scriu 2400. O valoare greșită este refuzată, iar motivul apare sub casetă."
+    "„Introduceți cote” vă duce la prima casetă de cotă. La planul drept scrieți 2400 și apăsați Enter. Toate cotele sunt în mm: 2,4 metri se scriu 2400. În versiunea gratuită, o valoare greșită revine la cea anterioară. Verificați cota după Enter."
    ],
    [
     [
@@ -66,15 +66,14 @@
   "group": "Primii pași și ecranul",
   "title": "Unde sunt butoanele pe telefon?",
   "image": "mobile",
-  "english": true,
   "steps": [
    [
     [
      "Produse",
-     "CAD Drawing",
+     "Desen CAD",
      "⛶ Ecran complet"
     ],
-    "Atingeți numele produsului de sub model și alegeți din listă. „CAD Drawing” este sus de tot, îndoirea tablei este jos. „⛶ Ecran complet” mărește modelul."
+    "Atingeți numele produsului de sub model și alegeți din listă. „Desen CAD” este sus de tot, îndoirea tablei este jos. „⛶ Ecran complet” mărește modelul."
    ],
    [
     [
@@ -181,7 +180,7 @@
      "Toate",
      "Aplică"
     ],
-    "Alegeți o culoare gata pregătită sau deschideți „Alege din paleta RAL”. „Toate” scoate filtrul. Scrieți 7016 sau #383d42 în caseta de cod și apăsați „Aplică”. Culoarea de pe ecran nu este identică cu paletarul fizic."
+    "Alegeți o culoare gata pregătită sau deschideți „Alege din paleta RAL”. „Toate” scoate filtrul. Scrieți RAL 7016 sau #383E42 în caseta de cod și apăsați „Aplică”. Culoarea de pe ecran nu este identică cu paletarul fizic."
    ],
    [
     [
@@ -271,7 +270,7 @@
    [
     [
      "Sensul de întoarcere (urcând de la rampa inferioară)",
-     "Trepte în rampa inferioară"
+     "Număr de contratrepte în rampa inferioară"
     ],
     "La tipul U alegeți sensul de întoarcere privind urcarea pe rampa de jos. Cu 11 contratrepte jos, din 22 rămân 11 sus. Rampa de jos are atunci 10 trepte × 280 = 2800 mm în plan."
    ],
@@ -289,7 +288,7 @@
      "Lățimea platformei",
      "Ușa clădirii / marginea de ieșire"
     ],
-    "Dacă sus există o platformă, bifați „Platformă de sosire sus (etaj 1)” și introduceți adâncimea și lățimea ei. „Ușa clădirii / marginea de ieșire” este latura deschisă, unde se află ușa. Verificați în vederea de sus că este îndreptată spre ușă."
+    "Dacă sus există o platformă, bifați „Platformă de sosire sus (etaj 1)” și introduceți adâncimea și lățimea ei. „Ușa clădirii / marginea de ieșire” este latura deschisă, unde se află ușa. Verificați în vederea de sus că este îndreptată spre ușă. La scările standard fără podest superior deschise cu regula veche, verificați regula plăcii frontale superioare."
    ],
    [
     [
@@ -466,7 +465,6 @@
   "id": "ferforje",
   "group": "Întrebări frecvente",
   "title": "Cum aleg barele și ornamentele din fier forjat?",
-  "english": true,
   "steps": [
    [
     [
@@ -487,10 +485,10 @@
    [
     [
      "Bară decorativă din fier forjat",
-     "As saved (count per bay)",
-     "Decorative bar density (ornaments per m²)"
+     "Ca în proiectul salvat (număr pe deschidere)",
+     "Densitatea barelor ornamentale (ornamente pe m²)"
     ],
-    "Alegeți bara ornamentală și numărul de ornamente pe m². Într-un proiect vechi „As saved (count per bay)” păstrează numărul de atunci. Verificați dispunerea din față."
+    "Alegeți bara ornamentală și numărul de ornamente pe m². Într-un proiect vechi „Ca în proiectul salvat (număr pe deschidere)” păstrează numărul de atunci. Verificați dispunerea din față."
    ],
    [
     [
@@ -504,7 +502,7 @@
     [
      "Ornament intermediar din fier forjat (între două bare)",
      "Ornamente intermediare pe câmp",
-     "Friză din fier forjat (sub rigla superioară)"
+     "Friză din fier forjat (sub lisa superioară)"
     ],
     "Alegeți separat ornamentul dintre două bare, numărul lui pe câmp și friza de sub rigla superioară. Dacă apare un avertisment de gol prea mare, schimbați ornamentul."
    ],
@@ -572,7 +570,6 @@
   "group": "Balustrade și sticlă",
   "title": "Cum fac o balustradă în pantă sau cu colțuri?",
   "image": "guide-slope",
-  "english": true,
   "steps": [
    [
     [
@@ -620,7 +617,7 @@
      "Plan liber",
      "Plan (mm, întoarcere R/L, @unghi pantă)"
     ],
-    "Primul exemplu este un plan orizontal cu două întoarceri la dreapta. În al doilea, două rampe înclinate se întâlnesc la un podest orizontal. La planul în pantă lungimile sunt din ax în ax. Partea pe care se merge este la dreapta sensului de mers."
+    "Primul exemplu este un plan orizontal cu două întoarceri la dreapta. În al doilea, două rampe înclinate se întâlnesc la un podest orizontal. La planul în pantă lungimile sunt din ax în ax. Partea pe care se merge este la dreapta sensului de mers. Verificați din lateral îmbinarea podestului de întoarcere cu treptele."
    ],
    [
     [
@@ -638,7 +635,7 @@
      "Forma flanșei de bază",
      "Platbandă de îmbinare a modulelor"
     ],
-    "Alegeți unde se prinde montantul. La montajul înglobat montantul intră în beton și lungimea de debitare se schimbă. „Platbandă de îmbinare a modulelor” apare numai la balustradele lungi, când există o îmbinare între module."
+    "Alegeți unde se prinde montantul. La montajul înglobat montantul intră în beton și lungimea de debitare se schimbă. „Platbandă de îmbinare a modulelor” apare numai la balustradele lungi, când există o îmbinare între module. Pentru stâlpul de colț din oțel se alege cel mai mic profil tubular pătrat disponibil care acoperă îmbinarea."
    ],
    [
     [
@@ -650,11 +647,11 @@
    ],
    [
     [
-     "Corner / floor transition joint details",
-     "Download CSV (joint details)",
-     "Download DXF (joint detail drawing)"
+     "Detalii de îmbinare la colț / între niveluri",
+     "Descarcă CSV (detalii de îmbinare)",
+     "Descarcă DXF (desenul îmbinării)"
     ],
-    "La planurile cu colțuri se află jos, în fila cu descărcările. Arată tăierea capetelor și unghiul la fiecare colț. Luați tabelul în CSV și desenul în DXF."
+    "La planurile cu colțuri se află jos, în fila cu descărcările. Arată tăierea capetelor și unghiul la fiecare colț. Luați tabelul în CSV și desenul în DXF. În planul în Z, tăieturile oblice ale mâinii curente centrale sunt paralele. Fața exterioară schimbă partea de la un capăt la altul. Luați lungimea din lista de debitare."
    ]
   ]
  },
@@ -744,7 +741,7 @@
      "Culoarea sticlei",
      "Profilul mâinii curente"
     ],
-    "Alegeți tipul sticlei, culoarea și mâna curentă. Apăsați un panou în model ca să-i vedeți codul, dimensiunea și rosturile de la margini."
+    "Alegeți tipul sticlei, culoarea și mâna curentă. Apăsați un panou în model ca să-i vedeți codul, dimensiunea și rosturile de la margini. Fără cota documentată a racordului, lungimea țevii mâinii curente este cea pe axă. Dosarul rămâne în stadiu de ciornă. Nu tăiați la această cotă."
    ],
    [
     [
@@ -752,7 +749,7 @@
      "Produs de fixare",
      "Produs de ancorare"
     ],
-    "Alegeți întâi materialul în care se înșurubează prinderea, apoi produsul de fixare și ancora. Nu comandați cât timp un rând așteaptă o alegere."
+    "Alegeți întâi materialul în care se înșurubează prinderea, apoi produsul de fixare și ancora. Nu comandați cât timp un rând așteaptă o alegere. Dacă diametrul găurii rămâne necunoscut din lipsa alegerii produsului, documentul pentru sticlă rămâne în stadiu de ciornă."
    ],
    [
     [
@@ -764,7 +761,7 @@
      "Adâncimea de ancorare",
      "Cuplu de strângere"
     ],
-    "Cu opțiunea pentru experți scrieți dumneavoastră codul produsului, ancora și găurile. Luați valorile din fișa producătorului. Documentele cu valori scrise de mână rămân ciornă."
+    "Cu opțiunea pentru experți scrieți dumneavoastră codul produsului, ancora și găurile. Luați valorile din fișa producătorului. Verificați datele manuale înainte de comandă."
    ],
    [
     [
@@ -817,7 +814,7 @@
      "Tip de sticlă",
      "Înălțimea benzii superioare deschise"
     ],
-    "Alegeți umplutura. La jumătate de sticlă introduceți cota de jos a sticlei. Înălțimea benzii deschise de sus este în setările avansate."
+    "Alegeți umplutura. La jumătate de sticlă introduceți cota de jos a sticlei. Înălțimea benzii deschise de sus este în setările avansate. Dacă sticla nu încape, citiți avertismentul. Verificați cota de jos a sticlei și grosimea canatului după corecție."
    ],
    [
     [
@@ -861,7 +858,7 @@
      "Model de tăiere laser",
      "Zona modelului"
     ],
-    "La umplutura cu bare distanța este din ax în ax. La umplutura tăiată cu laser alegeți modelul și zona pe care o acoperă."
+    "La umplutura cu bare distanța este din ax în ax. La umplutura tăiată cu laser alegeți modelul și zona pe care o acoperă. Dacă tabla de jos sau barele nu încap, verificați avertismentul și înălțimea părții de jos."
    ],
    [
     [
@@ -878,7 +875,6 @@
   "id": "storefront",
   "group": "Uși, ferestre și garduri",
   "title": "Vitrină cu trei câmpuri",
-  "english": true,
   "steps": [
    [
     [
@@ -909,26 +905,26 @@
     [
      "Automat",
      "Manual",
-     "Add bay",
-     "Delete bay"
+     "Adaugă câmp",
+     "Șterge câmpul"
     ],
     "„Automat” împarte câmpurile egal. Pentru lățimi proprii alegeți „Manual”. Dacă totalul nu iese, se afișează diferența. Corectați lățimile."
    ],
    [
     [
-     "Move mullion left",
-     "Move mullion right",
-     "Transom",
-     "Delete transom"
+     "Mută montantul la stânga",
+     "Mută montantul la dreapta",
+     "Traversă",
+     "Șterge traversa"
     ],
-    "Săgețile mută un montant vertical, iar totalul celor două câmpuri vecine rămâne același. Adăugați o traversă cu „Transom” și scrieți cota ei. Ștergeți sau mutați traversa care se suprapune."
+    "Săgețile mută un montant vertical, iar totalul celor două câmpuri vecine rămâne același. Adăugați o traversă cu „Traversă” și scrieți cota ei. Ștergeți sau mutați traversa care se suprapune."
    ],
    [
     [
      "Sensul de deschidere (văzut din exterior)",
      "Deschide ușa"
     ],
-    "Alegeți partea balamalelor și sensul de deschidere, apoi deschideți ușa de probă. O ramă mai lată de 4000 mm se împarte în module de transport. Numărul lor este pe rândul de informații."
+    "Alegeți partea balamalelor și sensul de deschidere, apoi deschideți ușa de probă. La rame mai late de 4000 mm, împărțirea în module de transport cere montanți intermediari bine plasați. Verificați pozițiile și avertismentele."
    ]
   ]
  },
@@ -951,7 +947,7 @@
      "Câmpuri (de la stânga la dreapta, lățime liberă)",
      "Fix"
     ],
-    "Canaturile se deschid spre interior sau spre exterior. Faceți fiecare câmp „Fix” sau cu balamale. Dacă un canat este prea îngust, apare un avertisment. Lărgiți câmpul."
+    "Canaturile se deschid spre interior sau spre exterior. Faceți fiecare câmp „Fix” sau cu balamale. Dacă nu rămâne loc între montanții canatului, apare un avertisment de canat îngust. Lărgiți câmpul."
    ]
   ]
  },
@@ -959,13 +955,12 @@
   "id": "fence",
   "group": "Uși, ferestre și garduri",
   "title": "Gard pe sol sau pe zid scund",
-  "english": true,
   "steps": [
    [
     [
      "Gard",
      "Lungimea gardului (axele stâlpilor de capăt)",
-     "Înălțime (teren până la partea de sus a riglei superioare)"
+     "Înălțime (teren până la partea de sus a lisei superioare)"
     ],
     "Alegeți „Gard”. Lungimea este între axele stâlpilor de capăt, de exemplu 6000 mm. Înălțimea este de la sol până deasupra riglei superioare, de exemplu 1500 mm."
    ],
@@ -974,7 +969,7 @@
      "Gard pe zid",
      "Înălțimea zidului",
      "Grosimea zidului",
-     "Înălțime (coronamentul zidului până la rigla superioară)"
+     "Înălțime (coronamentul zidului până la lisa superioară)"
     ],
     "La „Gard pe zid” introduceți întâi înălțimea și grosimea zidului, de exemplu 600 și 200 mm. Înălțimea gardului se măsoară de la partea de sus a zidului."
    ],
@@ -988,9 +983,9 @@
    [
     [
      "Profilul stâlpului",
-     "Depășirea stâlpului peste rigla superioară",
-     "Platbanda riglei (inferioară și superioară)",
-     "Marginea inferioară a riglei inferioare (de la bază)"
+     "Depășirea stâlpului peste lisa superioară",
+     "Platbandă pentru lise de gard (inferioară și superioară)",
+     "Marginea inferioară a lisei de gard inferioare (de la bază)"
     ],
     "Introduceți secțiunea stâlpului, cât depășește rigla superioară, platbanda riglelor și cota riglei inferioare."
    ],
@@ -1000,8 +995,8 @@
      "Distanța între axele barelor (max.)",
      "Dispunerea barelor",
      "Varianta de dispunere (trestie)",
-     "Depășirea barei peste rigla superioară (toate la aceeași cotă, max. 50)",
-     "Depășirea barei sub rigla inferioară"
+     "Depășirea barei peste lisa superioară (toate la aceeași cotă, max. 50)",
+     "Depășirea barei sub lisa inferioară"
     ],
     "Introduceți profilul barei și distanța maximă între axe. La dispunerea tip trestie, „Varianta de dispunere (trestie)” schimbă aranjamentul. Barele au lungimi diferite. Luați-le din lista de debitare."
    ],
@@ -1010,10 +1005,10 @@
      "Fix",
      "Balamale în stânga",
      "Balamale în dreapta",
-     "Open sashes",
-     "Close sashes"
+     "Deschide canaturile",
+     "Închide canaturile"
     ],
-    "Fiecare câmp poate fi fix sau cu balamale. Încercați canaturile cu „Open sashes” și „Close sashes”."
+    "Fiecare câmp poate fi fix sau cu balamale. Încercați canaturile cu „Deschide canaturile” și „Închide canaturile”."
    ]
   ]
  },
@@ -1021,7 +1016,6 @@
   "id": "mezzanine",
   "group": "Structuri, mișcare și tablă",
   "title": "Mezanin și balustrada marginii",
-  "english": true,
   "steps": [
    [
     [
@@ -1036,7 +1030,7 @@
     [
      "Sistem portant",
      "Latura din spate (spre perete)",
-     "Rear edge",
+     "Margine posterioară",
      "Prinderea contrafișei în perete (sub grindă)"
     ],
     "Alegeți sprijinul pe stâlpi sau pe contrafișe în perete. Dacă latura din spate nu este închisă de un perete, precizați acest lucru. „Prinderea contrafișei în perete (sub grindă)” apare numai la sistemul cu contrafișe."
@@ -1049,7 +1043,7 @@
      "Adaugă stâlp",
      "Distanța frontală"
     ],
-    "„Auto · 3–5 m” așază stâlpii la 3–5 m. „Adaugă stâlp” adaugă un stâlp. Distanța reală este scrisă lângă „Distanța frontală”, cu avertisment sub 3 m."
+    "Cu „Auto · 3–5 m”, distanța între axe este de cel mult 5 m. Poate coborî sub ținta de 3 m. „Adaugă stâlp” adaugă un stâlp. Citiți distanța la „Distanța frontală”. În proiectele vechi, verificați din nou numărul stâlpilor după schimbarea regulii de amplasare."
    ],
    [
     [
@@ -1058,7 +1052,7 @@
      "Adaugă stâlp",
      "Stâlpi (rândul din spate)"
     ],
-    "La lățimea de 3000 mm „Auto · 3–5 m” dă 2 stâlpi în față la 2600 mm. „Adaugă stâlp” face 3 stâlpi la 1300 mm. Cu „Stâlpi (rândul din spate)” se adaugă rândul din spate și totalul automat este de 4 stâlpi. Acesta nu este un calcul de rezistență."
+    "La lățimea de 3000 mm „Auto · 3–5 m” dă 2 stâlpi în față la 2600 mm. „Adaugă stâlp” face 3 stâlpi la 1300 mm. Cu „Stâlpi (rândul din spate)” se adaugă rândul din spate și totalul automat este de 4 stâlpi. Acesta nu este un calcul de rezistență. Aceste distanțe sunt valabile pentru secțiunile implicite din exemplu."
    ],
    [
     [
@@ -1077,7 +1071,7 @@
      "Înălțimea balustradei",
      "Verificare"
     ],
-    "Porniți separat balustrada din față și cele laterale și introduceți înălțimea. Fila „Verificare” arată marginile neprotejate. Un stâlp nu înseamnă că marginea este protejată."
+    "Porniți separat balustrada din față și cele laterale și introduceți înălțimea. Fila „Verificare” arată marginile neprotejate. Un stâlp nu înseamnă că marginea este protejată. La un avertisment privind urechea de pe un stâlp rotund, alegeți un stâlp cu față plană."
    ]
   ]
  },
@@ -1186,15 +1180,14 @@
   "id": "roof",
   "group": "Structuri, mișcare și tablă",
   "title": "Acoperiș mobil și închideri laterale",
-  "english": true,
   "steps": [
    [
     [
-     "Number of modules (side by side)",
+     "Număr de module alăturate",
      "Înălțime de trecere (sub cadru)",
      "Direcția lamelelor",
-     "Blade opening direction",
-     "Wall gap (composite cladding, 0 = none)"
+     "Sens de deschidere a lamelelor",
+     "Distanță față de perete (placare compozită, 0 = fără spațiu)"
     ],
     "La un sistem gata făcut introduceți înălțimea de trecere și numărul de module. Apare un avertisment dacă un modul este mai lat decât permite produsul. „Direcția lamelelor” schimbă deschiderea pe care o poartă lamelele."
    ],
@@ -1224,10 +1217,10 @@
      "Închidere laterală stânga",
      "Închidere laterală dreapta",
      "Închidere spate",
-     "Intermediate post (for side closures)",
-     "Side closure dividing post (50 × 50)"
+     "Stâlp intermediar (pentru închideri)",
+     "Montant de separare lateral (50 × 50)"
     ],
-    "Alegeți o închidere pentru fiecare latură: rulou, ecran textil, plasă de insecte sau sticlă. „Intermediate post (for side closures)” și „Side closure dividing post (50 × 50)” împart o deschidere largă ca să rămână în limita produsului."
+    "Alegeți o închidere pentru fiecare latură: rulou, ecran textil, plasă de insecte sau sticlă. „Stâlp intermediar (pentru închideri)” și „Montant de separare lateral (50 × 50)” împart o deschidere largă ca să rămână în limita produsului."
    ],
    [
     [
@@ -1256,7 +1249,7 @@
      "Iluminat LED (sub pergolă)",
      "Putere LED (VENUS TC)"
     ],
-    "Bifați „Iluminat LED (sub pergolă)” și alegeți puterea, dacă este oferită. Citiți sistemul și cantitatea pe rândul de informații."
+    "Bifați „Iluminat LED (sub pergolă)” și alegeți puterea, dacă este oferită. Citiți sistemul și cantitatea pe rândul de informații. Dacă sistemul nu are LED, opțiunea se dezactivează. Banda perimetrală se întrerupe la grinzile dintre module."
    ]
   ]
  },
@@ -1264,42 +1257,41 @@
   "id": "custom",
   "group": "Structuri, mișcare și tablă",
   "title": "Sistemul meu de acoperiș cu lamele",
-  "english": true,
   "steps": [
    [
     [
      "Acoperiș cu lamele — sistemul meu (producător)",
-     "System name (your product)",
-     "Column section (square, mm)",
-     "Frame height",
-     "Frame beam width"
+     "Denumirea sistemului (produs propriu)",
+     "Secțiunea stâlpului (pătrată, mm)",
+     "Înălțimea ramei",
+     "Lățimea grinzii ramei"
     ],
     "Alegeți „Acoperiș cu lamele — sistemul meu (producător)” la învelitoare. Scrieți numele produsului și cotele stâlpului și ale cadrului din fișa producătorului. Valorile rămân în acest browser, deci verificați-le la lucrarea următoare."
    ],
    [
     [
-     "Blade width",
-     "Blade thickness",
-     "Blades per module (0 = from width)",
-     "Max blade rotation"
+     "Lățimea lamelei",
+     "Grosimea lamelei",
+     "Lamele pe modul (0 = calcul după lățime)",
+     "Rotirea maximă a lamelelor"
     ],
-    "Introduceți lățimea și grosimea lamelei, numărul pe modul și rotația maximă. Cu 0 numărul se calculează din lățime."
+    "Introduceți lățimea și grosimea lamelei, numărul pe modul și rotația maximă. La 0, aplicația împarte deschiderea liberă perpendiculară pe lamele la lățimea unei lamele și rotunjește în sus."
    ],
    [
     [
-     "Max module width",
-     "Max depth",
-     "Max passage height",
-     "Intermediate post position",
-     "Post on the wall side"
+     "Lățimea maximă a modulului",
+     "Adâncime maximă",
+     "Înălțime maximă de trecere",
+     "Poziția stâlpului intermediar",
+     "Stâlp lângă perete"
     ],
     "Introduceți lățimea maximă a modulului, adâncimea și înălțimea de trecere admise de produs. Alegeți unde stau stâlpul intermediar și stâlpul dinspre perete."
    ],
    [
     [
-     "Glass clearance (width and height)",
-     "Sliding glass panels",
-     "Sliding glass opening"
+     "Jocul sticlei față de gol (lățime și înălțime)",
+     "Număr de panouri de sticlă glisante",
+     "Deschiderea sticlei glisante"
     ],
     "La sticla glisantă alegeți jocul, numărul de panouri și deschiderea. Verificați numărul de panouri din față."
    ]
@@ -1309,7 +1301,6 @@
   "id": "sheet",
   "group": "Structuri, mișcare și tablă",
   "title": "Îndoirea tablei și desfășurata",
-  "english": true,
   "steps": [
    [
     [
@@ -1348,26 +1339,26 @@
    [
     [
      "Desen liber (2D)",
-     "2D drawing",
+     "Desen 2D",
      "PL",
-     "Ortho"
+     "Orto"
     ],
-    "Alegeți „Desen liber (2D)” și treceți la „2D drawing”. Cu „PL” marcați conturul și închideți-l în primul punct. „Ortho” ține liniile orizontale sau verticale. Puteți arăta direcția și scrie lungimea."
+    "Alegeți „Desen liber (2D)” și treceți la „Desen 2D”. Cu „PL” marcați conturul și închideți-l în primul punct. „Orto” ține liniile orizontale sau verticale. Puteți arăta direcția și scrie lungimea."
    ],
    [
     [
      "BEND",
-     "Angle",
+     "Unghi",
      "În sus",
      "În jos",
-     "Erase bend"
+     "Șterge îndoirea"
     ],
-    "Cu „BEND” arătați pe margini cele două capete ale liniei de îndoire. Apăsați linia ca să-i schimbați unghiul și sensul. „Erase bend” scoate îndoirea aleasă."
+    "Cu „BEND” arătați pe margini cele două capete ale liniei de îndoire. Apăsați linia ca să-i schimbați unghiul și sensul. „Șterge îndoirea” scoate îndoirea aleasă. Dacă fețele se intersectează, scurtați o aripă sau măriți unghiul."
    ],
    [
     [
      "Textul desenului (comenzi)",
-     "3D part",
+     "Piesă 3D",
      "Fișă de îndoire (PDF)",
      "DXF tăiere laser (doar tablă)"
     ],
@@ -1403,7 +1394,7 @@
      "Tăierea capetelor (început / sfârșit)",
      "Găuri"
     ],
-    "Capetele tăiate în unghi și găurile sunt scrise sub rând. „≠” marchează o piesă care arată la fel, dar are alte găuri sau altă formă. Nu le amestecați."
+    "Capetele tăiate în unghi și găurile sunt scrise sub rând. „≠” marchează o piesă care arată la fel, dar are alte găuri sau altă formă. Nu le amestecați. La tăieturi mixte verificați pe ce față se află muchia scurtă."
    ],
    [
     [
@@ -1418,14 +1409,14 @@
      "Note listă",
      "Dosar de fabricație"
     ],
-    "Notele explică cum se măsoară lungimea de debitare: latura lungă la capete în unghi, lățime × lungime × grosime la tablă. Sudurile, șuruburile și ancorele sunt în „Dosar de fabricație”."
+    "Notele explică cum se măsoară lungimea de debitare: latura lungă la capete în unghi, lățime × lungime × grosime la tablă. Sudurile, șuruburile și ancorele sunt în „Dosar de fabricație”. Citiți unghiul real al capătului înclinat al mâinii curente pe desenul piesei. Verificați tăietura laterală în detaliul A sau B."
    ],
    [
     [
      "Descarcă CSV",
      "Descarcă PDF"
     ],
-    "Butoanele sunt deasupra listei. „Descarcă CSV” dă tabelul, „Descarcă PDF” o listă A3 pe orizontală. Un buton gri înseamnă că se mai calculează. Descărcați din nou după ce schimbați o cotă."
+    "În versiunea gratuită aveți doar PDF. În perioada de probă și cu abonament sunt două butoane deasupra listei. „Descarcă CSV” dă tabelul, „Descarcă PDF” o listă A3 pe orizontală. Un buton gri înseamnă că se mai calculează. Descărcați din nou după ce schimbați o cotă."
    ]
   ]
  },
@@ -1503,7 +1494,7 @@
      "Debitare",
      "Găurire"
     ],
-    "„Dosar complet” conține tot. „Debitare” alege paginile de debitare, „Găurire” paginile de găurire."
+    "„Dosar complet” conține tot. „Debitare” alege paginile de debitare, „Găurire” paginile de găurire. Dosarul rămâne în stadiu de ciornă dacă diametrul unei găuri nu este cunoscut sau o tăietură de capăt nu este modelată."
    ],
    [
     [
@@ -1528,17 +1519,16 @@
   "id": "modules",
   "group": "Atelier, achiziții și client",
   "title": "Plan de transport și module",
-  "english": true,
   "steps": [
    [
     [
      "Plan de module",
      "Module",
-     "Site joints",
+     "Îmbinări pe șantier",
      "Ordinea de montaj",
      "Verificări"
     ],
-    "Se află în fila cu descărcările, la balustradele din oțel și din aluminiu. Citiți dimensiunea și greutatea modulelor, îmbinările de pe șantier, ordinea de montaj și verificările."
+    "Se află în fila cu descărcările, la balustradele din oțel și din aluminiu. Citiți dimensiunea și greutatea modulelor, îmbinările de pe șantier, ordinea de montaj și verificările. Greutatea modulului ține cont de volumul piesei mâinii curente."
    ],
    [
     [
@@ -1568,7 +1558,7 @@
      "Număr de persoane",
      "Sarcină pe persoană",
      "Macara / stivuitor",
-     "Capacity"
+     "Capacitate"
     ],
     "Pentru transport cu mâna scrieți numărul de oameni și sarcina pe persoană, pentru macara sau stivuitor capacitatea."
    ],
@@ -1576,7 +1566,7 @@
     [
      "Traseu pe șantier (în ordinea trecerii)",
      "Adaugă",
-     "Remove",
+     "Elimină",
      "Ușă",
      "Cotitură de coridor",
      "Podest de scară",
@@ -1606,7 +1596,6 @@
   "id": "export",
   "group": "Atelier, achiziții și client",
   "title": "Fișiere DXF, STL și laser",
-  "english": true,
   "steps": [
    [
     [
@@ -1618,14 +1607,14 @@
    ],
    [
     [
-     "Add a pattern from DXF (your own file)",
-     "DXF file",
-     "Code (like CIMS-3040)",
-     "Name (optional)",
+     "Adaugă model din DXF (fișier propriu)",
+     "Fișier DXF",
+     "Cod (de ex. CIMS-3040)",
+     "Nume (opțional)",
      "Adaugă",
-     "Remove"
+     "Elimină"
     ],
-    "Deschideți „Add a pattern from DXF (your own file)” sub câmpul de model decorativ. Alegeți un DXF pe care aveți dreptul să-l folosiți, scrieți un cod precum CIMS-3040 și apăsați „Adaugă”. Modelul rămâne în acest browser. Liniile deschise nu se importă."
+    "Deschideți „Adaugă model din DXF (fișier propriu)” sub câmpul de model decorativ. Alegeți un DXF pe care aveți dreptul să-l folosiți, scrieți un cod precum CIMS-3040 și apăsați „Adaugă”. Modelul rămâne în acest browser. Liniile deschise nu se importă. O valoare numerică greșită duce la respingerea întregului model."
    ],
    [
     [
@@ -1650,7 +1639,7 @@
      "suprafață exterioară vopsire / zincare",
      "bare"
     ],
-    "În fila „Cantități / Ofertă” citiți greutatea netă, suprafața de acoperit și numărul de bare de cumpărat. Raza colțurilor la țevile rectangulare nu se ia în calcul, deci greutatea iese cu circa 3% peste catalog."
+    "În fila „Cantități / Ofertă” citiți greutatea netă, suprafața de acoperit și numărul de bare de cumpărat. Raza colțurilor la țevile rectangulare nu se ia în calcul, deci greutatea iese cu circa 3% peste catalog. Dacă tăieturile de la capetele barei de scară nu sunt paralele, planul de debitare folosește fața lungă."
    ],
    [
     [
@@ -1658,7 +1647,7 @@
      "Lungimea barei",
      "Tăietura pânzei"
     ],
-    "În „Setări (sursa prețului, lungimea barei, tăietura pânzei)” scrieți lungimea barei dumneavoastră și tăietura pânzei. Din 6000 mm nu ies 3000 + 3000, nu rămâne loc pentru tăietură."
+    "În „Setări (sursa prețului, lungimea barei, tăietura pânzei)” scrieți lungimea barei dumneavoastră și tăietura pânzei. Dacă tăierea consumă material, o bară de 6000 mm nu ajunge pentru 3000 + 3000 mm."
    ],
    [
     [
@@ -1667,7 +1656,7 @@
      "rest",
      "Descarcă CSV"
     ],
-    "Apăsați un profil din tabel ca să vedeți ce piese ies din fiecare bară. „rest” este restul. Piesele mai lungi decât bara sunt scrise separat. „Descarcă CSV” dă tabelul cantităților."
+    "Apăsați un profil din tabel ca să vedeți ce piese ies din fiecare bară. „rest” este restul. Piesele mai lungi decât bara sunt scrise separat. „Descarcă CSV” dă tabelul cantităților. Capetele înclinate pot cere mai mult material decât lungimea de debitare indicată. Capetele paralele cu aceeași orientare pot folosi o tăietură comună."
    ]
   ]
  },
@@ -1829,47 +1818,46 @@
   "group": "Desen CAD liber",
   "title": "Primul desen 2D",
   "image": "draw",
-  "english": true,
   "steps": [
    [
     [
-     "CAD Drawing",
-     "New",
-     "Products"
+     "Desen CAD",
+     "Nou",
+     "Produse"
     ],
-    "„CAD Drawing” deschide ecranul de desen. „New” începe un desen gol, „Products” revine la produse. Desenul se păstrează automat în acest browser. Ecranul cere abonament sau perioada de probă."
+    "„Desen CAD” deschide ecranul de desen. „Nou” începe un desen gol, „Produse” revine la produse. Desenul se păstrează automat în acest browser. Ecranul cere abonament sau perioada de probă."
    ],
    [
     [
-     "Save",
-     "Open",
+     "Salvează",
+     "Deschide",
      "DXF"
     ],
-    "„Save” (Ctrl+S) scrie un fișier .cimsdraw.json în care cotele rămân editabile. „Open” (Ctrl+O) deschide acest fișier, un DXF sau un STEP. „DXF” transformă cotele în linii și text în fișierul exportat."
+    "„Salvează” (Ctrl+S) scrie un fișier .cimsdraw.json în care cotele rămân editabile. „Deschide” (Ctrl+O) deschide acest fișier, un DXF sau un STEP. „DXF” transformă cotele în linii și text în fișierul exportat."
    ],
    [
     [
-     "Rectangle",
-     "Confirm (Enter)",
-     "Cancel (Esc)"
+     "Dreptunghi",
+     "Confirmă (Enter)",
+     "Anulează (Esc)"
     ],
     "Scrieți REC și apăsați Enter. Scrieți 0,0 și Enter, apoi @200,100 și Enter. Obțineți un dreptunghi de 200 × 100 mm. Clic dreapta ține loc de Enter, Esc anulează."
    ],
    [
     [
-     "Pan (hand)",
-     "Zoom extents",
-     "Full screen",
-     "Exit full screen"
+     "Panoramare (mână)",
+     "Afișează tot",
+     "Ecran complet",
+     "Ieși din ecran complet"
     ],
-    "Deplasați desenul cu „Pan (hand)” sau cu butonul din mijloc, apropiați cu rotița. Dublu clic pe butonul din mijloc sau „Zoom extents” arată tot desenul."
+    "Deplasați desenul cu „Panoramare (mână)” sau cu butonul din mijloc, apropiați cu rotița. Dublu clic pe butonul din mijloc sau „Afișează tot” arată tot desenul."
    ],
    [
     [
-     "Window",
-     "Extents"
+     "Fereastră",
+     "Tot"
     ],
-    "Scrieți Z și apăsați Enter. Pentru „Window” arătați două colțuri, „Extents” revine la tot desenul."
+    "Scrieți Z și apăsați Enter. Pentru „Fereastră” arătați două colțuri, „Tot” revine la tot desenul."
    ]
   ]
  },
@@ -1877,7 +1865,6 @@
   "id": "resize",
   "group": "Desen CAD liber",
   "title": "Schimbarea unei cote într-un fișier DXF sau STEP",
-  "english": true,
   "steps": [
    [
     [
@@ -1889,14 +1876,14 @@
    ],
    [
     [
-     "Open",
-     "File unit",
-     "Front",
-     "Top",
-     "Right",
-     "Open drawing"
+     "Deschide",
+     "Unitatea fișierului",
+     "Față",
+     "Sus",
+     "Dreapta",
+     "Deschide desenul"
     ],
-    "Alegeți fișierul cu „Open”. La DXF verificați unitatea și o cotă cunoscută. La STEP alegeți vederea din față, de sus sau din dreapta. Numai muchiile vizibile devin desen 2D. „Open drawing” înlocuiește desenul curent, Ctrl+Z îl aduce înapoi."
+    "Alegeți fișierul cu „Deschide”. La DXF verificați unitatea și o cotă cunoscută. La STEP alegeți vederea din față, de sus sau din dreapta. Numai muchiile vizibile devin desen 2D. „Deschide desenul” înlocuiește desenul curent, Ctrl+Z îl aduce înapoi. Elementele DXF cu numere ilizibile sunt omise. Verificați numărul din avertisment."
    ],
    [
     [
@@ -1908,18 +1895,18 @@
    [
     [
      "Număr de spații",
-     "Split position",
+     "Poziția limitei",
      "Cotă nouă (mm)",
-     "Apply"
+     "Aplică"
     ],
-    "Puneți linia portocalie într-un gol. La trecerea de la 2440 la 2640 mm cu 5 goluri, fiecare gol crește cu 40 mm. Linia nu trebuie să taie un cerc. Verificați apoi textele fixe."
+    "Puneți linia portocalie într-un gol. Fiecare zonă delimitată de liniile de tăiere trebuie să conțină elemente de desen. De la 2440 mm la 2640 mm, fiecare dintre cele 5 spații crește cu 40 mm. Linia nu trebuie să taie un cerc. Verificați apoi textele fixe."
    ],
    [
     [
-     "Save",
+     "Salvează",
      "DXF"
     ],
-    "Dacă veți mai schimba cote, păstrați fișierul cu „Save” ca .cimsdraw.json. Într-un fișier „DXF” cotele sunt linii și text. Modelul 3D sursă nu se schimbă."
+    "Dacă veți mai schimba cote, păstrați fișierul cu „Salvează” ca .cimsdraw.json. Într-un fișier „DXF” cotele sunt linii și text. Modelul 3D sursă nu se schimbă."
    ]
   ]
  },
@@ -1927,47 +1914,46 @@
   "id": "entities",
   "group": "Desen CAD liber",
   "title": "Desenare, scriere și cotare",
-  "english": true,
   "steps": [
    [
     [
-     "Line",
-     "Polyline"
+     "Linie",
+     "Polilinie"
     ],
     "L desenează linii separate, PL linii legate. @100,0 merge 100 mm la dreapta, @100<30 merge 100 mm la 30°. Puteți și să arătați direcția cu mouse-ul și să scrieți numai lungimea. Enter încheie."
    ],
    [
     [
-     "Close",
-     "Undo",
-     "Circle",
-     "Diameter"
+     "Închide",
+     "Înapoi",
+     "Cerc",
+     "Diametru"
     ],
-    "La linia legată „Close” revine la primul punct, „Undo” scoate ultimul pas. Pentru cerc scrieți C, apoi centrul și raza. Ca să introduceți diametrul apăsați „Diameter”: diametrul 20 mm înseamnă raza 10 mm."
+    "La linia legată „Închide” revine la primul punct, „Înapoi” scoate ultimul pas. Pentru cerc scrieți C, apoi centrul și raza. Ca să introduceți diametrul apăsați „Diametru”: diametrul 20 mm înseamnă raza 10 mm."
    ],
    [
     [
      "Arc",
-     "Center",
+     "Centru",
      "Text"
     ],
-    "Cu A arătați începutul, un punct intermediar și sfârșitul arcului. Trei puncte pe aceeași dreaptă nu dau arc. „Center” pornește din centru. Cu T dați poziția, înălțimea, unghiul și textul."
+    "Cu A arătați începutul, un punct intermediar și sfârșitul arcului. Trei puncte pe aceeași dreaptă nu dau arc. „Centru” pornește din centru. Cu T dați poziția, înălțimea, unghiul și textul."
    ],
    [
     [
-     "Linear dim.",
-     "Aligned dim."
+     "Cotă liniară",
+     "Cotă aliniată"
     ],
     "DLI scrie distanța orizontală sau verticală dintre două puncte, DAL lungimea reală a unei laturi înclinate. Dreptunghiul din exemplu trebuie să arate 200 și 100."
    ],
    [
     [
-     "Radius dim.",
-     "Diameter dim.",
-     "Dimension scale",
-     "Text height"
+     "Cotă de rază",
+     "Cotă de diametru",
+     "Scara cotelor",
+     "Înălțime text"
     ],
-    "DRA scrie raza, DDI diametrul. Dacă textul este prea mic, măriți „Dimension scale” sau „Text height”. Verificați cota care și-a pierdut legătura cu obiectul."
+    "DRA scrie raza, DDI diametrul. Dacă textul este prea mic, măriți „Scara cotelor” sau „Înălțime text”. Verificați cota care și-a pierdut legătura cu obiectul."
    ]
   ]
  },
@@ -1975,66 +1961,65 @@
   "id": "modify",
   "group": "Desen CAD liber",
   "title": "Editarea obiectelor",
-  "english": true,
   "steps": [
    [
     [
-     "Move",
-     "Copy"
+     "Mută",
+     "Copiază"
     ],
     "M mută, CO copiază. Selectați obiectele, apăsați Enter, apoi arătați punctul de bază și destinația. La copiere puteți arăta mai multe destinații, Enter încheie."
    ],
    [
     [
-     "Rotate",
-     "Scale"
+     "Rotește",
+     "Scalează"
     ],
     "RO rotește selecția în jurul unui punct de bază cu unghiul dat. SC scalează: 2 dublează, 0.5 înjumătățește."
    ],
    [
     [
-     "Mirror",
-     "Yes",
-     "No"
+     "Oglindește",
+     "Da",
+     "Nu"
     ],
-    "La MI dați axa de oglindire prin două puncte. La întrebarea dacă se șterge originalul, „Yes” șterge prima formă, „No” le păstrează pe amândouă."
+    "La MI dați axa de oglindire prin două puncte. La întrebarea dacă se șterge originalul, „Da” șterge prima formă, „Nu” le păstrează pe amândouă."
    ],
    [
     [
-     "Offset",
-     "Trim"
+     "Decalează",
+     "Ajustează"
     ],
     "La O scrieți distanța, apoi arătați obiectul și partea. Cu TR apăsați bucata de îndepărtat. O formă închisă are nevoie de cel puțin două intersecții."
    ],
    [
     [
-     "Erase",
-     "Erase selection (Del)",
-     "Undo",
-     "Redo"
+     "Șterge",
+     "Șterge selecția (Del)",
+     "Anulează ultima acțiune",
+     "Refă"
     ],
     "E sau Del șterge selecția. Ctrl+Z anulează, Ctrl+Y reface. Dacă un obiect nu se poate selecta, stratul lui este blocat."
    ],
    [
     [
-     "Polygon",
-     "Area"
+     "Poligon",
+     "Arie"
     ],
     "Scrieți POL, apoi 6, 0,0 și 100: un hexagon cu colțurile la 100 mm de centru. Cu AA apăsați o formă închisă ca să-i citiți aria și perimetrul."
    ],
    [
     [
-     "Array",
+     "Creează matrice",
      "Dispunere circulară",
-     "Explode"
+     "Descompune"
     ],
     "Scrieți AR, apoi ALL ca să selectați tot și apăsați Enter încă o dată. Introduceți 3 coloane, 2 rânduri, 220 și 240 mm: 6 obiecte cu tot cu originalul. AP așază în jurul unui centru, totalul cuprinde originalul. X desface o polilinie."
    ],
    [
     [
-     "Extend",
-     "Fillet",
-     "Chamfer"
+     "Prelungește",
+     "Racordează",
+     "Teșește"
     ],
     "EX prelungește până la limită capătul de linie pe care apăsați. F cere raza colțului, CHA teșitura egală pe ambele laturi. Apăsați fiecare linie pe partea care rămâne."
    ],
@@ -2043,7 +2028,7 @@
      "Unire",
      "Distanță"
     ],
-    "J unește liniile de pe același strat care se ating la capete. DI dă distanța, diferența pe X și Y și unghiul dintre două puncte."
+    "Cu J transformați un lanț continuu de pe același strat într-o polilinie. Ramificațiile și muchiile repetate împiedică unirea. DI dă distanța, diferența pe X și Y și unghiul dintre două puncte."
    ]
   ]
  },
@@ -2051,42 +2036,41 @@
   "id": "snap",
   "group": "Desen CAD liber",
   "title": "Agățare și aliniere",
-  "english": true,
   "steps": [
    [
     [
-     "GRID",
-     "SNAP",
-     "Grid step",
+     "GRILĂ",
+     "PAS",
+     "Pas grilă",
      "ORTHO"
     ],
-    "F7 arată grila. F9 blochează cursorul pe pasul grilei. F8 desenează numai orizontal și vertical. Dacă nu puteți desena înclinat, opriți F8."
+    "F7 arată sau ascunde grila. Verificați întâi starea butonului. F9 blochează cursorul pe pasul grilei. F8 desenează numai orizontal și vertical. Dacă nu puteți desena înclinat, opriți F8."
    ],
    [
     [
-     "OSNAP",
-     "Snap types",
-     "Endpoint",
-     "Midpoint",
-     "Center",
-     "Intersection"
+     "PRINDERE",
+     "Moduri de prindere",
+     "Capăt",
+     "Mijloc",
+     "Centru",
+     "Intersecție"
     ],
-    "F3 pornește agățarea de obiecte. Săgeata de lângă el stabilește ce puncte sunt prinse. Așteptați semnul înainte să apăsați."
+    "F3 activează sau dezactivează prinderea de obiecte. Verificați întâi starea butonului. Săgeata de lângă el stabilește ce puncte sunt prinse. Așteptați semnul înainte să apăsați."
    ],
    [
     [
      "Perpendicular",
-     "Quadrant",
-     "Tangent",
-     "Nearest"
+     "Cadran",
+     "Tangentă",
+     "Cel mai apropiat"
     ],
-    "„Perpendicular” găsește piciorul perpendicularei pe o latură, „Quadrant” cele patru puncte principale ale cercului, „Tangent” punctul de tangență, „Nearest” punctul cel mai apropiat de cursor."
+    "„Perpendicular” găsește piciorul perpendicularei pe o latură, „Cadran” cele patru puncte principale ale cercului, „Tangentă” punctul de tangență, „Cel mai apropiat” punctul cel mai apropiat de cursor."
    ],
    [
     [
      "POLAR",
-     "Polar angle",
-     "OTRACK"
+     "Unghi polar",
+     "URMĂRIRE"
     ],
     "F10 blochează cursorul pe multipli de 15, 30, 45 sau 90°. Cu F11 opriți-vă puțin pe un punct de agățare, apoi aliniați-vă orizontal sau vertical față de el."
    ]
@@ -2096,53 +2080,52 @@
   "id": "holes",
   "group": "Desen CAD liber",
   "title": "Șabloane de găuri și tabel de coordonate",
-  "english": true,
   "steps": [
    [
     [
-     "Hole layout",
-     "Hole diameter",
-     "Custom Ø",
-     "Single"
+     "Dispunerea găurilor",
+     "Diametrul găurii",
+     "Ø personalizat",
+     "Individuală"
     ],
-    "Scrieți HOLE. Alegeți un șurub sau, cu „Custom Ø”, diametrul dumneavoastră. Ca să măsurați dintr-un colț scrieți R, arătați colțul, apoi scrieți @20,20."
+    "Scrieți HOLE. Alegeți un șurub sau, cu „Ø personalizat”, diametrul dumneavoastră. Ca să măsurați dintr-un colț scrieți R, arătați colțul, apoi scrieți @20,20."
    ],
    [
     [
-     "Grid",
-     "Rows",
-     "Columns",
-     "Spacing X",
-     "Spacing Y"
+     "Matrice",
+     "Rânduri",
+     "Coloane",
+     "Pas X",
+     "Pas Y"
     ],
     "Introduceți 2 rânduri, 3 coloane, 60 și 40 mm, cu primul centru la @20,20: șase găuri. Șirul crește la dreapta și în sus, o distanță negativă merge invers."
    ],
    [
     [
-     "Flange (PCD)",
+     "Flanșă (PCD)",
      "PCD (Ø)",
-     "Count",
-     "Start angle"
+     "Cantitate",
+     "Unghi inițial"
     ],
     "„PCD (Ø)” este diametrul cercului pe care stau găurile, nu diametrul găurii. Introduceți numărul și primul unghi, apoi arătați centrul."
    ],
    [
     [
-     "Along a line",
-     "Count",
-     "Edge distance",
-     "Finish (Esc)"
+     "De-a lungul liniei",
+     "Cantitate",
+     "Distanță de la capăt",
+     "Încheie (Esc)"
     ],
     "Introduceți numărul și distanța de la capăt, apoi selectați linia. Găurile încep la aceeași distanță de ambele capete. Dacă linia este prea scurtă, nu se așază."
    ],
    [
     [
-     "Set R",
-     "Hole numbers and R mark on the drawing",
-     "Ordinate dims",
-     "Hole table (CSV)"
+     "Alege R",
+     "Numerele găurilor și marcajul R în desen",
+     "Cotare în coordonate",
+     "Tabel de găuri (CSV)"
     ],
-    "„Set R” stabilește colțul de la care pornesc cotele. „Hole numbers and R mark on the drawing” arată numerele, „Ordinate dims” scrie cotele X și Y, „Hole table (CSV)” descarcă tabelul."
+    "„Alege R” stabilește colțul de la care pornesc cotele. „Numerele găurilor și marcajul R în desen” arată numerele, „Cotare în coordonate” scrie cotele X și Y, „Tabel de găuri (CSV)” descarcă tabelul."
    ]
   ]
  },
@@ -2150,79 +2133,78 @@
   "id": "layers",
   "group": "Desen CAD liber",
   "title": "Straturi, profile și 3D",
-  "english": true,
   "steps": [
    [
     [
-     "Layers",
-     "New layer",
-     "Add",
-     "Current layer (new objects go here)",
-     "Colour (click: change)"
+     "Straturi",
+     "Strat nou",
+     "Adaugă",
+     "Strat curent (aici se desenează)",
+     "Culoare (clic pentru schimbare)"
     ],
-    "Scrieți numele stratului nou și apăsați „Add”. Un clic pe nume face stratul curent, dublu clic îl redenumește. Liniile noi merg pe stratul curent, cotele pe stratul de cote."
+    "Scrieți numele stratului nou și apăsați „Adaugă”. Un clic pe nume face stratul curent, dublu clic îl redenumește. Liniile noi merg pe stratul curent, cotele pe stratul de cote. Stratul ales drept curent devine vizibil și se deblochează."
    ],
    [
     [
-     "Visible",
-     "Locked (not selectable, not editable)",
-     "Delete empty layer",
-     "Layer"
+     "Vizibil",
+     "Blocat (fără selecție sau editare)",
+     "Șterge stratul gol",
+     "Strat"
     ],
-    "Ochiul ascunde stratul, lacătul oprește editarea. Se poate șterge numai un strat gol. Mutați obiectul selectat pe alt strat din lista „Layer”."
+    "Ochiul ascunde stratul, lacătul oprește editarea. Înainte de ascundere sau blocare, alegeți alt strat curent. Puteți șterge doar un strat gol, diferit de cel curent și cu alt nume decât 0. Mutați obiectul selectat pe alt strat din lista „Strat”."
    ],
    [
     [
-     "Work plane",
-     "Top (plan)",
-     "Front (elevation)",
-     "Side",
-     "Elevation",
-     "Thickness"
+     "Plan de lucru",
+     "Sus (plan)",
+     "Față (vedere)",
+     "Lateral",
+     "Cotă de nivel",
+     "Grosime"
     ],
-    "Alegeți planul și cota stratului. Fără profil, o formă închisă devine placă de grosimea „Thickness”, iar forma din interior devine gaură."
+    "Alegeți planul și cota stratului. Fără profil, o formă închisă devine placă de grosimea „Grosime”, iar forma din interior devine gaură."
    ],
    [
     [
-     "Profile",
+     "Profil",
      "Țeavă rectangulară",
      "Platbandă",
      "Țeavă rotundă",
      "Bară pătrată",
      "Bară rotundă",
-     "Rotate section 90°"
+     "Rotește secțiunea cu 90°"
     ],
-    "Pe un strat cu profil fiecare linie este axul unei bare. Alegeți secțiunea și rotiți-o cu „Rotate section 90°”. Arcele și cercurile sunt bare curbate."
+    "Pe un strat cu profil fiecare linie este axul unei bare. Alegeți secțiunea și rotiți-o cu „Rotește secțiunea cu 90°”. Arcele și cercurile sunt bare curbate. Barele care nu pot fi tăiate nu intră în listă. Verificați stratul indicat."
    ],
    [
     [
      "3D",
-     "Isometric",
-     "Top",
-     "Front",
-     "Side"
+     "Izometric",
+     "Sus",
+     "Față",
+     "Lateral"
     ],
     "„3D” arată desenul ca piese pline, trageți ca să rotiți. Dacă nu apare nimic, închideți forma sau dați stratului un profil."
    ],
    [
     [
-     "Cut list (CSV)",
+     "Listă de debitare (CSV)",
      "Lungime",
      "Lungime pe ax",
      "Unghiuri la capete",
      "Rază de curbare R"
     ],
-    "„Lungime” este latura lungă, „Lungime pe ax” linia mediană. Unghiurile sunt față de ax: 90° este drept, 45° este îmbinare la colț. Adaosul de sudură și tăietura pânzei nu se adaugă."
+    "La o bară dreaptă, „Lungime” arată lungimea muchiei lungi și „Lungime pe ax” lungimea axei. La arce și cercuri, ambele dau lungimea arcului pe axă. Unghiurile sunt față de ax: 90° este drept, 45° este îmbinare la colț. Adaosul de sudură și tăietura pânzei nu se adaugă."
    ],
    [
     [
      "Laser",
-     "Cut",
-     "Mark",
-     "None",
-     "Laser DXF"
+     "Tăiere",
+     "Marcare",
+     "Fără",
+     "DXF laser"
     ],
-    "Dați fiecărui strat un rol: „Cut” se taie, „Mark” doar se marchează, „None” nu intră în fișier. Textul și cotele nu intră niciodată în fișierul laser. Dacă se semnalează linii deschise, uniți-le capetele."
+    "Dați fiecărui strat un rol: „Tăiere” se taie, „Marcare” doar se marchează, „Fără” nu intră în fișier. Textul și cotele nu intră niciodată în fișierul laser. Dacă se semnalează linii deschise, uniți-le capetele."
    ]
   ]
  },
@@ -2237,7 +2219,7 @@
      "Probă",
      "Licențiat"
     ],
-    "Butonul de sus arată starea dumneavoastră. Versiunea gratuită și perioada de probă dau pe zi și pe cont Google 1 DXF, 1 PDF, 1 listă de debitare și 1 ofertă. Lista de debitare în CSV și cea în PDF folosesc același drept. Se reînnoiește la miezul nopții, ora Parisului. Abonamentul nu are limită."
+    "Butonul de sus arată starea dumneavoastră. Versiunea gratuită și perioada de probă dau pe zi și pe cont Google 1 DXF, 1 PDF, 1 listă de debitare și 1 ofertă. Lista de debitare gratuită este doar în PDF. În perioada de probă, CSV și PDF folosesc aceeași cotă de liste de debitare. Se reînnoiește la miezul nopții, ora Parisului. Abonamentul nu are limită."
    ],
    [
     [
@@ -2280,7 +2262,6 @@
   "id": "help",
   "group": "Licență și ajutor",
   "title": "Semnalarea unei probleme și limitele verificărilor",
-  "english": true,
   "steps": [
    [
     [
@@ -2294,8 +2275,8 @@
    ],
    [
     [
-     "Terms of use and sale",
-     "Privacy policy",
+     "Condiții de utilizare și vânzare",
+     "Politica de confidențialitate",
      "Raportează o eroare / sugestie"
     ],
     "„Raportează o eroare / sugestie” deschide un e-mail cu versiunea și codul documentului în subiect. Adăugați cotele, pașii făcuți și textul avertismentului. Adresa: contact@ozerlabs.com."

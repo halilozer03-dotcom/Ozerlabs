@@ -35,7 +35,7 @@
      "Wpisz wymiary",
      "Szerokość (zewnętrzne lica słupków)"
     ],
-    "„Wpisz wymiary” prowadzi do pierwszego pola wymiaru. Przy rzucie prostym wpisz 2400 i naciśnij Enter. Wszystkie wymiary są w mm: 2,4 metra to 2400. Zła wartość jest odrzucana, a powód widać pod polem."
+    "„Wpisz wymiary” prowadzi do pierwszego pola wymiaru. Przy rzucie prostym wpisz 2400 i naciśnij Enter. Wszystkie wymiary są w mm: 2,4 metra to 2400. W wersji bezpłatnej błędny wpis przywraca poprzednią wartość. Po naciśnięciu Enter sprawdź wymiar."
    ],
    [
     [
@@ -66,15 +66,14 @@
   "group": "Początek i ekran",
   "title": "Gdzie są przyciski w telefonie?",
   "image": "mobile",
-  "english": true,
   "steps": [
    [
     [
      "Produkty",
-     "CAD Drawing",
+     "Rysunek CAD",
      "⛶ Pełny ekran"
     ],
-    "Dotknij nazwy produktu pod modelem i wybierz z listy. „CAD Drawing” jest na samej górze, gięcie blachy na dole. „⛶ Pełny ekran” powiększa model."
+    "Dotknij nazwy produktu pod modelem i wybierz z listy. „Rysunek CAD” jest na samej górze, gięcie blachy na dole. „⛶ Pełny ekran” powiększa model."
    ],
    [
     [
@@ -181,7 +180,7 @@
      "Wszystkie",
      "Zastosuj"
     ],
-    "Wybierz gotowy kolor albo otwórz „Wybierz z wzornika RAL”. „Wszystkie” wyłącza filtr. Wpisz 7016 lub #383d42 w pole kodu i kliknij „Zastosuj”. Kolor na ekranie nie jest identyczny ze wzornikiem."
+    "Wybierz gotowy kolor albo otwórz „Wybierz z wzornika RAL”. „Wszystkie” wyłącza filtr. Wpisz RAL 7016 lub #383E42 w pole kodu i kliknij „Zastosuj”. Kolor na ekranie nie jest identyczny ze wzornikiem."
    ],
    [
     [
@@ -271,7 +270,7 @@
    [
     [
      "Kierunek skrętu (wchodząc z dolnego biegu)",
-     "Liczba stopni dolnego biegu"
+     "Liczba podstopnic dolnego biegu"
     ],
     "W typie U wybierz kierunek patrząc przy wchodzeniu dolnym biegiem. Przy 11 wysokościach na dole z 22 zostaje 11 na górze. Dolny bieg ma wtedy 10 stopni × 280 = 2800 mm w rzucie."
    ],
@@ -289,7 +288,7 @@
      "Szerokość podestu",
      "Drzwi budynku / krawędź wyjścia"
     ],
-    "Jeśli na górze jest podest, zaznacz „Podest wyjściowy u góry (1. piętro)” i wpisz głębokość i szerokość. „Drzwi budynku / krawędź wyjścia” to otwarta krawędź przy drzwiach. Sprawdź ją w widoku z góry."
+    "Jeśli na górze jest podest, zaznacz „Podest wyjściowy u góry (1. piętro)” i wpisz głębokość i szerokość. „Drzwi budynku / krawędź wyjścia” to otwarta krawędź przy drzwiach. Sprawdź ją w widoku z góry. W standardowych schodach bez górnego podestu otwartych według starej reguły sprawdź zasadę doboru górnej blachy czołowej."
    ],
    [
     [
@@ -432,7 +431,7 @@
    [
     [
      "Grubość ścianki (mm)",
-     "Profil pochwytu",
+     "Profil poręczy",
      "Profil pręta wypełnienia"
     ],
     "Dla profili i rur wpisz w „Grubość ścianki (mm)” rzeczywistą ściankę używanego materiału. Pełny płaskownik nie ma tego pola. Pochwyt to górna część do trzymania, pręt wypełnienia to cienki pręt między słupkami."
@@ -466,7 +465,6 @@
   "id": "ferforje",
   "group": "Częste pytania",
   "title": "Jak wybrać pręty i ozdoby kute?",
-  "english": true,
   "steps": [
    [
     [
@@ -487,10 +485,10 @@
    [
     [
      "Ozdobny pręt kuty",
-     "As saved (count per bay)",
-     "Decorative bar density (ornaments per m²)"
+     "Jak zapisano (liczba na pole)",
+     "Zagęszczenie prętów ozdobnych (ozdoby na m²)"
     ],
-    "Wybierz ozdobny pręt i liczbę ozdób na m². W starym projekcie „As saved (count per bay)” zachowuje dawną liczbę. Sprawdź układ z przodu."
+    "Wybierz ozdobny pręt i liczbę ozdób na m². W starym projekcie „Jak zapisano (liczba na pole)” zachowuje dawną liczbę. Sprawdź układ z przodu."
    ],
    [
     [
@@ -504,7 +502,7 @@
     [
      "Ornament kuty pośredni (między dwoma prętami)",
      "Ornamenty pośrednie na pole",
-     "Fryz kuty (pod ryglem górnym)"
+     "Fryz kuty (pod górną poprzeczką)"
     ],
     "Osobno wybierz ozdobę między prętami, liczbę w polu i fryz pod górnym ryglem. Gdy pojawi się uwaga o prześwicie, zmień ozdobę."
    ],
@@ -572,7 +570,6 @@
   "group": "Balustrady i szkło",
   "title": "Jak zrobić balustradę pochyłą lub narożną?",
   "image": "guide-slope",
-  "english": true,
   "steps": [
    [
     [
@@ -620,7 +617,7 @@
      "Rzut dowolny",
      "Rzut (mm, skręt R/L, @kąt nachylenia)"
     ],
-    "Pierwszy przykład jest poziomy z dwoma skrętami w prawo. W drugim dwa pochyłe biegi łączą się z poziomym spocznikiem. Przy nachyleniu długości liczy się od osi do osi. Strona przejścia jest po prawej w kierunku ruchu."
+    "Pierwszy przykład jest poziomy z dwoma skrętami w prawo. W drugim dwa pochyłe biegi łączą się z poziomym spocznikiem. Przy nachyleniu długości liczy się od osi do osi. Strona przejścia jest po prawej w kierunku ruchu. Sprawdź z boku połączenie spocznika na zakręcie ze stopniami."
    ],
    [
     [
@@ -638,23 +635,23 @@
      "Kształt kołnierza stopy",
      "Płaskownik łączenia modułów"
     ],
-    "Wybierz miejsce mocowania słupka. Wbetonowany wchodzi w beton i zmienia się jego długość cięcia. „Płaskownik łączenia modułów” pojawia się tylko w długiej balustradzie ze stykiem modułów."
+    "Wybierz miejsce mocowania słupka. Wbetonowany wchodzi w beton i zmienia się jego długość cięcia. „Płaskownik łączenia modułów” pojawia się tylko w długiej balustradzie ze stykiem modułów. Na stalowy słupek narożny dobierany jest najmniejszy dostępny profil kwadratowy zamknięty zakrywający połączenie."
    ],
    [
     [
-     "Profil pochwytu",
-     "Ułożenie pochwytu (profil prostokątny)",
-     "Położenie pochwytu (względem słupka)"
+     "Profil poręczy",
+     "Ułożenie poręczy (profil prostokątny)",
+     "Położenie poręczy (względem słupka)"
     ],
-    "Wybierz profil pochwytu. „Ułożenie pochwytu (profil prostokątny)” pojawia się tylko dla profili prostokątnych, „Położenie pochwytu (względem słupka)” tylko przy różnych głębokościach. Sprawdź wewnętrzną krawędź z góry."
+    "Wybierz profil pochwytu. „Ułożenie poręczy (profil prostokątny)” pojawia się tylko dla profili prostokątnych, „Położenie poręczy (względem słupka)” tylko przy różnych głębokościach. Sprawdź wewnętrzną krawędź z góry."
    ],
    [
     [
-     "Corner / floor transition joint details",
-     "Download CSV (joint details)",
-     "Download DXF (joint detail drawing)"
+     "Szczegóły połączeń w narożnikach i między kondygnacjami",
+     "Pobierz CSV (szczegóły połączeń)",
+     "Pobierz DXF (rysunek połączeń)"
     ],
-    "Przy rzutach z narożnikami ta część jest na dole wyników. Podaje cięcie i kąt w każdym narożniku. Tabelę pobierz jako CSV, rysunek jako DXF."
+    "Przy rzutach z narożnikami ta część jest na dole wyników. Podaje cięcie i kąt w każdym narożniku. Tabelę pobierz jako CSV, rysunek jako DXF. W planie Z skosy na końcach środkowego pochwytu są równoległe. Zewnętrzna powierzchnia jest na każdym końcu po innej stronie. Długość odczytaj z wykazu cięć."
    ]
   ]
  },
@@ -697,7 +694,7 @@
    [
     [
      "Połączenie z blachą stopy",
-     "Profil pochwytu",
+     "Profil poręczy",
      "Profil pręta wypełnienia"
     ],
     "Wybierz montaż od góry, do czoła, wbetonowany lub do ściany. Ustaw pochwyt i wypełnienie. Przy poziomym wypełnieniu sprawdź kierunek na modelu."
@@ -742,9 +739,9 @@
     [
      "Rodzaj szkła",
      "Barwa szkła",
-     "Profil pochwytu"
+     "Profil poręczy"
     ],
-    "Wybierz szkło, odcień i pochwyt. Kliknij taflę w modelu, aby odczytać kod, wymiary i luzy."
+    "Wybierz szkło, odcień i pochwyt. Kliknij taflę w modelu, aby odczytać kod, wymiary i luzy. Gdy brak wymiaru złączki w dokumentacji, podana długość rury pochwytu jest długością w osi. Dokumentacja pozostaje robocza. Nie tnij według tego wymiaru."
    ],
    [
     [
@@ -752,7 +749,7 @@
      "Produkt mocujący",
      "Produkt kotwiący"
     ],
-    "Najpierw wybierz podłoże, w które się wkręca, potem mocowanie i kotwę. Nie zamawiaj, dopóki jakiś wiersz czeka na wybór."
+    "Najpierw wybierz podłoże, w które się wkręca, potem mocowanie i kotwę. Nie zamawiaj, dopóki jakiś wiersz czeka na wybór. Jeśli bez wyboru produktu średnica otworu pozostaje nieznana, dokument szkła pozostaje roboczy."
    ],
    [
     [
@@ -764,7 +761,7 @@
      "Głębokość zakotwienia",
      "Moment dokręcenia"
     ],
-    "W opcji dla eksperta sam wpisujesz kod, kotwę i otwory. Weź wartości z karty producenta. Z ręcznymi wartościami dokumenty pozostają szkicem."
+    "W opcji dla eksperta sam wpisujesz kod, kotwę i otwory. Weź wartości z karty producenta. Sprawdź dane wpisane ręcznie przed zamówieniem."
    ],
    [
     [
@@ -817,7 +814,7 @@
      "Rodzaj szkła",
      "Wysokość górnego otwartego pasa"
     ],
-    "Wybierz wypełnienie. Przy szkle w połowie wpisz poziom dolnej krawędzi szyby. Wysokość otwartego pasa u góry jest w ustawieniach zaawansowanych."
+    "Wybierz wypełnienie. Przy szkle w połowie wpisz poziom dolnej krawędzi szyby. Wysokość otwartego pasa u góry jest w ustawieniach zaawansowanych. Jeśli szkło się nie mieści, przeczytaj ostrzeżenie. Sprawdź skorygowany poziom dołu szkła i grubość skrzydła."
    ],
    [
     [
@@ -861,7 +858,7 @@
      "Wzór cięcia laserowego",
      "Strefa wzoru"
     ],
-    "Przy prętach odstęp jest od osi do osi. Przy blasze laserowej wybierz wzór i obszar."
+    "Przy prętach odstęp jest od osi do osi. Przy blasze laserowej wybierz wzór i obszar. Jeśli dolna blacha lub pręty się nie mieszczą, sprawdź ostrzeżenie i wysokość dolnej części."
    ],
    [
     [
@@ -878,7 +875,6 @@
   "id": "storefront",
   "group": "Drzwi, okna i ogrodzenia",
   "title": "Witryna z trzech pól",
-  "english": true,
   "steps": [
    [
     [
@@ -909,26 +905,26 @@
     [
      "Automatycznie",
      "Ręcznie",
-     "Add bay",
-     "Delete bay"
+     "Dodaj pole",
+     "Usuń pole"
     ],
     "„Automatycznie” dzieli pola równo. Własne szerokości ustawisz przez „Ręcznie”. Jeśli suma się nie zgadza, widać różnicę, popraw szerokości."
    ],
    [
     [
-     "Move mullion left",
-     "Move mullion right",
-     "Transom",
-     "Delete transom"
+     "Przesuń słupek w lewo",
+     "Przesuń słupek w prawo",
+     "Poprzeczka",
+     "Usuń poprzeczkę"
     ],
-    "Strzałki przesuwają słupek, a suma dwóch sąsiednich pól zostaje bez zmian. Dodaj „Transom” i wpisz poziom. Usuń lub przesuń rygiel, który przeszkadza."
+    "Strzałki przesuwają słupek, a suma dwóch sąsiednich pól zostaje bez zmian. Dodaj „Poprzeczka” i wpisz poziom. Usuń lub przesuń rygiel, który przeszkadza."
    ],
    [
     [
      "Kierunek otwierania (widok z zewnątrz)",
      "Otwórz drzwi"
     ],
-    "Wybierz stronę zawiasów i kierunek, potem otwórz drzwi na próbę. Rama powyżej 4000 mm dzieli się na moduły transportowe, ich liczba jest w wierszu informacji."
+    "Wybierz stronę zawiasów i kierunek, potem otwórz drzwi na próbę. Przy szerokości ramy ponad 4000 mm podział na moduły transportowe wymaga odpowiednio rozmieszczonych słupków pośrednich. Sprawdź ich położenie i ostrzeżenia."
    ]
   ]
  },
@@ -951,7 +947,7 @@
      "Pola (od lewej do prawej, szerokość w świetle)",
      "Stałe"
     ],
-    "Skrzydła otwierają się do środka lub na zewnątrz. Każde pole ustaw na „Stałe” albo na zawiasach. Gdy skrzydło jest za wąskie, pojawia się uwaga, poszerz pole."
+    "Skrzydła otwierają się do środka lub na zewnątrz. Każde pole ustaw na „Stałe” albo na zawiasach. Gdy między ramiakami nie zostaje miejsce, pojawia się ostrzeżenie o wąskim skrzydle. Poszerz pole."
    ]
   ]
  },
@@ -959,13 +955,12 @@
   "id": "fence",
   "group": "Drzwi, okna i ogrodzenia",
   "title": "Ogrodzenie na ziemi lub na murku",
-  "english": true,
   "steps": [
    [
     [
      "Ogrodzenie",
      "Długość ogrodzenia (osie słupków skrajnych)",
-     "Wysokość (grunt do góry rygla górnego)"
+     "Wysokość (grunt do góry górnej poprzeczki)"
     ],
     "Wybierz „Ogrodzenie”. Długość jest między osiami skrajnych słupków, na przykład 6000 mm. Wysokość od ziemi do góry górnego rygla, na przykład 1500 mm."
    ],
@@ -974,7 +969,7 @@
      "Ogrodzenie na murku",
      "Wysokość murku",
      "Grubość murku",
-     "Wysokość (korona murku do góry rygla górnego)"
+     "Wysokość (korona murku do góry górnej poprzeczki)"
     ],
     "Dla „Ogrodzenie na murku” wpisz najpierw wysokość i grubość murku, na przykład 600 i 200 mm. Wysokość ogrodzenia liczy się od wierzchu murku."
    ],
@@ -988,9 +983,9 @@
    [
     [
      "Profil słupka",
-     "Wystawanie słupka ponad rygiel górny",
-     "Płaskownik rygla (dolny i górny)",
-     "Dolna krawędź rygla dolnego (od podstawy)"
+     "Wystawanie słupka ponad górną poprzeczkę",
+     "Płaskownik poprzeczek ogrodzenia (dolnej i górnej)",
+     "Dolna krawędź dolnej poprzeczki ogrodzenia (od podstawy)"
     ],
     "Wpisz profil słupka, jego wysięg nad rygiel, płaskownik rygli i poziom dolnego rygla."
    ],
@@ -1000,8 +995,8 @@
      "Rozstaw osi prętów (maks.)",
      "Układ prętów",
      "Wariant układu (trzcina)",
-     "Wystawanie pręta ponad rygiel górny (wszystkie na jednym poziomie, maks. 50)",
-     "Wystawanie pręta poniżej rygla dolnego"
+     "Wystawanie pręta ponad górną poprzeczkę (wszystkie na jednym poziomie, maks. 50)",
+     "Wystawanie pręta poniżej dolnej poprzeczki"
     ],
     "Wpisz profil i największy rozstaw osiowy prętów. W układzie trzcinowym „Wariant układu (trzcina)” zmienia rozmieszczenie. Pręty mają różne długości, weź je z wykazu cięć."
    ],
@@ -1010,10 +1005,10 @@
      "Stałe",
      "Zawiasy z lewej",
      "Zawiasy z prawej",
-     "Open sashes",
-     "Close sashes"
+     "Otwórz skrzydła",
+     "Zamknij skrzydła"
     ],
-    "Każde pole może być stałe lub otwierane. Wypróbuj skrzydła przez „Open sashes” i „Close sashes”."
+    "Każde pole może być stałe lub otwierane. Wypróbuj skrzydła przez „Otwórz skrzydła” i „Zamknij skrzydła”."
    ]
   ]
  },
@@ -1021,7 +1016,6 @@
   "id": "mezzanine",
   "group": "Konstrukcje, ruch i blacha",
   "title": "Antresola i balustrada krawędzi",
-  "english": true,
   "steps": [
    [
     [
@@ -1036,7 +1030,7 @@
     [
      "Układ nośny",
      "Strona tylna (od ściany)",
-     "Rear edge",
+     "Tylna krawędź",
      "Połączenie zastrzału ze ścianą (poniżej belki)"
     ],
     "Wybierz słupy albo zastrzały do ściany. Jeśli tylnej krawędzi nie zamyka ściana, zaznacz to. „Połączenie zastrzału ze ścianą (poniżej belki)” jest tylko przy zastrzałach."
@@ -1049,7 +1043,7 @@
      "Dodaj słup",
      "Rozstaw z przodu"
     ],
-    "„Auto · 3–5 m” ustawia słupy co 3–5 m. „Dodaj słup” dodaje jeden. Rzeczywisty rozstaw jest obok „Rozstaw z przodu”, poniżej 3 m widać ostrzeżenie."
+    "Przy „Auto · 3–5 m” rozstaw osiowy wynosi najwyżej 5 m. Może spaść poniżej docelowych 3 m. „Dodaj słup” dodaje słup. Odczytaj rozstaw przy „Rozstaw z przodu”. W starym projekcie po zmianie zasady rozmieszczenia sprawdź ponownie liczbę słupów."
    ],
    [
     [
@@ -1058,7 +1052,7 @@
      "Dodaj słup",
      "Słupy (tylny rząd)"
     ],
-    "Przy szerokości 3000 mm „Auto · 3–5 m” daje z przodu 2 słupy co 2600 mm. Przez „Dodaj słup” będą 3 co 1300 mm. Przy „Słupy (tylny rząd)” dochodzi tylny rząd: automatycznie 4 słupy. To nie jest obliczenie nośności."
+    "Przy szerokości 3000 mm „Auto · 3–5 m” daje z przodu 2 słupy co 2600 mm. Przez „Dodaj słup” będą 3 co 1300 mm. Przy „Słupy (tylny rząd)” dochodzi tylny rząd: automatycznie 4 słupy. To nie jest obliczenie nośności. Te rozstawy dotyczą domyślnych przekrojów z przykładu."
    ],
    [
     [
@@ -1077,7 +1071,7 @@
      "Wysokość balustrady",
      "Kontrola"
     ],
-    "Osobno włącz balustradę przednią i boczne i wpisz wysokość. Karta „Kontrola” wymienia krawędzie bez zabezpieczenia. Słup nie zabezpiecza krawędzi."
+    "Osobno włącz balustradę przednią i boczne i wpisz wysokość. Karta „Kontrola” wymienia krawędzie bez zabezpieczenia. Słup nie zabezpiecza krawędzi. Przy ostrzeżeniu o uchu na okrągłym słupku wybierz słupek o płaskiej ściance."
    ]
   ]
  },
@@ -1186,15 +1180,14 @@
   "id": "roof",
   "group": "Konstrukcje, ruch i blacha",
   "title": "Ruchomy dach i zamknięcia boczne",
-  "english": true,
   "steps": [
    [
     [
-     "Number of modules (side by side)",
+     "Liczba modułów obok siebie",
      "Wysokość przejścia (pod ramą)",
      "Kierunek lameli",
-     "Blade opening direction",
-     "Wall gap (composite cladding, 0 = none)"
+     "Kierunek otwierania lameli",
+     "Odstęp od ściany (okładzina kompozytowa, 0 = brak)"
     ],
     "W gotowym systemie wpisz wysokość przejścia i liczbę modułów. Gdy moduł przekracza granicę produktu, pojawia się uwaga. „Kierunek lameli” zmienia rozpiętość lamel."
    ],
@@ -1224,10 +1217,10 @@
      "Zamknięcie boczne lewe",
      "Zamknięcie boczne prawe",
      "Zamknięcie tylne",
-     "Intermediate post (for side closures)",
-     "Side closure dividing post (50 × 50)"
+     "Słup pośredni (do zabudowy boków)",
+     "Słupek dzielący ścianę boczną (50 × 50)"
     ],
-    "Wybierz zamknięcie każdej strony: roleta, ekran, moskitiera lub szkło. „Intermediate post (for side closures)” i „Side closure dividing post (50 × 50)” dzielą szeroki otwór według granicy produktu."
+    "Wybierz zamknięcie każdej strony: roleta, ekran, moskitiera lub szkło. „Słup pośredni (do zabudowy boków)” i „Słupek dzielący ścianę boczną (50 × 50)” dzielą szeroki otwór według granicy produktu."
    ],
    [
     [
@@ -1256,7 +1249,7 @@
      "Oświetlenie LED (pod pergolą)",
      "Moc LED (VENUS TC)"
     ],
-    "Zaznacz „Oświetlenie LED (pod pergolą)” i wybierz moc, jeśli jest do wyboru. System i ilość są w wierszu informacji."
+    "Zaznacz „Oświetlenie LED (pod pergolą)” i wybierz moc, jeśli jest do wyboru. System i ilość są w wierszu informacji. W systemie bez LED opcja się wyłącza. Taśma obwodowa dzieli się na belkach między modułami."
    ]
   ]
  },
@@ -1264,42 +1257,41 @@
   "id": "custom",
   "group": "Konstrukcje, ruch i blacha",
   "title": "Mój własny system dachu lamelowego",
-  "english": true,
   "steps": [
    [
     [
      "Dach lamelowy — własny system (producent)",
-     "System name (your product)",
-     "Column section (square, mm)",
-     "Frame height",
-     "Frame beam width"
+     "Nazwa systemu (własny produkt)",
+     "Przekrój słupa (kwadratowy, mm)",
+     "Wysokość ramy",
+     "Szerokość belki ramy"
     ],
     "Wybierz „Dach lamelowy — własny system (producent)” jako pokrycie. Wpisz nazwę wyrobu oraz wymiary słupa i ramy z karty producenta. Wartości zostają w tej przeglądarce, sprawdź je przy następnej pracy."
    ],
    [
     [
-     "Blade width",
-     "Blade thickness",
-     "Blades per module (0 = from width)",
-     "Max blade rotation"
+     "Szerokość lameli",
+     "Grubość lameli",
+     "Liczba lameli na moduł (0 = oblicz z szerokości)",
+     "Maksymalny obrót lameli"
     ],
-    "Wpisz szerokość i grubość lameli, liczbę w module i największy obrót. Przy 0 liczba jest liczona z szerokości."
+    "Wpisz szerokość i grubość lameli, liczbę w module i największy obrót. Przy liczbie 0 aplikacja dzieli prześwit prostopadły do lameli przez szerokość lameli i zaokrągla w górę."
    ],
    [
     [
-     "Max module width",
-     "Max depth",
-     "Max passage height",
-     "Intermediate post position",
-     "Post on the wall side"
+     "Maksymalna szerokość modułu",
+     "Maksymalna głębokość",
+     "Maksymalna wysokość przejścia",
+     "Położenie słupa pośredniego",
+     "Słup przy ścianie"
     ],
     "Wpisz największą szerokość modułu, głębokość i przejście wyrobu. Wybierz miejsce słupa pośredniego i słupa przy ścianie."
    ],
    [
     [
-     "Glass clearance (width and height)",
-     "Sliding glass panels",
-     "Sliding glass opening"
+     "Luz szyby względem otworu (szerokość i wysokość)",
+     "Liczba przesuwnych paneli szklanych",
+     "Otwieranie przeszklenia przesuwnego"
     ],
     "Przy szkle przesuwnym wybierz luz, liczbę paneli i otwieranie. Sprawdź panele z przodu."
    ]
@@ -1309,7 +1301,6 @@
   "id": "sheet",
   "group": "Konstrukcje, ruch i blacha",
   "title": "Gięcie blachy i rozwinięcie",
-  "english": true,
   "steps": [
    [
     [
@@ -1348,26 +1339,26 @@
    [
     [
      "Rysunek dowolny (2D)",
-     "2D drawing",
+     "Rysunek 2D",
      "PL",
-     "Ortho"
+     "Orto"
     ],
-    "Wybierz „Rysunek dowolny (2D)” i przejdź do „2D drawing”. Przez „PL” wskaż obrys i zamknij go w pierwszym punkcie. „Ortho” trzyma linie w poziomie lub pionie. Możesz wskazać kierunek i wpisać długość."
+    "Wybierz „Rysunek dowolny (2D)” i przejdź do „Rysunek 2D”. Przez „PL” wskaż obrys i zamknij go w pierwszym punkcie. „Orto” trzyma linie w poziomie lub pionie. Możesz wskazać kierunek i wpisać długość."
    ],
    [
     [
      "BEND",
-     "Angle",
+     "Kąt",
      "W górę",
      "W dół",
-     "Erase bend"
+     "Usuń gięcie"
     ],
-    "Przez „BEND” wskaż oba końce gięcia na krawędziach. Kliknij linię, aby zmienić kąt i kierunek. „Erase bend” usuwa wybrane gięcie."
+    "Przez „BEND” wskaż oba końce gięcia na krawędziach. Kliknij linię, aby zmienić kąt i kierunek. „Usuń gięcie” usuwa wybrane gięcie. Jeśli powierzchnie się przecinają, skróć ramię lub zwiększ kąt."
    ],
    [
     [
      "Tekst rysunku (polecenia)",
-     "3D part",
+     "Detal 3D",
      "Karta gięcia (PDF)",
      "DXF cięcie laserowe (tylko blacha)"
     ],
@@ -1403,7 +1394,7 @@
      "Cięcie końców (początek / koniec)",
      "Otwory"
     ],
-    "Cięcia pod kątem i otwory są pod wierszem. „≠” oznacza część, która wygląda tak samo, ale ma inne otwory lub kształt. Nie myl ich."
+    "Cięcia pod kątem i otwory są pod wierszem. „≠” oznacza część, która wygląda tak samo, ale ma inne otwory lub kształt. Nie myl ich. Przy różnych cięciach końców sprawdź, na której ściance jest krótka krawędź."
    ],
    [
     [
@@ -1418,14 +1409,14 @@
      "Uwagi do wykazu",
      "Dokumentacja warsztatowa"
     ],
-    "Uwagi wyjaśniają pomiar: dłuższy bok przy cięciu pod kątem, szerokość × długość × grubość przy blasze. Spoiny, śruby i kotwy są w „Dokumentacja warsztatowa”."
+    "Uwagi wyjaśniają pomiar: dłuższy bok przy cięciu pod kątem, szerokość × długość × grubość przy blasze. Spoiny, śruby i kotwy są w „Dokumentacja warsztatowa”. Rzeczywisty kąt skośnego końca pochwytu odczytaj z rysunku części. Sprawdź cięcie z boku na szczególe A lub B."
    ],
    [
     [
      "Pobierz CSV",
      "Pobierz PDF"
     ],
-    "Przyciski są nad listą. „Pobierz CSV” daje tabelę, „Pobierz PDF” listę A3 poziomo. Szary przycisk oznacza, że trwa liczenie. Po zmianie wymiaru pobierz plik ponownie."
+    "Bezpłatnie dostępny jest tylko PDF. W okresie próbnym i w abonamencie nad listą są dwa przyciski. „Pobierz CSV” daje tabelę, „Pobierz PDF” listę A3 poziomo. Szary przycisk oznacza, że trwa liczenie. Po zmianie wymiaru pobierz plik ponownie."
    ]
   ]
  },
@@ -1503,7 +1494,7 @@
      "Cięcie",
      "Wiercenie"
     ],
-    "„Pełna dokumentacja” zawiera wszystko. „Cięcie” wybiera strony cięcia, „Wiercenie” strony wiercenia."
+    "„Pełna dokumentacja” zawiera wszystko. „Cięcie” wybiera strony cięcia, „Wiercenie” strony wiercenia. Dokumentacja pozostaje robocza, gdy średnica otworu jest nieznana lub brakuje modelu cięcia końca."
    ],
    [
     [
@@ -1528,17 +1519,16 @@
   "id": "modules",
   "group": "Warsztat, zakupy i klient",
   "title": "Transport i plan modułów",
-  "english": true,
   "steps": [
    [
     [
      "Plan modułów",
      "Moduły",
-     "Site joints",
+     "Połączenia na budowie",
      "Kolejność montażu",
      "Sprawdzenia"
     ],
-    "W wynikach balustrad stalowych i aluminiowych. Odczytaj wymiary i masę modułów, połączenia na budowie, kolejność montażu i kontrole."
+    "W wynikach balustrad stalowych i aluminiowych. Odczytaj wymiary i masę modułów, połączenia na budowie, kolejność montażu i kontrole. Masa modułu uwzględnia objętość elementu pochwytu."
    ],
    [
     [
@@ -1568,7 +1558,7 @@
      "Liczba osób",
      "Obciążenie na osobę",
      "Dźwig / wózek widłowy",
-     "Capacity"
+     "Udźwig"
     ],
     "Przy noszeniu ręcznym wpisz liczbę osób i ciężar na osobę, przy dźwigu lub wózku udźwig."
    ],
@@ -1576,7 +1566,7 @@
     [
      "Trasa na budowie (w kolejności przejścia)",
      "Dodaj",
-     "Remove",
+     "Usuń",
      "Drzwi",
      "Zakręt korytarza",
      "Spocznik schodów",
@@ -1606,7 +1596,6 @@
   "id": "export",
   "group": "Warsztat, zakupy i klient",
   "title": "Pliki DXF, STL i laserowe",
-  "english": true,
   "steps": [
    [
     [
@@ -1618,14 +1607,14 @@
    ],
    [
     [
-     "Add a pattern from DXF (your own file)",
-     "DXF file",
-     "Code (like CIMS-3040)",
-     "Name (optional)",
+     "Dodaj wzór z własnego pliku DXF",
+     "Plik DXF",
+     "Kod (np. CIMS-3040)",
+     "Nazwa (opcjonalna)",
      "Dodaj",
-     "Remove"
+     "Usuń"
     ],
-    "Otwórz „Add a pattern from DXF (your own file)” pod polem wzoru. Wybierz DXF, do którego masz prawo, wpisz kod taki jak CIMS-3040 i kliknij „Dodaj”. Wzór zostaje w tej przeglądarce. Otwarte linie są pomijane."
+    "Otwórz „Dodaj wzór z własnego pliku DXF” pod polem wzoru. Wybierz DXF, do którego masz prawo, wpisz kod taki jak CIMS-3040 i kliknij „Dodaj”. Wzór zostaje w tej przeglądarce. Otwarte linie są pomijane. Błędna wartość liczbowa powoduje odrzucenie całego wzoru."
    ],
    [
     [
@@ -1650,7 +1639,7 @@
      "powierzchnia zewnętrzna malowanie / cynkowanie",
      "sztangi"
     ],
-    "Na karcie „Przedmiar / Oferta” odczytaj masę netto, powierzchnię do pokrycia i liczbę sztang do kupienia. Promień naroży profili nie jest liczony, masa jest o około 3 % większa niż w katalogu."
+    "Na karcie „Przedmiar / Oferta” odczytaj masę netto, powierzchnię do pokrycia i liczbę sztang do kupienia. Promień naroży profili nie jest liczony, masa jest o około 3 % większa niż w katalogu. Gdy cięcia końców pręta schodowego nie są równoległe, plan rozkroju uwzględnia dłuższy bok."
    ],
    [
     [
@@ -1658,7 +1647,7 @@
      "Długość sztangi",
      "Rzaz piły"
     ],
-    "W „Ustawienia (źródło ceny, długość sztangi, rzaz piły)” wpisz swoją długość sztangi i rzaz piły. 3000 + 3000 nie wyjdzie ze sztangi 6000 mm, nie zostaje nic na cięcie."
+    "W „Ustawienia (źródło ceny, długość sztangi, rzaz piły)” wpisz swoją długość sztangi i rzaz piły. Przy dodatnim rzazie pręt 6000 mm nie wystarczy na 3000 + 3000 mm."
    ],
    [
     [
@@ -1667,7 +1656,7 @@
      "odpad",
      "Pobierz CSV"
     ],
-    "Kliknij profil w tabeli, aby zobaczyć części z każdej sztangi. „odpad” to reszta. Części dłuższe od sztangi są podane osobno. „Pobierz CSV” daje tabelę przedmiaru."
+    "Kliknij profil w tabeli, aby zobaczyć części z każdej sztangi. „odpad” to reszta. Części dłuższe od sztangi są podane osobno. „Pobierz CSV” daje tabelę przedmiaru. Przy skośnych końcach potrzeba czasem więcej materiału niż wynika z długości cięcia. Równoległe końce o tym samym kierunku mogą mieć wspólne cięcie."
    ]
   ]
  },
@@ -1829,47 +1818,46 @@
   "group": "Rysunek CAD",
   "title": "Pierwszy rysunek 2D",
   "image": "draw",
-  "english": true,
   "steps": [
    [
     [
-     "CAD Drawing",
-     "New",
-     "Products"
+     "Rysunek CAD",
+     "Nowy",
+     "Produkty"
     ],
-    "„CAD Drawing” otwiera ekran rysowania. „New” zaczyna pusty rysunek, „Products” wraca do produktów. Rysunek sam zapisuje się w tej przeglądarce. Ten ekran wymaga abonamentu lub wersji próbnej."
+    "„Rysunek CAD” otwiera ekran rysowania. „Nowy” zaczyna pusty rysunek, „Produkty” wraca do produktów. Rysunek sam zapisuje się w tej przeglądarce. Ten ekran wymaga abonamentu lub wersji próbnej."
    ],
    [
     [
-     "Save",
-     "Open",
+     "Zapisz",
+     "Otwórz",
      "DXF"
     ],
-    "„Save” (Ctrl+S) zapisuje plik .cimsdraw.json z wymiarami do edycji. „Open” (Ctrl+O) otwiera ten plik, DXF lub STEP. „DXF” zamienia wymiary na linie i tekst w zapisanym pliku."
+    "„Zapisz” (Ctrl+S) zapisuje plik .cimsdraw.json z wymiarami do edycji. „Otwórz” (Ctrl+O) otwiera ten plik, DXF lub STEP. „DXF” zamienia wymiary na linie i tekst w zapisanym pliku."
    ],
    [
     [
-     "Rectangle",
-     "Confirm (Enter)",
-     "Cancel (Esc)"
+     "Prostokąt",
+     "Zatwierdź (Enter)",
+     "Anuluj (Esc)"
     ],
     "Wpisz REC i naciśnij Enter. Wpisz 0,0 i Enter, potem @200,100 i Enter. Powstanie prostokąt 200 × 100 mm. Prawy przycisk działa jak Enter, Esc przerywa."
    ],
    [
     [
-     "Pan (hand)",
-     "Zoom extents",
-     "Full screen",
-     "Exit full screen"
+     "Przesuń widok (dłoń)",
+     "Pokaż wszystko",
+     "Pełny ekran",
+     "Opuść pełny ekran"
     ],
-    "Przesuwaj przez „Pan (hand)” lub środkowym przyciskiem, przybliżaj kółkiem. Dwuklik środkowym lub „Zoom extents” pokazuje cały rysunek."
+    "Przesuwaj przez „Przesuń widok (dłoń)” lub środkowym przyciskiem, przybliżaj kółkiem. Dwuklik środkowym lub „Pokaż wszystko” pokazuje cały rysunek."
    ],
    [
     [
-     "Window",
-     "Extents"
+     "Okno",
+     "Całość"
     ],
-    "Wpisz Z i naciśnij Enter. Dla „Window” wskaż dwa narożniki, „Extents” wraca do całego rysunku."
+    "Wpisz Z i naciśnij Enter. Dla „Okno” wskaż dwa narożniki, „Całość” wraca do całego rysunku."
    ]
   ]
  },
@@ -1877,7 +1865,6 @@
   "id": "resize",
   "group": "Rysunek CAD",
   "title": "Zmiana wymiaru w pliku DXF lub STEP",
-  "english": true,
   "steps": [
    [
     [
@@ -1889,14 +1876,14 @@
    ],
    [
     [
-     "Open",
-     "File unit",
-     "Front",
-     "Top",
-     "Right",
-     "Open drawing"
+     "Otwórz",
+     "Jednostka pliku",
+     "Przód",
+     "Góra",
+     "Prawa",
+     "Otwórz rysunek"
     ],
-    "Wybierz plik przez „Open”. W DXF sprawdź jednostkę i znany wymiar. W STEP wybierz widok z przodu, z góry lub z prawej, tylko widoczne krawędzie staną się rysunkiem 2D. „Open drawing” zastępuje bieżący rysunek, Ctrl+Z go przywraca."
+    "Wybierz plik przez „Otwórz”. W DXF sprawdź jednostkę i znany wymiar. W STEP wybierz widok z przodu, z góry lub z prawej, tylko widoczne krawędzie staną się rysunkiem 2D. „Otwórz rysunek” zastępuje bieżący rysunek, Ctrl+Z go przywraca. Elementy DXF z nieczytelnymi liczbami są pomijane. Sprawdź ich liczbę w ostrzeżeniu."
    ],
    [
     [
@@ -1908,18 +1895,18 @@
    [
     [
      "Liczba odstępów",
-     "Split position",
+     "Położenie granicy",
      "Nowy wymiar (mm)",
-     "Apply"
+     "Zastosuj"
     ],
-    "Ustaw pomarańczową linię w przerwie. Z 2440 na 2640 mm przy 5 przerwach każda rośnie o 40 mm. Linia nie może przecinać okręgu. Potem sprawdź stałe teksty."
+    "Ustaw pomarańczową linię w przerwie. Każdy obszar wydzielony liniami cięcia musi zawierać elementy rysunku. Przy zmianie z 2440 mm na 2640 mm każdy z 5 odstępów rośnie o 40 mm. Linia nie może przecinać okręgu. Potem sprawdź stałe teksty."
    ],
    [
     [
-     "Save",
+     "Zapisz",
      "DXF"
     ],
-    "Jeśli wymiary mają być później zmieniane, zapisz przez „Save” jako .cimsdraw.json. W pliku „DXF” wymiary są liniami i tekstem. Źródłowy model 3D się nie zmienia."
+    "Jeśli wymiary mają być później zmieniane, zapisz przez „Zapisz” jako .cimsdraw.json. W pliku „DXF” wymiary są liniami i tekstem. Źródłowy model 3D się nie zmienia."
    ]
   ]
  },
@@ -1927,47 +1914,46 @@
   "id": "entities",
   "group": "Rysunek CAD",
   "title": "Rysowanie, opis i wymiary",
-  "english": true,
   "steps": [
    [
     [
-     "Line",
-     "Polyline"
+     "Linia",
+     "Polilinia"
     ],
     "L rysuje osobne linie, PL linie połączone. @100,0 idzie 100 mm w prawo, @100<30 idzie 100 mm pod kątem 30°. Możesz też wskazać kierunek i wpisać samą długość. Enter kończy."
    ],
    [
     [
-     "Close",
-     "Undo",
-     "Circle",
-     "Diameter"
+     "Zamknij",
+     "Cofnij",
+     "Okrąg",
+     "Średnica"
     ],
-    "W linii połączonej „Close” wraca do pierwszego punktu, „Undo” usuwa ostatni krok. Dla okręgu wpisz C, środek i promień. Dla średnicy kliknij „Diameter”: średnica 20 mm to promień 10 mm."
+    "W linii połączonej „Zamknij” wraca do pierwszego punktu, „Cofnij” usuwa ostatni krok. Dla okręgu wpisz C, środek i promień. Dla średnicy kliknij „Średnica”: średnica 20 mm to promień 10 mm."
    ],
    [
     [
-     "Arc",
-     "Center",
-     "Text"
+     "Łuk",
+     "Środek",
+     "Tekst"
     ],
-    "Przez A wskaż początek, punkt pośredni i koniec łuku. Trzy punkty na jednej prostej nie dają łuku. „Center” zaczyna od środka. Przez T podaj miejsce, wysokość, kąt i tekst."
+    "Przez A wskaż początek, punkt pośredni i koniec łuku. Trzy punkty na jednej prostej nie dają łuku. „Środek” zaczyna od środka. Przez T podaj miejsce, wysokość, kąt i tekst."
    ],
    [
     [
-     "Linear dim.",
-     "Aligned dim."
+     "Wymiar liniowy",
+     "Wymiar dopasowany"
     ],
     "DLI pisze odległość poziomą lub pionową, DAL rzeczywistą długość ukośnego boku. W przykładowym prostokącie ma być 200 i 100."
    ],
    [
     [
-     "Radius dim.",
-     "Diameter dim.",
-     "Dimension scale",
-     "Text height"
+     "Wymiar promienia",
+     "Wymiar średnicy",
+     "Skala wymiarowania",
+     "Wysokość tekstu"
     ],
-    "DRA pisze promień, DDI średnicę. Gdy tekst jest mały, zwiększ „Dimension scale” lub „Text height”. Sprawdź wymiar, który stracił związek z obiektem."
+    "DRA pisze promień, DDI średnicę. Gdy tekst jest mały, zwiększ „Skala wymiarowania” lub „Wysokość tekstu”. Sprawdź wymiar, który stracił związek z obiektem."
    ]
   ]
  },
@@ -1975,66 +1961,65 @@
   "id": "modify",
   "group": "Rysunek CAD",
   "title": "Edycja obiektów",
-  "english": true,
   "steps": [
    [
     [
-     "Move",
-     "Copy"
+     "Przesuń",
+     "Kopiuj"
     ],
     "M przesuwa, CO kopiuje. Zaznacz obiekty, naciśnij Enter, wskaż punkt bazowy i cel. Przy kopiowaniu możesz wskazać kolejne cele, Enter kończy."
    ],
    [
     [
-     "Rotate",
-     "Scale"
+     "Obróć",
+     "Skaluj"
     ],
     "RO obraca zaznaczenie wokół punktu bazowego. SC skaluje: 2 podwaja, 0.5 zmniejsza o połowę."
    ],
    [
     [
-     "Mirror",
-     "Yes",
-     "No"
+     "Odbicie lustrzane",
+     "Tak",
+     "Nie"
     ],
-    "Dla MI podaj oś dwoma punktami. Na pytanie o oryginał „Yes” usuwa pierwszy kształt, „No” zostawia oba."
+    "Dla MI podaj oś dwoma punktami. Na pytanie o oryginał „Tak” usuwa pierwszy kształt, „Nie” zostawia oba."
    ],
    [
     [
-     "Offset",
-     "Trim"
+     "Odsuń",
+     "Przytnij"
     ],
     "Dla O wpisz odległość, wskaż obiekt i stronę. Przez TR kliknij kawałek do usunięcia. Kształt zamknięty potrzebuje co najmniej dwóch przecięć."
    ],
    [
     [
-     "Erase",
-     "Erase selection (Del)",
-     "Undo",
-     "Redo"
+     "Usuń",
+     "Usuń zaznaczenie (Del)",
+     "Cofnij",
+     "Ponów"
     ],
     "E lub Del usuwa zaznaczenie. Ctrl+Z cofa, Ctrl+Y przywraca. Gdy obiektu nie da się wybrać, jego warstwa jest zablokowana."
    ],
    [
     [
-     "Polygon",
-     "Area"
+     "Wielokąt",
+     "Pole"
     ],
     "Wpisz POL, potem 6, 0,0 i 100: sześciokąt z wierzchołkami 100 mm od środka. Przez AA kliknij kształt zamknięty i odczytaj pole oraz obwód."
    ],
    [
     [
-     "Array",
+     "Szyk",
      "Szyk kołowy",
-     "Explode"
+     "Rozbij"
     ],
     "Wpisz AR, potem ALL, aby wybrać wszystko, i jeszcze raz Enter. Podaj 3 kolumny, 2 wiersze, 220 i 240 mm: 6 obiektów z oryginałem. AP rozkłada wokół środka, suma obejmuje oryginał. X rozbija polilinię."
    ],
    [
     [
-     "Extend",
-     "Fillet",
-     "Chamfer"
+     "Wydłuż",
+     "Zaokrąglij",
+     "Fazuj"
     ],
     "EX przedłuża kliknięty koniec linii do granicy. F pyta o promień narożnika, CHA o równą odległość na obu bokach. Klikaj linie po stronie, która zostaje."
    ],
@@ -2043,7 +2028,7 @@
      "Połącz",
      "Odległość"
     ],
-    "J łączy linie jednej warstwy, których końce się stykają. DI podaje odległość, różnice X i Y oraz kąt między dwoma punktami."
+    "Poleceniem J połącz jeden ciąg odcinków na tej samej warstwie w polilinię. Rozgałęzienia i powtórzone krawędzie uniemożliwiają połączenie. DI podaje odległość, różnice X i Y oraz kąt między dwoma punktami."
    ]
   ]
  },
@@ -2051,42 +2036,41 @@
   "id": "snap",
   "group": "Rysunek CAD",
   "title": "Przyciąganie i wyrównanie",
-  "english": true,
   "steps": [
    [
     [
-     "GRID",
-     "SNAP",
-     "Grid step",
+     "SIATKA",
+     "SKOK",
+     "Krok siatki",
      "ORTHO"
     ],
-    "F7 pokazuje siatkę. F9 trzyma kursor na kroku siatki. F8 rysuje tylko poziomo i pionowo. Jeśli nie możesz rysować ukośnie, wyłącz F8."
+    "F7 pokazuje lub ukrywa siatkę. Najpierw sprawdź stan przycisku. F9 trzyma kursor na kroku siatki. F8 rysuje tylko poziomo i pionowo. Jeśli nie możesz rysować ukośnie, wyłącz F8."
    ],
    [
     [
-     "OSNAP",
-     "Snap types",
-     "Endpoint",
-     "Midpoint",
-     "Center",
-     "Intersection"
+     "LOKALIZACJA",
+     "Tryby lokalizacji",
+     "Koniec",
+     "Punkt środkowy",
+     "Środek",
+     "Przecięcie"
     ],
-    "F3 włącza przyciąganie do obiektów. Strzałka obok ustala, które punkty są łapane. Przed kliknięciem poczekaj na znak."
+    "F3 włącza lub wyłącza przyciąganie do obiektów. Najpierw sprawdź stan przycisku. Strzałka obok ustala, które punkty są łapane. Przed kliknięciem poczekaj na znak."
    ],
    [
     [
-     "Perpendicular",
-     "Quadrant",
-     "Tangent",
-     "Nearest"
+     "Prostopadły",
+     "Kwadrant",
+     "Styczny",
+     "Najbliższy"
     ],
-    "„Perpendicular” znajduje punkt prostopadły na boku, „Quadrant” cztery główne punkty okręgu, „Tangent” punkt styczności, „Nearest” punkt najbliższy kursora."
+    "„Prostopadły” znajduje punkt prostopadły na boku, „Kwadrant” cztery główne punkty okręgu, „Styczny” punkt styczności, „Najbliższy” punkt najbliższy kursora."
    ],
    [
     [
-     "POLAR",
-     "Polar angle",
-     "OTRACK"
+     "BIEGUNOWE",
+     "Kąt biegunowy",
+     "ŚLEDZENIE"
     ],
     "F10 trzyma kursor na wielokrotnościach 15, 30, 45 lub 90°. Przez F11 zatrzymaj się chwilę na punkcie, potem wyrównaj w poziomie lub pionie."
    ]
@@ -2096,53 +2080,52 @@
   "id": "holes",
   "group": "Rysunek CAD",
   "title": "Rozkład otworów i tabela współrzędnych",
-  "english": true,
   "steps": [
    [
     [
-     "Hole layout",
-     "Hole diameter",
-     "Custom Ø",
-     "Single"
+     "Rozmieszczenie otworów",
+     "Średnica otworu",
+     "Własna Ø",
+     "Pojedynczy"
     ],
-    "Wpisz HOLE. Wybierz śrubę lub własną średnicę przez „Custom Ø”. Aby mierzyć od narożnika, wpisz R, wskaż narożnik i wpisz @20,20."
+    "Wpisz HOLE. Wybierz śrubę lub własną średnicę przez „Własna Ø”. Aby mierzyć od narożnika, wpisz R, wskaż narożnik i wpisz @20,20."
    ],
    [
     [
-     "Grid",
-     "Rows",
-     "Columns",
-     "Spacing X",
-     "Spacing Y"
+     "Siatka",
+     "Wiersze",
+     "Kolumny",
+     "Rozstaw X",
+     "Rozstaw Y"
     ],
     "Podaj 2 wiersze, 3 kolumny, 60 i 40 mm, pierwszy środek w @20,20: sześć otworów. Układ rośnie w prawo i w górę, wartość ujemna odwraca kierunek."
    ],
    [
     [
-     "Flange (PCD)",
+     "Kołnierz (PCD)",
      "PCD (Ø)",
-     "Count",
-     "Start angle"
+     "Liczba",
+     "Kąt początkowy"
     ],
     "„PCD (Ø)” to średnica okręgu otworów, a nie otworu. Podaj liczbę i pierwszy kąt, potem wskaż środek."
    ],
    [
     [
-     "Along a line",
-     "Count",
-     "Edge distance",
-     "Finish (Esc)"
+     "Wzdłuż linii",
+     "Liczba",
+     "Odległość od krawędzi",
+     "Zakończ (Esc)"
     ],
     "Podaj liczbę i odległość od końca, potem wybierz linię. Otwory zaczynają się równo od obu końców. Na zbyt krótkiej linii nie powstaną."
    ],
    [
     [
-     "Set R",
-     "Hole numbers and R mark on the drawing",
-     "Ordinate dims",
-     "Hole table (CSV)"
+     "Wybierz R",
+     "Numery otworów i oznaczenie R na rysunku",
+     "Wymiarowanie współrzędnościowe",
+     "Tabela otworów (CSV)"
     ],
-    "„Set R” ustala narożnik, od którego się mierzy. „Hole numbers and R mark on the drawing” pokazuje numery, „Ordinate dims” pisze wymiary X i Y, „Hole table (CSV)” pobiera tabelę."
+    "„Wybierz R” ustala narożnik, od którego się mierzy. „Numery otworów i oznaczenie R na rysunku” pokazuje numery, „Wymiarowanie współrzędnościowe” pisze wymiary X i Y, „Tabela otworów (CSV)” pobiera tabelę."
    ]
   ]
  },
@@ -2150,79 +2133,78 @@
   "id": "layers",
   "group": "Rysunek CAD",
   "title": "Warstwy, profile i 3D",
-  "english": true,
   "steps": [
    [
     [
-     "Layers",
-     "New layer",
-     "Add",
-     "Current layer (new objects go here)",
-     "Colour (click: change)"
+     "Warstwy",
+     "Nowa warstwa",
+     "Dodaj",
+     "Bieżąca warstwa dla nowych obiektów",
+     "Kolor (kliknij, aby zmienić)"
     ],
-    "Wpisz nazwę warstwy i kliknij „Add”. Kliknięcie nazwy czyni ją bieżącą, dwuklik zmienia nazwę. Nowe linie trafiają na bieżącą warstwę, wymiary na warstwę wymiarów."
+    "Wpisz nazwę warstwy i kliknij „Dodaj”. Kliknięcie nazwy czyni ją bieżącą, dwuklik zmienia nazwę. Nowe linie trafiają na bieżącą warstwę, wymiary na warstwę wymiarów. Warstwa ustawiona jako bieżąca staje się widoczna i odblokowana."
    ],
    [
     [
-     "Visible",
-     "Locked (not selectable, not editable)",
-     "Delete empty layer",
-     "Layer"
+     "Widoczna",
+     "Zablokowana (bez zaznaczania i edycji)",
+     "Usuń pustą warstwę",
+     "Warstwa"
     ],
-    "Oko ukrywa warstwę, kłódka blokuje zmiany. Usunąć można tylko pustą warstwę. Listą „Layer” przeniesiesz wybrany obiekt na inną warstwę."
+    "Oko ukrywa warstwę, kłódka blokuje zmiany. Przed ukryciem lub zablokowaniem ustaw inną warstwę jako bieżącą. Możesz usunąć tylko pustą warstwę inną niż bieżąca i o nazwie innej niż 0. Listą „Warstwa” przeniesiesz wybrany obiekt na inną warstwę."
    ],
    [
     [
-     "Work plane",
-     "Top (plan)",
-     "Front (elevation)",
-     "Side",
-     "Elevation",
-     "Thickness"
+     "Płaszczyzna robocza",
+     "Góra (rzut)",
+     "Przód (elewacja)",
+     "Bok",
+     "Rzędna",
+     "Grubość"
     ],
-    "Wybierz płaszczyznę i poziom warstwy. Bez profilu kształt zamknięty staje się blachą o grubości „Thickness”, a kształt w środku otworem."
+    "Wybierz płaszczyznę i poziom warstwy. Bez profilu kształt zamknięty staje się blachą o grubości „Grubość”, a kształt w środku otworem."
    ],
    [
     [
-     "Profile",
+     "Profil",
      "Profil zamknięty",
      "Płaskownik",
      "Rura okrągła",
      "Pręt kwadratowy",
      "Pręt okrągły",
-     "Rotate section 90°"
+     "Obróć przekrój o 90°"
     ],
-    "Na warstwie z profilem każda linia jest osią pręta. Wybierz przekrój i obróć go przez „Rotate section 90°”. Łuki i okręgi to pręty gięte."
+    "Na warstwie z profilem każda linia jest osią pręta. Wybierz przekrój i obróć go przez „Obróć przekrój o 90°”. Łuki i okręgi to pręty gięte. Pręty, których nie można przyciąć, są pomijane na liście. Sprawdź wskazaną warstwę."
    ],
    [
     [
      "3D",
-     "Isometric",
-     "Top",
-     "Front",
-     "Side"
+     "Izometryczny",
+     "Góra",
+     "Przód",
+     "Bok"
     ],
     "„3D” pokazuje rysunek jako bryły, przeciągnij, aby obrócić. Gdy nic nie widać, zamknij kształt albo nadaj warstwie profil."
    ],
    [
     [
-     "Cut list (CSV)",
+     "Wykaz cięć (CSV)",
      "Długość",
      "Długość w osi",
      "Kąty końców",
      "Promień gięcia R"
     ],
-    "„Długość” to dłuższy bok, „Długość w osi” oś. Kąty liczy się od osi: 90° to prosto, 45° to ukos. Naddatku na spoinę i rzazu piły nie dodano."
+    "Dla prostego pręta „Długość” podaje długość dłuższej krawędzi, a „Długość w osi” długość osi. Dla łuku i okręgu obie wartości oznaczają długość łuku w osi. Kąty liczy się od osi: 90° to prosto, 45° to ukos. Naddatku na spoinę i rzazu piły nie dodano."
    ],
    [
     [
      "Laser",
-     "Cut",
-     "Mark",
-     "None",
-     "Laser DXF"
+     "Cięcie",
+     "Znakowanie",
+     "Brak",
+     "DXF do lasera"
     ],
-    "Każdej warstwie nadaj zadanie: „Cut” jest cięta, „Mark” tylko znakowana, „None” pomijana. Teksty i wymiary nie trafiają do pliku laserowego. Przy otwartych liniach połącz końce."
+    "Każdej warstwie nadaj zadanie: „Cięcie” jest cięta, „Znakowanie” tylko znakowana, „Brak” pomijana. Teksty i wymiary nie trafiają do pliku laserowego. Przy otwartych liniach połącz końce."
    ]
   ]
  },
@@ -2237,7 +2219,7 @@
      "Wersja próbna",
      "Licencja aktywna"
     ],
-    "Przycisk u góry pokazuje Twój stan. Wersja darmowa i próbna dają dziennie na konto Google 1 DXF, 1 PDF, 1 wykaz cięć i 1 ofertę. Wykaz w CSV i PDF liczy się razem. Limit odnawia się o północy czasu paryskiego. Abonament nie ma limitu."
+    "Przycisk u góry pokazuje Twój stan. Wersja darmowa i próbna dają dziennie na konto Google 1 DXF, 1 PDF, 1 wykaz cięć i 1 ofertę. Bezpłatny wykaz cięć jest tylko w PDF. W okresie próbnym CSV i PDF mają wspólny limit wykazów cięć. Limit odnawia się o północy czasu paryskiego. Abonament nie ma limitu."
    ],
    [
     [
@@ -2280,7 +2262,6 @@
   "id": "help",
   "group": "Licencja i pomoc",
   "title": "Zgłaszanie problemu i granice kontroli",
-  "english": true,
   "steps": [
    [
     [
@@ -2294,8 +2275,8 @@
    ],
    [
     [
-     "Terms of use and sale",
-     "Privacy policy",
+     "Warunki użytkowania i sprzedaży",
+     "Polityka prywatności",
      "Zgłoś błąd / sugestię"
     ],
     "„Zgłoś błąd / sugestię” otwiera e-mail z wersją i kodem dokumentu w temacie. Dodaj wymiary, wykonane kroki i treść uwagi. Adres: contact@ozerlabs.com."

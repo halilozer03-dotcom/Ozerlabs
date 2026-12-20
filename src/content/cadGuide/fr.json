@@ -35,7 +35,7 @@
      "Saisir les cotes",
      "Largeur (faces extérieures des montants)"
     ],
-    "« Saisir les cotes » mène à la première case de cote. Pour un plan droit, tapez 2400 puis Entrée. Toutes les cotes sont en mm : 2,4 mètres s’écrivent 2400. Une valeur non valide est refusée et la raison s’affiche sous la case."
+    "« Saisir les cotes » mène à la première case de cote. Pour un plan droit, tapez 2400 puis Entrée. Toutes les cotes sont en mm : 2,4 mètres s’écrivent 2400. En version gratuite, une saisie incorrecte rétablit la valeur précédente. Vérifiez la cote après Entrée."
    ],
    [
     [
@@ -180,7 +180,7 @@
      "Toutes",
      "Appliquer"
     ],
-    "Choisissez une couleur prête ou ouvrez « Choisir dans le nuancier RAL ». « Toutes » retire le filtre. Tapez 7016 ou #383d42 dans la case du code et cliquez sur « Appliquer ». La couleur à l’écran n’est pas identique au nuancier."
+    "Choisissez une couleur prête ou ouvrez « Choisir dans le nuancier RAL ». « Toutes » retire le filtre. Tapez RAL 7016 ou #383E42 dans la case du code et cliquez sur « Appliquer ». La couleur à l’écran n’est pas identique au nuancier."
    ],
    [
     [
@@ -288,7 +288,7 @@
      "Largeur plateforme",
      "Porte du bâtiment / côté sortie"
     ],
-    "S’il y a une plateforme à l’arrivée, cochez « Plateforme d'arrivée (R+1) » puis saisissez sa profondeur et sa largeur. « Porte du bâtiment / côté sortie » est le côté ouvert, devant la porte. Vérifiez-le en vue de dessus."
+    "S’il y a une plateforme à l’arrivée, cochez « Plateforme d'arrivée (R+1) » puis saisissez sa profondeur et sa largeur. « Porte du bâtiment / côté sortie » est le côté ouvert, devant la porte. Vérifiez-le en vue de dessus. Sur un escalier standard sans palier haut ouvert avec l’ancienne règle, vérifiez la règle de la platine d’about supérieure."
    ],
    [
     [
@@ -423,10 +423,10 @@
    ],
    [
     [
-     "Réglage des poteaux",
+     "Réglage des montants",
      "Section du montant"
     ],
-    "« Réglage des poteaux » mène à la liste des profils de montant. Choisissez un tube, un plat ou un rond. Sur ordinateur, un clic sur un montant du modèle ouvre la même liste."
+    "« Réglage des montants » mène à la liste des profils de montant. Choisissez un tube, un plat ou un rond. Sur ordinateur, un clic sur un montant du modèle ouvre la même liste."
    ],
    [
     [
@@ -455,9 +455,9 @@
     [
      "Projet enregistré (ancien)",
      "Section du montant de garde-corps",
-     "Poteau de verre (tube inox)"
+     "Montant pour vitrage (tube inox)"
     ],
-    "Un ancien projet peut montrer sous « Projet enregistré (ancien) » un profil qui n’est plus proposé. Copiez le fichier avant de changer. Pour l’escalier utilisez « Section du montant de garde-corps », pour le garde-corps en verre « Poteau de verre (tube inox) »."
+    "Un ancien projet peut montrer sous « Projet enregistré (ancien) » un profil qui n’est plus proposé. Copiez le fichier avant de changer. Pour l’escalier utilisez « Section du montant de garde-corps », pour le garde-corps en verre « Montant pour vitrage (tube inox) »."
    ]
   ]
  },
@@ -476,11 +476,11 @@
    ],
    [
     [
-     "Réglage des poteaux",
+     "Réglage des montants",
      "Section du montant",
      "Entraxe des montants (max)"
     ],
-    "« Réglage des poteaux » sert à régler le profil et l’entraxe maximal. Lisez le résultat sur la ligne des montants de la liste de débit."
+    "« Réglage des montants » sert à régler le profil et l’entraxe maximal. Lisez le résultat sur la ligne des montants de la liste de débit."
    ],
    [
     [
@@ -492,7 +492,7 @@
    ],
    [
     [
-     "Boule de finition (poteaux d'extrémité et d'angle)",
+     "Boule de finition (montants d'extrémité et d'angle)",
      "Aucune",
      "Boule sur socle (Déco Fer Forgé, à souder)"
     ],
@@ -617,7 +617,7 @@
      "Plan libre",
      "Plan (mm, R/L virage, @angle pente)"
     ],
-    "Le premier exemple est un plan horizontal avec deux angles à droite. Dans le second, deux volées rampantes rejoignent un palier. En plan rampant, les longueurs vont d’axe à axe. Le côté de passage est à droite du sens de marche."
+    "Le premier exemple est un plan horizontal avec deux angles à droite. Dans le second, deux volées rampantes rejoignent un palier. En plan rampant, les longueurs vont d’axe à axe. Le côté de passage est à droite du sens de marche. Vérifiez de côté la jonction du palier tournant avec les marches."
    ],
    [
     [
@@ -635,15 +635,15 @@
      "Forme de la platine",
      "Fer plat de jonction des modules"
     ],
-    "Choisissez la fixation du montant. En pose scellée, le montant entre dans le béton et sa longueur de coupe change. « Fer plat de jonction des modules » n’apparaît que sur un long garde-corps avec jonction de modules."
+    "Choisissez la fixation du montant. En pose scellée, le montant entre dans le béton et sa longueur de coupe change. « Fer plat de jonction des modules » n’apparaît que sur un long garde-corps avec jonction de modules. Pour le poteau d’angle en acier, le plus petit tube carré de stock couvrant la jonction est retenu."
    ],
    [
     [
      "Section de la main courante",
      "Orientation de la main courante (profilé rectangulaire)",
-     "Position de la main courante (par rapport au poteau)"
+     "Position de la main courante (par rapport au montant)"
     ],
-    "Choisissez la section de la main courante. « Orientation de la main courante (profilé rectangulaire) » n’apparaît que pour un profil rectangulaire, « Position de la main courante (par rapport au poteau) » que si les profondeurs diffèrent. Contrôlez le bord intérieur de dessus."
+    "Choisissez la section de la main courante. « Orientation de la main courante (profilé rectangulaire) » n’apparaît que pour un profil rectangulaire, « Position de la main courante (par rapport au montant) » que si les profondeurs diffèrent. Contrôlez le bord intérieur de dessus."
    ],
    [
     [
@@ -651,7 +651,7 @@
      "Télécharger CSV (détails d'assemblage)",
      "Télécharger DXF (dessin des détails d'assemblage)"
     ],
-    "Pour les plans avec angles, cette section est en bas des sorties. Elle donne la coupe et l’angle à chaque angle. Prenez le tableau en CSV et le dessin en DXF."
+    "Pour les plans avec angles, cette section est en bas des sorties. Elle donne la coupe et l’angle à chaque angle. Prenez le tableau en CSV et le dessin en DXF. En plan en Z, les coupes d’onglet de la main courante centrale sont parallèles. La face extérieure change de côté d’un bout à l’autre. Relevez la longueur dans la liste de débit."
    ]
   ]
  },
@@ -720,7 +720,7 @@
      "Système de fixation",
      "Profilé U encastré",
      "Fixation ponctuelle (spider)",
-     "Sur poteaux : poteaux inox + pinces à verre",
+     "Sur montants : montants inox + pinces à verre",
      "Cadre acier : tube carré + pinces à verre"
     ],
     "Choisissez « Garde-corps en Verre ». Dans « Système de fixation », prenez profilé bas, pince ponctuelle, montants ou cadre acier. Les champs suivants changent avec le système."
@@ -728,7 +728,7 @@
    [
     [
      "Profilé de base",
-     "Poteau de verre (tube inox)",
+     "Montant pour vitrage (tube inox)",
      "Profil du cadre (tube acier carré)",
      "Extrémité contre un mur",
      "Fixation du cadre"
@@ -741,7 +741,7 @@
      "Teinte du verre",
      "Section de la main courante"
     ],
-    "Choisissez le verre, sa teinte et la main courante. Cliquez sur un vitrage pour lire son repère, ses dimensions et ses jeux."
+    "Choisissez le verre, sa teinte et la main courante. Cliquez sur un vitrage pour lire son repère, ses dimensions et ses jeux. Sans cote de raccord documentée pour le tube de main courante, la longueur affichée est celle de l’axe. Le dossier reste en brouillon. Ne coupez pas à cette cote."
    ],
    [
     [
@@ -749,7 +749,7 @@
      "Produit de fixation",
      "Cheville"
     ],
-    "Choisissez d’abord le support où se visse la fixation, puis la fixation et l’ancrage. Ne commandez pas tant qu’une ligne attend un choix."
+    "Choisissez d’abord le support où se visse la fixation, puis la fixation et l’ancrage. Ne commandez pas tant qu’une ligne attend un choix. Si le diamètre de perçage reste inconnu faute de produit choisi, le document du vitrage reste en brouillon."
    ],
    [
     [
@@ -761,7 +761,7 @@
      "Profondeur d'ancrage",
      "Couple de serrage"
     ],
-    "Avec l’option expert, vous saisissez la référence, l’ancrage et les perçages. Prenez les valeurs dans la fiche du fabricant. Avec des valeurs saisies à la main, les documents restent en brouillon."
+    "Avec l’option expert, vous saisissez la référence, l’ancrage et les perçages. Prenez les valeurs dans la fiche du fabricant. Vérifiez les valeurs saisies à la main avant de commander."
    ],
    [
     [
@@ -814,7 +814,7 @@
      "Type de verre",
      "Hauteur de la bande haute ajourée"
     ],
-    "Choisissez le remplissage. En demi-vitrage, saisissez le niveau bas du verre. La hauteur de la bande ouverte en haut est dans les réglages détaillés."
+    "Choisissez le remplissage. En demi-vitrage, saisissez le niveau bas du verre. La hauteur de la bande ouverte en haut est dans les réglages détaillés. Si le vitrage ne passe pas, lisez l’alerte. Vérifiez la hauteur d’allège et l’épaisseur du vantail après correction."
    ],
    [
     [
@@ -858,7 +858,7 @@
      "Motif de découpe laser",
      "Zone du motif"
     ],
-    "Avec des barreaux, l’écartement est d’axe à axe. Avec une tôle laser, choisissez le motif et la zone."
+    "Avec des barreaux, l’écartement est d’axe à axe. Avec une tôle laser, choisissez le motif et la zone. Si la tôle basse ou les barreaux ne passent pas, vérifiez l’alerte et la hauteur du soubassement."
    ],
    [
     [
@@ -924,7 +924,7 @@
      "Sens d'ouverture (vu de l'extérieur)",
      "Ouvrir la porte"
     ],
-    "Choisissez le côté des paumelles et le sens, puis ouvrez la porte pour essayer. Un châssis de plus de 4000 mm est divisé en modules de transport, leur nombre est dans la ligne d’information."
+    "Choisissez le côté des paumelles et le sens, puis ouvrez la porte pour essayer. Au-delà de 4000 mm de large, la division en modules de transport exige des montants intermédiaires bien placés. Vérifiez leur position et les alertes."
    ]
   ]
  },
@@ -947,7 +947,7 @@
      "Travées (de gauche à droite, largeur libre)",
      "Fixe"
     ],
-    "Les vantaux ouvrent vers l’intérieur ou l’extérieur. Réglez chaque travée sur « Fixe » ou sur un côté de paumelles. Si un vantail est trop étroit, une alerte apparaît : élargissez la travée."
+    "Les vantaux ouvrent vers l’intérieur ou l’extérieur. Réglez chaque travée sur « Fixe » ou sur un côté de paumelles. Si les montants du vantail ne laissent plus de place, une alerte signale un vantail trop étroit. Élargissez la travée."
    ]
   ]
  },
@@ -1043,7 +1043,7 @@
      "Ajouter un poteau",
      "Entraxe avant"
     ],
-    "« Auto · 3–5 m » espace les poteaux de 3 à 5 m. « Ajouter un poteau » en ajoute un. L’entraxe réel est à côté de « Entraxe avant », avec une alerte sous 3 m."
+    "Avec « Auto · 3–5 m », l’entraxe maximal est de 5 m. Il peut descendre sous la cible de 3 m. « Ajouter un poteau » ajoute un poteau. Lisez l’entraxe sous « Entraxe avant ». Dans un ancien projet, recomptez les poteaux après un changement de règle d’implantation."
    ],
    [
     [
@@ -1052,7 +1052,7 @@
      "Ajouter un poteau",
      "Sur poteaux (rangée arrière)"
     ],
-    "Pour 3000 mm de large, « Auto · 3–5 m » donne 2 poteaux avant à 2600 mm d’entraxe. « Ajouter un poteau » en met 3, à 1300 mm. Avec « Sur poteaux (rangée arrière) », la rangée arrière s’ajoute : 4 poteaux au total en automatique. Ce n’est pas un calcul de charge."
+    "Pour 3000 mm de large, « Auto · 3–5 m » donne 2 poteaux avant à 2600 mm d’entraxe. « Ajouter un poteau » en met 3, à 1300 mm. Avec « Sur poteaux (rangée arrière) », la rangée arrière s’ajoute : 4 poteaux au total en automatique. Ce n’est pas un calcul de charge. Ces entraxes correspondent aux sections par défaut de l’exemple."
    ],
    [
     [
@@ -1071,7 +1071,7 @@
      "Hauteur du garde-corps",
      "Contrôle"
     ],
-    "Activez séparément les garde-corps avant et latéraux et saisissez la hauteur. L’onglet « Contrôle » cite les bords non protégés. Un poteau ne protège pas un bord."
+    "Activez séparément les garde-corps avant et latéraux et saisissez la hauteur. L’onglet « Contrôle » cite les bords non protégés. Un poteau ne protège pas un bord. Si une alerte concerne la patte d’un poteau rond, choisissez un poteau à face plane."
    ]
   ]
  },
@@ -1249,7 +1249,7 @@
      "Éclairage LED (sous la pergola)",
      "Puissance LED (VENUS TC)"
     ],
-    "Cochez « Éclairage LED (sous la pergola) » et choisissez la puissance si elle est proposée. Lisez le système et la quantité dans la ligne d’information."
+    "Cochez « Éclairage LED (sous la pergola) » et choisissez la puissance si elle est proposée. Lisez le système et la quantité dans la ligne d’information. Sans LED prévue pour ce système, l’option se désactive. Le ruban périphérique se divise aux poutres entre modules."
    ]
   ]
  },
@@ -1275,7 +1275,7 @@
      "Lames par module (0 = selon la largeur)",
      "Rotation maxi des lames"
     ],
-    "Saisissez la largeur et l’épaisseur de lame, le nombre par module et la rotation maximale. Avec 0, le nombre est calculé d’après la largeur."
+    "Saisissez la largeur et l’épaisseur de lame, le nombre par module et la rotation maximale. Avec 0, l’application divise l’ouverture libre perpendiculaire aux lames par la largeur d’une lame et arrondit à l’entier supérieur."
    ],
    [
     [
@@ -1353,7 +1353,7 @@
      "Vers le bas",
      "Supprimer le pli"
     ],
-    "Avec « PLI », montrez les deux bouts du pli sur les bords. Cliquez sur la ligne pour changer l’angle et le sens. « Supprimer le pli » retire le pli choisi."
+    "Avec « PLI », montrez les deux bouts du pli sur les bords. Cliquez sur la ligne pour changer l’angle et le sens. « Supprimer le pli » retire le pli choisi. Si les faces se traversent, raccourcissez une aile ou ouvrez l’angle."
    ],
    [
     [
@@ -1394,7 +1394,7 @@
      "Coupes d'extrémité (début / fin)",
      "Perçages"
     ],
-    "Les coupes d’angle et les trous sont sous la ligne. « ≠ » signale une pièce d’aspect identique mais avec d’autres trous ou une autre forme. Ne les mélangez pas."
+    "Les coupes d’angle et les trous sont sous la ligne. « ≠ » signale une pièce d’aspect identique mais avec d’autres trous ou une autre forme. Ne les mélangez pas. En coupe mixte, vérifiez sur quelle face se trouve le petit côté."
    ],
    [
     [
@@ -1409,14 +1409,14 @@
      "Notes de la liste",
      "Dossier de fabrication"
     ],
-    "Les notes expliquent la mesure : grand côté pour une coupe biaise, largeur × longueur × épaisseur pour une tôle. Soudures, boulons et ancrages sont dans le « Dossier de fabrication »."
+    "Les notes expliquent la mesure : grand côté pour une coupe biaise, largeur × longueur × épaisseur pour une tôle. Soudures, boulons et ancrages sont dans le « Dossier de fabrication ». Lisez l’angle réel du bout incliné de la main courante sur le dessin de pièce. Vérifiez la coupe de profil au détail A ou B."
    ],
    [
     [
      "Télécharger CSV",
      "Télécharger PDF"
     ],
-    "Les boutons sont au-dessus de la liste. « Télécharger CSV » donne le tableau, « Télécharger PDF » une liste A3 paysage. Un bouton grisé signifie que le calcul est en cours. Téléchargez de nouveau après un changement de cote."
+    "En version gratuite, seul le PDF est disponible. En essai ou avec un abonnement, deux boutons se trouvent au-dessus de la liste. « Télécharger CSV » donne le tableau, « Télécharger PDF » une liste A3 paysage. Un bouton grisé signifie que le calcul est en cours. Téléchargez de nouveau après un changement de cote."
    ]
   ]
  },
@@ -1494,7 +1494,7 @@
      "Débit",
      "Perçage"
     ],
-    "« Dossier complet » contient tout. « Débit » choisit les pages de débit, « Perçage » les pages de perçage."
+    "« Dossier complet » contient tout. « Débit » choisit les pages de débit, « Perçage » les pages de perçage. Le dossier reste en brouillon si un diamètre de perçage est inconnu ou si une coupe d’extrémité n’est pas modélisée."
    ],
    [
     [
@@ -1528,7 +1528,7 @@
      "Ordre de montage",
      "Contrôles"
     ],
-    "Dans les sorties des garde-corps acier et aluminium. Lisez la taille et le poids des modules, les jonctions sur chantier, l’ordre de montage et les contrôles."
+    "Dans les sorties des garde-corps acier et aluminium. Lisez la taille et le poids des modules, les jonctions sur chantier, l’ordre de montage et les contrôles. Le poids du module tient compte du volume de la pièce de main courante."
    ],
    [
     [
@@ -1614,7 +1614,7 @@
      "Ajouter",
      "Retirer"
     ],
-    "Ouvrez « Ajouter un motif depuis un DXF (votre fichier) » sous le champ du motif. Choisissez un DXF que vous avez le droit d’utiliser, tapez un code comme CIMS-3040 et cliquez sur « Ajouter ». Le motif reste dans ce navigateur. Les lignes ouvertes ne sont pas reprises."
+    "Ouvrez « Ajouter un motif depuis un DXF (votre fichier) » sous le champ du motif. Choisissez un DXF que vous avez le droit d’utiliser, tapez un code comme CIMS-3040 et cliquez sur « Ajouter ». Le motif reste dans ce navigateur. Les lignes ouvertes ne sont pas reprises. Une valeur numérique incorrecte fait rejeter tout le motif."
    ],
    [
     [
@@ -1639,7 +1639,7 @@
      "surface extérieure à peindre / galvaniser",
      "barres"
     ],
-    "Dans l’onglet « Métré / Devis », lisez le poids net, la surface à traiter et le nombre de barres à acheter. Le rayon d’angle des tubes est ignoré : le poids dépasse le catalogue d’environ 3 %."
+    "Dans l’onglet « Métré / Devis », lisez le poids net, la surface à traiter et le nombre de barres à acheter. Le rayon d’angle des tubes est ignoré : le poids dépasse le catalogue d’environ 3 %. Si les coupes du barreau d’escalier ne sont pas parallèles, le plan de débit retient la face longue."
    ],
    [
     [
@@ -1647,7 +1647,7 @@
      "Longueur de barre",
      "Trait de scie"
     ],
-    "Dans « Réglages (source du tarif, longueur de barre, trait de scie) », saisissez votre longueur de barre et votre trait de scie. 3000 + 3000 ne sort pas d’une barre de 6000 mm : il ne reste rien pour la coupe."
+    "Dans « Réglages (source du tarif, longueur de barre, trait de scie) », saisissez votre longueur de barre et votre trait de scie. Avec un trait de scie non nul, une barre de 6000 mm ne suffit pas pour 3000 + 3000 mm."
    ],
    [
     [
@@ -1656,7 +1656,7 @@
      "chute",
      "Télécharger CSV"
     ],
-    "Cliquez sur un profil du tableau pour voir les pièces de chaque barre. « chute » est le reste. Les pièces plus longues que la barre sont citées à part. « Télécharger CSV » donne le tableau du métré."
+    "Cliquez sur un profil du tableau pour voir les pièces de chaque barre. « chute » est le reste. Les pièces plus longues que la barre sont citées à part. « Télécharger CSV » donne le tableau du métré. Avec des bouts inclinés, le brut nécessaire peut dépasser la longueur indiquée. Des bouts parallèles de même sens peuvent partager une coupe."
    ]
   ]
  },
@@ -1883,7 +1883,7 @@
      "Droite",
      "Ouvrir le dessin"
     ],
-    "Choisissez le fichier avec « Ouvrir ». Pour un DXF, contrôlez l’unité et une cote connue. Pour un STEP, choisissez la vue de face, de dessus ou de droite : seules les arêtes visibles deviennent un dessin 2D. « Ouvrir le dessin » remplace le dessin en cours, Ctrl+Z le rétablit."
+    "Choisissez le fichier avec « Ouvrir ». Pour un DXF, contrôlez l’unité et une cote connue. Pour un STEP, choisissez la vue de face, de dessus ou de droite : seules les arêtes visibles deviennent un dessin 2D. « Ouvrir le dessin » remplace le dessin en cours, Ctrl+Z le rétablit. Les éléments DXF dont une valeur numérique est illisible sont ignorés. Vérifiez le nombre indiqué dans l’alerte."
    ],
    [
     [
@@ -1899,7 +1899,7 @@
      "Nouvelle cote (mm)",
      "Appliquer"
     ],
-    "Placez la ligne orange dans un vide. De 2440 à 2640 mm avec 5 intervalles, chacun grandit de 40 mm. La ligne ne doit pas couper un cercle. Contrôlez ensuite les textes fixes."
+    "Placez la ligne orange dans un vide. Chaque zone délimitée par les lignes de coupe doit contenir un élément du dessin. De 2440 mm à 2640 mm, chacun des 5 intervalles augmente de 40 mm. La ligne ne doit pas couper un cercle. Contrôlez ensuite les textes fixes."
    ],
    [
     [
@@ -2028,7 +2028,7 @@
      "Joindre",
      "Distance"
     ],
-    "J réunit les lignes d’un même calque dont les bouts se touchent. DI donne la distance, les écarts X et Y et l’angle entre deux points."
+    "Avec J, réunissez une chaîne continue du même calque en une polyligne. Évitez les embranchements et les segments en double. DI donne la distance, les écarts X et Y et l’angle entre deux points."
    ]
   ]
  },
@@ -2044,7 +2044,7 @@
      "Pas de grille",
      "ORTHO"
     ],
-    "F7 montre la grille. F9 bloque le curseur sur le pas. F8 ne trace qu’à l’horizontale et à la verticale. Si vous ne pouvez pas tracer en biais, désactivez F8."
+    "F7 affiche ou masque la grille. Vérifiez d’abord l’état du bouton. F9 bloque le curseur sur le pas. F8 ne trace qu’à l’horizontale et à la verticale. Si vous ne pouvez pas tracer en biais, désactivez F8."
    ],
    [
     [
@@ -2055,7 +2055,7 @@
      "Centre",
      "Intersection"
     ],
-    "F3 active l’accrochage. La flèche à côté choisit les points à accrocher. Attendez le repère avant de cliquer."
+    "F3 active ou désactive l’accrochage aux objets. Vérifiez d’abord l’état du bouton. La flèche à côté choisit les points à accrocher. Attendez le repère avant de cliquer."
    ],
    [
     [
@@ -2142,7 +2142,7 @@
      "Calque courant (les nouveaux objets y vont)",
      "Couleur (clic : changer)"
     ],
-    "Tapez le nom du calque et cliquez sur « Ajouter ». Un clic sur le nom le rend courant, un double clic le renomme. Les nouvelles lignes vont dans le calque courant, les cotes dans celui des cotes."
+    "Tapez le nom du calque et cliquez sur « Ajouter ». Un clic sur le nom le rend courant, un double clic le renomme. Les nouvelles lignes vont dans le calque courant, les cotes dans celui des cotes. Le calque rendu courant devient visible et se déverrouille."
    ],
    [
     [
@@ -2151,7 +2151,7 @@
      "Supprimer le calque vide",
      "Calque"
     ],
-    "L’œil masque le calque, le cadenas bloque la modification. Seul un calque vide s’efface. La liste « Calque » envoie un objet choisi dans un autre calque."
+    "L’œil masque le calque, le cadenas bloque la modification. Pour le masquer ou le verrouiller, rendez d’abord un autre calque courant. Seul un calque vide, non courant et autre que 0 peut être supprimé. La liste « Calque » envoie un objet choisi dans un autre calque."
    ],
    [
     [
@@ -2174,7 +2174,7 @@
      "Rond plein",
      "Tourner la section de 90°"
     ],
-    "Dans un calque avec profil, chaque ligne est l’axe d’une barre. Choisissez la section, tournez-la avec « Tourner la section de 90° ». Arcs et cercles sont des barres cintrées."
+    "Dans un calque avec profil, chaque ligne est l’axe d’une barre. Choisissez la section, tournez-la avec « Tourner la section de 90° ». Arcs et cercles sont des barres cintrées. Les barres impossibles à couper sont exclues de la liste. Vérifiez le calque indiqué."
    ],
    [
     [
@@ -2194,7 +2194,7 @@
      "Angles de coupe",
      "Cintrage R"
     ],
-    "« Longueur » est le grand côté, « Longueur à l'axe » l’axe. Les angles se lisent par rapport à l’axe : 90° est droit, 45° un onglet. Ni retrait de soudure ni trait de scie ne sont ajoutés."
+    "Sur une barre droite, « Longueur » donne la longueur du grand côté et « Longueur à l'axe » celle de l’axe. Pour un arc ou un cercle, les deux donnent la longueur développée à l’axe. Les angles se lisent par rapport à l’axe : 90° est droit, 45° un onglet. Ni retrait de soudure ni trait de scie ne sont ajoutés."
    ],
    [
     [
@@ -2219,7 +2219,7 @@
      "Essai",
      "Licence active"
     ],
-    "Le bouton en haut indique votre état. La version gratuite et l’essai donnent par jour et par compte Google 1 DXF, 1 PDF, 1 liste de débit et 1 devis. Les listes CSV et PDF comptent ensemble. Le compteur repart à minuit, heure de Paris. L’abonnement n’a pas de limite."
+    "Le bouton en haut indique votre état. La version gratuite et l’essai donnent par jour et par compte Google 1 DXF, 1 PDF, 1 liste de débit et 1 devis. En version gratuite, la liste de débit existe uniquement en PDF. En essai, le CSV et le PDF partagent le même quota de listes de débit. Le compteur repart à minuit, heure de Paris. L’abonnement n’a pas de limite."
    ],
    [
     [

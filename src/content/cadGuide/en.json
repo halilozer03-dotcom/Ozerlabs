@@ -35,7 +35,7 @@
      "Enter dimensions",
      "Width (outside faces of posts)"
     ],
-    "“Enter dimensions” takes you to the first dimension box. For a straight plan type 2400 and press Enter. All dimensions are in mm: 2.4 metres is typed as 2400. An invalid value is refused and the reason appears under the box."
+    "“Enter dimensions” takes you to the first dimension box. For a straight plan type 2400 and press Enter. All dimensions are in mm: 2.4 metres is typed as 2400. In the free version, an invalid entry reverts to the previous value. Check the dimension after pressing Enter."
    ],
    [
     [
@@ -180,7 +180,7 @@
      "All",
      "Apply"
     ],
-    "Pick a ready colour or open “Pick from RAL chart”. “All” clears the filter. Type 7016 or #383d42 in the code box and click “Apply”. The screen colour is not identical to the physical chart."
+    "Pick a ready colour or open “Pick from RAL chart”. “All” clears the filter. Type RAL 7016 or #383E42 in the code box and click “Apply”. The screen colour is not identical to the physical chart."
    ],
    [
     [
@@ -288,7 +288,7 @@
      "Platform width",
      "Building door / exit edge"
     ],
-    "If there is a platform at the top, tick “Top arrival platform (1st floor)” and enter its depth and width. “Building door / exit edge” is the open edge where the door is. Check in the top view that it faces the door."
+    "If there is a platform at the top, tick “Top arrival platform (1st floor)” and enter its depth and width. “Building door / exit edge” is the open edge where the door is. Check in the top view that it faces the door. On standard stairs without a top platform opened under the old rule, check the upper end plate rule."
    ],
    [
     [
@@ -617,7 +617,7 @@
      "Free plan",
      "Plan (mm, R/L turn, @angle pitch)"
     ],
-    "The first example is a level plan with two right turns. In the second, two sloped runs meet a level landing. In a sloped plan lengths are axis to axis. The walking side is to the right of the direction of travel."
+    "The first example is a level plan with two right turns. In the second, two sloped runs meet a level landing. In a sloped plan lengths are axis to axis. The walking side is to the right of the direction of travel. Check where the turning landing meets the steps in side view."
    ],
    [
     [
@@ -635,7 +635,7 @@
      "Base flange shape",
      "Module joint flat bar"
     ],
-    "Choose where the post is fixed. With embedded posts the post goes into the concrete and the cut length changes. “Module joint flat bar” appears only on long railings, when there is a module joint."
+    "Choose where the post is fixed. With embedded posts the post goes into the concrete and the cut length changes. “Module joint flat bar” appears only on long railings, when there is a module joint. For steel corner posts, the smallest available square tube that covers the joint is selected."
    ],
    [
     [
@@ -651,7 +651,7 @@
      "Download CSV (joint details)",
      "Download DXF (joint detail drawing)"
     ],
-    "For plans with corners this is at the bottom of the outputs tab. It gives the end cut and angle at every corner. Take the table as CSV and the drawing as DXF."
+    "For plans with corners this is at the bottom of the outputs tab. It gives the end cut and angle at every corner. Take the table as CSV and the drawing as DXF. On a Z plan, the mitres on the middle handrail are parallel. The outer face switches sides from end to end. Use the length in the cut list."
    ]
   ]
  },
@@ -741,7 +741,7 @@
      "Glass tint",
      "Handrail profile"
     ],
-    "Choose the glass type, tint and handrail. Click a pane in the model to see its code, size and edge allowances."
+    "Choose the glass type, tint and handrail. Click a pane in the model to see its code, size and edge allowances. If the fitting allowance is undocumented, the handrail tube length shown is the centreline length. The fabrication file stays in draft. Do not cut to this length."
    ],
    [
     [
@@ -749,7 +749,7 @@
      "Fixing product",
      "Anchor product"
     ],
-    "Choose the material the fixing is screwed into first, then the fixing and anchor products. Do not order while a line is still waiting for a choice."
+    "Choose the material the fixing is screwed into first, then the fixing and anchor products. Do not order while a line is still waiting for a choice. If a missing product selection leaves a hole diameter unknown, the glass document stays in draft."
    ],
    [
     [
@@ -761,7 +761,7 @@
      "Embedment depth",
      "Tightening torque"
     ],
-    "With the expert option you enter the product code, anchor and holes yourself. Take the values from the manufacturer’s data sheet. Documents with hand-entered values stay draft."
+    "With the expert option you enter the product code, anchor and holes yourself. Take the values from the manufacturer’s data sheet. Verify manual entries before ordering."
    ],
    [
     [
@@ -814,7 +814,7 @@
      "Glass type",
      "Top open band height"
     ],
-    "Choose the infill. With half glazing enter the level of the glass bottom. The height of the open top band is in the advanced settings."
+    "Choose the infill. With half glazing enter the level of the glass bottom. The height of the open top band is in the advanced settings. If the glass does not fit, read the warning. Check the adjusted sill height and leaf thickness."
    ],
    [
     [
@@ -858,7 +858,7 @@
      "Laser-cut pattern",
      "Pattern zone"
     ],
-    "For bar infill the spacing is centre to centre. For laser infill choose the pattern and the area it covers."
+    "For bar infill the spacing is centre to centre. For laser infill choose the pattern and the area it covers. If the lower sheet or bars do not fit, check the warning and the height of the lower panel."
    ],
    [
     [
@@ -924,7 +924,7 @@
      "Opening direction (seen from outside)",
      "Open door"
     ],
-    "Choose hinge side and opening direction, then open the door to test it. A frame wider than 4000 mm is split into transport modules. The information line gives the number."
+    "Choose hinge side and opening direction, then open the door to test it. For frames wider than 4000 mm, splitting into transport modules requires suitably placed mullions. Check their positions and the module warnings."
    ]
   ]
  },
@@ -947,7 +947,7 @@
      "Bays (left to right, clear width)",
      "Fixed"
     ],
-    "Sashes open inwards or outwards. Set each bay to “Fixed” or hinged. If a sash is too narrow, a warning appears. Widen the bay."
+    "Sashes open inwards or outwards. Set each bay to “Fixed” or hinged. If the sash stiles leave no space between them, a narrow sash warning appears. Widen the bay."
    ]
   ]
  },
@@ -1043,7 +1043,7 @@
      "Add post",
      "Front spacing"
     ],
-    "“Auto · 3–5 m” spaces the columns 3–5 m apart. “Add post” adds one column. The actual spacing is shown next to “Front spacing”, with a warning below 3 m."
+    "With “Auto · 3–5 m”, the maximum centre spacing is 5 m. It may fall below the 3 m target. “Add post” adds a column. Read the spacing at “Front spacing”. In older projects, check the column count again after changing the layout rule."
    ],
    [
     [
@@ -1052,7 +1052,7 @@
      "Add post",
      "Columns (rear column row)"
     ],
-    "At 3000 mm width “Auto · 3–5 m” gives 2 front columns spaced 2600 mm. “Add post” makes it 3 columns at 1300 mm. With “Columns (rear column row)” the rear row is added and the automatic total is 4 columns. This is not a load calculation."
+    "At 3000 mm width “Auto · 3–5 m” gives 2 front columns spaced 2600 mm. “Add post” makes it 3 columns at 1300 mm. With “Columns (rear column row)” the rear row is added and the automatic total is 4 columns. This is not a load calculation. These spacings apply to the default sections in this example."
    ],
    [
     [
@@ -1071,7 +1071,7 @@
      "Railing height",
      "Check"
     ],
-    "Switch on the front and side railings separately and enter the height. The “Check” tab names unprotected edges. A column does not mean the edge is protected."
+    "Switch on the front and side railings separately and enter the height. The “Check” tab names unprotected edges. A column does not mean the edge is protected. If a lug warning appears for a round post, choose a post with a flat face."
    ]
   ]
  },
@@ -1249,7 +1249,7 @@
      "LED lighting (under pergola)",
      "LED power (VENUS TC)"
     ],
-    "Tick “LED lighting (under pergola)” and choose the power if offered. Read the system and quantity in the information line."
+    "Tick “LED lighting (under pergola)” and choose the power if offered. Read the system and quantity in the information line. If the system has no LED option, the setting switches off. The perimeter strip is split at the beams between modules."
    ]
   ]
  },
@@ -1275,7 +1275,7 @@
      "Blades per module (0 = from width)",
      "Max blade rotation"
     ],
-    "Enter the blade width, thickness, number per module and largest rotation. With 0 the number is calculated from the width."
+    "Enter the blade width, thickness, number per module and largest rotation. With a count of 0, the app divides the clear span perpendicular to the blades by the blade width and rounds up."
    ],
    [
     [
@@ -1353,7 +1353,7 @@
      "Down",
      "Erase bend"
     ],
-    "With “BEND” show both ends of the bend line on the edges. Click the line to change its angle and direction. “Erase bend” removes the selected bend."
+    "With “BEND” show both ends of the bend line on the edges. Click the line to change its angle and direction. “Erase bend” removes the selected bend. If the faces intersect, shorten a flange or open the angle."
    ],
    [
     [
@@ -1394,7 +1394,7 @@
      "End cut (start / end)",
      "Holes"
     ],
-    "Angled ends and holes are written below the row. “≠” marks a part that looks the same but has different holes or shape. Do not mix them."
+    "Angled ends and holes are written below the row. “≠” marks a part that looks the same but has different holes or shape. Do not mix them. For mixed end cuts, check which face carries the short edge."
    ],
    [
     [
@@ -1409,14 +1409,14 @@
      "List notes",
      "Fabrication dossier"
     ],
-    "The notes explain how the cut length is measured: the long side on angled ends, width × length × thickness for sheet. Welds, bolts and anchors are in the “Fabrication dossier”."
+    "The notes explain how the cut length is measured: the long side on angled ends, width × length × thickness for sheet. Welds, bolts and anchors are in the “Fabrication dossier”. Read the actual angle of the sloping handrail end on the part drawing. Check the side cut in end detail A or B."
    ],
    [
     [
      "Download CSV",
      "Download PDF"
     ],
-    "The buttons are above the list. “Download CSV” gives the table, “Download PDF” a landscape A3 list. A grey button means the calculation is still running. Download again after changing a dimension."
+    "The free version offers PDF only. During the trial or with a subscription, two buttons appear above the list. “Download CSV” gives the table, “Download PDF” a landscape A3 list. A grey button means the calculation is still running. Download again after changing a dimension."
    ]
   ]
  },
@@ -1494,7 +1494,7 @@
      "Cutting",
      "Drilling"
     ],
-    "“Full dossier” contains everything. “Cutting” selects the cutting pages, “Drilling” the drilling pages."
+    "“Full dossier” contains everything. “Cutting” selects the cutting pages, “Drilling” the drilling pages. The fabrication file stays in draft if a hole diameter is unknown or an end cut has not been modelled."
    ],
    [
     [
@@ -1528,7 +1528,7 @@
      "Assembly sequence",
      "Checks"
     ],
-    "Found in the outputs tab for steel and aluminium railings. Read the size and weight of the modules, the site joints, the assembly order and the checks."
+    "Found in the outputs tab for steel and aluminium railings. Read the size and weight of the modules, the site joints, the assembly order and the checks. Module weight uses the volume of the handrail piece."
    ],
    [
     [
@@ -1614,7 +1614,7 @@
      "Add",
      "Remove"
     ],
-    "Open “Add a pattern from DXF (your own file)” below the pattern field. Choose a DXF you have the right to use, enter a code such as CIMS-3040 and click “Add”. The pattern stays in this browser. Open lines are not imported."
+    "Open “Add a pattern from DXF (your own file)” below the pattern field. Choose a DXF you have the right to use, enter a code such as CIMS-3040 and click “Add”. The pattern stays in this browser. Open lines are not imported. An invalid numeric value causes the entire pattern to be rejected."
    ],
    [
     [
@@ -1639,7 +1639,7 @@
      "paint / galvanising outer surface",
      "stock bars"
     ],
-    "In the “Quantities / Quote” tab read the net weight, the surface to coat and the number of bars to buy. The corner radius of box sections is ignored, so the weight is about 3% above the catalogue."
+    "In the “Quantities / Quote” tab read the net weight, the surface to coat and the number of bars to buy. The corner radius of box sections is ignored, so the weight is about 3% above the catalogue. If the end cuts of a stair baluster are not parallel, the stock plan uses the longer face."
    ],
    [
     [
@@ -1647,7 +1647,7 @@
      "Stock length",
      "Saw kerf"
     ],
-    "In “Settings (price source, stock length, saw kerf)” enter your own stock length and saw kerf. 3000 + 3000 does not come out of a 6000 mm bar, there is no room left for the cut."
+    "In “Settings (price source, stock length, saw kerf)” enter your own stock length and saw kerf. With a positive saw kerf, a 6000 mm bar is too short for 3000 + 3000 mm."
    ],
    [
     [
@@ -1656,7 +1656,7 @@
      "offcut",
      "Download CSV"
     ],
-    "Click a profile in the table to see which parts come from each bar. “offcut” is the remainder. Parts longer than the stock are listed separately. “Download CSV” gives the quantities table."
+    "Click a profile in the table to see which parts come from each bar. “offcut” is the remainder. Parts longer than the stock are listed separately. “Download CSV” gives the quantities table. Sloping ends may require more stock than the listed cut length. Parallel ends facing the same way can share a cut."
    ]
   ]
  },
@@ -1883,7 +1883,7 @@
      "Right",
      "Open drawing"
     ],
-    "Choose the file with “Open”. For DXF check the unit and one known dimension. For STEP choose front, top or right view. Only visible edges become a 2D drawing. “Open drawing” replaces the current drawing, Ctrl+Z brings it back."
+    "Choose the file with “Open”. For DXF check the unit and one known dimension. For STEP choose front, top or right view. Only visible edges become a 2D drawing. “Open drawing” replaces the current drawing, Ctrl+Z brings it back. DXF elements with unreadable numeric values are skipped. Check the count in the warning."
    ],
    [
     [
@@ -1899,7 +1899,7 @@
      "New size (mm)",
      "Apply"
     ],
-    "Place the orange line in a gap. Going from 2440 to 2640 mm with 5 gaps, each gap grows by 40 mm. The line must not cross a circle. Check fixed texts afterwards."
+    "Place the orange line in a gap. Each region between or beyond the cutting lines must contain drawing elements. Going from 2440 mm to 2640 mm adds 40 mm to each of the 5 gaps. The line must not cross a circle. Check fixed texts afterwards."
    ],
    [
     [
@@ -2028,7 +2028,7 @@
      "Join",
      "Distance"
     ],
-    "J joins lines on the same layer whose ends touch. DI gives the distance, the X and Y difference and the angle between two points."
+    "Use J to turn a single connected chain on the same layer into a polyline. Branches and duplicate edges prevent joining. DI gives the distance, the X and Y difference and the angle between two points."
    ]
   ]
  },
@@ -2044,7 +2044,7 @@
      "Grid step",
      "ORTHO"
     ],
-    "F7 shows the grid. F9 locks the cursor to the grid step. F8 draws horizontal and vertical only. If you cannot draw at an angle, switch F8 off."
+    "F7 shows or hides the grid. Check the button state first. F9 locks the cursor to the grid step. F8 draws horizontal and vertical only. If you cannot draw at an angle, switch F8 off."
    ],
    [
     [
@@ -2055,7 +2055,7 @@
      "Center",
      "Intersection"
     ],
-    "F3 switches object snap on. The arrow beside it sets which points are caught. Wait for the mark before clicking."
+    "F3 turns object snap on or off. Check the button state first. The arrow beside it sets which points are caught. Wait for the mark before clicking."
    ],
    [
     [
@@ -2142,7 +2142,7 @@
      "Current layer (new objects go here)",
      "Colour (click: change)"
     ],
-    "Type the name of the new layer and click “Add”. Click a name to make the layer current, double-click to rename it. New lines go to the current layer, dimensions to the dimension layer."
+    "Type the name of the new layer and click “Add”. Click a name to make the layer current, double-click to rename it. New lines go to the current layer, dimensions to the dimension layer. Making a layer current also shows and unlocks it."
    ],
    [
     [
@@ -2151,7 +2151,7 @@
      "Delete empty layer",
      "Layer"
     ],
-    "The eye hides a layer, the lock prevents editing. Only an empty layer can be deleted. Move a selected object to another layer with the “Layer” list."
+    "The eye hides a layer, the lock prevents editing. Make another layer current before hiding or locking this one. You can only delete an empty, non-current layer whose name is not 0. Move a selected object to another layer with the “Layer” list."
    ],
    [
     [
@@ -2174,7 +2174,7 @@
      "Solid round",
      "Rotate section 90°"
     ],
-    "In a layer with a profile every line is the axis of a bar. Choose the section, turn it with “Rotate section 90°”. Arcs and circles count as bent bars."
+    "In a layer with a profile every line is the axis of a bar. Choose the section, turn it with “Rotate section 90°”. Arcs and circles count as bent bars. Bars that cannot be cut are left out of the list. Check the layer in the warning."
    ],
    [
     [
@@ -2194,7 +2194,7 @@
      "End angles",
      "Bend R"
     ],
-    "“Length” is the long side, “Axis length” the centre line. Angles are to the axis: 90° is square, 45° is a corner mitre. Weld allowance and saw kerf are not added."
+    "For a straight bar, “Length” gives the long edge length and “Axis length” the centreline length. For arcs and circles, both give the arc length along the centreline. Angles are to the axis: 90° is square, 45° is a corner mitre. Weld allowance and saw kerf are not added."
    ],
    [
     [
@@ -2219,7 +2219,7 @@
      "Trial",
      "Licensed"
     ],
-    "The button at the top shows your status. The free version and the trial give 1 DXF, 1 PDF, 1 cut list and 1 quote per day and Google account. CSV and PDF cut lists use the same allowance. It renews at midnight Paris time. A subscription has no limit."
+    "The button at the top shows your status. The free version and the trial give 1 DXF, 1 PDF, 1 cut list and 1 quote per day and Google account. The free cut list is PDF only. During the trial, CSV and PDF share the same cut list allowance. It renews at midnight Paris time. A subscription has no limit."
    ],
    [
     [

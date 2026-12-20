@@ -2,6 +2,37 @@ import assert from 'node:assert/strict'
 import { readFile, access } from 'node:fs/promises'
 import { posts, CAD_GUIDE, guideTitle } from '../src/content/blog.js'
 import { quick, related, examples } from '../src/content/cadGuide/map.js'
+import { build, controlCheck, outline, source } from './cad-guide/build.mjs'
+
+// Sözlüğü diskte değiştirmeden her düğmeyi benzersiz bir adla yeniden üret.
+// Aynı düğmenin adım içindeki her tekrarını da sırasıyla kontrol et.
+const controls = JSON.parse(await readFile(new URL('./cad-guide/app-labels.json', import.meta.url), 'utf8'))
+const marked = structuredClone(controls)
+const structure = await outline()
+for (const [lang, dict] of Object.entries(marked)) {
+  for (const key of Object.keys(dict)) dict[key] = '⟦' + key + '⟧'
+  const raw = await source(lang)
+  const probe = await build(lang, structure, marked, controls)
+  const verify = controlCheck(lang, marked, controls)
+  for (const [n, { id, steps }] of structure.entries()) {
+    for (const [i, keys] of steps.entries()) {
+      const expected = []
+      const ref = lang + ' ' + id + '/' + (i + 1)
+      for (const [, slot] of raw.chapters.get(id).steps[i].matchAll(/\{(\d+)\}/g)) {
+        const key = keys[slot - 1]
+        if (!dict[key]) continue
+        expected.push(dict[key])
+        const old = controls[lang][key].en
+        if (old) assert.throws(() => verify('“' + old.replace(/\s*[:：]$/, '') + '”', ref), /elle yazılmış/)
+      }
+      assert.deepEqual(probe[n].steps[i][1].match(/⟦[^⟧]*⟧/g) || [], expected, ref)
+    }
+  }
+}
+const checkGerman = controlCheck('de', marked, controls)
+for (const name of ['CAD Drawing', 'As saved (count per bay)']) {
+  assert.throws(() => checkGerman(name, 'de'), /elle yazılmış/)
+}
 
 const guide = posts.find(p => p.slug === CAD_GUIDE)
 let reference
@@ -11,7 +42,7 @@ assert.equal(Object.keys(languages).length, 16)
 const anchors = JSON.parse(await readFile(new URL('./cad-guide/app-anchors.json', import.meta.url), 'utf8'))
 for (const lang of Object.keys(languages)) {
   if (guide[lang]) assert.ok(guide[lang].title && guide[lang].excerpt)
-  assert.equal(languages[lang].strings.length, 20)
+  assert.equal(languages[lang].strings.length, 19)
   assert.ok(languages[lang].strings.every(s => s.trim()))
   if (guideTitle[lang]) assert.equal(guideTitle[lang], languages[lang].strings[0], lang + ' title')
   await access(new URL('../public/cad/flags/' + lang + '.svg', import.meta.url))

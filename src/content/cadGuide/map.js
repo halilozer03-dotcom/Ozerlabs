@@ -24,5 +24,5 @@ export const examples = lang => ({
   'draw-3': ['REC', '0,0', '@200,100'],
   'entities-1': ['@100,0', '@100<30'],
   'holes-1': [{ tr: 'DELIK', fr: 'TROU' }[lang] || 'HOLE', '@20,20'],
-  'settings-5': ['7016', '#383d42'],
+  'settings-5': ['7016', '#383E42'],
 })

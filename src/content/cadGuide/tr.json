@@ -35,7 +35,7 @@
      "Ölçüleri gir",
      "Genişlik (dikme dış yüzleri arası)"
     ],
-    "“Ölçüleri gir” sizi ilk ölçü kutusuna götürür. Düz planda 2400 yazıp Enter’a basın. Bütün ölçüler mm’dir: 2,4 metre için 2400 yazılır. Geçersiz ölçü kabul edilmez, nedeni kutunun altında yazar."
+    "“Ölçüleri gir” sizi ilk ölçü kutusuna götürür. Düz planda 2400 yazıp Enter’a basın. Bütün ölçüler mm’dir: 2,4 metre için 2400 yazılır. Ücretsiz sürümde geçersiz giriş eski değere döner. Enter’dan sonra ölçüyü kontrol edin."
    ],
    [
     [
@@ -180,7 +180,7 @@
      "Tümü",
      "Uygula"
     ],
-    "Hazır bir renk seçin ya da “RAL kartelasından seç” bölümünü açın. “Tümü” süzgeci kaldırır. Kod kutusuna 7016 veya #383d42 yazıp “Uygula” düğmesine basın. Ekran rengi kartelayla birebir değildir."
+    "Hazır bir renk seçin ya da “RAL kartelasından seç” bölümünü açın. “Tümü” süzgeci kaldırır. Kod kutusuna RAL 7016 veya #383E42 yazıp “Uygula” düğmesine basın. Ekran rengi kartelayla birebir değildir."
    ],
    [
     [
@@ -288,7 +288,7 @@
      "Platform genişliği",
      "Bina kapısı / çıkış kenarı"
     ],
-    "Varışta platform varsa “Üst varış platformu (R+1)” kutusunu işaretleyin, derinliğini ve enini yazın. “Bina kapısı / çıkış kenarı” kapının açıldığı açık kenardır. Üstten görünüşte kapıya baktığını kontrol edin."
+    "Varışta platform varsa “Üst varış platformu (R+1)” kutusunu işaretleyin, derinliğini ve enini yazın. “Bina kapısı / çıkış kenarı” kapının açıldığı açık kenardır. Üstten görünüşte kapıya baktığını kontrol edin. Eski kuralla açılan, üst platformsuz standart merdivende üst alın platinesi kuralını kontrol edin."
    ],
    [
     [
@@ -617,7 +617,7 @@
      "Serbest plan",
      "Plan (mm, R/L dönüş, @açı eğim)"
     ],
-    "İlk örnek iki sağ dönüşlü yatay plandır. İkinci örnekte iki eğimli kol, yatay bir sahanlıkla birleşir. Eğimli planda boylar eksenden eksenedir. Yürüme tarafı gidişin sağındadır."
+    "İlk örnek iki sağ dönüşlü yatay plandır. İkinci örnekte iki eğimli kol, yatay bir sahanlıkla birleşir. Eğimli planda boylar eksenden eksenedir. Yürüme tarafı gidişin sağındadır. Dönüş sahanlığı ile basamakların birleşimini yandan kontrol edin."
    ],
    [
     [
@@ -635,7 +635,7 @@
      "Taban flanşı biçimi",
      "Modül birleşim laması"
     ],
-    "Dikmenin nereye bağlandığını seçin. Gömme seçilince dikme betonun içine iner, kesim boyu değişir. “Modül birleşim laması” yalnız uzun korkulukta, modül birleşimi oluşunca görünür."
+    "Dikmenin nereye bağlandığını seçin. Gömme seçilince dikme betonun içine iner, kesim boyu değişir. “Modül birleşim laması” yalnız uzun korkulukta, modül birleşimi oluşunca görünür. Çelik köşe dikmesinde birleşimi örten en küçük uygun stok kare profil seçilir."
    ],
    [
     [
@@ -651,7 +651,7 @@
      "CSV indir (birleşim detayları)",
      "DXF indir (birleşim detayı çizimi)"
     ],
-    "Köşeli planlarda çıktılar sekmesinin altındadır. Her köşenin uç kesimini ve açısını yazar. Tabloyu CSV, çizimi DXF olarak alın."
+    "Köşeli planlarda çıktılar sekmesinin altındadır. Her köşenin uç kesimini ve açısını yazar. Tabloyu CSV, çizimi DXF olarak alın. Z planın orta küpeştesinde gönyeli uçlar paraleldir. Dış yüz uçtan uca değişir. Kesim boyunu listeden alın."
    ]
   ]
  },
@@ -741,7 +741,7 @@
      "Cam rengi",
      "Küpeşte profili"
     ],
-    "Camın türünü, rengini ve küpeşteyi seçin. Modelde cama tıklayınca panel kodu, ölçüsü ve kenar payları çıkar."
+    "Camın türünü, rengini ve küpeşteyi seçin. Modelde cama tıklayınca panel kodu, ölçüsü ve kenar payları çıkar. Küpeşte borusunun bağlantı payı belgede yoksa görünen ölçü eksen boyudur. İmalat dosyası taslak kalır. Bu ölçüyle kesmeyin."
    ],
    [
     [
@@ -749,7 +749,7 @@
      "Bağlantı ürünü",
      "Ankraj ürünü"
     ],
-    "Önce bağlantının vidalanacağı zemini, sonra bağlantı ve ankraj ürününü seçin. Seçim bekleyen satır varken sipariş vermeyin."
+    "Önce bağlantının vidalanacağı zemini, sonra bağlantı ve ankraj ürününü seçin. Seçim bekleyen satır varken sipariş vermeyin. Ürün seçilmediği için delik çapı belirsizse cam belgesi taslak kalır."
    ],
    [
     [
@@ -761,7 +761,7 @@
      "Gömme derinliği",
      "Sıkma torku"
     ],
-    "Uzman seçeneğinde ürün kodunu, ankrajı ve delikleri siz yazarsınız. Değerleri üretici föyünden alın. Elle girilen değerlerle belgeler taslak kalır."
+    "Uzman seçeneğinde ürün kodunu, ankrajı ve delikleri siz yazarsınız. Değerleri üretici föyünden alın. Elle girilen değerleri siparişten önce doğrulayın."
    ],
    [
     [
@@ -814,7 +814,7 @@
      "Cam tipi",
      "Üst açık bant yüksekliği"
     ],
-    "Dolguyu seçin. Yarım camda camın alt kotunu girin. Üst açık bandın yüksekliği ayrıntılı ayarlardadır."
+    "Dolguyu seçin. Yarım camda camın alt kotunu girin. Üst açık bandın yüksekliği ayrıntılı ayarlardadır. Cam sığmazsa uyarıyı okuyun. Düzeltilen cam alt kotunu ve kanat kalınlığını kontrol edin."
    ],
    [
     [
@@ -858,7 +858,7 @@
      "Lazer kesim deseni",
      "Desen bölgesi"
     ],
-    "Çubuklu dolguda aralık eksenden eksene ölçülür. Lazer dolguda deseni ve uygulanacağı bölgeyi seçin."
+    "Çubuklu dolguda aralık eksenden eksene ölçülür. Lazer dolguda deseni ve uygulanacağı bölgeyi seçin. Alt sac veya çubuklar sığmazsa uyarıyı ve alt bölüm yüksekliğini kontrol edin."
    ],
    [
     [
@@ -924,7 +924,7 @@
      "Açılma yönü (dışarıdan bakınca)",
      "Kapıyı aç"
     ],
-    "Menteşe tarafını ve açılma yönünü seçin, kapıyı açıp deneyin. 4000 mm’den geniş çerçeve taşıma modüllerine bölünür, adedi bilgi satırında yazar."
+    "Menteşe tarafını ve açılma yönünü seçin, kapıyı açıp deneyin. Çerçeve eni 4000 mm’yi aşarsa taşıma modülleri için uygun ara dikme gerekir. Dikme yerlerini ve modül uyarılarını kontrol edin."
    ]
   ]
  },
@@ -947,7 +947,7 @@
      "Bölmeler (soldan sağa, temiz en)",
      "Sabit"
     ],
-    "Kanat içe veya dışa açılır. Her bölmeyi ayrı ayrı “Sabit” ya da menteşeli yapın. Kanat çok darsa uyarı çıkar, bölmeyi genişletin."
+    "Kanat içe veya dışa açılır. Her bölmeyi ayrı ayrı “Sabit” ya da menteşeli yapın. Kanat dikmeleri arasında yer kalmazsa dar kanat uyarısı çıkar. Bölmeyi genişletin."
    ]
   ]
  },
@@ -1043,7 +1043,7 @@
      "Ayak ekle",
      "Ön aks aralığı"
     ],
-    "“Otomatik · 3–5 m” kolonları 3–5 m aralıkla dağıtır. “Ayak ekle” bir kolon ekler. Gerçek aralık “Ön aks aralığı” satırında yazar, 3 m’nin altına inince uyarır."
+    "“Otomatik · 3–5 m” ile aks aralığı en çok 5 m’dir. Aralık 3 m hedefinin altına inebilir. “Ayak ekle” bir kolon ekler. Aralığı “Ön aks aralığı” satırında okuyun. Eski projede yerleşim kuralını değiştirirseniz kolonları yeniden sayın."
    ],
    [
     [
@@ -1052,7 +1052,7 @@
      "Ayak ekle",
      "Kolonlu (arka kolon sırası)"
     ],
-    "3000 mm genişlikte “Otomatik · 3–5 m” önde 2 kolon ve 2600 mm aralık verir. “Ayak ekle” ile 3 kolon olur, aralık 1300 mm’ye iner. “Kolonlu (arka kolon sırası)” seçilince arka sıra da gelir, otomatikte toplam 4 kolon çıkar. Bu bir taşıma hesabı değildir."
+    "3000 mm genişlikte “Otomatik · 3–5 m” önde 2 kolon ve 2600 mm aralık verir. “Ayak ekle” ile 3 kolon olur, aralık 1300 mm’ye iner. “Kolonlu (arka kolon sırası)” seçilince arka sıra da gelir, otomatikte toplam 4 kolon çıkar. Bu bir taşıma hesabı değildir. Bu aralıklar örnekteki varsayılan kesitler içindir."
    ],
    [
     [
@@ -1071,7 +1071,7 @@
      "Korkuluk yüksekliği",
      "Kontrol"
     ],
-    "Ön ve yan korkulukları ayrı açın, yüksekliği girin. “Kontrol” sekmesi korunmayan kenarları yazar. Kolon olması kenarın korunduğu anlamına gelmez."
+    "Ön ve yan korkulukları ayrı açın, yüksekliği girin. “Kontrol” sekmesi korunmayan kenarları yazar. Kolon olması kenarın korunduğu anlamına gelmez. Yuvarlak dikmede kulak uyarısı çıkarsa düz yüzlü dikme seçin."
    ]
   ]
  },
@@ -1249,7 +1249,7 @@
      "LED aydınlatma (pergola altı)",
      "LED gücü (VENUS TC)"
     ],
-    "“LED aydınlatma (pergola altı)” kutusunu açın, varsa gücü seçin. Sistemi ve miktarı bilgi satırından okuyun."
+    "“LED aydınlatma (pergola altı)” kutusunu açın, varsa gücü seçin. Sistemi ve miktarı bilgi satırından okuyun. Sistemde LED yoksa seçenek kapanır. Çevre şeridi modül arası kirişlerde bölünür."
    ]
   ]
  },
@@ -1275,7 +1275,7 @@
      "Modül başına lamel adedi (0 = enden hesapla)",
      "Lamel dönme açısı (en çok)"
     ],
-    "Lamelin enini, kalınlığını, modül başına adedini ve en büyük dönme açısını yazın. Adet 0 ise enden hesaplanır."
+    "Lamelin enini, kalınlığını, modül başına adedini ve en büyük dönme açısını yazın. Adet 0 ise uygulama lamel boyuna dik net açıklığı lamel enine böler ve sonucu yukarı yuvarlar."
    ],
    [
     [
@@ -1353,7 +1353,7 @@
      "Aşağı",
      "Bükümü sil"
     ],
-    "“BÜK” ile büküm çizgisinin iki ucunu kenarlarda gösterin. Çizgiye tıklayıp açısını ve yönünü değiştirin. “Bükümü sil” seçili bükümü kaldırır."
+    "“BÜK” ile büküm çizgisinin iki ucunu kenarlarda gösterin. Çizgiye tıklayıp açısını ve yönünü değiştirin. “Bükümü sil” seçili bükümü kaldırır. Yüzler iç içe geçerse kanadı kısaltın veya açıyı büyütün."
    ],
    [
     [
@@ -1394,7 +1394,7 @@
      "Uç kesimi (baş / son)",
      "Delik"
     ],
-    "Açılı uçlar ve delikler satırın altında yazar. “≠” işareti aynı görünen ama deliği veya şekli farklı parçayı gösterir. Bu parçaları karıştırmayın."
+    "Açılı uçlar ve delikler satırın altında yazar. “≠” işareti aynı görünen ama deliği veya şekli farklı parçayı gösterir. Bu parçaları karıştırmayın. Karma kesimde kısa kenarın hangi yüzde olduğunu kontrol edin."
    ],
    [
     [
@@ -1409,14 +1409,14 @@
      "Liste notları",
      "İmalat dosyası"
     ],
-    "Notlar kesim boyunun nasıl ölçüldüğünü açıklar: açılı uçta uzun kenar, sacda en × boy × kalınlık. Kaynak, cıvata ve ankraj listesi “İmalat dosyası” içindedir."
+    "Notlar kesim boyunun nasıl ölçüldüğünü açıklar: açılı uçta uzun kenar, sacda en × boy × kalınlık. Kaynak, cıvata ve ankraj listesi “İmalat dosyası” içindedir. Eğik küpeşte ucunun gerçek açısını parça resminde okuyun. Yandan kesimi A veya B uç detayında kontrol edin."
    ],
    [
     [
      "CSV indir",
      "PDF indir"
     ],
-    "Düğmeler listenin üstündedir. “CSV indir” tabloyu, “PDF indir” yatay A3 listeyi verir. Düğme soluksa hesap sürüyordur. Ölçü değişince dosyayı yeniden indirin."
+    "Ücretsiz sürümde yalnız PDF alabilirsiniz. Denemede ve abonelikte listenin üstünde iki düğme vardır. “CSV indir” tabloyu, “PDF indir” yatay A3 listeyi verir. Düğme soluksa hesap sürüyordur. Ölçü değişince dosyayı yeniden indirin."
    ]
   ]
  },
@@ -1494,7 +1494,7 @@
      "Kesim",
      "Delme"
     ],
-    "“Tam dosya” her şeyi içerir. “Kesim” kesim sayfalarını, “Delme” delik sayfalarını seçer."
+    "“Tam dosya” her şeyi içerir. “Kesim” kesim sayfalarını, “Delme” delik sayfalarını seçer. Delik çapı bilinmiyorsa veya uç kesimi modellenmemişse imalat dosyası taslak kalır."
    ],
    [
     [
@@ -1528,7 +1528,7 @@
      "Montaj sırası",
      "Denetimler"
     ],
-    "Çelik ve alüminyum korkulukta çıktılar sekmesindedir. Modüllerin ölçüsünü ve ağırlığını, şantiyedeki birleşimleri, montaj sırasını ve denetimleri okuyun."
+    "Çelik ve alüminyum korkulukta çıktılar sekmesindedir. Modüllerin ölçüsünü ve ağırlığını, şantiyedeki birleşimleri, montaj sırasını ve denetimleri okuyun. Modül ağırlığında küpeştenin parça hacmi kullanılır."
    ],
    [
     [
@@ -1614,7 +1614,7 @@
      "Ekle",
      "Kaldır"
     ],
-    "Desen alanının altında “DXF'ten desen ekle (kendi dosyan)” bölümünü açın. Kullanma hakkınız olan DXF’i seçin, CIMS-3040 gibi bir kod yazın ve “Ekle” düğmesine basın. Desen bu tarayıcıda saklanır. Açık çizgiler alınmaz."
+    "Desen alanının altında “DXF'ten desen ekle (kendi dosyan)” bölümünü açın. Kullanma hakkınız olan DXF’i seçin, CIMS-3040 gibi bir kod yazın ve “Ekle” düğmesine basın. Desen bu tarayıcıda saklanır. Açık çizgiler alınmaz. Sayısal değer hatalıysa desenin tamamı reddedilir."
    ],
    [
     [
@@ -1639,7 +1639,7 @@
      "boya / galvaniz dış yüzeyi",
      "boy profil"
     ],
-    "“Metraj / Teklif” sekmesinde net ağırlığı, boyanacak yüzeyi ve satın alınacak boy sayısını okuyun. Kutu profilde köşe yarıçapı hesaba katılmaz, ağırlık katalogdan yaklaşık %3 fazla çıkar."
+    "“Metraj / Teklif” sekmesinde net ağırlığı, boyanacak yüzeyi ve satın alınacak boy sayısını okuyun. Kutu profilde köşe yarıçapı hesaba katılmaz, ağırlık katalogdan yaklaşık %3 fazla çıkar. Merdiven çubuğunun uç kesimleri paralel değilse stok planında uzun yüz esas alınır."
    ],
    [
     [
@@ -1647,7 +1647,7 @@
      "Stok boyu",
      "Testere payı"
     ],
-    "“Ayarlar (fiyat kaynağı, stok boyu, testere payı)” bölümünde kendi stok boyunuzu ve testere payınızı yazın. 6000 mm boydan 3000 + 3000 çıkmaz, kesim payına yer kalmaz."
+    "“Ayarlar (fiyat kaynağı, stok boyu, testere payı)” bölümünde kendi stok boyunuzu ve testere payınızı yazın. Testere payı sıfırdan büyükse 6000 mm stoktan 3000 + 3000 mm çıkmaz."
    ],
    [
     [
@@ -1656,7 +1656,7 @@
      "artan",
      "CSV indir"
     ],
-    "Tabloda profile basınca her boydan hangi parçaların çıkacağı açılır. “artan” kalan parçadır. Stoktan uzun parçalar ayrıca yazılır. “CSV indir” metraj tablosunu verir."
+    "Tabloda profile basınca her boydan hangi parçaların çıkacağı açılır. “artan” kalan parçadır. Stoktan uzun parçalar ayrıca yazılır. “CSV indir” metraj tablosunu verir. Eğik uçlarda gereken ham boy listedeki kesim boyunu aşabilir. Aynı yöndeki paralel uçlar ortak kesilebilir."
    ]
   ]
  },
@@ -1883,7 +1883,7 @@
      "Sağ",
      "Çizimi aç"
     ],
-    "Dosyayı “Aç” ile seçin. DXF’te birimi ve bilinen bir ölçüyü kontrol edin. STEP’te ön, üst veya sağ görünüşü seçin, yalnız görünen kenarlar 2B çizim olur. “Çizimi aç” mevcut çizimin yerine geçer, Ctrl+Z geri getirir."
+    "Dosyayı “Aç” ile seçin. DXF’te birimi ve bilinen bir ölçüyü kontrol edin. STEP’te ön, üst veya sağ görünüşü seçin, yalnız görünen kenarlar 2B çizim olur. “Çizimi aç” mevcut çizimin yerine geçer, Ctrl+Z geri getirir. DXF’te sayısal değeri okunamayan öğeler atlanır. Uyarıdaki adedi kontrol edin."
    ],
    [
     [
@@ -1899,7 +1899,7 @@
      "Yeni ölçü (mm)",
      "Uygula"
     ],
-    "Turuncu çizgiyi bir boşluğa getirin. 2440 mm’yi 2640 yaparken 5 aralık yazarsanız her aralık 40 mm büyür. Çizgi bir daireyi kesmemelidir. Sabit yazıları sonra kontrol edin."
+    "Turuncu çizgiyi bir boşluğa getirin. Kesme çizgilerinin ayırdığı her bölgede çizim elemanı olmalı. 2440 mm’den 2640 mm’ye çıkarken 5 aralığın her biri 40 mm büyür. Çizgi bir daireyi kesmemelidir. Sabit yazıları sonra kontrol edin."
    ],
    [
     [
@@ -2028,7 +2028,7 @@
      "Birleştir",
      "Mesafe"
     ],
-    "J aynı katmanda uçları değen çizgileri tek çizgi yapar. DI iki nokta arasını, X ve Y farkını ve açıyı yazar."
+    "J ile aynı katmanda uç uca bağlı tek zinciri çoklu çizgiye dönüştürün. Dallanma veya yinelenen kenar varsa birleştirme yapılmaz. DI iki nokta arasını, X ve Y farkını ve açıyı yazar."
    ]
   ]
  },
@@ -2044,7 +2044,7 @@
      "Izgara adımı",
      "ORTHO"
     ],
-    "F7 ızgarayı gösterir. F9 imleci ızgara adımına kilitler. F8 yalnız yatay ve dikey çizdirir. Eğik çizemiyorsanız F8’i kapatın."
+    "F7 ızgarayı açıp kapatır. Önce düğmenin durumuna bakın. F9 imleci ızgara adımına kilitler. F8 yalnız yatay ve dikey çizdirir. Eğik çizemiyorsanız F8’i kapatın."
    ],
    [
     [
@@ -2055,7 +2055,7 @@
      "Merkez",
      "Kesişim"
     ],
-    "F3 nesne yakalamayı açar. Yanındaki ok ile hangi noktaların yakalanacağını seçin. Tıklamadan önce işaretin çıkmasını bekleyin."
+    "F3 nesne yakalamayı açıp kapatır. Önce düğmenin durumuna bakın. Yanındaki ok ile hangi noktaların yakalanacağını seçin. Tıklamadan önce işaretin çıkmasını bekleyin."
    ],
    [
     [
@@ -2142,7 +2142,7 @@
      "Geçerli katman (yeni çizim buraya)",
      "Renk (tıkla: değiştir)"
     ],
-    "Yeni katmanın adını yazıp “Ekle” düğmesine basın. Ada tıklayınca katman geçerli olur, çift tıklayınca adı değişir. Yeni çizgiler geçerli katmana, ölçüler ölçü katmanına gider."
+    "Yeni katmanın adını yazıp “Ekle” düğmesine basın. Ada tıklayınca katman geçerli olur, çift tıklayınca adı değişir. Yeni çizgiler geçerli katmana, ölçüler ölçü katmanına gider. Geçerli yaptığınız katman görünür olur ve kilidi açılır."
    ],
    [
     [
@@ -2151,7 +2151,7 @@
      "Boş katmanı sil",
      "Katman"
     ],
-    "Göz katmanı gizler, kilit düzenlemeyi kapatır. Yalnız boş katman silinir. Seçili nesneyi “Katman” listesinden başka katmana taşıyın."
+    "Göz katmanı gizler, kilit düzenlemeyi kapatır. Gizlemek veya kilitlemek için önce başka katmanı geçerli yapın. Yalnız boş, geçerli olmayan ve adı 0 olmayan katman silinir. Seçili nesneyi “Katman” listesinden başka katmana taşıyın."
    ],
    [
     [
@@ -2174,7 +2174,7 @@
      "Dolu yuvarlak",
      "Kesiti 90° döndür"
     ],
-    "Profil verilen katmanda her çizgi bir çubuğun ekseni olur. Kesiti seçin, “Kesiti 90° döndür” ile yönünü çevirin. Yay ve daire bükülmüş çubuk sayılır."
+    "Profil verilen katmanda her çizgi bir çubuğun ekseni olur. Kesiti seçin, “Kesiti 90° döndür” ile yönünü çevirin. Yay ve daire bükülmüş çubuk sayılır. Kesilemeyen çubuklar listeye girmez. Uyarıdaki katmanı kontrol edin."
    ],
    [
     [
@@ -2194,7 +2194,7 @@
      "Uç açıları",
      "Bükme R"
     ],
-    "“Boy” uzun kenarın boyudur, “Eksen boyu” orta çizginin. Açı eksene göredir: 90° düz, 45° köşe gönyesi. Kaynak payı ve testere kalınlığı eklenmez."
+    "Düz çubukta “Boy” uzun kenarı, “Eksen boyu” eksen boyunu verir. Yay ve dairede ikisi de eksendeki yay boyudur. Açı eksene göredir: 90° düz, 45° köşe gönyesi. Kaynak payı ve testere kalınlığı eklenmez."
    ],
    [
     [
@@ -2219,7 +2219,7 @@
      "Deneme",
      "Lisanslı"
     ],
-    "Üstteki düğme durumunuzu gösterir. Ücretsiz sürüm ve deneme, Google hesabı başına günde 1 DXF, 1 PDF, 1 kesim listesi ve 1 teklif verir. CSV ve PDF kesim listesi aynı hakkı kullanır. Haklar Paris saatiyle gece yarısı yenilenir. Abonelikte sınır yoktur."
+    "Üstteki düğme durumunuzu gösterir. Ücretsiz sürüm ve deneme, Google hesabı başına günde 1 DXF, 1 PDF, 1 kesim listesi ve 1 teklif verir. Ücretsiz kesim listesi yalnız PDF’tir. Denemede CSV ve PDF aynı kesim listesi hakkını kullanır. Haklar Paris saatiyle gece yarısı yenilenir. Abonelikte sınır yoktur."
    ],
    [
     [

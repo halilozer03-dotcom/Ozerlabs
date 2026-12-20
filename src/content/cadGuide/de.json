@@ -35,7 +35,7 @@
      "Maße eingeben",
      "Breite (Außenseiten der Pfosten)"
     ],
-    "„Maße eingeben“ führt zum ersten Maßfeld. Tippen Sie bei geradem Grundriss 2400 und drücken Sie Enter. Alle Maße sind in mm: 2,4 Meter werden als 2400 eingegeben. Ein ungültiger Wert wird abgelehnt, der Grund steht unter dem Feld."
+    "„Maße eingeben“ führt zum ersten Maßfeld. Tippen Sie bei geradem Grundriss 2400 und drücken Sie Enter. Alle Maße sind in mm: 2,4 Meter werden als 2400 eingegeben. In der kostenlosen Version wird bei ungültiger Eingabe der alte Wert wiederhergestellt. Prüfen Sie das Maß nach der Eingabetaste."
    ],
    [
     [
@@ -66,15 +66,14 @@
   "group": "Einstieg und Bildschirm",
   "title": "Wo sind die Schaltflächen auf dem Telefon?",
   "image": "mobile",
-  "english": true,
   "steps": [
    [
     [
      "Produkte",
-     "CAD Drawing",
+     "CAD-Zeichnung",
      "⛶ Vollbild"
     ],
-    "Tippen Sie unter dem Modell auf den Produktnamen und wählen Sie aus der Liste. „CAD Drawing“ steht ganz oben, das Blechbiegen ganz unten. „⛶ Vollbild“ vergrößert das Modell."
+    "Tippen Sie unter dem Modell auf den Produktnamen und wählen Sie aus der Liste. „CAD-Zeichnung“ steht ganz oben, das Blechbiegen ganz unten. „⛶ Vollbild“ vergrößert das Modell."
    ],
    [
     [
@@ -181,7 +180,7 @@
      "Alle",
      "Übernehmen"
     ],
-    "Wählen Sie eine fertige Farbe oder öffnen Sie „Aus RAL-Karte wählen“. „Alle“ hebt den Filter auf. Tippen Sie 7016 oder #383d42 in das Codefeld und klicken Sie auf „Übernehmen“. Die Bildschirmfarbe entspricht nicht genau der Farbkarte."
+    "Wählen Sie eine fertige Farbe oder öffnen Sie „Aus RAL-Karte wählen“. „Alle“ hebt den Filter auf. Tippen Sie RAL 7016 oder #383E42 in das Codefeld und klicken Sie auf „Übernehmen“. Die Bildschirmfarbe entspricht nicht genau der Farbkarte."
    ],
    [
     [
@@ -289,7 +288,7 @@
      "Plattformbreite",
      "Gebäudetür / Ausgangskante"
     ],
-    "Gibt es oben eine Plattform, haken Sie „Austrittsplattform oben (1. OG)“ an und geben Tiefe und Breite ein. „Gebäudetür / Ausgangskante“ ist die offene Kante vor der Tür. Prüfen Sie das in der Draufsicht."
+    "Gibt es oben eine Plattform, haken Sie „Austrittsplattform oben (1. OG)“ an und geben Tiefe und Breite ein. „Gebäudetür / Ausgangskante“ ist die offene Kante vor der Tür. Prüfen Sie das in der Draufsicht. Prüfen Sie bei Standardtreppen ohne oberes Podest, die mit der alten Regel geöffnet werden, die Regel für die obere Stirnplatte."
    ],
    [
     [
@@ -466,7 +465,6 @@
   "id": "ferforje",
   "group": "Häufige Fragen",
   "title": "Wie wähle ich Schmiedestäbe und Zierteile?",
-  "english": true,
   "steps": [
    [
     [
@@ -487,10 +485,10 @@
    [
     [
      "Schmiedeeiserner Zierstab",
-     "As saved (count per bay)",
-     "Decorative bar density (ornaments per m²)"
+     "Wie gespeichert (Anzahl je Feld)",
+     "Zierstabdichte (Ornamente je m²)"
     ],
-    "Wählen Sie den Zierstab und die Zahl der Zierteile je m². In alten Projekten behält „As saved (count per bay)“ die alte Anzahl. Prüfen Sie die Verteilung von vorn."
+    "Wählen Sie den Zierstab und die Zahl der Zierteile je m². In alten Projekten behält „Wie gespeichert (Anzahl je Feld)“ die alte Anzahl. Prüfen Sie die Verteilung von vorn."
    ],
    [
     [
@@ -572,7 +570,6 @@
   "group": "Geländer und Glas",
   "title": "Wie mache ich ein Geländer mit Neigung oder Ecke?",
   "image": "guide-slope",
-  "english": true,
   "steps": [
    [
     [
@@ -620,7 +617,7 @@
      "Freier Grundriss",
      "Grundriss (mm, R/L Abbiegung, @Winkel Neigung)"
     ],
-    "Das erste Beispiel ist waagerecht mit zwei Rechtsecken. Im zweiten treffen zwei geneigte Läufe auf ein waagerechtes Podest. Bei Neigung gelten die Längen von Achse zu Achse. Die Gehseite liegt rechts der Laufrichtung."
+    "Das erste Beispiel ist waagerecht mit zwei Rechtsecken. Im zweiten treffen zwei geneigte Läufe auf ein waagerechtes Podest. Bei Neigung gelten die Längen von Achse zu Achse. Die Gehseite liegt rechts der Laufrichtung. Prüfen Sie den Anschluss des Wendepodests an die Stufen in der Seitenansicht."
    ],
    [
     [
@@ -638,7 +635,7 @@
      "Form Fußflansch",
      "Modulstoß-Flachstahl"
     ],
-    "Wählen Sie, wo der Pfosten befestigt wird. Beim Einbetonieren reicht er in den Beton, die Schnittlänge ändert sich. „Modulstoß-Flachstahl“ erscheint nur bei langen Geländern mit Modulstoß."
+    "Wählen Sie, wo der Pfosten befestigt wird. Beim Einbetonieren reicht er in den Beton, die Schnittlänge ändert sich. „Modulstoß-Flachstahl“ erscheint nur bei langen Geländern mit Modulstoß. Für den Eckpfosten aus Stahl wird das kleinste verfügbare Vierkantrohr gewählt, das den Anschluss abdeckt."
    ],
    [
     [
@@ -650,11 +647,11 @@
    ],
    [
     [
-     "Corner / floor transition joint details",
-     "Download CSV (joint details)",
-     "Download DXF (joint detail drawing)"
+     "Anschlussdetails an Ecken und Geschossübergängen",
+     "CSV herunterladen (Anschlussdetails)",
+     "DXF herunterladen (Zeichnung der Anschlussdetails)"
     ],
-    "Bei Grundrissen mit Ecken steht dieser Abschnitt unten in den Ausgaben. Er nennt für jede Ecke Endschnitt und Winkel. Die Tabelle gibt es als CSV, die Zeichnung als DXF."
+    "Bei Grundrissen mit Ecken steht dieser Abschnitt unten in den Ausgaben. Er nennt für jede Ecke Endschnitt und Winkel. Die Tabelle gibt es als CSV, die Zeichnung als DXF. Beim Z-Grundriss sind die Gehrungen des mittleren Handlaufs parallel. Die Außenfläche wechselt von Ende zu Ende die Seite. Entnehmen Sie die Länge der Zuschnittliste."
    ]
   ]
  },
@@ -744,7 +741,7 @@
      "Glasfarbe",
      "Handlaufprofil"
     ],
-    "Wählen Sie Glasart, Tönung und Handlauf. Ein Klick auf eine Scheibe zeigt Kennung, Maße und Randabstände."
+    "Wählen Sie Glasart, Tönung und Handlauf. Ein Klick auf eine Scheibe zeigt Kennung, Maße und Randabstände. Fehlt das Anschlussmaß in den Unterlagen, steht beim Handlaufrohr die Achslänge. Die Fertigungsmappe bleibt ein Entwurf. Schneiden Sie nicht nach diesem Maß."
    ],
    [
     [
@@ -752,7 +749,7 @@
      "Befestigungsprodukt",
      "Ankerprodukt"
     ],
-    "Wählen Sie zuerst den Untergrund der Verschraubung, dann Befestigung und Anker. Bestellen Sie nicht, solange eine Zeile auf eine Auswahl wartet."
+    "Wählen Sie zuerst den Untergrund der Verschraubung, dann Befestigung und Anker. Bestellen Sie nicht, solange eine Zeile auf eine Auswahl wartet. Bleibt der Bohrdurchmesser wegen fehlender Produktauswahl unbekannt, bleibt das Glasdokument ein Entwurf."
    ],
    [
     [
@@ -764,7 +761,7 @@
      "Verankerungstiefe",
      "Anzugsmoment"
     ],
-    "Mit der Expertenauswahl geben Sie Produktcode, Anker und Bohrungen selbst ein. Nehmen Sie die Werte aus dem Datenblatt des Herstellers. Mit eigenen Werten bleiben die Dokumente Entwurf."
+    "Mit der Expertenauswahl geben Sie Produktcode, Anker und Bohrungen selbst ein. Nehmen Sie die Werte aus dem Datenblatt des Herstellers. Prüfen Sie manuelle Eingaben vor der Bestellung."
    ],
    [
     [
@@ -817,7 +814,7 @@
      "Glasart",
      "Höhe oberes offenes Band"
     ],
-    "Wählen Sie die Füllung. Bei halber Verglasung geben Sie die Unterkante des Glases ein. Die Höhe des offenen Streifens oben steht in den erweiterten Einstellungen."
+    "Wählen Sie die Füllung. Bei halber Verglasung geben Sie die Unterkante des Glases ein. Die Höhe des offenen Streifens oben steht in den erweiterten Einstellungen. Passt das Glas nicht, lesen Sie den Hinweis. Prüfen Sie die korrigierte Brüstungshöhe und Flügeldicke."
    ],
    [
     [
@@ -861,7 +858,7 @@
      "Laserschnittmuster",
      "Musterbereich"
     ],
-    "Bei Stäben gilt der Abstand von Mitte zu Mitte. Bei Laserblech wählen Sie Muster und Bereich."
+    "Bei Stäben gilt der Abstand von Mitte zu Mitte. Bei Laserblech wählen Sie Muster und Bereich. Passen unteres Blech oder Stäbe nicht, prüfen Sie den Hinweis und die Sockelhöhe."
    ],
    [
     [
@@ -878,7 +875,6 @@
   "id": "storefront",
   "group": "Türen, Fenster und Zäune",
   "title": "Schaufenster mit drei Feldern",
-  "english": true,
   "steps": [
    [
     [
@@ -909,26 +905,26 @@
     [
      "Automatisch",
      "Manuell",
-     "Add bay",
-     "Delete bay"
+     "Feld hinzufügen",
+     "Feld löschen"
     ],
     "„Automatisch“ teilt die Felder gleich auf. Für eigene Breiten wählen Sie „Manuell“. Stimmt die Summe nicht, steht die Differenz da. Korrigieren Sie die Breiten."
    ],
    [
     [
-     "Move mullion left",
-     "Move mullion right",
-     "Transom",
-     "Delete transom"
+     "Pfosten nach links verschieben",
+     "Pfosten nach rechts verschieben",
+     "Riegel",
+     "Riegel löschen"
     ],
-    "Die Pfeile verschieben einen Pfosten, die Summe der beiden Nachbarfelder bleibt gleich. Fügen Sie „Transom“ hinzu und geben Sie die Höhe ein. Löschen oder verschieben Sie einen Riegel, der stört."
+    "Die Pfeile verschieben einen Pfosten, die Summe der beiden Nachbarfelder bleibt gleich. Fügen Sie „Riegel“ hinzu und geben Sie die Höhe ein. Löschen oder verschieben Sie einen Riegel, der stört."
    ],
    [
     [
      "Öffnungsrichtung (von außen gesehen)",
      "Tür öffnen"
     ],
-    "Wählen Sie Bandseite und Öffnungsrichtung und öffnen Sie die Tür zur Probe. Ein Rahmen über 4000 mm wird in Transportmodule geteilt, die Zahl steht in der Infozeile."
+    "Wählen Sie Bandseite und Öffnungsrichtung und öffnen Sie die Tür zur Probe. Bei mehr als 4000 mm Rahmenbreite müssen die Zwischenpfosten für die Aufteilung in Transportmodule passend stehen. Prüfen Sie ihre Lage und die Modulhinweise."
    ]
   ]
  },
@@ -951,7 +947,7 @@
      "Felder (von links nach rechts, lichte Breite)",
      "Fest"
     ],
-    "Die Flügel öffnen nach innen oder außen. Stellen Sie jedes Feld auf „Fest“ oder auf eine Bandseite. Ist ein Flügel zu schmal, erscheint ein Hinweis. Machen Sie das Feld breiter."
+    "Die Flügel öffnen nach innen oder außen. Stellen Sie jedes Feld auf „Fest“ oder auf eine Bandseite. Bleibt zwischen den Flügelholmen kein Platz, erscheint ein Hinweis auf den zu schmalen Flügel. Verbreitern Sie das Feld."
    ]
   ]
  },
@@ -959,7 +955,6 @@
   "id": "fence",
   "group": "Türen, Fenster und Zäune",
   "title": "Zaun auf dem Boden oder auf einer Mauer",
-  "english": true,
   "steps": [
    [
     [
@@ -1010,10 +1005,10 @@
      "Fest",
      "Bänder links",
      "Bänder rechts",
-     "Open sashes",
-     "Close sashes"
+     "Flügel öffnen",
+     "Flügel schließen"
     ],
-    "Jedes Feld kann fest oder beweglich sein. Probieren Sie die Flügel mit „Open sashes“ und „Close sashes“."
+    "Jedes Feld kann fest oder beweglich sein. Probieren Sie die Flügel mit „Flügel öffnen“ und „Flügel schließen“."
    ]
   ]
  },
@@ -1021,7 +1016,6 @@
   "id": "mezzanine",
   "group": "Tragwerke, Bewegung und Blech",
   "title": "Zwischendecke und Randgeländer",
-  "english": true,
   "steps": [
    [
     [
@@ -1036,7 +1030,7 @@
     [
      "Tragsystem",
      "Rückseite (Wandseite)",
-     "Rear edge",
+     "Hinterkante",
      "Wandanschluss der Strebe (unterhalb des Trägers)"
     ],
     "Wählen Sie Stützen oder Wandstreben als Tragsystem. Schließt keine Wand die hintere Kante, geben Sie das an. „Wandanschluss der Strebe (unterhalb des Trägers)“ erscheint nur bei Wandstreben."
@@ -1049,7 +1043,7 @@
      "Stütze hinzufügen",
      "Achsabstand vorne"
     ],
-    "„Auto · 3–5 m“ setzt die Stützen im Abstand von 3 bis 5 m. „Stütze hinzufügen“ fügt eine hinzu. Der wirkliche Abstand steht bei „Achsabstand vorne“, unter 3 m kommt ein Hinweis."
+    "Mit „Auto · 3–5 m“ beträgt der Achsabstand höchstens 5 m. Er kann unter dem Zielwert von 3 m liegen. „Stütze hinzufügen“ fügt eine Stütze hinzu. Lesen Sie den Abstand bei „Achsabstand vorne“ ab. Prüfen Sie bei alten Projekten nach Änderung der Anordnungsregel die Stützenzahl."
    ],
    [
     [
@@ -1058,7 +1052,7 @@
      "Stütze hinzufügen",
      "Stützen (hintere Stützenreihe)"
     ],
-    "Bei 3000 mm Breite ergibt „Auto · 3–5 m“ vorn 2 Stützen mit 2600 mm Abstand. Mit „Stütze hinzufügen“ werden es 3 bei 1300 mm. Mit „Stützen (hintere Stützenreihe)“ kommt die hintere Reihe dazu, automatisch sind es dann 4 Stützen. Das ist keine statische Berechnung."
+    "Bei 3000 mm Breite ergibt „Auto · 3–5 m“ vorn 2 Stützen mit 2600 mm Abstand. Mit „Stütze hinzufügen“ werden es 3 bei 1300 mm. Mit „Stützen (hintere Stützenreihe)“ kommt die hintere Reihe dazu, automatisch sind es dann 4 Stützen. Das ist keine statische Berechnung. Diese Abstände gelten für die voreingestellten Querschnitte im Beispiel."
    ],
    [
     [
@@ -1077,7 +1071,7 @@
      "Geländerhöhe",
      "Prüfung"
     ],
-    "Schalten Sie vorderes und seitliches Geländer einzeln ein und geben Sie die Höhe ein. Der Reiter „Prüfung“ nennt ungesicherte Kanten. Eine Stütze sichert keine Kante."
+    "Schalten Sie vorderes und seitliches Geländer einzeln ein und geben Sie die Höhe ein. Der Reiter „Prüfung“ nennt ungesicherte Kanten. Eine Stütze sichert keine Kante. Bei einem Laschenhinweis für einen Rundpfosten wählen Sie einen Pfosten mit ebener Fläche."
    ]
   ]
  },
@@ -1186,15 +1180,14 @@
   "id": "roof",
   "group": "Tragwerke, Bewegung und Blech",
   "title": "Bewegliches Dach und seitliche Abschlüsse",
-  "english": true,
   "steps": [
    [
     [
-     "Number of modules (side by side)",
+     "Module nebeneinander",
      "Durchgangshöhe (unter Rahmen)",
      "Lamellenrichtung",
-     "Blade opening direction",
-     "Wall gap (composite cladding, 0 = none)"
+     "Öffnungsrichtung der Lamellen",
+     "Wandabstand (Verbundverkleidung, 0 = keiner)"
     ],
     "Geben Sie beim fertigen System Durchgangshöhe und Modulzahl ein. Ist ein Modul breiter als zulässig, erscheint ein Hinweis. „Lamellenrichtung“ ändert die Spannweite der Lamellen."
    ],
@@ -1224,10 +1217,10 @@
      "Seitenabschluss links",
      "Seitenabschluss rechts",
      "Rückabschluss",
-     "Intermediate post (for side closures)",
-     "Side closure dividing post (50 × 50)"
+     "Zwischenstütze (für Seitenelemente)",
+     "Teilungspfosten der Seitenwand (50 × 50)"
     ],
-    "Wählen Sie je Seite den Abschluss: Rollladen, Screen, Insektenschutz oder Glas. „Intermediate post (for side closures)“ und „Side closure dividing post (50 × 50)“ teilen breite Öffnungen nach der Produktgrenze."
+    "Wählen Sie je Seite den Abschluss: Rollladen, Screen, Insektenschutz oder Glas. „Zwischenstütze (für Seitenelemente)“ und „Teilungspfosten der Seitenwand (50 × 50)“ teilen breite Öffnungen nach der Produktgrenze."
    ],
    [
     [
@@ -1256,7 +1249,7 @@
      "LED-Beleuchtung (unter der Pergola)",
      "LED-Leistung (VENUS TC)"
     ],
-    "Haken Sie „LED-Beleuchtung (unter der Pergola)“ an und wählen Sie die Leistung, falls angeboten. System und Menge stehen in der Infozeile."
+    "Haken Sie „LED-Beleuchtung (unter der Pergola)“ an und wählen Sie die Leistung, falls angeboten. System und Menge stehen in der Infozeile. Bei Systemen ohne LED wird die Option abgeschaltet. Das umlaufende Band wird an den Trägern zwischen den Modulen getrennt."
    ]
   ]
  },
@@ -1264,42 +1257,41 @@
   "id": "custom",
   "group": "Tragwerke, Bewegung und Blech",
   "title": "Mein eigenes Lamellendach",
-  "english": true,
   "steps": [
    [
     [
      "Lamellendach — eigenes System (Hersteller)",
-     "System name (your product)",
-     "Column section (square, mm)",
-     "Frame height",
-     "Frame beam width"
+     "Systemname (Ihr Produkt)",
+     "Stützenquerschnitt (quadratisch, mm)",
+     "Rahmenhöhe",
+     "Rahmenträgerbreite"
     ],
     "Wählen Sie „Lamellendach — eigenes System (Hersteller)“ als Dach. Geben Sie Produktname, Stützen- und Rahmenmaße aus dem Herstellerblatt ein. Die Werte bleiben in diesem Browser, prüfen Sie sie beim nächsten Auftrag."
    ],
    [
     [
-     "Blade width",
-     "Blade thickness",
-     "Blades per module (0 = from width)",
-     "Max blade rotation"
+     "Lamellenbreite",
+     "Lamellendicke",
+     "Lamellen je Modul (0 = aus Breite berechnen)",
+     "Max. Drehwinkel der Lamellen"
     ],
-    "Geben Sie Breite und Dicke der Lamelle, Anzahl je Modul und größte Drehung ein. Bei 0 wird die Anzahl aus der Breite berechnet."
+    "Geben Sie Breite und Dicke der Lamelle, Anzahl je Modul und größte Drehung ein. Bei 0 teilt die App die lichte Weite quer zu den Lamellen durch die Lamellenbreite und rundet auf."
    ],
    [
     [
-     "Max module width",
-     "Max depth",
-     "Max passage height",
-     "Intermediate post position",
-     "Post on the wall side"
+     "Max. Modulbreite",
+     "Max. Tiefe",
+     "Max. Durchgangshöhe",
+     "Position der Zwischenstütze",
+     "Wandseitige Stütze"
     ],
     "Geben Sie die größte zulässige Modulbreite, Tiefe und Durchgangshöhe ein. Wählen Sie den Platz der Zwischenstütze und der Stütze an der Wand."
    ],
    [
     [
-     "Glass clearance (width and height)",
-     "Sliding glass panels",
-     "Sliding glass opening"
+     "Glasluft bezogen auf die Öffnung (Breite und Höhe)",
+     "Anzahl Glasschiebeflügel",
+     "Öffnungsart der Schiebeverglasung"
     ],
     "Wählen Sie beim Schiebeglas das Spiel, die Scheibenzahl und die Öffnung. Prüfen Sie die Scheibenzahl von vorn."
    ]
@@ -1309,7 +1301,6 @@
   "id": "sheet",
   "group": "Tragwerke, Bewegung und Blech",
   "title": "Blech biegen und Abwicklung",
-  "english": true,
   "steps": [
    [
     [
@@ -1348,26 +1339,26 @@
    [
     [
      "Freie Zeichnung (2D)",
-     "2D drawing",
+     "2D-Zeichnung",
      "PL",
      "Ortho"
     ],
-    "Wählen Sie „Freie Zeichnung (2D)“ und wechseln Sie zu „2D drawing“. Klicken Sie mit „PL“ den Umriss und schließen Sie ihn am ersten Punkt. „Ortho“ hält Linien waagerecht oder senkrecht. Sie können die Richtung zeigen und die Länge tippen."
+    "Wählen Sie „Freie Zeichnung (2D)“ und wechseln Sie zu „2D-Zeichnung“. Klicken Sie mit „PL“ den Umriss und schließen Sie ihn am ersten Punkt. „Ortho“ hält Linien waagerecht oder senkrecht. Sie können die Richtung zeigen und die Länge tippen."
    ],
    [
     [
      "BEND",
-     "Angle",
+     "Winkel",
      "Nach oben",
      "Nach unten",
-     "Erase bend"
+     "Biegung löschen"
     ],
-    "Zeigen Sie mit „BEND“ beide Enden der Biegelinie auf den Kanten. Klicken Sie auf die Linie, um Winkel und Richtung zu ändern. „Erase bend“ entfernt die gewählte Biegung."
+    "Zeigen Sie mit „BEND“ beide Enden der Biegelinie auf den Kanten. Klicken Sie auf die Linie, um Winkel und Richtung zu ändern. „Biegung löschen“ entfernt die gewählte Biegung. Durchdringen sich die Flächen, kürzen Sie einen Schenkel oder öffnen Sie den Winkel."
    ],
    [
     [
      "Zeichnungstext (Befehle)",
-     "3D part",
+     "3D-Bauteil",
      "Biegeblatt (PDF)",
      "DXF Laserschneiden (nur Blech)"
     ],
@@ -1403,7 +1394,7 @@
      "Endschnitt (Anfang / Ende)",
      "Bohrungen"
     ],
-    "Schräge Enden und Löcher stehen unter der Zeile. „≠“ kennzeichnet ein gleich aussehendes Teil mit anderen Löchern oder anderer Form. Nicht verwechseln."
+    "Schräge Enden und Löcher stehen unter der Zeile. „≠“ kennzeichnet ein gleich aussehendes Teil mit anderen Löchern oder anderer Form. Nicht verwechseln. Prüfen Sie bei unterschiedlichen Endschnitten, auf welcher Fläche die kurze Kante liegt."
    ],
    [
     [
@@ -1418,14 +1409,14 @@
      "Listenhinweise",
      "Fertigungsunterlagen"
     ],
-    "Die Hinweise erklären die Messung: lange Seite bei schrägen Enden, Breite × Länge × Dicke bei Blech. Schweißnähte, Schrauben und Anker stehen in „Fertigungsunterlagen“."
+    "Die Hinweise erklären die Messung: lange Seite bei schrägen Enden, Breite × Länge × Dicke bei Blech. Schweißnähte, Schrauben und Anker stehen in „Fertigungsunterlagen“. Lesen Sie den tatsächlichen Winkel des schrägen Handlaufendes in der Teilzeichnung ab. Prüfen Sie den seitlichen Schnitt im Enddetail A oder B."
    ],
    [
     [
      "CSV herunterladen",
      "PDF herunterladen"
     ],
-    "Die Schaltflächen stehen über der Liste. „CSV herunterladen“ liefert die Tabelle, „PDF herunterladen“ eine Liste in A3 quer. Ist eine Schaltfläche grau, wird noch gerechnet. Laden Sie nach einer Maßänderung neu herunter."
+    "Kostenlos gibt es nur das PDF. Im Testzeitraum und im Abo stehen zwei Schaltflächen über der Liste. „CSV herunterladen“ liefert die Tabelle, „PDF herunterladen“ eine Liste in A3 quer. Ist eine Schaltfläche grau, wird noch gerechnet. Laden Sie nach einer Maßänderung neu herunter."
    ]
   ]
  },
@@ -1503,7 +1494,7 @@
      "Zuschnitt",
      "Bohren"
     ],
-    "„Vollständige Unterlagen“ enthält alles. „Zuschnitt“ wählt die Zuschnittseiten, „Bohren“ die Bohrseiten."
+    "„Vollständige Unterlagen“ enthält alles. „Zuschnitt“ wählt die Zuschnittseiten, „Bohren“ die Bohrseiten. Bei unbekanntem Bohrdurchmesser oder nicht modelliertem Endschnitt bleibt die Fertigungsmappe ein Entwurf."
    ],
    [
     [
@@ -1528,17 +1519,16 @@
   "id": "modules",
   "group": "Werkstatt, Einkauf und Kunde",
   "title": "Transport und Modulplan",
-  "english": true,
   "steps": [
    [
     [
      "Modulplan",
      "Module",
-     "Site joints",
+     "Montagestöße vor Ort",
      "Montagereihenfolge",
      "Prüfungen"
     ],
-    "Bei Stahl- und Aluminiumgeländern in den Ausgaben. Lesen Sie Maße und Gewicht der Module, Stöße vor Ort, Montagefolge und Prüfungen."
+    "Bei Stahl- und Aluminiumgeländern in den Ausgaben. Lesen Sie Maße und Gewicht der Module, Stöße vor Ort, Montagefolge und Prüfungen. Das Modulgewicht berücksichtigt das Volumen des Handlaufteils."
    ],
    [
     [
@@ -1568,7 +1558,7 @@
      "Anzahl Personen",
      "Last pro Person",
      "Kran / Stapler",
-     "Capacity"
+     "Kapazität"
     ],
     "Beim Tragen von Hand geben Sie Personenzahl und Last je Person ein, bei Kran oder Stapler die Tragkraft."
    ],
@@ -1576,7 +1566,7 @@
     [
      "Baustellenweg (in Durchgangsreihenfolge)",
      "Hinzufügen",
-     "Remove",
+     "Entfernen",
      "Tür",
      "Flurbiegung",
      "Treppenpodest",
@@ -1606,7 +1596,6 @@
   "id": "export",
   "group": "Werkstatt, Einkauf und Kunde",
   "title": "DXF-, STL- und Laserdateien",
-  "english": true,
   "steps": [
    [
     [
@@ -1618,14 +1607,14 @@
    ],
    [
     [
-     "Add a pattern from DXF (your own file)",
-     "DXF file",
-     "Code (like CIMS-3040)",
+     "Muster aus eigener DXF hinzufügen",
+     "DXF-Datei",
+     "Code (z. B. CIMS-3040)",
      "Name (optional)",
      "Hinzufügen",
-     "Remove"
+     "Entfernen"
     ],
-    "Öffnen Sie „Add a pattern from DXF (your own file)“ unter dem Musterfeld. Wählen Sie eine DXF, die Sie verwenden dürfen, tippen Sie einen Code wie CIMS-3040 und klicken Sie auf „Hinzufügen“. Das Muster bleibt in diesem Browser. Offene Linien werden nicht übernommen."
+    "Öffnen Sie „Muster aus eigener DXF hinzufügen“ unter dem Musterfeld. Wählen Sie eine DXF, die Sie verwenden dürfen, tippen Sie einen Code wie CIMS-3040 und klicken Sie auf „Hinzufügen“. Das Muster bleibt in diesem Browser. Offene Linien werden nicht übernommen. Ein ungültiger Zahlenwert führt zur Ablehnung des gesamten Musters."
    ],
    [
     [
@@ -1650,7 +1639,7 @@
      "Außenfläche Beschichtung / Verzinkung",
      "Stangen"
     ],
-    "Lesen Sie im Reiter „Mengen / Angebot“ Nettogewicht, Beschichtungsfläche und Zahl der zu kaufenden Stangen. Der Eckradius von Hohlprofilen bleibt unberücksichtigt, das Gewicht liegt etwa 3 % über dem Katalog."
+    "Lesen Sie im Reiter „Mengen / Angebot“ Nettogewicht, Beschichtungsfläche und Zahl der zu kaufenden Stangen. Der Eckradius von Hohlprofilen bleibt unberücksichtigt, das Gewicht liegt etwa 3 % über dem Katalog. Bei nicht parallelen Endschnitten am Treppenstab zählt im Zuschnittplan die längere Seite."
    ],
    [
     [
@@ -1658,7 +1647,7 @@
      "Stangenlänge",
      "Sägeschnitt"
     ],
-    "Geben Sie unter „Einstellungen (Preisquelle, Stangenlänge, Sägeschnitt)“ Ihre Stangenlänge und Ihren Sägeschnitt ein. 3000 + 3000 passt nicht in eine Stange von 6000 mm, für den Schnitt bleibt nichts übrig."
+    "Geben Sie unter „Einstellungen (Preisquelle, Stangenlänge, Sägeschnitt)“ Ihre Stangenlänge und Ihren Sägeschnitt ein. Bei positiver Schnittfuge reicht eine Stange von 6000 mm für 3000 + 3000 mm nicht aus."
    ],
    [
     [
@@ -1667,7 +1656,7 @@
      "Rest",
      "CSV herunterladen"
     ],
-    "Klicken Sie in der Tabelle auf ein Profil, um die Teile je Stange zu sehen. „Rest“ ist das Reststück. Teile, die länger als die Stange sind, stehen gesondert. „CSV herunterladen“ liefert die Mengentabelle."
+    "Klicken Sie in der Tabelle auf ein Profil, um die Teile je Stange zu sehen. „Rest“ ist das Reststück. Teile, die länger als die Stange sind, stehen gesondert. „CSV herunterladen“ liefert die Mengentabelle. Schräge Enden können mehr Rohmaterial als die angegebene Schnittlänge erfordern. Gleichgerichtete parallele Enden können sich einen Schnitt teilen."
    ]
   ]
  },
@@ -1829,47 +1818,46 @@
   "group": "Freies CAD-Zeichnen",
   "title": "Die erste 2D-Zeichnung",
   "image": "draw",
-  "english": true,
   "steps": [
    [
     [
-     "CAD Drawing",
-     "New",
-     "Products"
+     "CAD-Zeichnung",
+     "Neu",
+     "Produkte"
     ],
-    "„CAD Drawing“ öffnet den Zeichenbildschirm. „New“ beginnt eine leere Zeichnung, „Products“ führt zu den Produkten zurück. Die Zeichnung bleibt automatisch in diesem Browser. Dieser Bildschirm erfordert ein Abo oder die Testversion."
+    "„CAD-Zeichnung“ öffnet den Zeichenbildschirm. „Neu“ beginnt eine leere Zeichnung, „Produkte“ führt zu den Produkten zurück. Die Zeichnung bleibt automatisch in diesem Browser. Dieser Bildschirm erfordert ein Abo oder die Testversion."
    ],
    [
     [
-     "Save",
-     "Open",
+     "Speichern",
+     "Öffnen",
      "DXF"
     ],
-    "„Save“ (Strg+S) schreibt eine .cimsdraw.json-Datei mit änderbaren Maßen. „Open“ (Strg+O) öffnet diese Datei, eine DXF oder eine STEP. „DXF“ macht in der exportierten Datei aus Maßen Linien und Text."
+    "„Speichern“ (Strg+S) schreibt eine .cimsdraw.json-Datei mit änderbaren Maßen. „Öffnen“ (Strg+O) öffnet diese Datei, eine DXF oder eine STEP. „DXF“ macht in der exportierten Datei aus Maßen Linien und Text."
    ],
    [
     [
-     "Rectangle",
-     "Confirm (Enter)",
-     "Cancel (Esc)"
+     "Rechteck",
+     "Bestätigen (Enter)",
+     "Abbrechen (Esc)"
     ],
     "Tippen Sie REC und Enter. Dann 0,0 und Enter, danach @200,100 und Enter. Es entsteht ein Rechteck von 200 × 100 mm. Rechtsklick gilt als Enter, Esc bricht ab."
    ],
    [
     [
-     "Pan (hand)",
-     "Zoom extents",
-     "Full screen",
-     "Exit full screen"
+     "Verschieben (Hand)",
+     "Alles anzeigen",
+     "Vollbild",
+     "Vollbild verlassen"
     ],
-    "Verschieben Sie mit „Pan (hand)“ oder der mittleren Taste, zoomen Sie mit dem Rad. Ein Doppelklick mit der mittleren Taste oder „Zoom extents“ zeigt die ganze Zeichnung."
+    "Verschieben Sie mit „Verschieben (Hand)“ oder der mittleren Taste, zoomen Sie mit dem Rad. Ein Doppelklick mit der mittleren Taste oder „Alles anzeigen“ zeigt die ganze Zeichnung."
    ],
    [
     [
-     "Window",
-     "Extents"
+     "Fenster",
+     "Alles"
     ],
-    "Tippen Sie Z und Enter. Für „Window“ zeigen Sie zwei Ecken, „Extents“ führt zur ganzen Zeichnung zurück."
+    "Tippen Sie Z und Enter. Für „Fenster“ zeigen Sie zwei Ecken, „Alles“ führt zur ganzen Zeichnung zurück."
    ]
   ]
  },
@@ -1877,7 +1865,6 @@
   "id": "resize",
   "group": "Freies CAD-Zeichnen",
   "title": "Maß in einer DXF- oder STEP-Datei ändern",
-  "english": true,
   "steps": [
    [
     [
@@ -1889,14 +1876,14 @@
    ],
    [
     [
-     "Open",
-     "File unit",
-     "Front",
-     "Top",
-     "Right",
-     "Open drawing"
+     "Öffnen",
+     "Dateieinheit",
+     "Vorne",
+     "Oben",
+     "Rechts",
+     "Zeichnung öffnen"
     ],
-    "Wählen Sie die Datei mit „Open“. Prüfen Sie bei DXF die Einheit und ein bekanntes Maß. Bei STEP wählen Sie Ansicht von vorn, oben oder rechts, nur sichtbare Kanten werden zur 2D-Zeichnung. „Open drawing“ ersetzt die aktuelle Zeichnung, Strg+Z holt sie zurück."
+    "Wählen Sie die Datei mit „Öffnen“. Prüfen Sie bei DXF die Einheit und ein bekanntes Maß. Bei STEP wählen Sie Ansicht von vorn, oben oder rechts, nur sichtbare Kanten werden zur 2D-Zeichnung. „Zeichnung öffnen“ ersetzt die aktuelle Zeichnung, Strg+Z holt sie zurück. DXF-Elemente mit unlesbaren Zahlen werden übersprungen. Prüfen Sie die Anzahl im Hinweis."
    ],
    [
     [
@@ -1908,18 +1895,18 @@
    [
     [
      "Anzahl der Zwischenräume",
-     "Split position",
+     "Lage der Trennlinie",
      "Neues Maß (mm)",
-     "Apply"
+     "Anwenden"
     ],
-    "Setzen Sie die orange Linie in eine Lücke. Von 2440 auf 2640 mm mit 5 Lücken wächst jede um 40 mm. Die Linie darf keinen Kreis schneiden. Prüfen Sie danach feste Texte."
+    "Setzen Sie die orange Linie in eine Lücke. Jeder durch die Schnittlinien abgegrenzte Bereich muss Zeichnungselemente enthalten. Von 2440 mm auf 2640 mm wächst jeder der 5 Abstände um 40 mm. Die Linie darf keinen Kreis schneiden. Prüfen Sie danach feste Texte."
    ],
    [
     [
-     "Save",
+     "Speichern",
      "DXF"
     ],
-    "Wollen Sie Maße später ändern, sichern Sie mit „Save“ als .cimsdraw.json. In einer „DXF“-Datei sind Maße Linien und Text. Das 3D-Original ändert sich nicht."
+    "Wollen Sie Maße später ändern, sichern Sie mit „Speichern“ als .cimsdraw.json. In einer „DXF“-Datei sind Maße Linien und Text. Das 3D-Original ändert sich nicht."
    ]
   ]
  },
@@ -1927,47 +1914,46 @@
   "id": "entities",
   "group": "Freies CAD-Zeichnen",
   "title": "Zeichnen, beschriften und bemaßen",
-  "english": true,
   "steps": [
    [
     [
-     "Line",
-     "Polyline"
+     "Linie",
+     "Polylinie"
     ],
     "L zeichnet einzelne Linien, PL einen zusammenhängenden Linienzug. @100,0 geht 100 mm nach rechts, @100<30 geht 100 mm unter 30°. Sie können auch die Richtung zeigen und nur die Länge tippen. Enter beendet."
    ],
    [
     [
-     "Close",
-     "Undo",
-     "Circle",
-     "Diameter"
+     "Schließen",
+     "Rückgängig",
+     "Kreis",
+     "Durchmesser"
     ],
-    "Im Linienzug führt „Close“ zum ersten Punkt zurück, „Undo“ nimmt den letzten Schritt weg. Für einen Kreis tippen Sie C, dann Mitte und Radius. Für den Durchmesser klicken Sie auf „Diameter“: 20 mm Durchmesser sind 10 mm Radius."
+    "Im Linienzug führt „Schließen“ zum ersten Punkt zurück, „Rückgängig“ nimmt den letzten Schritt weg. Für einen Kreis tippen Sie C, dann Mitte und Radius. Für den Durchmesser klicken Sie auf „Durchmesser“: 20 mm Durchmesser sind 10 mm Radius."
    ],
    [
     [
-     "Arc",
-     "Center",
+     "Kreisbogen",
+     "Zentrum",
      "Text"
     ],
-    "Zeigen Sie mit A Anfang, Zwischenpunkt und Ende des Bogens. Drei Punkte auf einer Geraden ergeben keinen Bogen. „Center“ beginnt an der Mitte. Mit T geben Sie Ort, Höhe, Winkel und Text ein."
+    "Zeigen Sie mit A Anfang, Zwischenpunkt und Ende des Bogens. Drei Punkte auf einer Geraden ergeben keinen Bogen. „Zentrum“ beginnt an der Mitte. Mit T geben Sie Ort, Höhe, Winkel und Text ein."
    ],
    [
     [
-     "Linear dim.",
-     "Aligned dim."
+     "Lineare Bemaßung",
+     "Ausgerichtete Bemaßung"
     ],
     "DLI schreibt den waagerechten oder senkrechten Abstand, DAL die wahre Länge einer schrägen Seite. Am Beispielrechteck müssen 200 und 100 stehen."
    ],
    [
     [
-     "Radius dim.",
-     "Diameter dim.",
-     "Dimension scale",
-     "Text height"
+     "Radiusbemaßung",
+     "Durchmesserbemaßung",
+     "Bemaßungsmaßstab",
+     "Texthöhe"
     ],
-    "DRA schreibt den Radius, DDI den Durchmesser. Ist der Text zu klein, erhöhen Sie „Dimension scale“ oder „Text height“. Prüfen Sie Maße, die ihren Bezug zum Objekt verloren haben."
+    "DRA schreibt den Radius, DDI den Durchmesser. Ist der Text zu klein, erhöhen Sie „Bemaßungsmaßstab“ oder „Texthöhe“. Prüfen Sie Maße, die ihren Bezug zum Objekt verloren haben."
    ]
   ]
  },
@@ -1975,66 +1961,65 @@
   "id": "modify",
   "group": "Freies CAD-Zeichnen",
   "title": "Objekte bearbeiten",
-  "english": true,
   "steps": [
    [
     [
-     "Move",
-     "Copy"
+     "Verschieben",
+     "Kopieren"
     ],
     "M verschiebt, CO kopiert. Wählen Sie die Objekte, drücken Sie Enter und zeigen Sie Basispunkt und Ziel. Beim Kopieren können Sie weitere Ziele zeigen, Enter beendet."
    ],
    [
     [
-     "Rotate",
-     "Scale"
+     "Drehen",
+     "Skalieren"
     ],
     "RO dreht die Auswahl um einen Basispunkt. SC skaliert: 2 verdoppelt, 0.5 halbiert."
    ],
    [
     [
-     "Mirror",
-     "Yes",
-     "No"
+     "Spiegeln",
+     "Ja",
+     "Nein"
     ],
-    "Geben Sie für MI die Spiegellinie mit zwei Punkten an. Auf die Frage nach dem Original löscht „Yes“ die erste Form, „No“ behält beide."
+    "Geben Sie für MI die Spiegellinie mit zwei Punkten an. Auf die Frage nach dem Original löscht „Ja“ die erste Form, „Nein“ behält beide."
    ],
    [
     [
-     "Offset",
-     "Trim"
+     "Versetzen",
+     "Stutzen"
     ],
     "Tippen Sie für O den Abstand und zeigen Sie Objekt und Seite. Mit TR klicken Sie auf das Stück, das weg soll. Eine geschlossene Form braucht mindestens zwei Schnittpunkte."
    ],
    [
     [
-     "Erase",
-     "Erase selection (Del)",
-     "Undo",
-     "Redo"
+     "Löschen",
+     "Auswahl löschen (Del)",
+     "Rückgängig",
+     "Wiederholen"
     ],
     "E oder Entf löscht die Auswahl. Strg+Z nimmt zurück, Strg+Y wiederholt. Lässt sich ein Objekt nicht wählen, ist sein Layer gesperrt."
    ],
    [
     [
-     "Polygon",
-     "Area"
+     "Vieleck",
+     "Fläche"
     ],
     "Tippen Sie POL, dann 6, 0,0 und 100: ein Sechseck mit Ecken 100 mm von der Mitte. Mit AA klicken Sie eine geschlossene Form an und lesen Fläche und Umfang."
    ],
    [
     [
-     "Array",
+     "Anordnen",
      "Polare Anordnung",
-     "Explode"
+     "Auflösen"
     ],
     "Tippen Sie AR, dann ALL für alles und noch einmal Enter. Geben Sie 3 Spalten, 2 Reihen, 220 und 240 mm ein: 6 Objekte mit dem Original. AP ordnet um eine Mitte an, die Gesamtzahl enthält das Original. X zerlegt einen Linienzug."
    ],
    [
     [
-     "Extend",
-     "Fillet",
-     "Chamfer"
+     "Verlängern",
+     "Abrunden",
+     "Fasen"
     ],
     "EX verlängert das angeklickte Linienende bis zur Grenze. F fragt nach dem Eckradius, CHA nach dem gleichen Abstand auf beiden Seiten. Klicken Sie jede Linie auf der Seite an, die bleibt."
    ],
@@ -2043,7 +2028,7 @@
      "Verbinden",
      "Abstand"
     ],
-    "J verbindet Linien eines Layers, deren Enden sich berühren. DI zeigt Abstand, X- und Y-Differenz und Winkel zwischen zwei Punkten."
+    "J verbindet einen durchgehenden Linienzug auf demselben Layer zu einer Polylinie. Verzweigungen und doppelte Kanten verhindern die Verbindung. DI zeigt Abstand, X- und Y-Differenz und Winkel zwischen zwei Punkten."
    ]
   ]
  },
@@ -2051,42 +2036,41 @@
   "id": "snap",
   "group": "Freies CAD-Zeichnen",
   "title": "Fangen und Ausrichten",
-  "english": true,
   "steps": [
    [
     [
-     "GRID",
-     "SNAP",
-     "Grid step",
+     "RASTER",
+     "FANG",
+     "Rasterabstand",
      "ORTHO"
     ],
-    "F7 zeigt das Raster. F9 hält den Cursor auf dem Rasterschritt. F8 zeichnet nur waagerecht und senkrecht. Geht keine schräge Linie, schalten Sie F8 aus."
+    "F7 blendet das Raster ein oder aus. Prüfen Sie zuerst den Schaltzustand. F9 hält den Cursor auf dem Rasterschritt. F8 zeichnet nur waagerecht und senkrecht. Geht keine schräge Linie, schalten Sie F8 aus."
    ],
    [
     [
-     "OSNAP",
-     "Snap types",
-     "Endpoint",
-     "Midpoint",
-     "Center",
-     "Intersection"
+     "OFANG",
+     "Fangmodi",
+     "Endpunkt",
+     "Mitte",
+     "Zentrum",
+     "Schnittpunkt"
     ],
-    "F3 schaltet den Objektfang ein. Der Pfeil daneben legt fest, welche Punkte gefangen werden. Warten Sie vor dem Klick auf das Zeichen."
+    "F3 schaltet den Objektfang ein oder aus. Prüfen Sie zuerst den Schaltzustand. Der Pfeil daneben legt fest, welche Punkte gefangen werden. Warten Sie vor dem Klick auf das Zeichen."
    ],
    [
     [
-     "Perpendicular",
+     "Lot",
      "Quadrant",
-     "Tangent",
-     "Nearest"
+     "Tangente",
+     "Nächster Punkt"
     ],
-    "„Perpendicular“ findet den Fußpunkt des Lots, „Quadrant“ die vier Hauptpunkte eines Kreises, „Tangent“ den Berührpunkt, „Nearest“ den Punkt am nächsten zum Cursor."
+    "„Lot“ findet den Fußpunkt des Lots, „Quadrant“ die vier Hauptpunkte eines Kreises, „Tangente“ den Berührpunkt, „Nächster Punkt“ den Punkt am nächsten zum Cursor."
    ],
    [
     [
      "POLAR",
-     "Polar angle",
-     "OTRACK"
+     "Polarwinkel",
+     "OSPUR"
     ],
     "F10 hält den Cursor auf Vielfachen von 15, 30, 45 oder 90°. Warten Sie mit F11 kurz auf einem Fangpunkt und richten Sie sich dann waagerecht oder senkrecht aus."
    ]
@@ -2096,53 +2080,52 @@
   "id": "holes",
   "group": "Freies CAD-Zeichnen",
   "title": "Lochbilder und Koordinatentabelle",
-  "english": true,
   "steps": [
    [
     [
-     "Hole layout",
-     "Hole diameter",
-     "Custom Ø",
-     "Single"
+     "Bohrbild",
+     "Bohrdurchmesser",
+     "Eigener Ø",
+     "Einzeln"
     ],
-    "Tippen Sie HOLE. Wählen Sie eine Schraube oder mit „Custom Ø“ einen eigenen Durchmesser. Zum Messen ab einer Ecke tippen Sie R, zeigen die Ecke und tippen @20,20."
+    "Tippen Sie HOLE. Wählen Sie eine Schraube oder mit „Eigener Ø“ einen eigenen Durchmesser. Zum Messen ab einer Ecke tippen Sie R, zeigen die Ecke und tippen @20,20."
    ],
    [
     [
-     "Grid",
-     "Rows",
-     "Columns",
-     "Spacing X",
-     "Spacing Y"
+     "Raster",
+     "Zeilen",
+     "Spalten",
+     "Abstand X",
+     "Abstand Y"
     ],
     "Geben Sie 2 Reihen, 3 Spalten, 60 und 40 mm ein, erste Mitte @20,20: sechs Löcher. Das Bild wächst nach rechts und oben, ein Minuswert kehrt die Richtung um."
    ],
    [
     [
-     "Flange (PCD)",
+     "Flansch (PCD)",
      "PCD (Ø)",
-     "Count",
-     "Start angle"
+     "Anzahl",
+     "Startwinkel"
     ],
     "„PCD (Ø)“ ist der Durchmesser des Lochkreises, nicht des Lochs. Geben Sie Anzahl und ersten Winkel ein und zeigen Sie die Mitte."
    ],
    [
     [
-     "Along a line",
-     "Count",
-     "Edge distance",
-     "Finish (Esc)"
+     "Entlang einer Linie",
+     "Anzahl",
+     "Randabstand",
+     "Beenden (Esc)"
     ],
     "Geben Sie Anzahl und Randabstand ein und wählen Sie die Linie. Die Löcher beginnen an beiden Enden gleich weit innen. Ist die Linie zu kurz, werden keine gesetzt."
    ],
    [
     [
-     "Set R",
-     "Hole numbers and R mark on the drawing",
-     "Ordinate dims",
-     "Hole table (CSV)"
+     "R wählen",
+     "Bohrungsnummern und R-Markierung in der Zeichnung",
+     "Koordinatenbemaßung",
+     "Bohrungstabelle (CSV)"
     ],
-    "„Set R“ legt die Ecke fest, ab der gemessen wird. „Hole numbers and R mark on the drawing“ zeigt die Nummern, „Ordinate dims“ schreibt X- und Y-Maße, „Hole table (CSV)“ lädt die Tabelle herunter."
+    "„R wählen“ legt die Ecke fest, ab der gemessen wird. „Bohrungsnummern und R-Markierung in der Zeichnung“ zeigt die Nummern, „Koordinatenbemaßung“ schreibt X- und Y-Maße, „Bohrungstabelle (CSV)“ lädt die Tabelle herunter."
    ]
   ]
  },
@@ -2150,79 +2133,78 @@
   "id": "layers",
   "group": "Freies CAD-Zeichnen",
   "title": "Layer, Profile und 3D",
-  "english": true,
   "steps": [
    [
     [
-     "Layers",
-     "New layer",
-     "Add",
-     "Current layer (new objects go here)",
-     "Colour (click: change)"
+     "Layer",
+     "Neuer Layer",
+     "Hinzufügen",
+     "Aktueller Layer für neue Objekte",
+     "Farbe (zum Ändern klicken)"
     ],
-    "Tippen Sie den Namen des neuen Layers und klicken Sie auf „Add“. Ein Klick auf den Namen macht ihn aktuell, ein Doppelklick benennt ihn um. Neue Linien kommen auf den aktuellen Layer, Maße auf den Maßlayer."
+    "Tippen Sie den Namen des neuen Layers und klicken Sie auf „Hinzufügen“. Ein Klick auf den Namen macht ihn aktuell, ein Doppelklick benennt ihn um. Neue Linien kommen auf den aktuellen Layer, Maße auf den Maßlayer. Wenn Sie einen Layer aktuell setzen, wird er sichtbar und entsperrt."
    ],
    [
     [
-     "Visible",
-     "Locked (not selectable, not editable)",
-     "Delete empty layer",
+     "Sichtbar",
+     "Gesperrt (Auswahl und Bearbeitung deaktiviert)",
+     "Leeren Layer löschen",
      "Layer"
     ],
-    "Das Auge blendet den Layer aus, das Schloss sperrt ihn. Löschen geht nur bei leeren Layern. Über die Liste „Layer“ verschieben Sie ein gewähltes Objekt."
+    "Das Auge blendet den Layer aus, das Schloss sperrt ihn. Setzen Sie vor dem Ausblenden oder Sperren einen anderen Layer aktuell. Nur ein leerer, nicht aktueller Layer mit einem anderen Namen als 0 lässt sich löschen. Über die Liste „Layer“ verschieben Sie ein gewähltes Objekt."
    ],
    [
     [
-     "Work plane",
-     "Top (plan)",
-     "Front (elevation)",
-     "Side",
-     "Elevation",
-     "Thickness"
+     "Arbeitsebene",
+     "Oben (Grundriss)",
+     "Vorne (Aufriss)",
+     "Seite",
+     "Höhenlage",
+     "Dicke"
     ],
-    "Wählen Sie Ebene und Höhe des Layers. Ohne Profil wird eine geschlossene Form zum Blech mit der Dicke „Thickness“, eine Form darin zum Loch."
+    "Wählen Sie Ebene und Höhe des Layers. Ohne Profil wird eine geschlossene Form zum Blech mit der Dicke „Dicke“, eine Form darin zum Loch."
    ],
    [
     [
-     "Profile",
+     "Profil",
      "Vierkantrohr",
      "Flachstahl",
      "Rundrohr",
      "Vierkantstahl",
      "Rundstahl",
-     "Rotate section 90°"
+     "Querschnitt um 90° drehen"
     ],
-    "Auf einem Layer mit Profil ist jede Linie die Achse eines Stabs. Wählen Sie den Querschnitt und drehen Sie ihn mit „Rotate section 90°“. Bögen und Kreise gelten als gebogene Stäbe."
+    "Auf einem Layer mit Profil ist jede Linie die Achse eines Stabs. Wählen Sie den Querschnitt und drehen Sie ihn mit „Querschnitt um 90° drehen“. Bögen und Kreise gelten als gebogene Stäbe. Nicht schneidbare Stäbe fehlen in der Liste. Prüfen Sie den gemeldeten Layer."
    ],
    [
     [
      "3D",
-     "Isometric",
-     "Top",
-     "Front",
-     "Side"
+     "Isometrisch",
+     "Oben",
+     "Vorne",
+     "Seite"
     ],
     "„3D“ zeigt die Zeichnung als Körper, ziehen Sie zum Drehen. Erscheint nichts, schließen Sie die Form oder geben dem Layer ein Profil."
    ],
    [
     [
-     "Cut list (CSV)",
+     "Zuschnittliste (CSV)",
      "Länge",
      "Achslänge",
      "Endwinkel",
      "Biegeradius R"
     ],
-    "„Länge“ ist die lange Seite, „Achslänge“ die Mittellinie. Winkel gelten zur Achse: 90° ist gerade, 45° ein Gehrungsschnitt. Schweiß- und Sägezugabe sind nicht enthalten."
+    "Bei geraden Stäben gibt „Länge“ die lange Kante und „Achslänge“ die Achslänge an. Bei Bögen und Kreisen zeigen beide die Bogenlänge auf der Achse. Winkel gelten zur Achse: 90° ist gerade, 45° ein Gehrungsschnitt. Schweiß- und Sägezugabe sind nicht enthalten."
    ],
    [
     [
      "Laser",
-     "Cut",
-     "Mark",
-     "None",
-     "Laser DXF"
+     "Schneiden",
+     "Markieren",
+     "Keine",
+     "Laser-DXF"
     ],
-    "Geben Sie jedem Layer eine Aufgabe: „Cut“ wird geschnitten, „Mark“ nur markiert, „None“ bleibt weg. Texte und Maße kommen nie in die Laserdatei. Bei offenen Linien verbinden Sie die Enden."
+    "Geben Sie jedem Layer eine Aufgabe: „Schneiden“ wird geschnitten, „Markieren“ nur markiert, „Keine“ bleibt weg. Texte und Maße kommen nie in die Laserdatei. Bei offenen Linien verbinden Sie die Enden."
    ]
   ]
  },
@@ -2237,7 +2219,7 @@
      "Testversion",
      "Lizenziert"
     ],
-    "Die Schaltfläche oben zeigt Ihren Stand. Kostenlose Version und Test erlauben pro Tag und Google-Konto 1 DXF, 1 PDF, 1 Zuschnittliste und 1 Angebot. CSV und PDF der Zuschnittliste zählen zusammen. Neu gezählt wird um Mitternacht Pariser Zeit. Im Abo gibt es keine Grenze."
+    "Die Schaltfläche oben zeigt Ihren Stand. Kostenlose Version und Test erlauben pro Tag und Google-Konto 1 DXF, 1 PDF, 1 Zuschnittliste und 1 Angebot. Die kostenlose Zuschnittliste gibt es nur als PDF. Im Testzeitraum zählen CSV und PDF zum selben Kontingent für Zuschnittlisten. Neu gezählt wird um Mitternacht Pariser Zeit. Im Abo gibt es keine Grenze."
    ],
    [
     [
@@ -2280,7 +2262,6 @@
   "id": "help",
   "group": "Lizenz und Hilfe",
   "title": "Problem melden und Grenzen der Prüfung",
-  "english": true,
   "steps": [
    [
     [
@@ -2294,8 +2275,8 @@
    ],
    [
     [
-     "Terms of use and sale",
-     "Privacy policy",
+     "Nutzungs- und Verkaufsbedingungen",
+     "Datenschutzerklärung",
      "Fehler / Vorschlag melden"
     ],
     "„Fehler / Vorschlag melden“ öffnet eine E-Mail mit Version und Dokumentcode im Betreff. Ergänzen Sie Maße, Ihre Schritte und den Hinweistext. Adresse: contact@ozerlabs.com."

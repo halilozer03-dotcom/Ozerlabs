@@ -1,10 +1,10 @@
-i: Guia de utilização do Ozerlabs CAD | Procurar no guia | Prumo, escada, DXF… | Índice | Sem resultados. Tente uma palavra mais curta. | Copiar ligação | Copiado | Ampliar imagem | Fechar | Limpar procura | Resultados | Abrir CAD | Idioma | Passos feitos | Retirar marcas | Capítulo anterior | Capítulo seguinte | Procure um produto ou um botão e marque os passos feitos. Os nomes entre aspas são os mesmos que vê no ecrã. | As medidas de exemplo servem para praticar. Antes de fabricar, confirme as medidas em obra, os dados do fabricante e a revisão do documento. | Alguns botões deste capítulo ainda estão em inglês na aplicação. O guia escreve-os como aparecem no ecrã.
+i: Guia de utilização do Ozerlabs CAD | Procurar no guia | Prumo, escada, DXF… | Índice | Sem resultados. Tente uma palavra mais curta. | Copiar ligação | Copiado | Ampliar imagem | Fechar | Limpar procura | Resultados | Abrir CAD | Idioma | Passos feitos | Retirar marcas | Capítulo anterior | Capítulo seguinte | Procure um produto ou um botão e marque os passos feitos. Os nomes entre aspas são os mesmos que vê no ecrã. | As medidas de exemplo servem para praticar. Antes de fabricar, confirme as medidas em obra, os dados do fabricante e a revisão do documento.
 g: Início e ecrã | Perguntas frequentes | Guarda-corpos e vidro | Portas, janelas e vedações | Estruturas, movimento e chapa | Oficina, compras e cliente | Desenho CAD livre | Licença e ajuda | Problemas de imagem
 #start Criar o primeiro projeto passo a passo
 A aplicação abre com uma conta Google. A sessão continua aberta depois de fechar o navegador. No menu {2} pode mudar de conta ou sair. Se houver trabalho por guardar, a aplicação pergunta primeiro.
 A versão gratuita só tem o guarda-corpo de varanda, onde muda a largura e a altura. Para os outros produtos, guardar e desenhar em CAD, clique em {3} ou subscreva.
 Clique no nome do produto em cima. Em {2} escolha {3}. Um clique fora ou Esc fecha o menu.
-{1} leva-o à primeira caixa de medida. Com planta reta escreva 2400 e carregue em Enter. Todas as medidas são em mm: 2,4 metros escrevem-se 2400. Um valor inválido é recusado e o motivo aparece por baixo da caixa.
+{1} leva-o à primeira caixa de medida. Com planta reta escreva 2400 e carregue em Enter. Todas as medidas são em mm: 2,4 metros escrevem-se 2400. Na versão gratuita, uma entrada inválida repõe o valor anterior. Verifique a medida depois de premir Enter.
 O botão de estado em cima abre o separador {1}. Leia os avisos e corrija-os. Os botões para descarregar estão no separador {2}.
 O separador {1} dá comprimentos e quantidades. O separador {2} dá as barras a comprar e o custo. Para o documento do cliente clique em {3}.
 A lista de idiomas em cima muda o ecrã e os documentos: PDF, CSV e DXF saem no idioma escolhido nesse momento. Não há um idioma separado para os documentos.
@@ -22,7 +22,7 @@ Os campos pouco usados estão em {1}. {3} abre todos os modelos, {4} fecha a lis
 Clique numa imagem para a ampliar, {1} aplica o modelo. Um modelo muda várias medidas: leia-as outra vez depois.
 Clique em {1}. Na linha {2} escreva o comando em inglês “width 2200” e clique em {3}. Ao lado aparece o valor aplicado. A quinagem e o desenho CAD têm comandos próprios.
 Escolha primeiro o tipo de perfil e a medida exterior, depois {6}. Exemplo: tubo 40×20, parede 2 mm. Confirme no modelo o sentido de um perfil retangular.
-Escolha uma cor pronta ou abra {2}. {3} retira o filtro. Escreva 7016 ou #383d42 na caixa do código e clique em {4}. A cor no ecrã não é igual à do catálogo.
+Escolha uma cor pronta ou abra {2}. {3} retira o filtro. Escreva RAL 7016 ou #383E42 na caixa do código e clique em {4}. A cor no ecrã não é igual à do catálogo.
 Os degraus e o painel sanduíche da pérgola têm cor própria. Estes campos só existem nesses produtos.
 #view Rodar o modelo e medir entre dois pontos
 Em {1} arraste para rodar e use a roda ou dois dedos para aproximar. Com as vistas fixas confirme em separado o alçado, a planta e o lado.
@@ -36,7 +36,7 @@ Indique a altura de pavimento acabado a pavimento acabado e o espelho máximo pe
 Indique o cobertor e a largura livre entre as duas vigas de escada. No exemplo, 280 e 1500 mm. Leia o espelho real na linha de informação.
 No tipo em U escolha o sentido como se vê ao subir o lanço inferior. Com 11 espelhos em baixo ficam 11 de 22 em cima. O lanço inferior mede então 10 degraus × 280 = 2800 mm em planta.
 Indique a profundidade do patamar e o afastamento entre lanços. No exemplo, 1450 e 130 mm. O perfil do guarda-corpo pode mudar o afastamento mínimo.
-Se houver plataforma em cima, marque {1} e indique profundidade e largura. {4} é o lado aberto em frente da porta. Confirme na vista de cima.
+Se houver plataforma em cima, marque {1} e indique profundidade e largura. {4} é o lado aberto em frente da porta. Confirme na vista de cima. Nas escadas normais sem patamar superior abertas com a regra antiga, confira a regra da chapa de topo superior.
 Indique a altura da chapa da viga de escada, a espessura do degrau e o perfil do pilar. Este perfil não muda os prumos do guarda-corpo.
 Indique a altura do guarda-corpo, o perfil dos prumos, o afastamento máximo e a folga máxima entre barras.
 Resolva os avisos e compare as linhas de {2} com o modelo. Depois clique em {3} e descarregue o pacote {4}.
@@ -75,11 +75,11 @@ Com {1} escreva 32 em {2}. O campo da largura passa a {3}. Escreva aí o comprim
 Olhe de frente. Se subir para o lado errado, escreva −32. O limite é ±45°. Com 0 a largura volta a ser entre faces exteriores dos prumos.
 Para {1} indique 3000 de largura e 1200 no último lado, e escolha o sentido. Confirme o canto de 90° por cima. As plantas L e U não têm campo de inclinação.
 Para {1} indique por ordem 2000, 4000 e 2000. O primeiro e o último valor são os lados. Todas as medidas são exteriores.
-O primeiro exemplo é horizontal com duas voltas à direita. No segundo, dois lanços inclinados juntam-se a um patamar. Com inclinação, os comprimentos vão de eixo a eixo. O lado de passagem fica à direita do avanço.
+O primeiro exemplo é horizontal com duas voltas à direita. No segundo, dois lanços inclinados juntam-se a um patamar. Com inclinação, os comprimentos vão de eixo a eixo. O lado de passagem fica à direita do avanço. Veja de lado a ligação do patamar de mudança de direção aos degraus.
 R vira 90° à direita, L à esquerda. @32 é a inclinação e não faz canto em planta. Começa-se e acaba-se com um comprimento. Cada comprimento vai de 300 a 20000 mm. Um texto errado não é aplicado e fica a última planta válida.
-Escolha onde se fixa o prumo. Embutido entra no betão e muda o comprimento de corte. {6} só aparece em guarda-corpos compridos com junção de módulos.
+Escolha onde se fixa o prumo. Embutido entra no betão e muda o comprimento de corte. {6} só aparece em guarda-corpos compridos com junção de módulos. Para o prumo de canto em aço é escolhido o menor tubo quadrado disponível que cubra a união.
 Escolha o perfil do corrimão. {2} só aparece em perfis retangulares, {3} só se as profundidades forem diferentes. Confirme o bordo interior por cima.
-Em plantas com cantos esta secção está no fim das saídas. Dá o corte e o ângulo de cada canto. Tire a tabela em CSV e o desenho em DXF.
+Em plantas com cantos esta secção está no fim das saídas. Dá o corte e o ângulo de cada canto. Tire a tabela em CSV e o desenho em DXF. Na planta em Z, os cortes em meia-esquadria do corrimão central são paralelos. A face exterior muda de lado entre as extremidades. Leia o comprimento na lista de corte.
 #well Guarda-corpo da bomba de escada em vários pisos
 Escolha {1} como planta. O rés do chão conta: 3 dá duas passagens de piso. Este produto dá só o guarda-corpo. Para a escada use o produto escada.
 Indique espelho, cobertor e largura da bomba. Exemplo: 175, 280 e 1000 mm. O espelho real, o ângulo e o comprimento do lanço estão na linha de informação.
@@ -90,20 +90,20 @@ Escolha montagem sobre a laje, no topo, embutida ou na parede. Defina corrimão 
 #glass Guarda-corpo de vidro e encomenda do vidro
 Escolha {1}. Em {2} indique perfil de base, fixação pontual, prumos ou armação de aço. Os campos por baixo mudam com o sistema.
 Escolha o perfil de base, o tubo dos prumos ou, na armação, o tubo e a ponta encostada à parede. Esquerda e direita leem-se de frente.
-Escolha vidro, tom e corrimão. Clique num vidro do modelo para ler código, medidas e folgas.
-Escolha primeiro o suporte onde se aparafusa, depois a fixação e a ancoragem. Não encomende enquanto uma linha esperar escolha.
-Com a opção de perito escreve você o código, a ancoragem e os furos. Tire os valores da ficha do fabricante. Com valores à mão os documentos ficam em rascunho.
+Escolha vidro, tom e corrimão. Clique num vidro do modelo para ler código, medidas e folgas. Sem medida documentada da ligação, o comprimento do tubo do corrimão é dado pelo eixo. O dossier fica em rascunho. Não corte por essa medida.
+Escolha primeiro o suporte onde se aparafusa, depois a fixação e a ancoragem. Não encomende enquanto uma linha esperar escolha. Se o diâmetro de um furo ficar por definir por falta de escolha do produto, o documento do vidro fica em rascunho.
+Com a opção de perito escreve você o código, a ancoragem e os furos. Tire os valores da ficha do fabricante. Confirme os valores manuais antes da encomenda.
 Nas saídas leia códigos, medidas e furos. Os furos são cotados a partir do canto inferior esquerdo do vidro. {3} dá a lista, {4} o desenho de corte. Se faltar um diâmetro, suspenda a encomenda.
 #door Porta de duas folhas
 Escolha {1} e deixe a porta de serviço em {2}. Largura e altura são por fora do aro, por exemplo 1800 × 2100 mm. A passagem livre é menor: clique no aro para a ler.
 Escolha o número de folhas e a parte da folha principal. O sentido de abertura vê-se de fora. Com uma folha a mesma lista define também o lado das dobradiças.
 Num aro de tubo, a face e a profundidade estão nas definições avançadas. Num tubo com aba estas medidas vêm do perfil. Confirme à parte o aro interior da folha.
-Escolha o enchimento. Com meio vidro indique a cota inferior do vidro. A altura da faixa aberta em cima está nas definições avançadas.
+Escolha o enchimento. Com meio vidro indique a cota inferior do vidro. A altura da faixa aberta em cima está nas definições avançadas. Se o vidro não couber, leia o aviso. Confira a cota inferior do vidro e a espessura da folha após o ajuste.
 Escolha puxador, fechadura e altura. Mova a folha com {4} e {5}. Veja de cima que nada bate.
 #gate Portão de jardim e portão de correr
 Em {1} escolha o portão de jardim ou o de correr. Meça a passagem entre as faces interiores dos pilares, por exemplo 3500 mm. A altura vai do chão ao topo da folha, por exemplo 1700 mm.
 Perfil e montagem dos pilares, aro da folha e zona cheia em baixo estão nas definições avançadas. Ponha 0 se não quiser zona cheia.
-Com barras o afastamento é de eixo a eixo. Com chapa laser escolha o padrão e a zona.
+Com barras o afastamento é de eixo a eixo. Com chapa laser escolha o padrão e a zona. Se a chapa inferior ou os varões não couberem, confira o aviso e a altura do rodapé.
 {1} só aparece no portão de correr e junta o motor à lista. O cursor {2} move a folha. Com duas folhas cada uma tem o seu cursor.
 #storefront Montra de três vãos
 Escolha {1}. Exemplo: 3200 × 2700 mm, 3 vãos com a porta, porta ao centro, largura livre 1000, altura 2100 mm. Os vãos contam-se da esquerda para a direita.
@@ -111,10 +111,10 @@ Escolha o perfil da estrutura. A face e a profundidade só se escrevem à mão n
 Em {1}, 0 deixa para o vidro a altura que sobra sobre a porta. Se escrever um valor, a altura da porta é calculada. Para definir você a porta volte a 0.
 {1} divide os vãos por igual. Para larguras próprias escolha {2}. Se a soma não bater certo aparece a diferença: corrija as larguras.
 As setas movem um montante sem mudar a soma dos dois vãos vizinhos. Junte {3} e escreva a cota. Apague ou mova uma travessa que estorve.
-Escolha o lado das dobradiças e a abertura, e abra a porta para testar. Uma estrutura com mais de 4000 mm divide-se em módulos de transporte, o número está na linha de informação.
+Escolha o lado das dobradiças e a abertura, e abra a porta para testar. Acima de 4000 mm de largura, a divisão do aro em módulos de transporte exige montantes intermédios bem colocados. Confira a posição e os avisos.
 #window Janela e divisória envidraçada
 Escolha {1}. Exemplo: 1600 × 1400 mm, 2 vãos. {2} vai do chão à parte de baixo do aro, por exemplo 900 mm.
-As folhas abrem para dentro ou para fora. Ponha cada vão em {3} ou com dobradiças. Se uma folha for estreita demais surge um aviso: alargue o vão.
+As folhas abrem para dentro ou para fora. Ponha cada vão em {3} ou com dobradiças. Se não houver espaço entre os montantes da folha, surge um aviso de folha estreita. Alargue o vão.
 #fence Vedação no chão ou sobre muro
 Escolha {1}. O comprimento vai entre os eixos dos postes das pontas, por exemplo 6000 mm. A altura vai do chão ao topo da travessa superior, por exemplo 1500 mm.
 Em {1} indique primeiro a altura e a espessura do muro, por exemplo 600 e 200 mm. A altura da vedação mede-se do topo do muro.
@@ -125,10 +125,10 @@ Cada vão pode ser fixo ou de abrir. Experimente as folhas com {4} e {5}.
 #mezzanine Mezanino e guarda-corpo de bordo
 Escolha {1}. Exemplo: 3000 × 2000 mm, altura ao chão 2400 mm. Clique no piso e num pilar para ler as medidas.
 Escolha pilares ou escoras à parede. Se nenhuma parede fechar o bordo de trás, indique-o. {4} só aparece com escoras.
-{3} põe os pilares de 3 a 5 m. {4} junta um. O afastamento real está ao lado de {5}, com aviso abaixo de 3 m.
-Com 3000 mm de largura, {2} dá 2 pilares à frente a 2600 mm. Com {3} passam a 3, a 1300 mm. Com {4} junta-se a fila de trás: 4 pilares em automático. Não é um cálculo de cargas.
+Com {3}, a distância entre eixos não ultrapassa 5 m. Pode ficar abaixo do objetivo de 3 m. {4} acrescenta um pilar. Leia a distância em {5}. Em projetos antigos, confira o número de pilares após mudar a regra de distribuição.
+Com 3000 mm de largura, {2} dá 2 pilares à frente a 2600 mm. Com {3} passam a 3, a 1300 mm. Com {4} junta-se a fila de trás: 4 pilares em automático. Não é um cálculo de cargas. Estas distâncias referem-se às secções predefinidas do exemplo.
 Indique os perfis das vigas e vigotas, o afastamento das vigotas, o tipo e a espessura do piso.
-Ligue em separado os guarda-corpos da frente e dos lados e indique a altura. O separador {4} diz que bordos não estão protegidos. Um pilar não protege um bordo.
+Ligue em separado os guarda-corpos da frente e dos lados e indique a altura. O separador {4} diz que bordos não estão protegidos. Um pilar não protege um bordo. Se surgir um aviso sobre a patilha de um prumo redondo, escolha um prumo de face plana.
 #walk Escolher partes da escada e teste de passagem
 A linha {1} por cima do modelo só mostra as partes que existem. Clique num nome para ver as medidas e outra vez para o largar.
 A caixa ao lado do nome esconde a parte em 3D, na lista de corte e no DXF. As medições e o dossier cobrem sempre a escada toda. Se faltarem linhas marque tudo.
@@ -147,10 +147,10 @@ Estes campos aparecem a partir de 2 módulos. Cada módulo pode ter o seu fecho.
 Escolha o fecho de cada lado: estore, tela, mosquiteira ou vidro. {5} e {6} dividem um vão largo conforme o limite do produto.
 {1} e {2} movem todos os fechos. Com os cursores baixa em parte um só lado. Sem cursor, esse lado não tem produto móvel.
 Mova as lâminas com {1} e {2}. O limite de largura e a classe de vento estão nas definições avançadas. No vidro guilhotina escolha também o vidro.
-Marque {1} e escolha a potência se for oferecida. O sistema e a quantidade estão na linha de informação.
+Marque {1} e escolha a potência se for oferecida. O sistema e a quantidade estão na linha de informação. Se o sistema não tiver LED, a opção desliga-se. A fita perimetral divide-se nas vigas entre módulos.
 #custom O meu próprio sistema de lâminas
 Escolha {1} como cobertura. Indique o nome do produto e as medidas do pilar e do aro pela ficha do fabricante. Os valores ficam neste navegador: confirme-os no trabalho seguinte.
-Indique largura e espessura da lâmina, número por módulo e rotação máxima. Com 0 o número é calculado pela largura.
+Indique largura e espessura da lâmina, número por módulo e rotação máxima. Com 0, a aplicação divide o vão livre perpendicular às lâminas pela largura de uma lâmina e arredonda para cima.
 Indique a largura do módulo, a profundidade e a passagem máximas do produto. Escolha o lugar do pilar intermédio e do pilar junto à parede.
 No vidro de correr escolha folga, número de painéis e abertura. Confirme os painéis de frente.
 #sheet Quinagem de chapa e planificação
@@ -158,15 +158,15 @@ Escolha {1} e a forma: T tira com aba, L uma dobra, U duas dobras para o mesmo l
 Exemplo T: espessura 1, quantidade 1, tira 150 × 20, aba 80 × 70 mm. Sem raio usa-se a referência da ferramenta. Compare-a com a sua ferramenta.
 Exemplo U: comprimento da dobra 200, abas 40, 60 e 40 mm. 90° é em esquadria. Confirme o sentido na peça 3D. As abas são medidas exteriores.
 Escolha {1} e passe a {2}. Com {3} marque o contorno e feche-o no primeiro ponto. {4} mantém as linhas horizontais ou verticais. Pode indicar a direção e escrever o comprimento.
-Com {1} marque as duas pontas da dobra nos bordos. Clique na linha para mudar ângulo e sentido. {5} retira a dobra escolhida.
+Com {1} marque as duas pontas da dobra nos bordos. Clique na linha para mudar ângulo e sentido. {5} retira a dobra escolhida. Se as faces se cruzarem, encurte uma aba ou abra o ângulo.
 No texto, PL é o contorno e B uma dobra. {3} dá medidas, planificação e tabela de dobras. {4} dá o contorno de corte da planificação.
 #cut Ler a lista de corte
 Cada linha dá código, peça, perfil, comprimento de corte e quantidade. Por baixo está o local. O código é o mesmo do desenho da peça no dossier de fabrico.
 O comprimento total está no CSV e no PDF: 800 mm × 3 peças = 2400 mm. Se escondeu partes da escada, a quantidade aparece “visível / total”. As barras a comprar estão nas medições.
-Cortes em ângulo e furos estão por baixo da linha. “≠” assinala uma peça que parece igual mas tem outros furos ou outra forma. Não as misture.
+Cortes em ângulo e furos estão por baixo da linha. “≠” assinala uma peça que parece igual mas tem outros furos ou outra forma. Não as misture. Em cortes mistos, confira em que face está a aresta curta.
 Em cima estão as peças da oficina, em baixo as compras. No CSV e no PDF isso está na coluna {3}.
-As notas explicam a medida: lado comprido nos cortes em ângulo, largura × comprimento × espessura na chapa. Soldaduras, parafusos e ancoragens estão em {2}.
-Os botões estão por cima da lista. {1} dá a tabela, {2} uma lista A3 horizontal. Um botão cinzento quer dizer que o cálculo continua. Descarregue de novo depois de mudar uma medida.
+As notas explicam a medida: lado comprido nos cortes em ângulo, largura × comprimento × espessura na chapa. Soldaduras, parafusos e ancoragens estão em {2}. Leia o ângulo real da extremidade inclinada do corrimão no desenho da peça. Confira o corte lateral no pormenor A ou B.
+A versão gratuita só oferece PDF. No período de teste e na subscrição há dois botões acima da lista. {1} dá a tabela, {2} uma lista A3 horizontal. Um botão cinzento quer dizer que o cálculo continua. Descarregue de novo depois de mudar uma medida.
 #pdf Onde descarrego o PDF?
 Na versão gratuita há dois botões por baixo das medidas: {2} para o dossier de fabrico e {3} para a lista de corte. Os dois PDF têm marca de água.
 Clique em {1} em cima. Quando aparecer o número de páginas na secção aberta, clique em {2}.
@@ -176,11 +176,11 @@ No telemóvel toque em {2} por baixo do nome do produto. Na secção aberta toqu
 Escolha o produto {1}. {2} em cima leva-o ao botão para descarregar.
 #pack Dossier de fabrico e pacotes
 {1} em cima abre a secção. Indique por baixo a referência, o cliente, a obra e a revisão. Se uma medida mudar, mude também a revisão.
-{2} tem tudo. {3} escolhe as páginas de corte, {4} as de furação.
+{2} tem tudo. {3} escolhe as páginas de corte, {4} as de furação. O dossier fica em rascunho se o diâmetro de um furo for desconhecido ou um corte de extremidade não estiver modelado.
 {1} dá os subconjuntos, {2} a montagem em obra, {3} a lista de compras. Pode escolher vários pacotes.
 Nos grupos de peças, ✓ entra no ficheiro e ○ não. {2} volta a ligá-los todos. O ficheiro sai no idioma da lista {4}. O número no botão para descarregar é o das páginas.
 #modules Transporte e plano de módulos
-Nas saídas dos guarda-corpos de aço e alumínio. Leia medidas e peso dos módulos, ligações em obra, ordem de montagem e controlos.
+Nas saídas dos guarda-corpos de aço e alumínio. Leia medidas e peso dos módulos, ligações em obra, ordem de montagem e controlos. O peso do módulo considera o volume da peça do corrimão.
 Indique comprimento, largura, altura e peso máximos de um módulo. O comprimento inicial é 3000 mm e inclui os retornos dos cantos.
 Indique em separado as medidas interiores do veículo e a abertura de carga. Se ficar vazio, o veículo não é verificado.
 Para levar à mão indique pessoas e carga por pessoa; com grua ou empilhador, a capacidade.
@@ -189,12 +189,12 @@ Junte as passagens da obra por ordem e com medidas. Um percurso vazio ou uma med
 {1} não quer dizer aprovado. Para {2} complete as espessuras, para {3} o percurso. {4} verifica se desenhos e listas vêm do mesmo modelo.
 #export Ficheiros DXF, STL e laser
 Os DXF estão em mm. A planta de cima só existe na escada, pérgola, montra e janela. {3} dá o modelo em 3D. Confirme uma medida conhecida no programa que o abrir.
-Abra {1} por baixo do campo do padrão. Escolha um DXF que possa usar, escreva um código como CIMS-3040 e clique em {5}. O padrão fica neste navegador. As linhas abertas não são aceites.
+Abra {1} por baixo do campo do padrão. Escolha um DXF que possa usar, escreva um código como CIMS-3040 e clique em {5}. O padrão fica neste navegador. As linhas abertas não são aceites. Um valor numérico inválido leva à rejeição de todo o padrão.
 O ficheiro laser só tem as linhas de corte da chapa. Cada posição é um ficheiro com código e quantidade no nome. A avaliação permite um DXF por dia: só desce a primeira posição.
 #takeoff Medições e plano de corte das barras
-No separador {1} leia o peso líquido, a superfície a tratar e as barras a comprar. O raio dos cantos dos tubos não conta: o peso fica cerca de 3 % acima do catálogo.
-Em {1} indique o seu comprimento de barra e o corte da serra. 3000 + 3000 não sai de uma barra de 6000 mm: não sobra espaço para o corte.
-Clique num perfil da tabela para ver as peças de cada barra. {3} é o resto. As peças maiores que a barra estão à parte. {4} dá a tabela das medições.
+No separador {1} leia o peso líquido, a superfície a tratar e as barras a comprar. O raio dos cantos dos tubos não conta: o peso fica cerca de 3 % acima do catálogo. Se os cortes da barra da escada não forem paralelos, o plano de corte usa a face mais comprida.
+Em {1} indique o seu comprimento de barra e o corte da serra. Com uma perda de serra positiva, uma barra de 6000 mm não chega para 3000 + 3000 mm.
+Clique num perfil da tabela para ver as peças de cada barra. {3} é o resto. As peças maiores que a barra estão à parte. {4} dá a tabela das medições. As pontas inclinadas podem exigir mais material do que o comprimento de corte indicado. Pontas paralelas no mesmo sentido podem partilhar um corte.
 #prices Preços do fornecedor
 Em {2} carregue um ficheiro ou cole do Excel e clique em {5}. Colunas: perfil, preço, unidade (barra, m ou kg), comprimento (mm). É indicado quantas linhas não se leram.
 Com uma ligação CSV ou JSON, {2} vai lá buscar os preços, senão pede um ficheiro. Se a ligação falhar ficam os preços antigos. Veja a idade da lista.
@@ -220,9 +220,9 @@ Mova com {1} ou o botão do meio, aproxime com a roda. Um duplo clique do meio o
 Escreva Z e carregue em Enter. Para {1} marque dois cantos, {2} volta ao desenho inteiro.
 #resize Mudar uma medida num DXF ou STEP
 No SolidWorks guarde o desenho técnico como DXF ASCII 1:1 e a peça ou a montagem como STEP. Os ficheiros SLDPRT, SLDASM e SLDDRW não abrem diretamente.
-Escolha o ficheiro com {1}. No DXF confirme a unidade e uma medida conhecida. No STEP escolha vista de frente, de cima ou da direita: só as arestas visíveis passam a desenho 2D. {6} substitui o desenho atual, Ctrl+Z recupera-o.
+Escolha o ficheiro com {1}. No DXF confirme a unidade e uma medida conhecida. No STEP escolha vista de frente, de cima ou da direita: só as arestas visíveis passam a desenho 2D. {6} substitui o desenho atual, Ctrl+Z recupera-o. Os elementos DXF com números ilegíveis são ignorados. Confira a quantidade no aviso.
 Com várias vistas selecione primeiro a que vai mudar. Sem seleção muda o desenho todo. Clique em {1}. Tome como referência a medida total ou uma cota horizontal ou vertical.
-Ponha a linha laranja num espaço vazio. De 2440 para 2640 mm com 5 espaços, cada um cresce 40 mm. A linha não deve cortar um círculo. Confirme depois os textos fixos.
+Ponha a linha laranja num espaço vazio. Cada zona delimitada pelas linhas de corte deve conter elementos do desenho. Ao passar de 2440 mm para 2640 mm, cada um dos 5 espaços aumenta 40 mm. A linha não deve cortar um círculo. Confirme depois os textos fixos.
 Se for mudar cotas mais tarde, guarde com {1} em .cimsdraw.json. Num ficheiro {2} as cotas são linhas e texto. O modelo 3D de origem não muda.
 #entities Desenhar, escrever e cotar
 L desenha linhas soltas, PL linhas unidas. @100,0 vai 100 mm para a direita, @100<30 vai 100 mm a 30°. Também pode indicar a direção e escrever só o comprimento. Enter termina.
@@ -239,10 +239,10 @@ E ou Del apaga a seleção. Ctrl+Z anula, Ctrl+Y repete. Se um objeto não se de
 Escreva POL, depois 6, 0,0 e 100: um hexágono com vértices a 100 mm do centro. Com AA clique numa forma fechada e leia área e perímetro.
 Escreva AR, depois ALL para escolher tudo, e Enter outra vez. Ponha 3 colunas, 2 linhas, 220 e 240 mm: 6 objetos com o original. AP distribui à volta de um centro, o total inclui o original. X decompõe uma polilinha.
 EX prolonga a ponta clicada até ao limite. F pede o raio do canto, CHA a distância igual nos dois lados. Clique em cada linha do lado que fica.
-J une linhas da mesma camada cujas pontas se tocam. DI dá a distância, as diferenças X e Y e o ângulo entre dois pontos.
+Com J converta uma cadeia contínua da mesma camada numa polilinha. Ramificações e segmentos repetidos impedem a união. DI dá a distância, as diferenças X e Y e o ângulo entre dois pontos.
 #snap Captura e alinhamento
-F7 mostra a grelha. F9 prende o cursor ao passo. F8 desenha só na horizontal e na vertical. Se não conseguir desenhar inclinado desligue F8.
-F3 liga a captura de objetos. A seta ao lado escolhe os pontos a capturar. Espere pela marca antes de clicar.
+F7 mostra ou oculta a grelha. Verifique primeiro o estado do botão. F9 prende o cursor ao passo. F8 desenha só na horizontal e na vertical. Se não conseguir desenhar inclinado desligue F8.
+F3 liga ou desliga a captura de objetos. Verifique primeiro o estado do botão. A seta ao lado escolhe os pontos a capturar. Espere pela marca antes de clicar.
 {1} acha o pé da perpendicular, {2} os quatro pontos principais do círculo, {3} o ponto de tangência, {4} o ponto mais perto do cursor.
 F10 prende o cursor a múltiplos de 15, 30, 45 ou 90°. Com F11 espere um momento num ponto capturado e alinhe na horizontal ou na vertical.
 #holes Distribuir furos e tabela de coordenadas
@@ -252,15 +252,15 @@ Ponha 2 linhas, 3 colunas, 60 e 40 mm, primeiro centro em @20,20: seis furos. Cr
 Ponha quantidade e distância ao bordo e escolha a linha. Os furos começam à mesma distância das duas pontas. Numa linha curta não são colocados.
 {1} define o canto de onde se mede. {2} mostra os números, {3} escreve as cotas X e Y, {4} descarrega a tabela.
 #layers Camadas, perfis e 3D
-Escreva o nome da camada e clique em {3}. Um clique no nome torna-a atual, um duplo clique muda o nome. As linhas novas vão para a camada atual, as cotas para a das cotas.
-O olho esconde a camada, o cadeado impede alterações. Só se apaga uma camada vazia. Com a lista {4} passa um objeto escolhido para outra camada.
+Escreva o nome da camada e clique em {3}. Um clique no nome torna-a atual, um duplo clique muda o nome. As linhas novas vão para a camada atual, as cotas para a das cotas. Ao tornar uma camada atual, ela fica visível e desbloqueada.
+O olho esconde a camada, o cadeado impede alterações. Antes de a ocultar ou bloquear, torne outra camada atual. Só pode apagar uma camada vazia que não seja a atual nem tenha o nome 0. Com a lista {4} passa um objeto escolhido para outra camada.
 Escolha o plano e a cota da camada. Sem perfil uma forma fechada é uma chapa com a espessura {6}, uma forma lá dentro é um furo.
-Numa camada com perfil cada linha é o eixo de uma barra. Escolha a secção e rode-a com {7}. Arcos e círculos contam como barras curvadas.
+Numa camada com perfil cada linha é o eixo de uma barra. Escolha a secção e rode-a com {7}. Arcos e círculos contam como barras curvadas. As barras que não se podem cortar ficam fora da lista. Confira a camada indicada.
 {1} mostra o desenho em peças sólidas, arraste para rodar. Se nada aparecer feche a forma ou dê um perfil à camada.
-{2} é o lado comprido, {3} o eixo. Os ângulos são em relação ao eixo: 90° é direito, 45° é meia-esquadria. Não se soma soldadura nem corte da serra.
+Numa barra reta, {2} indica o comprimento da aresta maior e {3} o do eixo. Em arcos e círculos, ambos dão o comprimento do arco no eixo. Os ângulos são em relação ao eixo: 90° é direito, 45° é meia-esquadria. Não se soma soldadura nem corte da serra.
 Dê uma função a cada camada: {2} é cortada, {3} só marcada, {4} fica de fora. Textos e cotas nunca entram no ficheiro laser. Com linhas abertas una as pontas.
 #licence Avaliação, subscrição e código de licença
-O botão em cima mostra o seu estado. A versão gratuita e a avaliação dão por dia e por conta Google 1 DXF, 1 PDF, 1 lista de corte e 1 orçamento. A lista em CSV e em PDF conta junta. Renova à meia-noite, hora de Paris. A subscrição não tem limite.
+O botão em cima mostra o seu estado. A versão gratuita e a avaliação dão por dia e por conta Google 1 DXF, 1 PDF, 1 lista de corte e 1 orçamento. A lista de corte gratuita só sai em PDF. No período de teste, CSV e PDF partilham a quota de listas de corte. Renova à meia-noite, hora de Paris. A subscrição não tem limite.
 A avaliação dura 14 dias, sem cartão, uma vez por conta. Abre todos os produtos, guardar e o desenho CAD e retira a marca de água. O limite diário mantém-se.
 Leia o preço e o período. Paga numa página da Stripe e a subscrição começa sozinha ao voltar. Pode cancelar quando quiser.
 Noutro computador cole o código em {1} e clique em {2}. Com subscrição copie o seu código com {3} e guarde-o.
