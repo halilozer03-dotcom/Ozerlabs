@@ -4,7 +4,7 @@ import { LanguageProvider, useLanguage } from './i18n/LanguageContext.jsx'
 
 import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
-import Metaliq from './components/Metaliq.jsx'
+import CadShowcase from './components/CadShowcase.jsx'
 import Services from './components/Services.jsx'
 import Projects from './components/Projects.jsx'
 import About from './components/About.jsx'
@@ -39,7 +39,7 @@ function ScrollManager() {
 
     // Hedef bölüm henüz boyanmamış olabilir — bir kare bekle.
     const frame = window.requestAnimationFrame(() => {
-      const el = document.querySelector(hash)
+      const el = document.querySelector(hash === '#metaliq' ? '#ozerlabs-cad' : hash)
       if (el) el.scrollIntoView({ behavior, block: 'start' })
     })
 
@@ -76,9 +76,7 @@ function SkipLink() {
 
 /**
  * Ana sayfa sekiz bölüm:
- * Hero (görsel BENDIQ) → Projeler (öne çıkan kart BENDIQ; kullanıcı kararı
- * 15.11.2026: BENDIQ yeniden ön planda — 07.10'da METALIQ hero'nun altına
- * alınmıştı) → Hizmetler → METALIQ (projelerdeki kartı buraya iner) →
+ * Hero (BENDIQ ve Ozerlabs CAD) → Projeler → Hizmetler → Ozerlabs CAD →
  * Çalışma biçimi (eski Hakkımızda + Süreç) → Kapsam →
  * İletişim (eski CTA bandı burada) → Footer (son yazılar burada).
  * Zemin ritmi korunur: void → raise → base → raise → base → raise → base → void.
@@ -102,7 +100,7 @@ function Home() {
       <Hero />
       <Projects />
       <Services />
-      <Metaliq />
+      <CadShowcase />
       <About />
       <Pricing />
       <Contact />

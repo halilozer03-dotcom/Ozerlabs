@@ -12,7 +12,7 @@ export const site = {
       "مواقع إلكترونية وتطبيقات iOS/Android وأنظمة مدعومة بالذكاء الاصطناعي. من التصميم إلى الإطلاق، محاور واحد: بلا وسطاء وبلا مفاجآت.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "طريقة العمل",
     services: "الخدمات",
@@ -38,12 +38,20 @@ export const site = {
   hero: {
     badge: "ويب · جوال · ذكاء اصطناعي",
     titleLines: ["لا نموذجًا تجريبيًا،", "ولا وعدًا:", "منتجًا يعمل."],
-    sub: "مواقع إلكترونية وتطبيقات iOS/Android وأنظمة مدعومة بالذكاء الاصطناعي. من أول مسودة إلى الإطلاق، محاور واحد: بلا وسطاء وبلا فواتير مفاجئة.",
+    sub: "مواقع إلكترونية وتطبيقات iOS/Android وأنظمة مدعومة بالذكاء الاصطناعي. BENDIQ لحساب ثني الصفائح وOzerlabs CAD لرسم المنشآت المعدنية.",
     ctaPrimary: "اطلب عرض سعر مجانيًا",
     segments: { label: "أعمالنا:", industry: "حلول للصناعة", local: "حلول للأعمال المحلية" },
-    visualAlt: "شعار BENDIQ وتحته الشاشة الرئيسية للتطبيق: في الأعلى الطول المفرود 306.8 mm والطول 400 mm والوزن 1.93 kg، وأبعاد مقطع C بحافة (20، 40، 200، 40، 20 mm) وزرّا 3D و4D.",
-    visualCaption: "جديد: BENDIQ على iPhone وLinux",
-    visualLink: "اكتشف BENDIQ على Android وiPhone وWindows وLinux",
+    bendiq: {
+      visualAlt: "شعار BENDIQ وتحته الشاشة الرئيسية للتطبيق: في الأعلى الطول المفرود 306.8 mm والطول 400 mm والوزن 1.93 kg، وأبعاد مقطع C بحافة (20، 40، 200، 40، 20 mm) وزرّا 3D و4D.",
+      visualCaption: "احسب طول الصفيحة قبل الثني.",
+      visualLink: "اطّلع على منصات BENDIQ",
+    },
+    cad: {
+      visualAlt: "نموذج ثلاثي الأبعاد في Ozerlabs CAD لبرجولة متصلة بالجدار من 3 وحدات بشرائح قابلة للإمالة",
+      visualCaption: "ارسم المنشآت المعدنية بالأبعاد الثلاثة.",
+      browser: "المتصفح (هاتف، جهاز لوحي)",
+      visualLink: "تعرّف على Ozerlabs CAD",
+    },
   },
   about: {
     eyebrow: "من",
@@ -74,7 +82,7 @@ export const site = {
     ],
   },
   banner: { tagline: "نحوّل الفكرة إلى منتج، والمنتج إلى نتائج." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · برنامجنا لأعمال الحدادة والإنشاءات المعدنية",
     title: "ليس مجرد عرض 3D: الوثائق التي تذهب إلى الورشة",
     sub: "يُدخل الحداد مقاساته. يبني Ozerlabs CAD العمل بالأبعاد الثلاثة ويُنتج قائمة القص، وملف التصنيع بصيغة PDF، وملفات DXF لبرنامج AutoCAD والقص بالليزر.",
@@ -97,8 +105,9 @@ export const site = {
         ["DC-01", "قضيب", "12×12", "750", "16"],
         ["DP-01", "لوح قاعدة، 4 ثقوب Ø13", "صاج 10 mm", "120 × 120", "3"],
         ["A-M12", "قضيب تثبيت M12 (مشترى)", "—", "—", "12"],
+        ["PA-M12", "حلقة مسطحة M12 (مشتراة)", "—", "—", "12"],
       ],
-      note: "الدرابزين نفسه بطول 2800 mm يصبح وحدتين ويُعاد حساب القائمة: درابزين علوي 2 × 1400 mm، و22 قضيبًا، و4 ألواح قاعدة، وألواح وصل ولوح ربط، ومسامير M12 (4 مسامير، 4 صواميل، 8 حلقات) و20 مرساة.",
+      note: "الدرابزين نفسه بطول 3200 mm يصبح وحدتين ويُعاد حساب القائمة: درابزين علوي 2 × 1600 mm، و24 قضيبًا، و4 ألواح قاعدة، وألواح وصل ولوح ربط، ومسامير M8 (4 مسامير، 4 صواميل، 8 حلقات) و20 مرساة.",
     },
     model: {
       title: "جرّب Ozerlabs CAD بالأبعاد الثلاثة",
@@ -113,7 +122,7 @@ export const site = {
         { key: "dossier", caption: "الغلاف: حالة الملف ومحتواه", alt: "غلاف ملف التصنيع: حالة الملف والقطع المطلوب تصنيعها والمحتوى" },
         { key: "platine", caption: "لوح القاعدة: ثقوب بأبعاد X/Y", alt: "رسم لوح القاعدة 120 × 120 × 10 بأربعة ثقوب Ø13 ومواضعها على X/Y" },
         { key: "module", caption: "الوحدة الملحومة: المواضع واللحامات", alt: "رسم وحدة الدرابزين الملحومة، مواضع القطع داخل دوائر، أبعاد 980 و980 و2080 mm" },
-        { key: "laser", caption: "القص بالليزر: الصاج فقط، 940 × 770 mm", alt: "صاج الدرابزين SP-01 بأبعاد 940 × 770 mm مع فتحاته الـ73: الطبقتان TOLE وTOLE-PERCAGE في ملف DXF من Ozerlabs CAD" },
+        { key: "laser", caption: "صاج مقصوص بالليزر من مشروع آخر، 940 × 770 mm", alt: "صاج الدرابزين SP-01 بأبعاد 940 × 770 mm مع فتحاته الـ73: الطبقتان TOLE وTOLE-PERCAGE في ملف DXF من Ozerlabs CAD" },
       ],
     },
     types: {
@@ -136,7 +145,7 @@ export const site = {
   sectionLabels: { about: "طريقة العمل", services: "الخدمات", projects: "المشاريع", pricing: "النطاق", contact: "تواصل" },
   sections: {
     services: { title: "حلول رقمية تُنمّي عملك", sub: "من صفحة الهبوط إلى نظام الطلبات: مبني لحاجتك، لا مقصوص من قالب جاهز." },
-    projects: { title: "مُسلَّمة، منشورة، مستخدمة يوميًا", sub: "لا عروض تجريبية: عملاء حقيقيون ومستخدمون حقيقيون.", statusLive: "منشور", statusDesign: "قيد التطوير", statusMaintenance: "قيد الصيانة", view: "عرض المشروع", noLink: "مشروع عميل", filterLabel: "تصفية المشاريع", filterAll: "الكل", filterIndustry: "الصناعة", filterLocal: "الأعمال المحلية", watch: "مشاهدة العرض" },
+    projects: { title: "مُسلَّمة، منشورة، مستخدمة يوميًا", sub: "لا عروض تجريبية: عملاء حقيقيون ومستخدمون حقيقيون.", statusLive: "منشور", statusDesign: "قيد التطوير", statusMaintenance: "قيد الصيانة", view: "عرض المشروع", noLink: "مشروع عميل", filterLabel: "تصفية المشاريع", filterAll: "الكل", filterIndustry: "الصناعة", filterLocal: "الأعمال المحلية" },
     why: { title: "تتحدث مع من يكتب الكود", sub: "لا وكالة بينك وبين الكود. أربع خطوات، وتعرف دائمًا ما التالي." },
     pricing: { title: "ما ستحصل عليه، مُعلن مسبقًا", sub: "لكل مشروع نطاقه. بعد محادثة تتسلم عرض سعر مكتوبًا بسعر ثابت." },
     blog: { title: "ملاحظات من الورشة", sub: "ما أتعلمه وأنا أصمم منتجات حقيقية وأسلمها." },
@@ -186,7 +195,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "جديد، Linux: من Snap Store، بالواجهة نفسها كما في Windows. Android: من Google Play. iPhone وiPad: يفتح في Safari على app.ozerlabs.com دون App Store. Windows: من Microsoft Store. يتشارك Windows وLinux رخصة الحاسوب؛ وللهاتف رخصته الخاصة.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "واجهة BENDIQ الجديدة على Windows (بالإنجليزية): شريط الأوامر في الأعلى، أبعاد مقطع U على اليسار، رسم فني بالأبعاد في الوسط، طول القص والوزن وأزرار DXF و1:1 وPDF والطباعة على اليمين.", title: "BENDIQ", segments: ["industry"], desc: "حساب الثني لمكبس الثني: الطول المفرود وخصم الثني يُتعلَّمان من آلتك نفسها، ورسم 2D بالأبعاد، و3D بنصف القطر الحقيقي، ومكبس الثني كاملًا في 4D مع محاكي التصادم، وDXF لليزر، وقالب 1:1 وPDF. 18 لغة (27 على الحاسوب). على Android وiPhone وiPad وWindows وLinux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "برنامج قطاعي · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "برنامج تصميم ثلاثي الأبعاد لأعمال الحدادة: درابزين وأدراج وأبواب وبوابات وأسيجة وميزانين وبرغولا، مع قائمة القص وDXF وملف التصنيع.", meta: ["2026"], path: "/cad" },
+    { tag: "برنامج قطاعي · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "برنامج تصميم ثلاثي الأبعاد لأعمال الحدادة: درابزين وأدراج وأبواب وبوابات وأسيجة وميزانين وبرغولا، مع قائمة القص وDXF وملف التصنيع.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "فوترة إلكترونية للحرفيين والشركات الصغيرة: عروض أسعار، دفعة مقدمة، فاتورة نهائية وإشعار دائن، فواتير Factur-X متحقق منها وفق EN 16931، وتصدير FEC للمحاسب.", meta: ["2026"] },
     { tag: "موقع عميل · WEB", title: "HD Auto", segments: ["local"], desc: "موقع تعريفي لورشة سيارات، يعرض الخدمات ويتيح حجز المواعيد.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "موقع عميل · WEB", title: "Maison Fairouz", segments: ["local"], desc: "موقع تعريفي بثلاث لغات لمحل حلويات شرقية حرفي، مع معرض للمنتجات ولوحة إدارة.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

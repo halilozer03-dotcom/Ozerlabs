@@ -9,8 +9,7 @@
   gap: var(--space-6);
 }
 
-/* Mağaza kareleri 540×960 (9:16) — ana sayfa cihazının 698×1557
-   oranını ezer, kare kırpılmaz. */
+/* Mağaza karesinin ölçüsü ilk boyamada ayrılır. */
 .bq-shot {
   aspect-ratio: 540 / 960;
 }

@@ -1,63 +1,113 @@
+import { useId } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { BENDIQ_PATH } from '../content/bendiqPage.js'
+import { CAD_PATH, cadShot } from '../content/cadPage.js'
+import { contentLang } from '../i18n/locales.js'
 import Icon from './Icon.jsx'
 
-/**
- * Hero görseli: Google Play'de yayında olan BENDIQ uygulamasının
- * gerçek ekranı. Önceki sürümdeki maket pano (uydurma grafik ve
- * istatistikler) kaldırıldı — iddianın süsü değil kanıtı gösteriliyor.
- *
- * Görsel dekoratif DEĞİL: ürünün çalıştığının kanıtı olduğu için
- * gerçek alt metni var ve ekran okuyuculara açık.
- * Görsel uygulamanın ANA ekranı (kullanıcı kararı 12.10.2026; Play mağaza
- * karesi 01_calculation, kesit x188 y416 698×1289: başlık, telefon durum çubuğu,
- * çerçeve çizgisi ve alttaki beyaz 2D çizim dışarıda — kullanıcı "amatör
- * görünüyor" dedi; üstüne hazır marka bandı bendiq-banner-serit, 698 px
- * genişliğe — kullanıcı isteği). 4D pres karesi Projeler'deki BENDIQ kartına taşındı
- * (`screen`). Ekrandaki sayılar mağaza demosu: FL 306.8 · L 400 · 1.93 kg.
- * Oran 698×1557 ve sabit
- * olduğu için CLS üretmez. 9:16'ya sıkıştırmak kareyi kırpıyordu.
- *
- * Tamamı tek bir bağlantı: ziyaretçinin ilk gördüğü kanıt, ürüne giden
- * yolun da kendisi olmalı. 13.11.2026'ya kadar Google Play'e gidiyordu;
- * BENDIQ iPhone/iPad'e (app.ozerlabs.com) de gelince iPhone'dan gelen
- * ziyaretçi Play'de çıkmaza düşmesin diye /bendiq platform bölümüne iner
- * (orada üç platformun da bağlantısı ve iPhone kurulum adımları var).
- * Bağlantının erişilebilir adı görsel alt metni değil ayrı bir eylem
- * cümlesi (visualLink) — "…1106,8 mm…" bir bağlantı adı olarak anlamsız kalıyor.
- */
+// Tablet görsellerinin dil kapsamı /cad sayfasının metninden daha geniş.
+const tabletLang = (lang) => (['az', 'cs', 'fa', 'id'].includes(lang) ? contentLang(lang) : lang)
+
+const phone = '/bendiq-ana-ekran.webp'
+const tablet = (lang) => cadShot(tabletLang(lang), 'tablet')
+
+// Ek dil paketi ve ilk React çizimi beklenirken indirmeler başlasın.
+export function preloadHero(lang) {
+  // index.html yalnız Archivo ve Inter'in temel Latin dosyalarını yükler.
+  // Girişte gereken ek karakterleri dil paketiyle eşzamanlı iste.
+  const extended = ['tr', 'az', 'cs', 'pl', 'ro'].includes(lang)
+  const fonts = ['jetbrains-mono-latin']
+  if (extended) fonts.push('inter-latin-ext', 'archivo-latin-ext')
+  for (const font of fonts) {
+    const link = document.createElement('link')
+    link.rel = 'preload'
+    link.as = 'font'
+    link.type = 'font/woff2'
+    link.crossOrigin = 'anonymous'
+    link.href = `/fonts/${font}.woff2`
+    document.head.append(link)
+  }
+
+  for (const href of [phone, tablet(lang)]) {
+    const link = document.createElement('link')
+    link.rel = 'preload'
+    link.as = 'image'
+    link.fetchPriority = 'high'
+    link.href = href
+    document.head.append(link)
+  }
+}
+
+function Product({ to, name, src, width, height, copy, platforms }) {
+  const description = useId()
+  return (
+    <Link
+      className="hero-visual__link"
+      to={to}
+      aria-label={copy.visualLink}
+      aria-describedby={`${description}-caption ${description}-platforms`}
+    >
+      <span className="device">
+        <img
+          className="device__screen"
+          src={src}
+          alt={copy.visualAlt}
+          width={width}
+          height={height}
+          style={{ aspectRatio: `${width} / ${height}` }}
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </span>
+      <span className="device__caption">
+        <strong><bdi>{name}</bdi> <Icon name="arrow-right" size={16} className="btn__icon" /></strong>
+        <span id={`${description}-caption`}>{copy.visualCaption}</span>
+        <span id={`${description}-platforms`} className="device__platforms">{platforms}</span>
+      </span>
+    </Link>
+  )
+}
+
 export default function HeroVisual() {
-  const { t } = useLanguage()
+  const { lang, t } = useLanguage()
 
   return (
-    <div className="hero-visual">
+    <div className="hero-visual hero-visual--pair">
       <div className="hero-visual__glow" aria-hidden="true" />
-
-      <Link
-        className="hero-visual__link"
+      <Product
         to={{ pathname: BENDIQ_PATH, hash: '#platformlar' }}
-        aria-label={t.hero.visualLink}
-      >
-        <figure className="device">
-          <img
-            className="device__screen"
-            src="/bendiq-ana-ekran.webp"
-            alt={t.hero.visualAlt}
-            width="698"
-            height="1557"
-            loading="eager"
-            fetchpriority="high"
-            decoding="async"
-          />
-        </figure>
-
-        <span className="device__caption">
-          <i className="device__dot" aria-hidden="true" />
-          {t.hero.visualCaption}
-          <Icon name="arrow-right" size={14} />
-        </span>
-      </Link>
+        name="BENDIQ"
+        src={phone}
+        width={698}
+        height={1557}
+        copy={t.hero.bendiq}
+        platforms={
+          <bdi dir="ltr">
+            Android<span className="device__separator"> · </span>
+            <br className="device__break" />iPhone · iPad
+            <br />Windows · Linux
+          </bdi>
+        }
+      />
+      <Product
+        to={CAD_PATH}
+        name="Ozerlabs CAD"
+        src={tablet(lang)}
+        width={1180}
+        height={820}
+        copy={t.hero.cad}
+        platforms={
+          <>
+            <bdi dir="ltr">
+              Windows (Microsoft Store)<span className="device__separator"> · </span>
+              <br className="device__break" />Linux (Snap)
+            </bdi>
+            <br />{t.hero.cad.browser}
+          </>
+        }
+      />
     </div>
   )
 }

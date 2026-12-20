@@ -21,12 +21,9 @@ function ProjectCard({ project, viewLabel, labels, featured = false }) {
   // düşmesin. Site dönünce karttan `status: 'maintenance'` silinir (18 dil).
   const maintenance = project.status === 'maintenance'
   const linked = Boolean(project.url) && !maintenance
-  // Bağlantısı verilmeyen ürün (ücretli, METALIQ): kart canlı adrese
-  // gitmez, aynı sayfadaki tanıtım bölümüne (#metaliq) iner.
-  const anchored = !linked && Boolean(project.anchor)
-  // Kendi tanıtım sayfası olan ürün (BENDIQ → /bendiq): kart o sayfaya gider;
+  // Kendi tanıtım sayfası olan ürün (BENDIQ veya Ozerlabs CAD): kart o sayfaya gider;
   // mağaza bağlantıları sayfanın içinde.
-  const paged = !linked && !anchored && Boolean(project.path)
+  const paged = !linked && Boolean(project.path)
 
   let Tag = 'div'
   let linkProps = {}
@@ -44,17 +41,11 @@ function ProjectCard({ project, viewLabel, labels, featured = false }) {
       rel: 'noopener noreferrer',
       'aria-label': `${project.title} — ${viewLabel}`,
     }
-  } else if (anchored) {
-    Tag = Link
-    linkProps = {
-      to: { pathname: '/', hash: `#${project.anchor}` },
-      'aria-label': `${project.title} — ${labels.watch}`,
-    }
   }
 
   return (
     <Tag
-      className={`card project-card${linked || anchored || paged ? ' card--interactive' : ''}${featured ? ' project-card--featured' : ''}`}
+      className={`card project-card${linked || paged ? ' card--interactive' : ''}${featured ? ' project-card--featured' : ''}`}
       {...linkProps}
     >
       {/* Durum çipi: "yayında, her gün kullanılıyor" başlığı altında
@@ -121,11 +112,11 @@ function ProjectCard({ project, viewLabel, labels, featured = false }) {
           <span className="project-card__initials">{initialsOf(project.title)}</span>
         )}
 
-        {(linked || anchored || paged) && (
+        {(linked || paged) && (
           <span className="project-card__overlay">
             <span>
-              {anchored ? labels.watch : viewLabel}
-              <Icon name={anchored ? 'arrow-down' : 'arrow-up-right'} size={16} />
+              {viewLabel}
+              <Icon name="arrow-up-right" size={16} />
             </span>
           </span>
         )}

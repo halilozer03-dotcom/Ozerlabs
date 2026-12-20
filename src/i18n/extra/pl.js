@@ -11,7 +11,7 @@ export const site = {
       "Strony internetowe, aplikacje iOS/Android i systemy wspierane przez AI. Od projektu do publikacji jedna osoba kontaktowa: bez pośredników i bez niespodzianek.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "Jak pracuję",
     services: "Usługi",
@@ -37,12 +37,20 @@ export const site = {
   hero: {
     badge: "Web · Mobile · Sztuczna inteligencja",
     titleLines: ["Nie makieta,", "nie obietnica:", "produkt, który działa."],
-    sub: "Strony internetowe, aplikacje iOS/Android i systemy wspierane przez AI. Od pierwszego szkicu do publikacji jedna osoba kontaktowa: bez pośredników i bez nieoczekiwanych faktur.",
+    sub: "Strony internetowe, aplikacje iOS/Android i systemy wspierane przez AI. BENDIQ do obliczeń gięcia blachy i Ozerlabs CAD do projektowania konstrukcji metalowych.",
     ctaPrimary: "Poproś o bezpłatną wycenę",
     segments: { label: "Nasze realizacje:", industry: "Rozwiązania dla przemysłu", local: "Rozwiązania dla lokalnych firm" },
-    visualAlt: "Baner BENDIQ, a pod nim ekran główny aplikacji: u góry rozwinięcie 306,8 mm, długość 400 mm i masa 1,93 kg, wymiary profilu C z zagięciem (20, 40, 200, 40, 20 mm) oraz przyciski 3D i 4D.",
-    visualCaption: "Nowość: BENDIQ na iPhone i Linux",
-    visualLink: "Poznaj BENDIQ na Androidzie, iPhonie, Windows i Linuksie",
+    bendiq: {
+      visualAlt: "Baner BENDIQ, a pod nim ekran główny aplikacji: u góry rozwinięcie 306,8 mm, długość 400 mm i masa 1,93 kg, wymiary profilu C z zagięciem (20, 40, 200, 40, 20 mm) oraz przyciski 3D i 4D.",
+      visualCaption: "Oblicz rozwinięcie blachy przed gięciem.",
+      visualLink: "Zobacz, gdzie działa BENDIQ",
+    },
+    cad: {
+      visualAlt: "Model 3D pergoli przyściennej z 3 modułów z regulowanymi lamelami w Ozerlabs CAD",
+      visualCaption: "Rysuj konstrukcje metalowe w 3D.",
+      browser: "Przeglądarka (telefon, tablet)",
+      visualLink: "Poznaj Ozerlabs CAD",
+    },
   },
   about: {
     eyebrow: "Kto",
@@ -73,7 +81,7 @@ export const site = {
     ],
   },
   banner: { tagline: "Zamieniamy pomysł w produkt, a produkt w wyniki." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · nasze oprogramowanie dla ślusarstwa",
     title: "Nie tylko widok 3D: dokumenty, które trafiają do warsztatu",
     sub: "Ślusarz wpisuje swoje wymiary. Ozerlabs CAD modeluje konstrukcję w 3D i tworzy listę cięcia, teczkę produkcyjną w PDF oraz pliki DXF dla AutoCAD i cięcia laserowego.",
@@ -96,8 +104,9 @@ export const site = {
         ["DC-01", "Pręt", "12×12", "750", "16"],
         ["DP-01", "Płyta podstawy, 4 otwory Ø13", "Blacha 10 mm", "120 × 120", "3"],
         ["A-M12", "Pręt kotwiący M12 (kupowany)", "—", "—", "12"],
+        ["PA-M12", "Podkładka M12 (kupowana)", "—", "—", "12"],
       ],
-      note: "Ta sama balustrada o długości 2800 mm dzieli się na dwa moduły, a lista jest przeliczana: pochwyt 2 × 1400 mm, 22 pręty, 4 płyty podstawy, nakładki i płyta łącząca, złącza M12 (4 śruby, 4 nakrętki, 8 podkładek) i 20 kotew.",
+      note: "Ta sama balustrada o długości 3200 mm dzieli się na dwa moduły, a lista jest przeliczana: pochwyt 2 × 1600 mm, 24 pręty, 4 płyty podstawy, nakładki i płyta łącząca, złącza M8 (4 śruby, 4 nakrętki, 8 podkładek) i 20 kotew.",
     },
     model: {
       title: "Wypróbuj Ozerlabs CAD w 3D",
@@ -112,7 +121,7 @@ export const site = {
         { key: "dossier", caption: "Strona tytułowa: status i zawartość teczki", alt: "Strona tytułowa teczki produkcyjnej: status teczki, elementy do wykonania i zawartość" },
         { key: "platine", caption: "Płyta podstawy: otwory zwymiarowane w X/Y", alt: "Rysunek płyty podstawy 120 × 120 × 10 z czterema otworami Ø13 i ich pozycjami X/Y" },
         { key: "module", caption: "Moduł spawany: pozycje i spoiny", alt: "Rysunek spawanego modułu balustrady, pozycje elementów w kółkach, wymiary 980, 980 i 2080 mm" },
-        { key: "laser", caption: "Cięcie laserowe: tylko blacha, 940 × 770 mm", alt: "Blacha SP-01 balustrady, 940 × 770 mm, z 73 wycięciami: warstwy TOLE i TOLE-PERCAGE pliku DXF z Ozerlabs CAD" },
+        { key: "laser", caption: "Blacha cięta laserowo z innego projektu, 940 × 770 mm", alt: "Blacha SP-01 balustrady, 940 × 770 mm, z 73 wycięciami: warstwy TOLE i TOLE-PERCAGE pliku DXF z Ozerlabs CAD" },
       ],
     },
     types: {
@@ -135,7 +144,7 @@ export const site = {
   sectionLabels: { about: "Jak pracuję", services: "Usługi", projects: "Projekty", pricing: "Zakres", contact: "Kontakt" },
   sections: {
     services: { title: "Rozwiązania cyfrowe, które rozwijają Twoją firmę", sub: "Od landing page po system zamówień: zbudowane pod Twoje potrzeby, nigdy wycięte z szablonu." },
-    projects: { title: "Dostarczone, opublikowane, używane codziennie", sub: "Żadnych wersji demo: prawdziwi klienci, prawdziwi użytkownicy.", statusLive: "Opublikowany", statusDesign: "W przygotowaniu", statusMaintenance: "Przerwa techniczna", view: "Zobacz projekt", noLink: "Projekt klienta", filterLabel: "Filtruj projekty", filterAll: "Wszystkie", filterIndustry: "Przemysł", filterLocal: "Lokalne firmy", watch: "Zobacz prezentację" },
+    projects: { title: "Dostarczone, opublikowane, używane codziennie", sub: "Żadnych wersji demo: prawdziwi klienci, prawdziwi użytkownicy.", statusLive: "Opublikowany", statusDesign: "W przygotowaniu", statusMaintenance: "Przerwa techniczna", view: "Zobacz projekt", noLink: "Projekt klienta", filterLabel: "Filtruj projekty", filterAll: "Wszystkie", filterIndustry: "Przemysł", filterLocal: "Lokalne firmy" },
     why: { title: "Rozmawiasz z osobą, która pisze kod", sub: "Żadnej agencji między Tobą a kodem. Cztery kroki i zawsze wiesz, co dalej." },
     pricing: { title: "Co dostajesz, powiedziane z góry", sub: "Każdy projekt ma własny zakres. Po rozmowie otrzymujesz pisemną wycenę ze stałą ceną." },
     blog: { title: "Notatki z warsztatu", sub: "Czego uczę się, projektując i dostarczając prawdziwe produkty." },
@@ -185,7 +194,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Nowość, Linux: Snap Store, ten sam interfejs co w Windows. Android: Google Play. iPhone i iPad: otwiera się w Safari pod adresem app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows i Linux dzielą licencję komputerową; telefon ma własną.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nowy interfejs BENDIQ w Windows (widok angielski): pasek poleceń u góry, wymiary profilu U po lewej, zwymiarowany rysunek techniczny pośrodku, długość cięcia, masa i przyciski DXF, 1:1, PDF i Drukuj po prawej.", title: "BENDIQ", segments: ["industry"], desc: "Obliczenia gięcia dla prasy krawędziowej: rozwinięcie i odliczenie gięcia wyuczone z Twojej maszyny, zwymiarowany rysunek 2D, 3D z prawdziwym promieniem, cała prasa krawędziowa w 4D z symulatorem kolizji, DXF dla lasera, szablon 1:1 i PDF. 18 języków (27 na komputerze). Na Androidzie, iPhonie i iPadzie, Windows i Linuksie.", meta: ["2026"], path: "/bendiq" },
-    { tag: "OPROGRAMOWANIE BRANŻOWE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Oprogramowanie do projektowania 3D dla ślusarstwa: balustrady, schody, drzwi i bramy, ogrodzenia, antresole i pergole, z listą cięcia, DXF i teczką produkcyjną.", meta: ["2026"], path: "/cad" },
+    { tag: "OPROGRAMOWANIE BRANŻOWE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "Oprogramowanie do projektowania 3D dla ślusarstwa: balustrady, schody, drzwi i bramy, ogrodzenia, antresole i pergole, z listą cięcia, DXF i teczką produkcyjną.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "E-faktury dla rzemieślników i małych firm: oferty, zaliczka, faktura końcowa i korekta, faktury Factur-X sprawdzane według EN 16931, eksport FEC dla księgowego.", meta: ["2026"] },
     { tag: "STRONA KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Strona wizytówka warsztatu samochodowego z prezentacją usług i rezerwacją terminów.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "STRONA KLIENTA · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Trzyjęzyczna strona wizytówka rzemieślniczej cukierni orientalnej, z galerią wyrobów i panelem administracyjnym.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

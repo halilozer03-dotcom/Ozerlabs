@@ -33,9 +33,9 @@ güncellenir.
 | Sayfalar | `/` (yedi bölüm) · `/blog` · `/blog/:slug`; eski slug kalıcı yönlendirmede |
 | İletişim | `mailto:` ile — sunucu yok, form verisi hiçbir yere gönderilmez |
 
-Ana sayfa sırası (2026-11-15, kullanıcı: "BENDIQ'i eskisi gibi ön plana al"):
-Hero (görsel BENDIQ) → Projeler (öne çıkan kart BENDIQ) → Hizmetler →
-METALIQ (`#metaliq`) → Çalışma biçimi → Kapsam → İletişim → Footer.
+Ana sayfa sırası (20.12.2026)
+Hero (BENDIQ ve Ozerlabs CAD yan yana) → Projeler (öne çıkan kart BENDIQ) → Hizmetler →
+Ozerlabs CAD (`#ozerlabs-cad`) → Çalışma biçimi → Kapsam → İletişim → Footer.
 Menüde ve footer'da BENDIQ ilk öğe (`/bendiq`). Zemin ritmi değişmedi.
 
 ## 2. Ticari zincir — her değişiklik bunun bir halkasına dokunur
@@ -60,8 +60,8 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
 **Dürüstlük**
 - Proje kartlarında durum çipi: `Yayında` / `Tasarım aşamasında`
   (`Projects.jsx`). Tasarım aşamasındaki iş yayındaymış gibi gösterilmez.
-- Hero görseli gerçek BENDIQ ekranı; eski uydurma maket pano kaldırıldı
-  (`HeroVisual.jsx`).
+- Hero’da gerçek BENDIQ telefonu ile Ozerlabs CAD tableti aynı hizada durur.
+  Cihaz ve altyazı tek bağlantıdır (`HeroVisual.jsx`), hedefler `/bendiq#platformlar` ve `/cad`.
 - **Teknoloji yığını yazılmaz (2026-10-25, kullanıcı):** "teslim ettiğimiz projelerin
   arkasındaki teknolojiler" şeridi kopyalayana yol gösterdiği için kaldırıldı (`TechStrip.jsx`
   silindi); proje kartı `meta` yalnız yılı taşır, hizmet metninde ve blogda çerçeve/servis
@@ -92,8 +92,7 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
 - Sayfada birincil buton **iki** tane: hero ve iletişim. Nav CTA'sı ve çekmece
   CTA'sı bunun dışındadır. Kart içi CTA'lar kaldırıldı — aynı çağrı sayfada
   yedi kez geçiyordu (`Services.jsx`, `Pricing.jsx`).
-  **İstisna (2026-10-07):** METALIQ bölümünün sonundaki "Demo iste" birincil
-  buton — web işi teklifi değil, ayrı bir ürünün demosu; bölümde tek eylem.
+  **İstisna** Ozerlabs CAD bölümünün tek düğmesi ürün sayfasına gider.
 - Blog önizlemesi ana sayfadan kaldırıldı, footer'a indi: ziyaretçiyi
   dönüşümden uzaklaştıran tek bölümdü (`App.jsx`, `Footer.jsx`).
 - "En çok tercih edilen" rozeti kaldırıldı: üç seçenekli solo stüdyoda
@@ -101,21 +100,19 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
 - Projeler ızgarası hiyerarşik: kendi ürünümüz büyük, müşteri işleri kompakt.
 
 **15.12.2026 — ürün canlı ve satışta: Ozerlabs CAD (kullanıcı: "CAD'in tanıtımını ozerlabs.com'da yap, yayınla").**
-Ad METALIQ değil **Ozerlabs CAD** (16.11 kararı; 18 dilde değiştirildi). Kendi sayfası **`/cad`**
+**Ozerlabs CAD** (eski adı METALIQ) (16.11 kararı; 18 dilde değiştirildi). Kendi sayfası **`/cad`**
 (`CadPage.jsx`, metin + doğrulama notları `src/content/cadPage.js`, kareler `public/cad/<dil>/`,
 prerender 12. denetim). Birincil eylem `cad.ozerlabs.com` (14 gün kartsız deneme), ikincil Microsoft
 Store. Ana sayfa bölümünün tek eylemi ve proje kartı artık `/cad`'e gider, menüde "CAD".
 Fiyat **lansman fiyatı** (19 € / ay, 190 € / yıl; kullanıcı: "yalnız lansmana özel olduğunu vurgula") —
 bitiş tarihi / sayaç yazılmaz. Autodesk karşılaştırması kaynak + tarihle (autodesk.com/fr, 15.12.2026);
-fiyat değişirse cadPage.js + blog yazısı birlikte güncellenir. Aşağıdaki "canlı adrese bağlanmaz"
-maddesi bu tarihten beri TARİHÇEDİR (3D vitrin iframe'i hâlâ salt görüntüleme).
+fiyat değişirse cadPage.js + blog yazısı birlikte güncellenir. Canlı adrese bağlanmama kararı
+bu tarihten beri TARİHÇEDİR (3D vitrin iframe'i hâlâ salt görüntüleme).
 
-**Bağlantısız ürün — ana sayfa bölümü `#metaliq` (2026-10-07, kullanıcı kararı)**
-- Ücretli verilecek ürün (**METALIQ**, eski adı "CIMS CAD") canlı adrese
-  **bağlanmaz**. Tanıtım ayrı bölümdür (`Metaliq.jsx`, `data-surface="raise"`);
+**Ana sayfa vitrini `#ozerlabs-cad` (`CadShowcase.jsx`, `data-surface="raise"`)**
+- 07.10.2026 kararıyla ürün ilk başta canlı adrese bağlanmadı.
   07.10–15.11 hero'nun altında ve nav'da ilkti, 15.11'den beri Hizmetler'in
-  altında, BENDIQ öne alındı (kullanıcı kararı). Projeler kartı
-  `anchor: 'metaliq'` taşır ve bölüme iner. İlk sürümdeki açılır pencere
+  altında, BENDIQ öne alındı (kullanıcı kararı). Projeler kartı artık `/cad` sayfasına gider. İlk sürümdeki açılır pencere
   (ProjectShowcase) kaldırıldı: kullanıcı tanıtımı eksik ve geride buldu.
 - **Ana mesaj (kullanıcı):** basit bir 3D görsel değil — atölyeye giden
   belgeler: kesim listesi, PDF imalat dosyası, AutoCAD ve lazer kesim için
@@ -129,20 +126,20 @@ maddesi bu tarihten beri TARİHÇEDİR (3D vitrin iframe'i hâlâ salt görünt�
   `assets/docs/railing-decoupe-laser-SP-01-x2.dxf` (canlı indirmeyle SHA-256
   aynı; SP-01, 940 × 770 mm, 73 kesim, 2 adet). 07.10'daki elle ayıklanmış
   görselle piksel piksel aynı çıktı (geometri birebir). Alt metin ("calques
-  TOLE et TOLE-PERCAGE du DXF de METALIQ") doğru kalır.
+  TOLE et TOLE-PERCAGE du DXF d’Ozerlabs CAD") doğru kalır.
 - Kesim listesi tablosu gerçek çıktıdır (2000 mm korkuluk, canlı araçtan
-  ölçüldü; 2800 mm notu da). Araç değişirse `translations.js → metaliq.example`
+  ölçüldü; 2800 mm notu da). Araç değişirse `translations.js → cadShowcase.example`
   18 dilde birlikte güncellenir (ek diller `extra/*.js`). Diziler şema
   denetiminde yalnız uzunlukla karşılaştırılır — dilleri elle eş tut.
 - 11 iş türünün hepsi gösterilir (video 11 sahne + 11 kutucuk). Pergola
   sahnesi kullanıcı seçimi: duvara dayalı, lamelli düz çatı (Gibus Twist),
   üç cephe motorlu zip perde — açık/eğimli pergola **reddedildi**.
-- Medya tek kaynak `src/content/metaliq.js`, dosyalar
-  `public/showcase/metaliq/` (Worker Range 206 yalnız `/showcase/*`'ta —
+- Medya tek kaynak `src/content/cadShowcase.js`, dosyalar
+  `public/showcase/ozerlabs-cad/` (Worker Range 206 yalnız `/showcase/*`'ta —
   iOS video için şart). Her şey çalışan araçtan çekildi; aracın üstteki CIMS
   marka satırı hiçbir karede yok. Video **kare kare** kaydedilir (screencast
-  sahne sürelerini tutarsız üretiyordu). Betikler:
-  `~/.claude/tools/metaliq-showcase/` (record2.cjs → assemble2.py →
+  sahne sürelerini tutarsız üretiyordu). Vitrin betikleri `~/.claude/tools/` altında
+  (record2.cjs → assemble2.py →
   prep_site.py, doğrulama verify2.cjs).
 - Video `preload="none"`: sayfa yüküne eklenmez, görünür olunca sessiz
   oynar, çıkınca durur; ziyaretçi durdurursa bir daha başlatılmaz; hareket
@@ -154,13 +151,13 @@ maddesi bu tarihten beri TARİHÇEDİR (3D vitrin iframe'i hâlâ salt görünt�
   `location.state.segment` ile süzer (`Projects.jsx` süzgeç: Tümü / Endüstriyel /
   Yerel işletme; projede `segments` dizisi, üç dilde aynı). Birincil eylem tek kaldı.
   `App.jsx` ScrollManager `location.key`'e de bakar (aynı hash'e ikinci gidişte kaydırma).
-- **Hero görseli = BENDIQ ana ekranı** (Play karesi 01_calculation, durum çubuğu ve
+- **Hero telefonu = BENDIQ ana ekranı** (Play karesi 01_calculation, durum çubuğu ve
   alttaki beyaz 2D kırpılmış) + üstünde hazır marka bandı `bendiq-banner-serit`
   → `public/bendiq-ana-ekran.webp` 698×1557. 4D pres karesi BENDIQ proje kartında
   çizimin yanında (`screen` alanı).
-- **METALIQ 3D = aracın KENDİ görüntüleyicisi**, salt görüntüleme vitrin derlemesi:
+- **Ozerlabs CAD 3D = aracın KENDİ görüntüleyicisi**, salt görüntüleme vitrin derlemesi:
   cims-cad PR #146, `cad-tool/vite.vitrine.config.js` → `dist-vitrine/` →
-  `public/showcase/metaliq/3d/` (elle kopyalanır; araç değişince yeniden derlenip
+  `public/showcase/ozerlabs-cad/3d/` (elle kopyalanır; araç değişince yeniden derlenip
   kopyalanır). 11 iş türü (kutucuklarla aynı kurulum), korkuluklarda platine yandan
   (alın). **Çıktı YOK** (kullanıcı: "CAD'i kullanıma açma, sadece 3D"): paket ölçüldü —
   DXF/PDF/STL/CSV kodu 0; düzenleme paneli, komut çubuğu, kayıt yok. iframe bölüme

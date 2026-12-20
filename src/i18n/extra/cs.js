@@ -11,7 +11,7 @@ export const site = {
       "Webové stránky, aplikace pro iOS/Android a systémy s AI. Od návrhu po spuštění jeden kontakt: bez prostředníků a bez překvapení.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "Jak pracuji",
     services: "Služby",
@@ -37,12 +37,20 @@ export const site = {
   hero: {
     badge: "Web · Mobil · Umělá inteligence",
     titleLines: ["Žádná maketa,", "žádný slib:", "produkt, který funguje."],
-    sub: "Webové stránky, aplikace pro iOS/Android a systémy s AI. Od prvního náčrtu po spuštění jeden kontakt: bez prostředníků a bez nečekaných faktur.",
+    sub: "Webové stránky, aplikace pro iOS/Android a systémy s AI. BENDIQ pro výpočty ohýbání plechu a Ozerlabs CAD pro návrh kovových konstrukcí.",
     ctaPrimary: "Požádat o nabídku zdarma",
     segments: { label: "Naše práce:", industry: "Řešení pro průmysl", local: "Řešení pro místní firmy" },
-    visualAlt: "Banner BENDIQ a pod ním hlavní obrazovka aplikace: nahoře rozvin 306,8 mm, délka 400 mm a hmotnost 1,93 kg, kóty profilu C s ohybem (20, 40, 200, 40, 20 mm) a tlačítka 3D a 4D.",
-    visualCaption: "Novinka: BENDIQ na iPhonu a Linuxu",
-    visualLink: "Poznejte BENDIQ pro Android, iPhone, Windows a Linux",
+    bendiq: {
+      visualAlt: "Banner BENDIQ a pod ním hlavní obrazovka aplikace: nahoře rozvin 306,8 mm, délka 400 mm a hmotnost 1,93 kg, kóty profilu C s ohybem (20, 40, 200, 40, 20 mm) a tlačítka 3D a 4D.",
+      visualCaption: "Vypočítejte rozvinutou délku plechu.",
+      visualLink: "Zobrazit platformy pro BENDIQ",
+    },
+    cad: {
+      visualAlt: "3D model pergoly u stěny se 3 moduly a naklápěcími lamelami v Ozerlabs CAD",
+      visualCaption: "Kreslete kovové konstrukce ve 3D.",
+      browser: "Prohlížeč (telefon, tablet)",
+      visualLink: "Prohlédnout si Ozerlabs CAD",
+    },
   },
   about: {
     eyebrow: "Kdo",
@@ -73,7 +81,7 @@ export const site = {
     ],
   },
   banner: { tagline: "Z nápadu děláme produkt a z produktu výsledky." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · náš software pro zámečnictví",
     title: "Nejen 3D pohled: dokumenty, které jdou do dílny",
     sub: "Zámečník zadá své rozměry. Ozerlabs CAD vymodeluje dílo ve 3D a vytvoří řezný seznam, výrobní dokumentaci v PDF a soubory DXF pro AutoCAD a laserové řezání.",
@@ -96,8 +104,9 @@ export const site = {
         ["DC-01", "Tyč", "12×12", "750", "16"],
         ["DP-01", "Patní deska, 4 otvory Ø13", "Plech 10 mm", "120 × 120", "3"],
         ["A-M12", "Kotevní tyč M12 (nakupovaná)", "—", "—", "12"],
+        ["PA-M12", "Podložka M12 (nakupovaná)", "—", "—", "12"],
       ],
-      note: "Totéž zábradlí v délce 2800 mm se rozdělí na dva moduly a seznam se přepočítá: madlo 2 × 1400 mm, 22 tyčí, 4 patní desky, spojky a spojovací deska, spojovací materiál M12 (4 šrouby, 4 matice, 8 podložek) a 20 kotev.",
+      note: "Totéž zábradlí v délce 3200 mm se rozdělí na dva moduly a seznam se přepočítá: madlo 2 × 1600 mm, 24 tyčí, 4 patní desky, spojky a spojovací deska, spojovací materiál M8 (4 šrouby, 4 matice, 8 podložek) a 20 kotev.",
     },
     model: {
       title: "Vyzkoušejte Ozerlabs CAD ve 3D",
@@ -112,7 +121,7 @@ export const site = {
         { key: "dossier", caption: "Titulní list: stav a obsah dokumentace", alt: "Titulní list výrobní dokumentace: stav dokumentace, díly k výrobě a obsah" },
         { key: "platine", caption: "Patní deska: otvory okótované v X/Y", alt: "Výkres patní desky 120 × 120 × 10 se čtyřmi otvory Ø13 a jejich polohami X/Y" },
         { key: "module", caption: "Svařovaný modul: pozice a svary", alt: "Výkres svařovaného modulu zábradlí, pozice dílů v kroužcích, kóty 980, 980 a 2080 mm" },
-        { key: "laser", caption: "Laserové řezání: jen plech, 940 × 770 mm", alt: "Plech SP-01 zábradlí, 940 × 770 mm, s jeho 73 výřezy: hladiny TOLE a TOLE-PERCAGE z DXF Ozerlabs CAD" },
+        { key: "laser", caption: "Laserem řezaný plech z jiného projektu, 940 × 770 mm", alt: "Plech SP-01 zábradlí, 940 × 770 mm, s jeho 73 výřezy: hladiny TOLE a TOLE-PERCAGE z DXF Ozerlabs CAD" },
       ],
     },
     types: {
@@ -135,7 +144,7 @@ export const site = {
   sectionLabels: { about: "Jak pracuji", services: "Služby", projects: "Projekty", pricing: "Rozsah", contact: "Kontakt" },
   sections: {
     services: { title: "Digitální řešení, se kterými vaše firma roste", sub: "Od landing page po objednávkový systém: postavené pro vaši potřebu, nikdy vystřižené ze šablony." },
-    projects: { title: "Dodané, spuštěné, denně používané", sub: "Žádná dema: skuteční zákazníci, skuteční uživatelé.", statusLive: "Spuštěno", statusDesign: "Ve vývoji", statusMaintenance: "V údržbě", view: "Zobrazit projekt", noLink: "Zakázka pro klienta", filterLabel: "Filtrovat projekty", filterAll: "Vše", filterIndustry: "Průmysl", filterLocal: "Místní firmy", watch: "Zobrazit prezentaci" },
+    projects: { title: "Dodané, spuštěné, denně používané", sub: "Žádná dema: skuteční zákazníci, skuteční uživatelé.", statusLive: "Spuštěno", statusDesign: "Ve vývoji", statusMaintenance: "V údržbě", view: "Zobrazit projekt", noLink: "Zakázka pro klienta", filterLabel: "Filtrovat projekty", filterAll: "Vše", filterIndustry: "Průmysl", filterLocal: "Místní firmy" },
     why: { title: "Mluvíte s tím, kdo píše kód", sub: "Mezi vámi a kódem není žádná agentura. Čtyři kroky a vždy víte, co přijde dál." },
     pricing: { title: "Co dostanete, řečeno předem", sub: "Každý projekt má vlastní rozsah. Po rozhovoru dostanete písemnou nabídku s pevnou cenou." },
     blog: { title: "Poznámky z dílny", sub: "Co se učím při navrhování a dodávání skutečných produktů." },
@@ -185,7 +194,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novinka, Linux: Snap Store, stejné rozhraní jako ve Windows. Android: Google Play. iPhone a iPad: otevírá se v Safari na adrese app.ozerlabs.com, bez App Store. Windows: Microsoft Store. Windows a Linux sdílejí počítačovou licenci; telefon má vlastní.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nové rozhraní BENDIQ ve Windows (anglické zobrazení): panel příkazů nahoře, kóty profilu U vlevo, okótovaný technický výkres uprostřed, řezná délka, hmotnost a tlačítka DXF, 1:1, PDF a Tisk vpravo.", title: "BENDIQ", segments: ["industry"], desc: "Výpočet ohybu pro ohraňovací lis: rozvin a ohybový úbytek naučené z vašeho vlastního stroje, okótovaný 2D výkres, 3D se skutečným poloměrem, celý ohraňovací lis ve 4D se simulátorem kolizí, DXF pro laser, šablona 1:1 a PDF. 18 jazyků (27 na počítači). Pro Android, iPhone a iPad, Windows a Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "OBOROVÝ SOFTWARE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software pro 3D návrh v zámečnictví: zábradlí, schodiště, dveře a brány, ploty, mezipatra a pergoly, s řezným seznamem, DXF a výrobní dokumentací.", meta: ["2026"], path: "/cad" },
+    { tag: "OBOROVÝ SOFTWARE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "Software pro 3D návrh v zámečnictví: zábradlí, schodiště, dveře a brány, ploty, mezipatra a pergoly, s řezným seznamem, DXF a výrobní dokumentací.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Elektronická fakturace pro řemeslníky a malé firmy: nabídky, záloha, konečná faktura a dobropis, faktury Factur-X ověřené podle EN 16931, export FEC pro účetní.", meta: ["2026"] },
     { tag: "WEB KLIENTA · WEB", title: "HD Auto", segments: ["local"], desc: "Prezentační web autoservisu s představením služeb a objednáním termínu.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "WEB KLIENTA · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Trojjazyčný prezentační web řemeslné orientální cukrárny s galerií výrobků a administrací.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

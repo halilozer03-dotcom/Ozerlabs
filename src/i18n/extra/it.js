@@ -11,7 +11,7 @@ export const site = {
       "Siti web, app iOS/Android e sistemi con IA. Dal progetto alla messa online, un solo interlocutore: niente intermediari, niente sorprese.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "Come lavoro",
     services: "Servizi",
@@ -37,12 +37,20 @@ export const site = {
   hero: {
     badge: "Web · Mobile · Intelligenza artificiale",
     titleLines: ["Né mockup,", "né promesse:", "un prodotto che funziona."],
-    sub: "Siti web, app iOS/Android e sistemi con IA. Dalla prima bozza alla messa online, un solo interlocutore: niente intermediari, niente fatture a sorpresa.",
+    sub: "Siti web, app iOS/Android e sistemi con IA. BENDIQ per la piegatura della lamiera e Ozerlabs CAD per la carpenteria metallica.",
     ctaPrimary: "Richiedi un preventivo gratuito",
     segments: { label: "I nostri lavori:", industry: "Soluzioni per l'industria", local: "Soluzioni per attività locali" },
-    visualAlt: "Banner di BENDIQ e sotto la schermata principale dell'app: in alto sviluppo 306,8 mm, lunghezza 400 mm e peso 1,93 kg, le quote di un profilo a C con risvolto (20, 40, 200, 40, 20 mm) e i pulsanti 3D e 4D.",
-    visualCaption: "Novità: BENDIQ su iPhone e Linux",
-    visualLink: "Scopri BENDIQ su Android, iPhone, Windows e Linux",
+    bendiq: {
+      visualAlt: "Banner di BENDIQ e sotto la schermata principale dell'app: in alto sviluppo 306,8 mm, lunghezza 400 mm e peso 1,93 kg, le quote di un profilo a C con risvolto (20, 40, 200, 40, 20 mm) e i pulsanti 3D e 4D.",
+      visualCaption: "Calcola lo sviluppo della lamiera.",
+      visualLink: "Vedi le piattaforme per BENDIQ",
+    },
+    cad: {
+      visualAlt: "Vista 3D in Ozerlabs CAD di una pergola addossata a 3 moduli con lamelle orientabili",
+      visualCaption: "Disegna strutture metalliche in 3D.",
+      browser: "Browser (telefono, tablet)",
+      visualLink: "Scopri Ozerlabs CAD",
+    },
   },
   about: {
     eyebrow: "Chi",
@@ -73,7 +81,7 @@ export const site = {
     ],
   },
   banner: { tagline: "Trasformiamo un'idea in prodotto e un prodotto in risultati." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · il nostro software per la carpenteria metallica",
     title: "Non solo una vista 3D: i documenti che vanno in officina",
     sub: "Il carpentiere inserisce le sue misure. Ozerlabs CAD modella l'opera in 3D e genera la distinta di taglio, il fascicolo di produzione in PDF e i DXF per AutoCAD e il taglio laser.",
@@ -96,8 +104,9 @@ export const site = {
         ["DC-01", "Barra", "12×12", "750", "16"],
         ["DP-01", "Piastra di base, 4 fori Ø13", "Lamiera 10 mm", "120 × 120", "3"],
         ["A-M12", "Barra di ancoraggio M12 (acquistata)", "—", "—", "12"],
+        ["PA-M12", "Rondella M12 (acquistata)", "—", "—", "12"],
       ],
-      note: "Lo stesso parapetto da 2800 mm diventa due moduli e la distinta viene ricalcolata: corrimano 2 × 1400 mm, 22 barre, 4 piastre di base, coprigiunti e piastra di giunzione, bulloneria M12 (4 viti, 4 dadi, 8 rondelle) e 20 ancoranti.",
+      note: "Lo stesso parapetto da 3200 mm diventa due moduli e la distinta viene ricalcolata: corrimano 2 × 1600 mm, 24 barre, 4 piastre di base, coprigiunti e piastra di giunzione, bulloneria M8 (4 viti, 4 dadi, 8 rondelle) e 20 ancoranti.",
     },
     model: {
       title: "Prova Ozerlabs CAD in 3D",
@@ -112,7 +121,7 @@ export const site = {
         { key: "dossier", caption: "Copertina: stato e contenuto del fascicolo", alt: "Copertina del fascicolo di produzione: stato del fascicolo, pezzi da produrre e contenuto" },
         { key: "platine", caption: "Piastra di base: fori quotati in X/Y", alt: "Disegno della piastra di base 120 × 120 × 10 con quattro fori Ø13 e le loro posizioni X/Y" },
         { key: "module", caption: "Modulo saldato: posizioni e saldature", alt: "Disegno del modulo di parapetto saldato, posizioni dei pezzi nei cerchi, quote 980, 980 e 2080 mm" },
-        { key: "laser", caption: "Taglio laser: solo la lamiera, 940 × 770 mm", alt: "Lamiera SP-01 del parapetto, 940 × 770 mm, con i suoi 73 ritagli: layer TOLE e TOLE-PERCAGE del DXF di Ozerlabs CAD" },
+        { key: "laser", caption: "Lamiera tagliata al laser di un altro progetto, 940 × 770 mm", alt: "Lamiera SP-01 del parapetto, 940 × 770 mm, con i suoi 73 ritagli: layer TOLE e TOLE-PERCAGE del DXF di Ozerlabs CAD" },
       ],
     },
     types: {
@@ -135,7 +144,7 @@ export const site = {
   sectionLabels: { about: "Come lavoro", services: "Servizi", projects: "Progetti", pricing: "Perimetro", contact: "Contatti" },
   sections: {
     services: { title: "Soluzioni digitali che fanno crescere la tua attività", sub: "Dalla landing page al sistema di ordini: costruito per le tue esigenze, mai ritagliato da un template." },
-    projects: { title: "Consegnati, online, usati ogni giorno", sub: "Niente demo: clienti veri, utenti veri.", statusLive: "Online", statusDesign: "In sviluppo", statusMaintenance: "In manutenzione", view: "Vedi il progetto", noLink: "Progetto cliente", filterLabel: "Filtra i progetti", filterAll: "Tutti", filterIndustry: "Industria", filterLocal: "Attività locali", watch: "Guarda la presentazione" },
+    projects: { title: "Consegnati, online, usati ogni giorno", sub: "Niente demo: clienti veri, utenti veri.", statusLive: "Online", statusDesign: "In sviluppo", statusMaintenance: "In manutenzione", view: "Vedi il progetto", noLink: "Progetto cliente", filterLabel: "Filtra i progetti", filterAll: "Tutti", filterIndustry: "Industria", filterLocal: "Attività locali" },
     why: { title: "Parli con chi scrive il codice", sub: "Nessuna agenzia tra te e il codice. Quattro passi, e sai sempre cosa viene dopo." },
     pricing: { title: "Cosa ricevi, detto in anticipo", sub: "Ogni progetto ha il suo perimetro. Dopo una conversazione ricevi un preventivo scritto a prezzo fisso." },
     blog: { title: "Note dall'officina", sub: "Quello che imparo progettando e consegnando prodotti reali." },
@@ -185,7 +194,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novità, Linux: Snap Store, stessa interfaccia di Windows. Android: Google Play. iPhone e iPad: si apre in Safari su app.ozerlabs.com, senza App Store. Windows: Microsoft Store. Windows e Linux condividono la licenza computer; il telefono ha la sua.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nuova interfaccia di BENDIQ su Windows (vista in inglese): barra dei comandi in alto, quote di un profilo a U a sinistra, disegno tecnico quotato al centro, lunghezza di taglio, peso e i pulsanti DXF, 1:1, PDF e Stampa a destra.", title: "BENDIQ", segments: ["industry"], desc: "Calcolo di piegatura per pressa piegatrice: sviluppo e deduzione di piega appresi dalla tua macchina, disegno 2D quotato, 3D con il raggio reale, la pressa piegatrice completa in 4D con simulatore di collisioni, DXF per il laser, dima 1:1 e PDF. 18 lingue (27 su computer). Su Android, iPhone e iPad, Windows e Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SOFTWARE DI SETTORE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software di progettazione 3D per la carpenteria metallica: parapetti, scale, porte e cancelli, recinzioni, soppalchi e pergole, con distinta di taglio, DXF e fascicolo di produzione.", meta: ["2026"], path: "/cad" },
+    { tag: "SOFTWARE DI SETTORE · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "Software di progettazione 3D per la carpenteria metallica: parapetti, scale, porte e cancelli, recinzioni, soppalchi e pergole, con distinta di taglio, DXF e fascicolo di produzione.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Fatturazione elettronica per artigiani e piccole imprese: preventivi, acconto, saldo e nota di credito, fatture Factur-X validate secondo EN 16931, esportazione FEC per il commercialista.", meta: ["2026"] },
     { tag: "SITO CLIENTE · WEB", title: "HD Auto", segments: ["local"], desc: "Sito vetrina per un'officina auto, con presentazione dei servizi e prenotazione degli appuntamenti.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITO CLIENTE · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Sito vetrina trilingue per una pasticceria orientale artigianale, con galleria delle creazioni e area di amministrazione.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

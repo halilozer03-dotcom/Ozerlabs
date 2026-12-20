@@ -11,7 +11,7 @@ export const site = {
       "Sites, apps iOS/Android e sistemas com IA. Do design à publicação, um único interlocutor: sem intermediários, sem surpresas.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "Como trabalho",
     services: "Serviços",
@@ -37,12 +37,20 @@ export const site = {
   hero: {
     badge: "Web · Mobile · Inteligência artificial",
     titleLines: ["Nem maquete,", "nem promessa:", "um produto que funciona."],
-    sub: "Sites, apps iOS/Android e sistemas com IA. Do primeiro rascunho à publicação, um único interlocutor: sem intermediários, sem faturas inesperadas.",
+    sub: "Sites, apps iOS/Android e sistemas com IA. BENDIQ para dobra de chapas e Ozerlabs CAD para serralheria.",
     ctaPrimary: "Pedir um orçamento grátis",
     segments: { label: "Nossos trabalhos:", industry: "Soluções para a indústria", local: "Soluções para negócios locais" },
-    visualAlt: "Banner do BENDIQ e abaixo a tela principal do app: no topo planificação 306,8 mm, comprimento 400 mm e peso 1,93 kg, as cotas de um perfil C enrijecido (20, 40, 200, 40, 20 mm) e os botões 3D e 4D.",
-    visualCaption: "Novidade: BENDIQ no iPhone e no Linux",
-    visualLink: "Conheça o BENDIQ no Android, iPhone, Windows e Linux",
+    bendiq: {
+      visualAlt: "Banner do BENDIQ e abaixo a tela principal do app: no topo planificação 306,8 mm, comprimento 400 mm e peso 1,93 kg, as cotas de um perfil C enrijecido (20, 40, 200, 40, 20 mm) e os botões 3D e 4D.",
+      visualCaption: "Calcule a planificação da chapa.",
+      visualLink: "Ver as plataformas do BENDIQ",
+    },
+    cad: {
+      visualAlt: "Vista 3D no Ozerlabs CAD de um pergolado de 3 módulos fixado à parede, com lâminas orientáveis",
+      visualCaption: "Desenhe estruturas metálicas em 3D.",
+      browser: "Navegador (celular, tablet)",
+      visualLink: "Conhecer o Ozerlabs CAD",
+    },
   },
   about: {
     eyebrow: "Quem",
@@ -73,7 +81,7 @@ export const site = {
     ],
   },
   banner: { tagline: "Transformamos uma ideia em produto e um produto em resultados." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · nosso software para serralheria",
     title: "Não só uma vista 3D: os documentos que vão para a oficina",
     sub: "O serralheiro digita suas medidas. O Ozerlabs CAD modela a obra em 3D e gera a lista de corte, o dossiê de fabricação em PDF e os DXF para o AutoCAD e o corte a laser.",
@@ -96,8 +104,9 @@ export const site = {
         ["DC-01", "Barra", "12×12", "750", "16"],
         ["DP-01", "Placa de base, 4 furos Ø13", "Chapa 10 mm", "120 × 120", "3"],
         ["A-M12", "Barra de ancoragem M12 (comprada)", "—", "—", "12"],
+        ["PA-M12", "Arruela M12 (comprada)", "—", "—", "12"],
       ],
-      note: "O mesmo guarda-corpo com 2800 mm vira dois módulos e a lista é recalculada: corrimão 2 × 1400 mm, 22 barras, 4 placas de base, talas e chapa de emenda, parafusaria M12 (4 parafusos, 4 porcas, 8 arruelas) e 20 chumbadores.",
+      note: "O mesmo guarda-corpo com 3200 mm vira dois módulos e a lista é recalculada: corrimão 2 × 1600 mm, 24 barras, 4 placas de base, talas e chapa de emenda, parafusaria M8 (4 parafusos, 4 porcas, 8 arruelas) e 20 chumbadores.",
     },
     model: {
       title: "Experimente o Ozerlabs CAD em 3D",
@@ -112,7 +121,7 @@ export const site = {
         { key: "dossier", caption: "Capa: situação e conteúdo do dossiê", alt: "Capa do dossiê de fabricação: situação do dossiê, peças a fabricar e conteúdo" },
         { key: "platine", caption: "Placa de base: furos cotados em X/Y", alt: "Desenho da placa de base 120 × 120 × 10 com quatro furos Ø13 e suas posições X/Y" },
         { key: "module", caption: "Módulo soldado: posições e soldas", alt: "Desenho do módulo de guarda-corpo soldado, posições das peças em círculos, cotas 980, 980 e 2080 mm" },
-        { key: "laser", caption: "Corte a laser: só a chapa, 940 × 770 mm", alt: "Chapa SP-01 do guarda-corpo, 940 × 770 mm, com seus 73 recortes: camadas TOLE e TOLE-PERCAGE do DXF do Ozerlabs CAD" },
+        { key: "laser", caption: "Chapa cortada a laser de outro projeto, 940 × 770 mm", alt: "Chapa SP-01 do guarda-corpo, 940 × 770 mm, com seus 73 recortes: camadas TOLE e TOLE-PERCAGE do DXF do Ozerlabs CAD" },
       ],
     },
     types: {
@@ -135,7 +144,7 @@ export const site = {
   sectionLabels: { about: "Como trabalho", services: "Serviços", projects: "Projetos", pricing: "Escopo", contact: "Contato" },
   sections: {
     services: { title: "Soluções digitais que fazem o seu negócio crescer", sub: "Da landing page ao sistema de pedidos: feito para a sua necessidade, nunca recortado de um template." },
-    projects: { title: "Entregues, no ar, usados todos os dias", sub: "Nada de demos: clientes reais, usuários reais.", statusLive: "No ar", statusDesign: "Em desenvolvimento", statusMaintenance: "Em manutenção", view: "Ver o projeto", noLink: "Projeto de cliente", filterLabel: "Filtrar projetos", filterAll: "Todos", filterIndustry: "Indústria", filterLocal: "Negócios locais", watch: "Ver a apresentação" },
+    projects: { title: "Entregues, no ar, usados todos os dias", sub: "Nada de demos: clientes reais, usuários reais.", statusLive: "No ar", statusDesign: "Em desenvolvimento", statusMaintenance: "Em manutenção", view: "Ver o projeto", noLink: "Projeto de cliente", filterLabel: "Filtrar projetos", filterAll: "Todos", filterIndustry: "Indústria", filterLocal: "Negócios locais" },
     why: { title: "Você fala com quem escreve o código", sub: "Nenhuma agência entre você e o código. Quatro etapas, e você sempre sabe o que vem depois." },
     pricing: { title: "O que você recebe, dito antes", sub: "Cada projeto tem seu próprio escopo. Depois de uma conversa você recebe um orçamento escrito com preço fixo." },
     blog: { title: "Notas da oficina", sub: "O que aprendo projetando e entregando produtos reais." },
@@ -185,7 +194,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Novidade, Linux: Snap Store, mesma interface do Windows. Android: Google Play. iPhone e iPad: abre no Safari em app.ozerlabs.com, sem App Store. Windows: Microsoft Store. Windows e Linux compartilham a licença de computador; o celular tem a sua.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Nova interface do BENDIQ no Windows (tela em inglês): barra de comandos no topo, cotas de um perfil U à esquerda, desenho técnico cotado no centro, comprimento de corte, peso e os botões DXF, 1:1, PDF e Imprimir à direita.", title: "BENDIQ", segments: ["industry"], desc: "Cálculo de dobra para dobradeira: planificação e dedução de dobra aprendidas da sua própria máquina, desenho 2D cotado, 3D com o raio real, a dobradeira completa em 4D com simulador de colisão, DXF para o laser, gabarito 1:1 e PDF. 18 idiomas (27 no computador). No Android, iPhone e iPad, Windows e Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SOFTWARE SETORIAL · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Software de projeto 3D para serralheria: guarda-corpos, escadas, portas e portões, cercas, mezaninos e pergolados, com lista de corte, DXF e dossiê de fabricação.", meta: ["2026"], path: "/cad" },
+    { tag: "SOFTWARE SETORIAL · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "Software de projeto 3D para serralheria: guarda-corpos, escadas, portas e portões, cercas, mezaninos e pergolados, com lista de corte, DXF e dossiê de fabricação.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Faturamento eletrônico para artesãos e pequenas empresas: orçamentos, sinal, fatura final e nota de crédito, faturas Factur-X validadas segundo a EN 16931, exportação FEC para o contador.", meta: ["2026"] },
     { tag: "SITE DE CLIENTE · WEB", title: "HD Auto", segments: ["local"], desc: "Site institucional para uma oficina mecânica, com apresentação dos serviços e agendamento.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITE DE CLIENTE · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Site institucional trilíngue para uma confeitaria oriental artesanal, com galeria de criações e área administrativa.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

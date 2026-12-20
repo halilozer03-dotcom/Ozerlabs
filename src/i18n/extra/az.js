@@ -12,7 +12,7 @@ export const site = {
       "Veb saytlar, iOS/Android tətbiqləri və süni intellektlə işləyən sistemlər. Layihədən yayına qədər tək əlaqə şəxsi: vasitəçi yoxdur, sürpriz yoxdur.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "İş qaydası",
     services: "Xidmətlər",
@@ -38,12 +38,20 @@ export const site = {
   hero: {
     badge: "Veb · Mobil · Süni intellekt",
     titleLines: ["Nə maket,", "nə də vəd:", "işləyən məhsul."],
-    sub: "Veb saytlar, iOS/Android tətbiqləri və süni intellektlə işləyən sistemlər. İlk eskizdən yayına qədər tək əlaqə şəxsi: vasitəçi yoxdur, gözlənilməz hesab yoxdur.",
+    sub: "Veb saytlar, iOS/Android tətbiqləri və süni intellektlə işləyən sistemlər. BENDIQ ilə sac bükümü hesablanır, Ozerlabs CAD ilə metal konstruksiyalar çəkilir.",
     ctaPrimary: "Pulsuz təklif istə",
     segments: { label: "İşlərimiz:", industry: "Sənaye həlləri", local: "Yerli bizneslər üçün həllər" },
-    visualAlt: "BENDIQ banneri, altında tətbiqin əsas ekranı: yuxarıda açılış 306,8 mm, uzunluq 400 mm və çəki 1,93 kg, kənarı qatlanmış C profilinin ölçüləri (20, 40, 200, 40, 20 mm), 3D və 4D düymələri.",
-    visualCaption: "Yeni: BENDIQ iPhone və Linux-da",
-    visualLink: "BENDIQ-i Android, iPhone, Windows və Linux-da kəşf edin",
+    bendiq: {
+      visualAlt: "BENDIQ banneri, altında tətbiqin əsas ekranı: yuxarıda açılış 306,8 mm, uzunluq 400 mm və çəki 1,93 kg, kənarı qatlanmış C profilinin ölçüləri (20, 40, 200, 40, 20 mm), 3D və 4D düymələri.",
+      visualCaption: "Bükümdən əvvəl sacın açınımını hesablayın.",
+      visualLink: "BENDIQ-in işlədiyi platformalara baxın",
+    },
+    cad: {
+      visualAlt: "Ozerlabs CAD ekranında divara bitişik, hərəkətli lamelləri olan 3 modullu perqolanın 3D modeli",
+      visualCaption: "Metal konstruksiyaları 3D formatında çəkin.",
+      browser: "Brauzer (telefon, planşet)",
+      visualLink: "Ozerlabs CAD ilə tanış olun",
+    },
   },
   about: {
     eyebrow: "Kim",
@@ -74,7 +82,7 @@ export const site = {
     ],
   },
   banner: { tagline: "İdeyanı məhsula, məhsulu nəticəyə çeviririk." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · metal konstruksiyalar üçün öz proqramımız",
     title: "Sadəcə 3D görünüş deyil: sexə gedən sənədlər",
     sub: "Usta ölçülərini daxil edir. Ozerlabs CAD işi 3D-də modelləşdirir və kəsim siyahısını, PDF istehsal qovluğunu, AutoCAD və lazer kəsim üçün DXF fayllarını hazırlayır.",
@@ -97,8 +105,9 @@ export const site = {
         ["DC-01", "Çubuq", "12×12", "750", "16"],
         ["DP-01", "Əsas lövhə, 4 deşik Ø13", "Təbəqə 10 mm", "120 × 120", "3"],
         ["A-M12", "M12 ankraj çubuğu (alınır)", "—", "—", "12"],
+        ["PA-M12", "M12 şayba (alınır)", "—", "—", "12"],
       ],
-      note: "Eyni məhəccər 2800 mm olanda iki modula bölünür və siyahı yenidən hesablanır: tutacaq 2 × 1400 mm, 22 çubuq, 4 əsas lövhə, birləşmə lövhələri, M12 bərkidicilər (4 bolt, 4 qayka, 8 şayba) və 20 ankraj.",
+      note: "Eyni məhəccər 3200 mm olanda iki modula bölünür və siyahı yenidən hesablanır: tutacaq 2 × 1600 mm, 24 çubuq, 4 əsas lövhə, birləşmə lövhələri, M8 bərkidicilər (4 bolt, 4 qayka, 8 şayba) və 20 ankraj.",
     },
     model: {
       title: "Ozerlabs CAD-i 3D-də sınayın",
@@ -113,7 +122,7 @@ export const site = {
         { key: "dossier", caption: "Üz qabığı: qovluğun vəziyyəti və tərkibi", alt: "İstehsal qovluğunun üz qabığı: qovluğun vəziyyəti, hazırlanacaq hissələr və tərkib" },
         { key: "platine", caption: "Əsas lövhə: X/Y ölçülü deşiklər", alt: "Dörd Ø13 deşiyi və onların X/Y mövqeləri ilə 120 × 120 × 10 əsas lövhənin çertyoju" },
         { key: "module", caption: "Qaynaqlı modul: mövqelər və tikişlər", alt: "Qaynaqlı məhəccər modulunun çertyoju, dairələrdə hissə mövqeləri, 980, 980 və 2080 mm ölçülər" },
-        { key: "laser", caption: "Lazer kəsim: yalnız təbəqə, 940 × 770 mm", alt: "Məhəccərin SP-01 təbəqəsi, 940 × 770 mm, 73 oyuğu ilə: Ozerlabs CAD DXF-inin TOLE və TOLE-PERCAGE qatları" },
+        { key: "laser", caption: "Başqa layihədən lazerlə kəsilmiş təbəqə, 940 × 770 mm", alt: "Məhəccərin SP-01 təbəqəsi, 940 × 770 mm, 73 oyuğu ilə: Ozerlabs CAD DXF-inin TOLE və TOLE-PERCAGE qatları" },
       ],
     },
     types: {
@@ -136,7 +145,7 @@ export const site = {
   sectionLabels: { about: "İş qaydası", services: "Xidmətlər", projects: "Layihələr", pricing: "Əhatə", contact: "Əlaqə" },
   sections: {
     services: { title: "Biznesinizi böyüdən rəqəmsal həllər", sub: "Açılış səhifəsindən sifariş sisteminə qədər: ehtiyacınız üçün qurulur, heç vaxt şablondan kəsilmir." },
-    projects: { title: "Təhvil verilib, yayımdadır, hər gün istifadə olunur", sub: "Demo yoxdur: real müştərilər, real istifadəçilər.", statusLive: "Yayımda", statusDesign: "Hazırlanır", statusMaintenance: "Texniki baxımda", view: "Layihəyə bax", noLink: "Müştəri layihəsi", filterLabel: "Layihələri süz", filterAll: "Hamısı", filterIndustry: "Sənaye", filterLocal: "Yerli biznes", watch: "Təqdimata bax" },
+    projects: { title: "Təhvil verilib, yayımdadır, hər gün istifadə olunur", sub: "Demo yoxdur: real müştərilər, real istifadəçilər.", statusLive: "Yayımda", statusDesign: "Hazırlanır", statusMaintenance: "Texniki baxımda", view: "Layihəyə bax", noLink: "Müştəri layihəsi", filterLabel: "Layihələri süz", filterAll: "Hamısı", filterIndustry: "Sənaye", filterLocal: "Yerli biznes" },
     why: { title: "Kodu yazan adamla danışırsınız", sub: "Sizinlə kod arasında agentlik yoxdur. Dörd addım və həmişə növbəti addımı bilirsiniz." },
     pricing: { title: "Nə alacağınız əvvəlcədən deyilir", sub: "Hər layihənin öz əhatəsi var. Söhbətdən sonra sabit qiymətli yazılı təklif alırsınız." },
     blog: { title: "Emalatxanadan qeydlər", sub: "Real məhsullar layihələndirib təhvil verərkən öyrəndiklərim." },
@@ -186,7 +195,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Yeni, Linux: Snap Store, Windows ilə eyni interfeys. Android: Google Play. iPhone və iPad: App Store olmadan Safari-də app.ozerlabs.com ünvanında açılır. Windows: Microsoft Store. Windows və Linux kompüter lisenziyasını bölüşür; telefonun öz lisenziyası var.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows-da BENDIQ-in yeni interfeysi (ingiliscə görünüş): yuxarıda əmr paneli, solda U profilinin ölçüləri, ortada ölçülü texniki çertyoj, sağda kəsim uzunluğu, çəki və DXF, 1:1, PDF və Çap düymələri.", title: "BENDIQ", segments: ["industry"], desc: "Abkant üçün əymə hesabı: öz dəzgahınızdan öyrənilən açılış və BD, ölçülü 2D çertyoj, real radiusla 3D, toqquşma simulyatoru ilə bütün abkant 4D-də, lazer üçün DXF, 1:1 şablon və PDF. 18 dil (kompüterdə 27). Android, iPhone və iPad, Windows və Linux-da.", meta: ["2026"], path: "/bendiq" },
-    { tag: "SAHƏ PROQRAMI · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Metal konstruksiyalar üçün 3D layihələndirmə proqramı: məhəccərlər, pilləkənlər, qapılar və darvazalar, hasarlar, antresollar və pergolalar, kəsim siyahısı, DXF və istehsal qovluğu ilə.", meta: ["2026"], path: "/cad" },
+    { tag: "SAHƏ PROQRAMI · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "Metal konstruksiyalar üçün 3D layihələndirmə proqramı: məhəccərlər, pilləkənlər, qapılar və darvazalar, hasarlar, antresollar və pergolalar, kəsim siyahısı, DXF və istehsal qovluğu ilə.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Sənətkarlar və kiçik bizneslər üçün elektron faktura: təkliflər, avans, yekun faktura və kredit qeydi, EN 16931-ə görə yoxlanan Factur-X fakturaları, mühasib üçün FEC ixracı.", meta: ["2026"] },
     { tag: "MÜŞTƏRİ SAYTI · WEB", title: "HD Auto", segments: ["local"], desc: "Avtoservis üçün tanıtım saytı: xidmətlər və vaxt rezervasiyası.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "MÜŞTƏRİ SAYTI · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Əl işi şərq şirniyyatları dükanı üçün üçdilli tanıtım saytı, məhsul qalereyası və idarəetmə paneli ilə.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

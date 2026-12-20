@@ -13,7 +13,7 @@ export const site = {
       "وب‌سایت، اپلیکیشن iOS/Android و سامانه‌های مبتنی بر هوش مصنوعی. از طراحی تا انتشار، فقط یک طرف گفت‌وگو: بدون واسطه و بدون غافلگیری.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "شیوه کار",
     services: "خدمات",
@@ -39,12 +39,20 @@ export const site = {
   hero: {
     badge: "وب · موبایل · هوش مصنوعی",
     titleLines: ["نه ماکت،", "نه وعده:", "محصولی که کار می‌کند."],
-    sub: "وب‌سایت، اپلیکیشن iOS/Android و سامانه‌های مبتنی بر هوش مصنوعی. از اولین طرح تا انتشار، فقط یک طرف گفت‌وگو: بدون واسطه و بدون صورت‌حساب غیرمنتظره.",
+    sub: "وب‌سایت، اپلیکیشن iOS/Android و سامانه‌های مبتنی بر هوش مصنوعی. نرم‌افزار BENDIQ برای محاسبهٔ خم‌کاری ورق و Ozerlabs CAD برای طراحی سازه‌های فلزی.",
     ctaPrimary: "درخواست پیش‌فاکتور رایگان",
     segments: { label: "کارهای ما:", industry: "راهکارهای صنعتی", local: "راهکارهای کسب‌وکار محلی" },
-    visualAlt: "بنر BENDIQ و زیر آن صفحه اصلی اپلیکیشن: در بالا طول گسترده 306.8 mm، طول 400 mm و وزن 1.93 kg، ابعاد یک پروفیل C لبه‌دار (20، 40، 200، 40، 20 mm) و دکمه‌های 3D و 4D.",
-    visualCaption: "تازه: BENDIQ روی iPhone و Linux",
-    visualLink: "BENDIQ را روی Android، iPhone، Windows و Linux ببینید",
+    bendiq: {
+      visualAlt: "بنر BENDIQ و زیر آن صفحه اصلی اپلیکیشن: در بالا طول گسترده 306.8 mm، طول 400 mm و وزن 1.93 kg، ابعاد یک پروفیل C لبه‌دار (20، 40، 200، 40، 20 mm) و دکمه‌های 3D و 4D.",
+      visualCaption: "طول گستردهٔ ورق را پیش از خم‌کاری محاسبه کنید.",
+      visualLink: "پلتفرم‌های BENDIQ را ببینید",
+    },
+    cad: {
+      visualAlt: "مدل سه‌بعدی پرگولای دیواری با 3 ماژول و تیغه‌های قابل تنظیم در Ozerlabs CAD",
+      visualCaption: "سازه‌های فلزی را سه‌بعدی ترسیم کنید.",
+      browser: "مرورگر (گوشی، تبلت)",
+      visualLink: "با Ozerlabs CAD آشنا شوید",
+    },
   },
   about: {
     eyebrow: "چه کسی",
@@ -75,7 +83,7 @@ export const site = {
     ],
   },
   banner: { tagline: "ایده را به محصول، و محصول را به نتیجه تبدیل می‌کنیم." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · نرم‌افزار ما برای سازه‌های فلزی",
     title: "فقط یک نمای سه‌بعدی نیست: مدارکی که به کارگاه می‌رود",
     sub: "استادکار ابعادش را وارد می‌کند. Ozerlabs CAD کار را سه‌بعدی مدل می‌کند و فهرست برش، پرونده ساخت PDF و فایل‌های DXF برای AutoCAD و برش لیزر را می‌سازد.",
@@ -98,8 +106,9 @@ export const site = {
         ["DC-01", "میله", "12×12", "750", "16"],
         ["DP-01", "صفحه‌ستون، 4 سوراخ Ø13", "ورق 10 mm", "120 × 120", "3"],
         ["A-M12", "میل‌مهار M12 (خریدنی)", "—", "—", "12"],
+        ["PA-M12", "واشر M12 (خریدنی)", "—", "—", "12"],
       ],
-      note: "همین نرده در طول 2800 mm به دو ماژول تقسیم می‌شود و فهرست دوباره محاسبه می‌شود: دست‌انداز 2 × 1400 mm، 22 میله، 4 صفحه‌ستون، وصله‌ها و صفحه اتصال، پیچ‌ومهره M12 (4 پیچ، 4 مهره، 8 واشر) و 20 مهار.",
+      note: "همین نرده در طول 3200 mm به دو ماژول تقسیم می‌شود و فهرست دوباره محاسبه می‌شود: دست‌انداز 2 × 1600 mm، 24 میله، 4 صفحه‌ستون، وصله‌ها و صفحه اتصال، پیچ‌ومهره M8 (4 پیچ، 4 مهره، 8 واشر) و 20 مهار.",
     },
     model: {
       title: "Ozerlabs CAD را سه‌بعدی امتحان کنید",
@@ -114,7 +123,7 @@ export const site = {
         { key: "dossier", caption: "جلد: وضعیت و محتوای پرونده", alt: "جلد پرونده ساخت: وضعیت پرونده، قطعاتی که باید ساخته شوند و محتوا" },
         { key: "platine", caption: "صفحه‌ستون: سوراخ‌ها با ابعاد X/Y", alt: "نقشه صفحه‌ستون 120 × 120 × 10 با چهار سوراخ Ø13 و موقعیت X/Y آن‌ها" },
         { key: "module", caption: "ماژول جوشی: شماره‌ها و جوش‌ها", alt: "نقشه ماژول نرده جوشی، شماره قطعات در دایره‌ها، ابعاد 980، 980 و 2080 mm" },
-        { key: "laser", caption: "برش لیزر: فقط ورق، 940 × 770 mm", alt: "ورق SP-01 نرده، 940 × 770 mm، با 73 برش: لایه‌های TOLE و TOLE-PERCAGE در DXF ساخته Ozerlabs CAD" },
+        { key: "laser", caption: "ورق برش لیزری از پروژه‌ای دیگر، 940 × 770 mm", alt: "ورق SP-01 نرده، 940 × 770 mm، با 73 برش: لایه‌های TOLE و TOLE-PERCAGE در DXF ساخته Ozerlabs CAD" },
       ],
     },
     types: {
@@ -137,7 +146,7 @@ export const site = {
   sectionLabels: { about: "شیوه کار", services: "خدمات", projects: "پروژه‌ها", pricing: "دامنه کار", contact: "تماس" },
   sections: {
     services: { title: "راهکارهای دیجیتال برای رشد کسب‌وکار شما", sub: "از صفحه فرود تا سامانه سفارش: ساخته‌شده برای نیاز شما، هرگز بریده از یک قالب." },
-    projects: { title: "تحویل‌شده، منتشرشده، هر روز در استفاده", sub: "نه دمو: مشتریان واقعی، کاربران واقعی.", statusLive: "منتشرشده", statusDesign: "در حال توسعه", statusMaintenance: "در حال به‌روزرسانی", view: "دیدن پروژه", noLink: "پروژه مشتری", filterLabel: "فیلتر پروژه‌ها", filterAll: "همه", filterIndustry: "صنعتی", filterLocal: "کسب‌وکار محلی", watch: "دیدن معرفی" },
+    projects: { title: "تحویل‌شده، منتشرشده، هر روز در استفاده", sub: "نه دمو: مشتریان واقعی، کاربران واقعی.", statusLive: "منتشرشده", statusDesign: "در حال توسعه", statusMaintenance: "در حال به‌روزرسانی", view: "دیدن پروژه", noLink: "پروژه مشتری", filterLabel: "فیلتر پروژه‌ها", filterAll: "همه", filterIndustry: "صنعتی", filterLocal: "کسب‌وکار محلی" },
     why: { title: "با کسی حرف می‌زنید که کد را می‌نویسد", sub: "هیچ آژانسی میان شما و کد نیست. چهار گام، و همیشه می‌دانید گام بعدی چیست." },
     pricing: { title: "آنچه می‌گیرید، از پیش گفته می‌شود", sub: "هر پروژه دامنه خودش را دارد. پس از یک گفت‌وگو، پیش‌فاکتور مکتوب با قیمت ثابت دریافت می‌کنید." },
     blog: { title: "یادداشت‌های کارگاه", sub: "آنچه هنگام طراحی و تحویل محصولات واقعی یاد می‌گیرم." },
@@ -187,7 +196,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "تازه، Linux: از Snap Store، با همان رابط Windows. Android: از Google Play. iPhone و iPad: بدون App Store، در Safari با نشانی app.ozerlabs.com باز می‌شود. Windows: از Microsoft Store. Windows و Linux مجوز رایانه را با هم دارند؛ گوشی مجوز جداگانه دارد.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "رابط تازه BENDIQ در Windows (نمای انگلیسی): نوار فرمان در بالا، ابعاد یک پروفیل U در چپ، نقشه فنی اندازه‌گذاری‌شده در وسط، طول برش، وزن و دکمه‌های DXF، 1:1، PDF و چاپ در راست.", title: "BENDIQ", segments: ["industry"], desc: "محاسبه خم برای پرس برک: طول گسترده و کسر خم که از دستگاه خود شما آموخته می‌شود، نقشه 2D اندازه‌گذاری‌شده، 3D با شعاع واقعی، کل پرس برک در 4D با شبیه‌ساز برخورد، DXF برای لیزر، الگوی 1:1 و PDF. 18 زبان (27 روی رایانه). روی Android، iPhone و iPad، Windows و Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "نرم‌افزار تخصصی · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "نرم‌افزار طراحی سه‌بعدی برای سازه‌های فلزی: نرده، پله، در و درب حیاط، فنس، نیم‌طبقه و آلاچیق، همراه با فهرست برش، DXF و پرونده ساخت.", meta: ["2026"], path: "/cad" },
+    { tag: "نرم‌افزار تخصصی · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "نرم‌افزار طراحی سه‌بعدی برای سازه‌های فلزی: نرده، پله، در و درب حیاط، فنس، نیم‌طبقه و آلاچیق، همراه با فهرست برش، DXF و پرونده ساخت.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "صورت‌حساب الکترونیکی برای پیشه‌وران و کسب‌وکارهای کوچک: پیش‌فاکتور، پیش‌پرداخت، صورت‌حساب نهایی و اعلامیه بستانکاری، صورت‌حساب‌های Factur-X بررسی‌شده طبق EN 16931 و خروجی FEC برای حسابدار.", meta: ["2026"] },
     { tag: "سایت مشتری · WEB", title: "HD Auto", segments: ["local"], desc: "سایت معرفی برای یک تعمیرگاه خودرو، با معرفی خدمات و نوبت‌دهی.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "سایت مشتری · WEB", title: "Maison Fairouz", segments: ["local"], desc: "سایت معرفی سه‌زبانه برای یک شیرینی‌فروشی دست‌ساز شرقی، با گالری محصولات و بخش مدیریت.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

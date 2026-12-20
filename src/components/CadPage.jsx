@@ -53,14 +53,14 @@ function Points({ items }) {
  * Birincil eylem tek hedef: cad.ozerlabs.com (14 gün kartsız deneme).
  * Microsoft Store ikincil. Metin ve doğrulama notları: src/content/cadPage.js.
  * Ek dillerde (15 dil) sayfa İngilizce gösterilir, üstte not satırı vardır
- * (translations → metaliq.pageNote).
+ * (translations → cadShowcase.pageNote).
  */
 export default function CadPage() {
   const { lang, t } = useLanguage()
   const cl = contentLang(lang)
   const guide = guideLink(lang)
   const p = cadPage[cl]
-  const note = cl !== lang ? t.metaliq?.pageNote : ''
+  const note = cl !== lang ? t.cadShowcase?.pageNote : ''
 
   // Başlığın sahibi rota (bkz. hooks/useDocumentMeta.js).
   useDocumentMeta(p.meta?.title, p.meta?.description)
@@ -231,8 +231,8 @@ export default function CadPage() {
             </Reveal>
 
             <Reveal className="cad-price__compare" delay={90}>
-              <h3 className="metaliq__h">{p.price.compareTitle}</h3>
-              <div className="metaliq__table-wrap" tabIndex={0} role="region" aria-label={p.price.compareTitle}>
+              <h3 className="cad-showcase__h">{p.price.compareTitle}</h3>
+              <div className="cad-showcase__table-wrap" tabIndex={0} role="region" aria-label={p.price.compareTitle}>
                 <table className="cutlist cad-compare">
                   <thead>
                     <tr>
@@ -254,7 +254,7 @@ export default function CadPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="metaliq__example-note">{p.price.compareNote}</p>
+              <p className="cad-showcase__example-note">{p.price.compareNote}</p>
             </Reveal>
           </div>
         </div>

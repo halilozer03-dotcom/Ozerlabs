@@ -1,11 +1,22 @@
+import { useSyncExternalStore } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { GOOGLE_BUSINESS } from '../content/links.js'
 import Icon from './Icon.jsx'
 import HeroVisual from './HeroVisual.jsx'
 
+// İki sütunda önce metin sütunu okunur. Tek sütunda ürünler
+// doğrudan ana eylemi izler. Sekme sırasını da DOM belirler.
+const columns = window.matchMedia('(min-width: 1024px)')
+const hasColumns = () => columns.matches
+function subscribeColumns(onChange) {
+  columns.addEventListener('change', onChange)
+  return () => columns.removeEventListener('change', onChange)
+}
+
 export default function Hero() {
   const { t } = useLanguage()
+  const wide = useSyncExternalStore(subscribeColumns, hasColumns)
   const [line1, line2, line3] = t.hero.titleLines
 
   // Güven göstergeleri sitede zaten var olan bilgilerden gelir —
@@ -33,7 +44,7 @@ export default function Hero() {
   ]
 
   return (
-    <section className="hero dot-grid" data-surface="void" aria-labelledby="hero-title">
+    <section className="hero hero--home dot-grid" data-surface="void" aria-labelledby="hero-title">
       <div className="container hero__inner">
         <div className="hero__copy">
           <span className="tag tag--brand hero__badge">
@@ -42,7 +53,7 @@ export default function Hero() {
           </span>
 
           <h1 className="hero__title" id="hero-title">
-            {line1} {line2} <span className="accent">{line3}</span>
+            {line1} <span>{line2}</span> <span className="accent">{line3}</span>
           </h1>
 
           <p className="hero__sub">{t.hero.sub}</p>
@@ -58,6 +69,8 @@ export default function Hero() {
               <Icon name="arrow-right" size={17} className="btn__icon" />
             </Link>
           </div>
+
+          {!wide && <HeroVisual />}
 
           {/* Kitle ayrımı: ikincil "Projeleri gör" yerine iki yol. İkisi de
               projeler ızgarasına iner ve onu ilgili kitleye süzer
@@ -117,7 +130,7 @@ export default function Hero() {
           </ul>
         </div>
 
-        <HeroVisual />
+        {wide && <HeroVisual />}
       </div>
     </section>
   )

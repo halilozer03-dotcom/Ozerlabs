@@ -10,7 +10,7 @@ export const site = {
       "网站、iOS/Android 应用和 AI 辅助系统。从设计到上线只有一位对接人：没有中间商，没有意外。",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "工作方式",
     services: "服务",
@@ -36,12 +36,20 @@ export const site = {
   hero: {
     badge: "网站 · 移动 · 人工智能",
     titleLines: ["不是样稿，", "不是承诺，", "是能运行的产品。"],
-    sub: "网站、iOS/Android 应用和 AI 辅助系统。从第一张草图到上线只有一位对接人：没有中间商，没有意外账单。",
+    sub: "网站、iOS/Android 应用和 AI 辅助系统。BENDIQ 计算折弯，Ozerlabs CAD 绘图。",
     ctaPrimary: "获取免费报价",
     segments: { label: "我们的作品：", industry: "工业解决方案", local: "本地商户解决方案" },
-    visualAlt: "BENDIQ 横幅，下方是应用主界面：顶部为展开长度 306.8 mm、长度 400 mm、重量 1.93 kg，一个带卷边的 C 型材尺寸（20、40、200、40、20 mm）以及 3D 和 4D 按钮。",
-    visualCaption: "新：BENDIQ 支持 iPhone 和 Linux",
-    visualLink: "了解 Android、iPhone、Windows 和 Linux 上的 BENDIQ",
+    bendiq: {
+      visualAlt: "BENDIQ 横幅，下方是应用主界面：顶部为展开长度 306.8 mm、长度 400 mm、重量 1.93 kg，一个带卷边的 C 型材尺寸（20、40、200、40、20 mm）以及 3D 和 4D 按钮。",
+      visualCaption: "计算折弯前的板材展开长度。",
+      visualLink: "查看 BENDIQ 支持的平台",
+    },
+    cad: {
+      visualAlt: "Ozerlabs CAD 中的靠墙式凉棚三维模型，由 3 个模块组成，百叶角度可调",
+      visualCaption: "绘制金属构件的三维图。",
+      browser: "浏览器（手机、平板）",
+      visualLink: "了解 Ozerlabs CAD",
+    },
   },
   about: {
     eyebrow: "关于",
@@ -72,7 +80,7 @@ export const site = {
     ],
   },
   banner: { tagline: "把想法变成产品，把产品变成成果。" },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · 我们的金属制品软件",
     title: "不只是 3D 视图：直接送到车间的图纸文件",
     sub: "金属加工师傅输入尺寸，Ozerlabs CAD 生成 3D 模型，并输出下料清单、PDF 生产文件包，以及用于 AutoCAD 和激光切割的 DXF。",
@@ -95,8 +103,9 @@ export const site = {
         ["DC-01", "栏杆条", "12×12", "750", "16"],
         ["DP-01", "底板，4 孔 Ø13", "钢板 10 mm", "120 × 120", "3"],
         ["A-M12", "M12 锚栓（外购）", "—", "—", "12"],
+        ["PA-M12", "M12 垫圈（外购）", "—", "—", "12"],
       ],
-      note: "同样的栏杆做到 2800 mm 时会分成两个模块，清单随之重算：扶手 2 × 1400 mm、22 根栏杆条、4 块底板、拼接板和连接板、M12 紧固件（4 颗螺栓、4 个螺母、8 个垫圈）以及 20 个锚栓。",
+      note: "同样的栏杆做到 3200 mm 时会分成两个模块，清单随之重算：扶手 2 × 1600 mm、24 根栏杆条、4 块底板、拼接板和连接板、M8 紧固件（4 颗螺栓、4 个螺母、8 个垫圈）以及 20 个锚栓。",
     },
     model: {
       title: "在 3D 中试用 Ozerlabs CAD",
@@ -111,7 +120,7 @@ export const site = {
         { key: "dossier", caption: "封面：文件包状态与内容", alt: "生产文件包封面：文件包状态、待制作零件和内容" },
         { key: "platine", caption: "底板：X/Y 方向标注孔位", alt: "120 × 120 × 10 底板图，四个 Ø13 孔及其 X/Y 位置" },
         { key: "module", caption: "焊接模块：件号与焊缝", alt: "焊接栏杆模块图，件号标在圆圈中，尺寸 980、980 和 2080 mm" },
-        { key: "laser", caption: "激光切割：只有钢板，940 × 770 mm", alt: "栏杆钢板 SP-01，940 × 770 mm，共 73 处镂空：Ozerlabs CAD DXF 的 TOLE 和 TOLE-PERCAGE 图层" },
+        { key: "laser", caption: "另一项目的激光切割钢板、940 × 770 mm", alt: "栏杆钢板 SP-01，940 × 770 mm，共 73 处镂空：Ozerlabs CAD DXF 的 TOLE 和 TOLE-PERCAGE 图层" },
       ],
     },
     types: {
@@ -134,7 +143,7 @@ export const site = {
   sectionLabels: { about: "工作方式", services: "服务", projects: "项目", pricing: "范围", contact: "联系" },
   sections: {
     services: { title: "助你业务增长的数字化方案", sub: "从落地页到点单系统：按你的需求打造，绝不从模板里裁出来。" },
-    projects: { title: "已交付、已上线、每天在用", sub: "不是演示：真实客户，真实用户。", statusLive: "已上线", statusDesign: "开发中", statusMaintenance: "维护中", view: "查看项目", noLink: "客户项目", filterLabel: "筛选项目", filterAll: "全部", filterIndustry: "工业", filterLocal: "本地商户", watch: "观看介绍" },
+    projects: { title: "已交付、已上线、每天在用", sub: "不是演示：真实客户，真实用户。", statusLive: "已上线", statusDesign: "开发中", statusMaintenance: "维护中", view: "查看项目", noLink: "客户项目", filterLabel: "筛选项目", filterAll: "全部", filterIndustry: "工业", filterLocal: "本地商户" },
     why: { title: "你直接和写代码的人对话", sub: "你和代码之间没有代理公司。四个步骤，你总是知道下一步是什么。" },
     pricing: { title: "你能得到什么，事先说清楚", sub: "每个项目都有自己的范围。沟通之后，你会收到一份固定价格的书面报价。" },
     blog: { title: "车间笔记", sub: "我在设计和交付真实产品中学到的东西。" },
@@ -184,7 +193,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新，Linux：Snap Store，与 Windows 界面相同。Android：Google Play。iPhone 和 iPad：在 Safari 中打开 app.ozerlabs.com，无需 App Store。Windows：Microsoft Store。Windows 和 Linux 共用电脑许可；手机另有许可。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 上的 BENDIQ 新界面（英文显示）：顶部为命令栏，左侧为 U 型材尺寸，中间为带尺寸的技术图纸，右侧为下料长度、重量以及 DXF、1:1、PDF 和打印按钮。", title: "BENDIQ", segments: ["industry"], desc: "折弯机折弯计算：从你自己的机床学到的展开长度和折弯扣除，带尺寸的 2D 图，按真实半径显示的 3D，带碰撞模拟的整台折弯机 4D，用于激光的 DXF，1:1 样板和 PDF。18 种语言（电脑版 27 种）。支持 Android、iPhone 和 iPad、Windows 和 Linux。", meta: ["2026"], path: "/bendiq" },
-    { tag: "行业软件 · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "面向金属制品的 3D 设计软件：栏杆、楼梯、门和大门、围栏、夹层平台和凉棚，附带下料清单、DXF 和生产文件包。", meta: ["2026"], path: "/cad" },
+    { tag: "行业软件 · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "面向金属制品的 3D 设计软件：栏杆、楼梯、门和大门、围栏、夹层平台和凉棚，附带下料清单、DXF 和生产文件包。", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "面向手工业者和小企业的电子发票：报价、预付款、尾款发票和红字发票，按 EN 16931 校验的 Factur-X 发票，为会计导出 FEC。", meta: ["2026"] },
     { tag: "客户网站 · WEB", title: "HD Auto", segments: ["local"], desc: "汽车修理厂的展示网站，介绍服务项目并支持预约。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "客户网站 · WEB", title: "Maison Fairouz", segments: ["local"], desc: "一家手工东方甜点店的三语展示网站，带作品图库和管理后台。", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
