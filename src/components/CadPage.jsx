@@ -58,6 +58,7 @@ function Points({ items }) {
 export default function CadPage() {
   const { lang, t } = useLanguage()
   const cl = contentLang(lang)
+  const guide = guideLink(lang)
   const p = cadPage[cl]
   const note = cl !== lang ? t.metaliq?.pageNote : ''
 
