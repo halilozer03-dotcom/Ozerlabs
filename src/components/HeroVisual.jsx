@@ -58,7 +58,7 @@ function Product({ to, name, src, width, height, copy, platforms }) {
           style={{ aspectRatio: `${width} / ${height}` }}
           loading="eager"
           fetchpriority="high"
-          decoding="async"
+          decoding="sync"
         />
       </span>
       <span className="device__caption">
