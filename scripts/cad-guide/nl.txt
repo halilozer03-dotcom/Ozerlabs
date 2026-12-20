@@ -4,7 +4,7 @@ g: Begin en scherm | Veelgestelde vragen | Balustrades en glas | Deuren, ramen e
 De app opent met een Google-account. U blijft aangemeld nadat u de browser sluit. In het menu {2} wisselt u van account of meldt u zich af. Bij niet-opgeslagen werk vraagt de app het eerst.
 De gratis versie bevat alleen de balkonbalustrade, waarvan u breedte en hoogte wijzigt. Voor de andere producten, opslaan en CAD-tekenen klikt u op {3} of neemt u een abonnement.
 Klik bovenaan op de productnaam. Kies onder {2} de {3}. Klikken ernaast of Esc sluit het menu.
-{1} brengt u naar het eerste maatvak. Typ bij een rechte plattegrond 2400 en druk op Enter. Alle maten zijn in mm: 2,4 meter typt u als 2400. In de gratis versie komt bij ongeldige invoer de vorige waarde terug. Controleer de maat na Enter.
+{1} brengt u naar het eerste maatvak. Typ bij een rechte plattegrond 2400 en druk op Enter. Alle maten zijn in mm: 2,4 meter typt u als 2400. In de gratis versie komt bij ongeldige invoer de vorige waarde terug. Controleer de maat na Enter. Esc annuleert de invoer zonder de waarde toe te passen.
 De statusknop bovenaan opent het tabblad {1}. Lees de meldingen en los ze op. De downloadknoppen staan op het tabblad {2}.
 Het tabblad {1} geeft lengtes en aantallen. Het tabblad {2} geeft de te kopen staven en de kosten. Voor het klantdocument klikt u op {3}.
 De taallijst bovenaan verandert het scherm en de documenten: PDF, CSV en DXF komen in de taal die dan gekozen is. Een aparte documenttaal is er niet.
@@ -13,15 +13,15 @@ Tik op de productnaam onder het model en kies uit de lijst. {2} staat bovenaan, 
 Onder de productnaam staan de status, {2} en {1}. Opslaan, openen en ongedaan maken zitten onder {3}.
 Op de computer zijn dit de tabbladen van het rechterpaneel. Met de pijltoetsen links en rechts gaat u van het ene naar het andere. Op de telefoon staan dezelfde delen onder elkaar na de maten: scrol omlaag.
 #project Opslaan, openen en ongedaan maken
-Klik op {1}. {2} (Ctrl+S) schrijft het werk naar een .cims.json-bestand, {3} (Ctrl+O) opent het weer. Opslaan en openen vragen een abonnement of de proefversie. Is bij het openen een waarde door de standaard vervangen, dan meldt de app dat. Controleer die velden.
-De lijst {1} blijft alleen in deze browser. {2} voegt een regel toe, {3} overschrijft het open werk. Voor een ander apparaat slaat u op naar een bestand.
-{1} haalt de regel weg na bevestiging. {2} wist alle maten van dit product. Sla eerst op naar een bestand.
+Klik op {1}. {2} (Ctrl+S) schrijft het werk naar een .cims.json-bestand, {3} (Ctrl+O) opent het weer. Opslaan en openen vragen een abonnement of de proefversie. Is bij het openen een waarde door de standaard vervangen, dan meldt de app dat. Controleer die velden. Bevat het bestand geen maten, dan verschijnt er een melding en blijft het geopende project ongewijzigd.
+De lijst {1} blijft alleen in deze browser. {2} voegt een regel toe, {3} overschrijft het open werk. Voor een ander apparaat slaat u op naar een bestand. Als een ander tabblad de browserkopie van hetzelfde project wijzigt of verwijdert, stopt het automatisch opslaan. Klik op {4} om deze versie op te slaan of op {5} om de browserkopie te openen.
+{1} haalt de regel weg na bevestiging. {2} wist alle maten van dit product. Sla eerst op naar een bestand. Als de laatst opgeslagen versie onleesbaar is, stopt het automatisch opslaan. Klik op {3}.
 {1} draait de laatste wijziging terug, {2} voert die weer uit. Een grijze pijl betekent dat er in die richting geen stap meer is.
 #settings Maten, model en kleur wijzigen
 Weinig gebruikte velden staan onder {1}. {3} opent alle modellen, {4} klapt de lijst dicht. Sommige velden verschijnen pas na de bijbehorende keuze.
 Klik op een afbeelding om die te vergroten, {1} past het model toe. Een model wijzigt meerdere maten: lees ze daarna opnieuw.
 Klik op {1}. Typ op de regel {2} de Engelse opdracht “width 2200” en klik op {3}. Ernaast staat welke waarde is toegepast. Plaatzetten en CAD-tekenen hebben eigen opdrachten.
-Kies eerst de profielsoort en de buitenmaat, dan {6}. Voorbeeld: koker 40×20, wand 2 mm. Controleer op het model hoe een rechthoekig profiel staat.
+Kies eerst de profielsoort en de buitenmaat, dan {6}. Voorbeeld: koker 40×20, wand 2 mm. Controleer op het model hoe een rechthoekig profiel staat. Kies bij aluminium en roestvast staal een profiel uit voorraad in de lijst. Controleer de nieuwe maat als het profiel aan de voorraadmaat is aangepast.
 Kies een kant-en-klare kleur of open {2}. {3} haalt het filter weg. Typ RAL 7016 of #383E42 in het codevak en klik op {4}. De schermkleur is niet gelijk aan de kleurenwaaier.
 Traptreden en het sandwichpaneel van de pergola hebben een eigen kleur. Deze velden bestaan alleen bij die producten.
 #view Het model draaien en tussen twee punten meten
@@ -35,7 +35,7 @@ Klik op een van de afbeeldingen onder {1}. {2} en {3} geven alle documenten. De 
 Vul de hoogte van afgewerkte vloer tot afgewerkte vloer in en de grootste toegestane optrede. Voorbeeld: 3432 mm en 156 mm geven 22 optreden. Een optrede is de verticale hoogte van één trede.
 Vul de aantrede en de vrije breedte tussen de twee trapbomen in. In het voorbeeld 280 en 1500 mm. De werkelijke optrede staat op de informatieregel.
 Kies bij het U-type de draairichting gezien bij het oplopen van de onderste trap. Met 11 optreden onder blijven er van de 22 nog 11 boven. De onderste trap is dan 10 treden × 280 = 2800 mm lang in plattegrond.
-Vul de bordesdiepte en de afstand tussen de trappen in. In het voorbeeld 1450 en 130 mm. Het balustradeprofiel kan de kleinste afstand veranderen.
+Vul de bordesdiepte en de afstand tussen de trappen in. In het voorbeeld 1450 en 130 mm. Het balustradeprofiel kan de kleinste afstand veranderen. Bij terugkeer naar de standaardtrap wordt de diepte begrensd tot 800–2500 mm. Controleer de nieuwe waarde in de melding.
 Is er boven een platform, vink dan {1} aan en vul diepte en breedte in. {4} is de open rand voor de deur. Controleer dat in het bovenaanzicht. Controleer bij standaardtrappen zonder bovenbordes die met de oude regel openen de regel voor de bovenste kopplaat.
 Vul de hoogte van de trapboomplaat, de tredendikte en het profiel van de dragende kolom in. Dit profiel verandert de staanders van de balustrade niet.
 Vul de balustradehoogte, het staanderprofiel, de grootste staanderafstand en de grootste spijlopening in.
@@ -46,7 +46,7 @@ Deze twee typen geven zaaglijst, hoeveelheden, werkplaatsdossier, offerte, DXF e
 Deze vier typen geven zaaglijst, hoeveelheden, DXF en STL. Werkplaatsdossier en offerte: NOG NIET BESCHIKBAAR.
 Deze zes typen geven alleen DXF en STL. Werkplaatsdossier, offerte, zaaglijst en hoeveelheden: NOG NIET BESCHIKBAAR. De booglengtes op het scherm zijn over de hartlijn gemeten, zonder buigtoeslag en eindsneden. Zaag hier geen materiaal op.
 {3} en {4} zijn alleen 3D-voorbeelden. Kiest u ze, dan gaan de werkplaatsdocumenten dicht. Voor documenten kiest u {2}.
-Deze velden verschijnen per type. Een veld op 0 rekent de app zelf uit. Lees na een wijziging de normmeldingen en de trapboomhoogte opnieuw.
+Deze velden verschijnen per type. Vul 0 in bij een veld met het label “0 automatisch”. De app berekent dan de waarde. Bij de andere velden staat op het label wat 0 betekent. Gebruik hele getallen voor aantallen. Waarden buiten het bereik worden geweigerd. Controleer het bereik in de waarschuwing. Lees na een wijziging de normmeldingen en de trapboomhoogte opnieuw.
 De tien typen dragen de tekst {2}: niet maken voordat verbindingen en sterkte zijn gecontroleerd. Een deel dat u in de regel {1} verbergt, komt niet in DXF en STL. De looptest bestaat niet voor deze typen.
 Hier worden randplaten en platen van de bordessen op voorraadplaten gelegd. Vul plaatmaat, marge en tussenruimte in en neem dan de DXF of {6}. Staat er controleconcept, stuur het dan niet naar de snijder.
 #posts Waar zijn de staanders van de balkonbalustrade?
@@ -64,8 +64,8 @@ Kies de sierspijl en het aantal sierdelen per m². In een oud project houdt {2} 
 Kies het sierdeel tussen twee spijlen, het aantal per vak en de fries onder de bovenregel apart. Komt er een melding over de opening, kies dan een ander sierdeel.
 Kant-en-klare modellen: schuine trap, S-krullen met fries, golvende spijlen, grote S-krul en vaasspijlen op een muur. Vul daarna uw eigen helling en muurmaten in.
 #missing Ontbreekt er een maat of onderdeel?
-Open het tabblad {1}. Lees eerst wat u moet oplossen, dan de ontbrekende gegevens. Een klik op een regel brengt u naar het veld. Zonder geldig model blijft de uitvoer dicht.
-Dit deel verschijnt alleen als er een wanddikte nodig is. Klik op een leverbare waarde, nog een klik haalt die weg. Een leeg veld gebruikt de grijze standaardwaarde. Staat er een vraagteken, vul de waarde dan zelf in.
+Open het tabblad {1}. Lees eerst wat u moet oplossen, dan de ontbrekende gegevens. Een klik op een regel brengt u naar het veld. Zonder geldig model blijft de uitvoer dicht. Ongeldige tekst van de vrije plattegrond of plaatschets blijft bij het openen bewaard. Corrigeer de gemelde tekst om productiedocumenten te krijgen.
+Dit deel verschijnt alleen als er een wanddikte nodig is. Klik op een leverbare waarde, nog een klik haalt die weg. Een leeg veld gebruikt de grijze standaardwaarde. Staat er een vraagteken, vul de waarde dan zelf in. Ontbreekt het profiel in de voorraadtabel, vul dan de wanddikte van uw leverancier in. Bekijk voor aluminium en roestvast staal de tabel via {3}. Kies op verzoek een voorraadprofiel uit de lijst.
 Te zagen delen en te kopen artikelen staan in aparte tabellen. Bouten, ankers en lassen staan niet in deze korte lijst maar in het werkplaatsdossier.
 {1} noemt glas, kant-en-klare producten en bevestigingen buiten de berekening. Lees ze in het pakket {3} van {2} en zet ze zelf in de offerte. Het programma houdt geen voorraad bij.
 Open en lees de lijst met geslaagde controles. In het venster {2} zegt de regel {3} wat erbuiten valt: sterkte, lassen en ankers. Laat het werk voor productie goedkeuren door een bevoegd persoon.
@@ -75,7 +75,7 @@ Typ bij {1} 32 in {2}. Het breedteveld wordt {3}. Vul daar de horizontale lengte
 Kijk van voren. Loopt het de verkeerde kant op, typ dan −32. De grens is ±45°. Bij 0 is de breedte weer tussen de buitenkanten van de staanders.
 Vul voor {1} 3000 als breedte en 1200 als laatste zijde in en kies de draairichting. Controleer de hoek van 90° van boven. L en U hebben geen hellingsveld.
 Vul voor {1} achter elkaar 2000, 4000 en 2000 in. De eerste en laatste waarde zijn de zijkanten. Alle maten zijn buitenmaten.
-Het eerste voorbeeld is vlak met twee bochten naar rechts. In het tweede komen twee schuine delen op een vlak bordes uit. Bij helling lopen de lengtes van hart tot hart. De loopzijde ligt rechts van de looprichting. Controleer in zijaanzicht hoe het bordes in de bocht op de treden aansluit.
+Het eerste voorbeeld is vlak met twee bochten naar rechts. In het tweede komen twee schuine delen op een vlak bordes uit. Bij helling lopen de lengtes van hart tot hart. De loopzijde ligt rechts van de looprichting. Controleer in zijaanzicht hoe het bordes in de bocht op de treden aansluit. Een vrije plattegrond heeft maximaal 30 zijden. Splits langere trajecten op in aparte projecten.
 R draait 90° naar rechts, L naar links. @32 is de helling en maakt geen hoek in plattegrond. De tekst begint en eindigt met een lengte. Elke lengte is 300 tot 20000 mm. Foute tekst wordt niet toegepast, de laatste geldige plattegrond blijft.
 Kies waar de staander vastzit. Ingestort gaat hij het beton in en verandert de zaaglengte. {6} verschijnt alleen bij lange balustrades met een modulenaad. Voor de stalen hoekstaander wordt de kleinste beschikbare vierkante koker gekozen die de verbinding afdekt.
 Kies het leuningprofiel. {2} verschijnt alleen bij rechthoekige profielen, {3} alleen bij verschillende dieptes. Controleer de binnenrand van boven.
@@ -96,9 +96,9 @@ Met de expertkeuze vult u zelf productcode, anker en gaten in. Neem de waarden u
 Lees in de uitvoer codes, maten en gaten. Gaten zijn gemeten vanaf de hoek linksonder van het glas. {3} geeft de lijst, {4} de snijtekening. Ontbreekt een diameter, houd de bestelling dan aan.
 #door Dubbele deur
 Kies {1} en laat de servicedeur staan bij {2}. Breedte en hoogte zijn aan de buitenkant van het kozijn, bijvoorbeeld 1800 × 2100 mm. De vrije doorgang is kleiner: klik op het kozijn om die te lezen.
-Kies het aantal vleugels en het deel van de loopdeur. De draairichting is gezien van buiten. Bij één vleugel bepaalt dezelfde lijst ook de scharnierzijde.
-Bij een kokerkozijn staan zichtmaat en diepte in de geavanceerde instellingen. Bij buis met lip komen deze maten van het profiel. Controleer het binnenframe van de vleugel apart.
-Kies de vulling. Bij half glas vult u de onderkant van het glas in. De hoogte van de open strook boven staat in de geavanceerde instellingen. Past het glas niet, lees dan de melding. Controleer de aangepaste onderkant van het glas en de vleugeldikte.
+Kies het aantal vleugels en het deel van de loopdeur. De draairichting is gezien van buiten. Bij één vleugel bepaalt dezelfde lijst ook de scharnierzijde. Blijft er in het vleugelkader geen vrije breedte over, dan wordt het model niet gemaakt. Controleer de vleugelbreedte.
+Bij een kokerkozijn staan zichtmaat en diepte in de geavanceerde instellingen. Bij buis met lip komen deze maten van het profiel. Controleer het binnenframe van de vleugel apart. Is er te weinig ruimte voor kozijnankers bij beslag of randen, controleer dan de kozijnmaten.
+Kies de vulling. Bij half glas vult u de onderkant van het glas in. De hoogte van de open strook boven staat in de geavanceerde instellingen. Is de vleugel te smal of is er onvoldoende hoogte, dan wordt er geen glas geplaatst. De melding vermeldt het vleugelnummer en de minimale breedte of het gebrek aan hoogte. Controleer de aangepaste onderkant van het glas en de vleugeldikte.
 Kies kruk, slot en hoogte. Beweeg de vleugel met {4} en {5}. Kijk van boven of niets raakt.
 #gate Tuinpoort en schuifpoort
 Kies bij {1} de tuinpoort of de schuifpoort. Meet de doorgang tussen de binnenkanten van de palen, bijvoorbeeld 3500 mm. De hoogte loopt van de grond tot de bovenkant van de vleugel, bijvoorbeeld 1700 mm.
@@ -109,7 +109,7 @@ Bij spijlen is de afstand van hart tot hart. Bij laserplaat kiest u patroon en g
 Kies {1}. Voorbeeld: 3200 × 2700 mm, 3 vakken met de deur, deur in het midden, vrije breedte 1000, hoogte 2100 mm. Vakken telt u van links naar rechts.
 Kies het frameprofiel. Zichtmaat en diepte vult u alleen bij koker zelf in.
 Bij {1} laat 0 de resthoogte boven de deur aan het glas. Vult u een waarde in, dan wordt de deurhoogte berekend. Om zelf de deur vast te leggen zet u weer 0.
-{1} verdeelt de vakken gelijk. Voor eigen breedtes kiest u {2}. Klopt de som niet, dan staat het verschil er: pas de breedtes aan.
+{1} verdeelt de vakken gelijk. Voor eigen breedtes kiest u {2}. Klopt de som niet, dan staat het verschil er: pas de breedtes aan. Wordt de vrije vakbreedte op nul afgerond, dan wordt het model niet gemaakt. Maak het vak breder.
 De pijlen schuiven een stijl, de som van de twee buurvakken blijft gelijk. Voeg {3} toe en vul de hoogte in. Verwijder of verplaats een regel die in de weg zit.
 Kies scharnierzijde en draairichting en open de deur als proef. Bij een kozijn breder dan 4000 mm zijn goed geplaatste tussenstijlen nodig voor de verdeling in transportmodules. Controleer de posities en meldingen.
 #window Raam en glaswand
@@ -128,7 +128,7 @@ Kies kolommen of schoren aan de muur. Sluit geen muur de achterrand af, geef dat
 Met {3} is de hartafstand maximaal 5 m. Die kan onder de streefwaarde van 3 m liggen. {4} voegt een kolom toe. Lees de afstand bij {5}. Controleer bij oude projecten het aantal kolommen opnieuw als u de indelingsregel wijzigt.
 Bij 3000 mm breedte geeft {2} vooraan 2 kolommen op 2600 mm. Met {3} worden het er 3 op 1300 mm. Met {4} komt de achterste rij erbij: automatisch 4 kolommen. Dit is geen sterkteberekening. Deze afstanden gelden voor de standaardprofielen in het voorbeeld.
 Vul de profielen van hoofdbalken en liggers in, de afstand van de liggers en soort en dikte van de vloer.
-Zet de balustrade voor en opzij apart aan en vul de hoogte in. Het tabblad {4} noemt onbeveiligde randen. Een kolom beveiligt geen rand. Kies bij een melding over het bevestigingsoog op een ronde staander een staander met een plat vlak.
+Zet de balustrade voor en opzij apart aan en vul de hoogte in. Het tabblad {4} noemt onbeveiligde randen. Een kolom beveiligt geen rand. Kies bij een melding over het bevestigingsoog op een ronde staander een staander met een plat vlak. Als de bevestigingen botsen, controleer dan de afstanden tussen staanders, lippen en liggers.
 #walk Trapdelen kiezen en looptest
 De regel {1} boven het model toont alleen bestaande delen. Klik op een naam voor de maten, klik nog eens om los te laten.
 Het vakje naast de naam verbergt het deel in 3D, in de zaaglijst en in de DXF. Hoeveelheden en dossier gelden altijd voor de hele trap. Ontbreken er regels, vink dan alles aan.
@@ -141,7 +141,7 @@ Voorbeeld: breedte 4000, diepte 3000, onder de balk 2500, helling 5°, oversteek
 Het aantal kolommen kan automatisch blijven. De profielen staan in de geavanceerde instellingen. {5} verschijnt alleen bij bedekkingen die dat nodig hebben.
 Kies paneel- of glasdikte. Zet de goot aan en kies de kant van de regenpijp. Lees bij polycarbonaat de meldingen over helling en plaatlengte.
 #roof Beweegbaar dak en zijafsluitingen
-Vul bij een kant-en-klaar systeem doorgangshoogte en aantal modules in. Is een module breder dan het product toelaat, dan komt er een melding. {3} verandert de overspanning van de lamellen.
+Vul bij een kant-en-klaar systeem doorgangshoogte en aantal modules in. Is een module breder dan het product toelaat, dan komt er een melding. {3} verandert de overspanning van de lamellen. Laten de liggers geen ruimte voor lamellen, dan wordt het model niet gemaakt. Controleer de modulematen.
 {1} en {2} tonen de eindstanden, {3} een hoek ertussen. Is de hoek vergrendeld, zet dan {4} op 0 %. Een doekdak toont {5} en {6}.
 Deze velden verschijnen vanaf 2 modules. Elke module kan een eigen afsluiting hebben. De velden achter bestaan alleen bij een vrijstaande pergola.
 Kies per zijde de afsluiting: rolluik, screen, hor of glas. {5} en {6} verdelen een brede opening volgens de productgrens.
@@ -157,13 +157,13 @@ Kies bij schuifglas speling, aantal panelen en opening. Controleer de panelen va
 Kies {1} en de vorm: T strook met lip, L één zetting, U twee zettingen dezelfde kant op, Z twee tegengestelde zettingen.
 Voorbeeld T: dikte 1, aantal 1, strook 150 × 20, lip 80 × 70 mm. Zonder straal geldt de gereedschapswaarde van de app. Vergelijk die met uw gereedschap.
 Voorbeeld U: zetlengte 200, flenzen 40, 60 en 40 mm. 90° is haaks. Controleer de richting op het 3D-deel. Flenzen zijn buitenmaten.
-Kies {1} en ga naar {2}. Klik met {3} de omtrek en sluit die op het eerste punt. {4} houdt lijnen horizontaal of verticaal. U kunt de richting aanwijzen en de lengte typen.
+Kies {1} en ga naar {2}. Klik met {3} de omtrek en sluit die op het eerste punt. {4} houdt lijnen horizontaal of verticaal. U kunt de richting aanwijzen en de lengte typen. Wordt de schets afgekeurd, lees dan de reden en verbeter de tekening.
 Wijs met {1} beide einden van de zetlijn op de randen aan. Klik op de lijn om hoek en richting te wijzigen. {5} verwijdert de gekozen zetting. Als de vlakken elkaar doorsnijden, kort dan een flens in of vergroot de hoek.
 In de tekst is PL de omtrek en B een zetting. {3} geeft maten, uitslag en zettabel. {4} geeft de snijomtrek van de uitslag.
 #cut De zaaglijst lezen
 Elke regel geeft code, onderdeel, profiel, zaaglengte en aantal. Daaronder staat de plaats. De code is dezelfde als op de onderdeeltekening in het werkplaatsdossier.
 De totale lengte staat in CSV en PDF: 800 mm × 3 stuks = 2400 mm. Hebt u trapdelen verborgen, dan staat het aantal als “zichtbaar / totaal”. Het aantal te kopen staven staat bij de hoeveelheden.
-Schuine einden en gaten staan onder de regel. “≠” wijst op een deel dat er gelijk uitziet maar andere gaten of een andere vorm heeft. Verwissel ze niet. Controleer bij verschillende eindsneden op welk vlak de korte rand ligt.
+Schuine einden en gaten staan onder de regel. “≠” wijst op een deel dat er gelijk uitziet maar andere gaten of een andere vorm heeft. Verwissel ze niet. Controleer bij verschillende eindsneden op welk vlak de korte rand ligt. Controleer bij meerdere hoeken per traponderdeelcode het aantal per hoek op de onderdeeltekening in het werkplaatsdossier. Toon alle onderdelen met die code voor de verdeling in de zaaglijst.
 Boven staan delen uit de werkplaats, onder de inkoop. In CSV en PDF staat dat in de kolom {3}.
 De opmerkingen leggen de meting uit: lange zijde bij schuine einden, breedte × lengte × dikte bij plaat. Lassen, bouten en ankers staan in {2}. Lees de werkelijke hoek van het schuine leuninguiteinde op de onderdeeltekening. Controleer de snede van opzij in detail A of B.
 Gratis is alleen PDF beschikbaar. Tijdens de proefperiode en met een abonnement staan er twee knoppen boven de lijst. {1} geeft de tabel, {2} een lijst in A3 liggend. Is een knop grijs, dan wordt er nog gerekend. Download opnieuw na een maatwijziging.
@@ -175,12 +175,12 @@ Klik bovenaan op {1} en vul klant en prijzen in. {2} staat onderaan het venster.
 Tik op de telefoon onder de productnaam op {2}. Tik in het geopende deel op {3}.
 Kies het product {1}. {2} bovenaan brengt u naar de downloadknop.
 #pack Werkplaatsdossier en pakketten
-{1} bovenaan opent dit deel. Vul eronder referentie, klant, bouwplaats en revisie in. Verandert een maat, wijzig dan ook de revisie.
+{1} bovenaan opent dit deel. Vul eronder referentie, klant, bouwplaats en revisie in. Verandert een maat, wijzig dan ook de revisie. De revisie bevat maximaal 8 tekens en de overige projectvelden elk 80.
 {2} bevat alles. {3} kiest de zaagpagina’s, {4} de boorpagina’s. Het productiedossier blijft een concept als een gatdiameter onbekend is of een eindsnede niet is gemodelleerd.
 {1} geeft de samenstellingen, {2} de montage op de bouw, {3} de inkooplijst. U kunt meer pakketten kiezen.
 Bij de onderdeelgroepen gaat ✓ in het bestand, ○ niet. {2} zet alles weer aan. Het bestand komt in de taal van de lijst {4}. Het getal op de downloadknop is het aantal pagina’s.
 #modules Transport en moduleplan
-In de uitvoer van stalen en aluminium balustrades. Lees maten en gewicht van de modules, verbindingen op de bouw, montagevolgorde en controles. Het modulegewicht houdt rekening met het volume van het leuningdeel.
+In de uitvoer van stalen en aluminium balustrades. Lees maten en gewicht van de modules, verbindingen op de bouw, montagevolgorde en controles. Het modulegewicht houdt rekening met het volume van het leuningdeel. Bij aluminium en roestvast staal telt de binnenhuls van de handregelverbinding mee in het modulegewicht als die aanwezig is.
 Vul grootste lengte, breedte, hoogte en gewicht van een module in. De lengte staat standaard op 3000 mm en telt hoekstukken mee.
 Vul binnenmaten van het voertuig en laadopening apart in. Een leeg voertuig wordt niet gecontroleerd.
 Vul bij dragen met de hand het aantal personen en de last per persoon in, bij kraan of heftruck het draagvermogen.
@@ -189,8 +189,8 @@ Voeg de doorgangen op de bouw op volgorde toe, met maten. Een lege route of een 
 {1} betekent niet geslaagd. Vul voor {2} de wanddiktes aan, voor {3} de route. {4} controleert of tekeningen en lijsten uit hetzelfde model komen.
 #export DXF-, STL- en laserbestanden
 DXF-bestanden zijn in mm. Een bovenaanzicht is er alleen voor trap, pergola, pui en raam. {3} geeft het model in 3D. Controleer een bekende maat in het programma dat het opent.
-Open {1} onder het patroonveld. Kies een DXF die u mag gebruiken, typ een code zoals CIMS-3040 en klik op {5}. Het patroon blijft in deze browser. Open lijnen worden overgeslagen. Bij een ongeldig getal wordt het hele patroon geweigerd.
-Het laserbestand bevat alleen de snijlijnen van de plaat. Elke positie is een eigen bestand met code en aantal in de naam. De proefversie geeft één DXF per dag, dus alleen de eerste positie komt binnen.
+Open {1} onder het patroonveld. Kies een DXF die u mag gebruiken, typ een code zoals CIMS-3040 en klik op {5}. Het patroon blijft in deze browser. Open lijnen worden overgeslagen. Bij een ongeldig getal wordt het hele patroon geweigerd. De inhoud bepaalt welk patroon het is. Een andere DXF met dezelfde code verandert het oude project niet. Het projectbestand bevat het gebruikte patroon.
+Het laserbestand bevat alleen de snijlijnen van de plaat. Elke positie is een eigen bestand met code en aantal in de naam. De proefversie geeft één DXF per dag, dus alleen de eerste positie komt binnen. Vergelijk bij gelijke codes de tekens na # in de bestandsnaam. Ontbreekt het patroon op dit apparaat, dan verschijnt een waarschuwing en blijft het document een concept. Importeer het DXF-patroon of kies een ander.
 #takeoff Hoeveelheden en zaagplan van de staven
 Lees op het tabblad {1} het nettogewicht, het te behandelen oppervlak en het aantal te kopen staven. De hoekstraal van kokers telt niet mee: het gewicht ligt ongeveer 3 % boven de catalogus. Als de eindsneden van een trapspijl niet evenwijdig zijn, telt de lange zijde voor het zaagplan.
 Vul bij {1} uw handelslengte en zaagsnede in. Bij een zaagsnede met positieve breedte is een staaf van 6000 mm te kort voor 3000 + 3000 mm.

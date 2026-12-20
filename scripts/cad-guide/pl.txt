@@ -4,7 +4,7 @@ g: Początek i ekran | Częste pytania | Balustrady i szkło | Drzwi, okna i ogr
 Aplikację otwiera się kontem Google. Sesja trwa także po zamknięciu przeglądarki. W menu {2} zmienisz konto lub się wylogujesz. Jeśli praca nie jest zapisana, aplikacja najpierw zapyta.
 Wersja darmowa zawiera tylko balustradę balkonową, w której zmieniasz szerokość i wysokość. Aby użyć innych produktów, zapisu i rysunku CAD, kliknij {3} albo wykup abonament.
 Kliknij nazwę produktu u góry. W grupie {2} wybierz {3}. Kliknięcie obok lub Esc zamyka menu.
-{1} prowadzi do pierwszego pola wymiaru. Przy rzucie prostym wpisz 2400 i naciśnij Enter. Wszystkie wymiary są w mm: 2,4 metra to 2400. W wersji bezpłatnej błędny wpis przywraca poprzednią wartość. Po naciśnięciu Enter sprawdź wymiar.
+{1} prowadzi do pierwszego pola wymiaru. Przy rzucie prostym wpisz 2400 i naciśnij Enter. Wszystkie wymiary są w mm: 2,4 metra to 2400. W wersji bezpłatnej błędny wpis przywraca poprzednią wartość. Po naciśnięciu Enter sprawdź wymiar. Esc anuluje wpis bez zastosowania wartości.
 Przycisk stanu u góry otwiera kartę {1}. Przeczytaj uwagi i popraw błędy. Przyciski pobierania są na karcie {2}.
 Karta {1} podaje długości i ilości. Karta {2} podaje sztangi do kupienia i koszt. Dokument dla klienta zrobisz przyciskiem {3}.
 Lista języków u góry zmienia ekran i dokumenty: PDF, CSV i DXF wychodzą w języku wybranym w tej chwili. Osobnego języka dokumentów nie ma.
@@ -13,15 +13,15 @@ Dotknij nazwy produktu pod modelem i wybierz z listy. {2} jest na samej górze, 
 Pod nazwą produktu są stan, {2} i {1}. Zapis, otwieranie i cofanie są w {3}.
 Na komputerze to karty prawego panelu. Strzałkami w lewo i w prawo przechodzisz między nimi. W telefonie te same części są jedna pod drugą pod wymiarami: przewiń w dół.
 #project Zapis, otwieranie i cofanie
-Kliknij {1}. {2} (Ctrl+S) zapisuje pracę w pliku .cims.json, {3} (Ctrl+O) otwiera ją ponownie. Zapis i otwieranie wymagają abonamentu lub wersji próbnej. Jeśli przy otwarciu wartość zastąpiono domyślną, aplikacja to napisze. Sprawdź te pola.
-Lista {1} jest tylko w tej przeglądarce. {2} dodaje nową pozycję, {3} nadpisuje otwartą pracę. Aby pracować na innym urządzeniu, zapisz do pliku.
-{1} usuwa pozycję po potwierdzeniu. {2} kasuje wszystkie wymiary tego produktu. Najpierw zapisz do pliku.
+Kliknij {1}. {2} (Ctrl+S) zapisuje pracę w pliku .cims.json, {3} (Ctrl+O) otwiera ją ponownie. Zapis i otwieranie wymagają abonamentu lub wersji próbnej. Jeśli przy otwarciu wartość zastąpiono domyślną, aplikacja to napisze. Sprawdź te pola. Jeśli plik nie zawiera wymiarów, pojawia się komunikat, a otwarty projekt pozostaje bez zmian.
+Lista {1} jest tylko w tej przeglądarce. {2} dodaje nową pozycję, {3} nadpisuje otwartą pracę. Aby pracować na innym urządzeniu, zapisz do pliku. Gdy inna karta zmieni lub usunie kopię tego samego projektu w przeglądarce, automatyczny zapis zostaje zatrzymany. Kliknij {4}, aby zapisać wersję z tej karty, lub {5}, aby otworzyć kopię z przeglądarki.
+{1} usuwa pozycję po potwierdzeniu. {2} kasuje wszystkie wymiary tego produktu. Najpierw zapisz do pliku. Jeśli nie można odczytać ostatniego zapisu, automatyczny zapis zostaje zatrzymany. Kliknij {3}.
 {1} cofa ostatnią zmianę, {2} ją przywraca. Szara strzałka oznacza, że w tę stronę nie ma już kroku.
 #settings Zmiana wymiarów, modelu i koloru
 Rzadko zmieniane pola są w {1}. {3} otwiera wszystkie modele, {4} zwija listę. Niektóre pola pojawiają się dopiero po odpowiednim wyborze.
 Kliknij obraz, aby go powiększyć, {1} wstawia model. Model zmienia kilka wymiarów naraz, przeczytaj je potem jeszcze raz.
 Kliknij {1}. W wierszu {2} wpisz angielskie polecenie „width 2200” i kliknij {3}. Obok zobaczysz przyjętą wartość. Gięcie blachy i rysunek CAD mają własne polecenia.
-Najpierw wybierz rodzaj profilu i wymiar zewnętrzny, potem {6}. Przykład: profil 40×20, ścianka 2 mm. Sprawdź na modelu, jak obrócony jest profil prostokątny.
+Najpierw wybierz rodzaj profilu i wymiar zewnętrzny, potem {6}. Przykład: profil 40×20, ścianka 2 mm. Sprawdź na modelu, jak obrócony jest profil prostokątny. Dla aluminium i stali nierdzewnej wybierz dostępny przekrój z listy. Po dostosowaniu profilu do dostępnego wymiaru sprawdź nowy wymiar.
 Wybierz gotowy kolor albo otwórz {2}. {3} wyłącza filtr. Wpisz RAL 7016 lub #383E42 w pole kodu i kliknij {4}. Kolor na ekranie nie jest identyczny ze wzornikiem.
 Stopnie schodów i płyta warstwowa pergoli mają własny kolor. Te pola są tylko przy tych produktach.
 #view Obracanie modelu i pomiar między dwoma punktami
@@ -35,7 +35,7 @@ Kliknij jeden z obrazów w {1}. {2} i {3} dają wszystkie dokumenty. Ograniczeni
 Wpisz wysokość od gotowej podłogi do gotowej podłogi i największą dozwoloną wysokość stopnia. Przykład: 3432 mm i 156 mm dają 22 wysokości. Wysokość stopnia to pionowe wzniesienie jednego stopnia.
 Wpisz głębokość stopnia i szerokość w świetle między policzkami. W przykładzie 280 i 1500 mm. Rzeczywistą wysokość stopnia odczytasz w wierszu informacji.
 W typie U wybierz kierunek patrząc przy wchodzeniu dolnym biegiem. Przy 11 wysokościach na dole z 22 zostaje 11 na górze. Dolny bieg ma wtedy 10 stopni × 280 = 2800 mm w rzucie.
-Wpisz głębokość spocznika i odstęp między biegami. W przykładzie 1450 i 130 mm. Profil balustrady może zmienić najmniejszy odstęp.
+Wpisz głębokość spocznika i odstęp między biegami. W przykładzie 1450 i 130 mm. Profil balustrady może zmienić najmniejszy odstęp. Po powrocie do schodów standardowych głębokość jest ograniczana do zakresu 800–2500 mm. Sprawdź nową wartość w komunikacie.
 Jeśli na górze jest podest, zaznacz {1} i wpisz głębokość i szerokość. {4} to otwarta krawędź przy drzwiach. Sprawdź ją w widoku z góry. W standardowych schodach bez górnego podestu otwartych według starej reguły sprawdź zasadę doboru górnej blachy czołowej.
 Wpisz wysokość blachy policzka, grubość stopnia i profil słupa nośnego. Ten profil nie zmienia słupków balustrady.
 Wpisz wysokość balustrady, profil słupków, największy rozstaw i największy prześwit między prętami.
@@ -46,7 +46,7 @@ Te dwa typy dają wykaz cięć, przedmiar, dokumentację warsztatową, ofertę, 
 Te cztery typy dają wykaz cięć, przedmiar, DXF i STL. Dokumentacja warsztatowa i oferta: JESZCZE NIEDOSTĘPNE.
 Te sześć typów daje tylko DXF i STL. Dokumentacja warsztatowa, oferta, wykaz cięć i przedmiar: JESZCZE NIEDOSTĘPNE. Długości łuków na ekranie są mierzone w osi, bez naddatku na gięcie i bez cięcia końców. Nie tnij według nich materiału.
 {3} i {4} to tylko podgląd 3D. Po ich wybraniu dokumenty warsztatowe są zamknięte. Aby je dostać, wybierz {2}.
-Pola zależą od typu. Pole z 0 aplikacja liczy sama. Po zmianie przeczytaj ponownie uwagi normowe i wysokość policzka.
+Pola zależą od typu. Wpisz 0 w polu oznaczonym „0 automatycznie”, a aplikacja obliczy wartość. W pozostałych polach etykieta wyjaśnia, co oznacza 0. Ilości podawaj w liczbach całkowitych. Wartości spoza zakresu są odrzucane. Sprawdź zakres podany w ostrzeżeniu. Po zmianie przeczytaj ponownie uwagi normowe i wysokość policzka.
 Dziesięć typów ma napis {2}: nie produkuj, dopóki nie sprawdzisz połączeń i nośności. Część ukryta w wierszu {1} nie trafia do DXF ani STL. Testu przejścia dla tych typów nie ma.
 Tu blachy brzegowe i płyty spoczników są układane na arkuszach z magazynu. Wpisz arkusz, margines i odstęp, potem pobierz DXF albo {6}. Jeśli widać napis szkic kontrolny, nie oddawaj do cięcia.
 #posts Gdzie są słupki balustrady balkonowej?
@@ -64,8 +64,8 @@ Wybierz ozdobny pręt i liczbę ozdób na m². W starym projekcie {2} zachowuje 
 Osobno wybierz ozdobę między prętami, liczbę w polu i fryz pod górnym ryglem. Gdy pojawi się uwaga o prześwicie, zmień ozdobę.
 Gotowe modele: pochyły bieg, woluty S z fryzem, pręty faliste, duża woluta S i pręty wazonowe na murku. Potem wpisz własne nachylenie i wymiary muru.
 #missing Czy brakuje wymiaru lub części?
-Otwórz kartę {1}. Najpierw przeczytaj błędy, potem brakujące dane. Kliknięcie wiersza prowadzi do pola. Bez poprawnego modelu wyniki są zamknięte.
-Ta część pojawia się tylko, gdy potrzebna jest grubość ścianki. Kliknij produkowaną wartość, drugie kliknięcie ją cofa. Puste pole bierze wartość standardową podaną na szaro. Jeśli jest tam znak zapytania, wpisz wartość.
+Otwórz kartę {1}. Najpierw przeczytaj błędy, potem brakujące dane. Kliknięcie wiersza prowadzi do pola. Bez poprawnego modelu wyniki są zamknięte. Po otwarciu pliku nieprawidłowy tekst rzutu dowolnego lub szkicu blachy zostaje zachowany. Popraw wskazany tekst, aby uzyskać dokumenty produkcyjne.
+Ta część pojawia się tylko, gdy potrzebna jest grubość ścianki. Kliknij produkowaną wartość, drugie kliknięcie ją cofa. Puste pole bierze wartość standardową podaną na szaro. Jeśli jest tam znak zapytania, wpisz wartość. Jeśli w tabeli brakuje przekroju, wpisz grubość ścianki podaną przez dostawcę. Dla aluminium i stali nierdzewnej sprawdź tabelę w {3}. Na żądanie wybierz dostępny przekrój z listy.
 Części do cięcia i rzeczy do kupienia są w osobnych tabelach. Śrub, kotew i spoin nie ma w tym krótkim wykazie, są w dokumentacji warsztatowej.
 {1} wymienia szkło, gotowe wyroby i łączniki poza obliczeniem. Odczytaj je w pakiecie {3} w {2} i sam dodaj do oferty. Program nie prowadzi magazynu.
 Otwórz i przeczytaj listę zaliczonych kontroli. W oknie {2} wiersz {3} mówi, czego się nie liczy: nośności, spoin i kotew. Przed produkcją daj projekt do zatwierdzenia osobie z uprawnieniami.
@@ -75,7 +75,7 @@ Przy {1} wpisz 32 w {2}. Pole szerokości zmieni się na {3}. Wpisz tam długoś
 Spójrz z przodu. Jeśli bieg wznosi się w złą stronę, wpisz −32. Granica to ±45°. Przy 0 szerokość znów jest między zewnętrznymi licami słupków.
 Dla {1} wpisz szerokość 3000 i ostatni bok 1200, potem kierunek. Sprawdź narożnik 90° z góry. Rzuty L i U nie mają pola nachylenia.
 Dla {1} wpisz kolejno 2000, 4000 i 2000. Pierwsza i ostatnia wartość to boki. Wszystkie wymiary są zewnętrzne.
-Pierwszy przykład jest poziomy z dwoma skrętami w prawo. W drugim dwa pochyłe biegi łączą się z poziomym spocznikiem. Przy nachyleniu długości liczy się od osi do osi. Strona przejścia jest po prawej w kierunku ruchu. Sprawdź z boku połączenie spocznika na zakręcie ze stopniami.
+Pierwszy przykład jest poziomy z dwoma skrętami w prawo. W drugim dwa pochyłe biegi łączą się z poziomym spocznikiem. Przy nachyleniu długości liczy się od osi do osi. Strona przejścia jest po prawej w kierunku ruchu. Sprawdź z boku połączenie spocznika na zakręcie ze stopniami. Rzut dowolny może mieć do 30 boków. Dłuższy przebieg podziel na osobne projekty.
 R skręca o 90° w prawo, L w lewo. @32 to nachylenie i nie tworzy narożnika w rzucie. Zapis zaczyna się i kończy długością. Każda długość ma od 300 do 20000 mm. Błędny zapis nie jest przyjmowany, zostaje ostatni poprawny rzut.
 Wybierz miejsce mocowania słupka. Wbetonowany wchodzi w beton i zmienia się jego długość cięcia. {6} pojawia się tylko w długiej balustradzie ze stykiem modułów. Na stalowy słupek narożny dobierany jest najmniejszy dostępny profil kwadratowy zamknięty zakrywający połączenie.
 Wybierz profil pochwytu. {2} pojawia się tylko dla profili prostokątnych, {3} tylko przy różnych głębokościach. Sprawdź wewnętrzną krawędź z góry.
@@ -96,9 +96,9 @@ W opcji dla eksperta sam wpisujesz kod, kotwę i otwory. Weź wartości z karty 
 W wynikach odczytaj kody, wymiary i otwory. Otwory wymiaruje się od lewego dolnego rogu szyby. {3} daje listę, {4} rysunek cięcia. Jeśli brakuje średnicy, wstrzymaj zamówienie.
 #door Drzwi dwuskrzydłowe
 Wybierz {1} i zostaw drzwi serwisowe w {2}. Szerokość i wysokość są po zewnętrznej stronie ościeżnicy, na przykład 1800 × 2100 mm. Przejście w świetle jest mniejsze, kliknij ościeżnicę, aby je odczytać.
-Wybierz liczbę skrzydeł i udział skrzydła czynnego. Kierunek otwierania patrzy się z zewnątrz. Przy jednym skrzydle ta sama lista ustala też stronę zawiasów.
-Dla ościeżnicy z profilu lico i głębokość są w ustawieniach zaawansowanych. Przy rurze z półką te wymiary daje profil. Ramę wewnętrzną skrzydła sprawdź osobno.
-Wybierz wypełnienie. Przy szkle w połowie wpisz poziom dolnej krawędzi szyby. Wysokość otwartego pasa u góry jest w ustawieniach zaawansowanych. Jeśli szkło się nie mieści, przeczytaj ostrzeżenie. Sprawdź skorygowany poziom dołu szkła i grubość skrzydła.
+Wybierz liczbę skrzydeł i udział skrzydła czynnego. Kierunek otwierania patrzy się z zewnątrz. Przy jednym skrzydle ta sama lista ustala też stronę zawiasów. Jeśli wewnątrz ramy skrzydła nie ma prześwitu, model nie powstanie. Sprawdź szerokość skrzydła.
+Dla ościeżnicy z profilu lico i głębokość są w ustawieniach zaawansowanych. Przy rurze z półką te wymiary daje profil. Ramę wewnętrzną skrzydła sprawdź osobno. Jeśli przy okuciach lub krawędziach brakuje miejsca na kotwy ościeżnicy, sprawdź wymiary ościeżnicy.
+Wybierz wypełnienie. Przy szkle w połowie wpisz poziom dolnej krawędzi szyby. Wysokość otwartego pasa u góry jest w ustawieniach zaawansowanych. Jeśli skrzydło jest za wąskie lub brakuje wysokości, szyba nie zostanie wstawiona. Komunikat podaje numer skrzydła oraz minimalną szerokość lub informację o zbyt małej wysokości. Sprawdź skorygowany poziom dołu szkła i grubość skrzydła.
 Wybierz klamkę, zamek i wysokość. Porusz skrzydłem przez {4} i {5}. Sprawdź z góry, czy nic się nie zderza.
 #gate Brama ogrodowa i przesuwna
 W {1} wybierz bramę ogrodową lub przesuwną. Przejazd mierz między wewnętrznymi licami słupów, na przykład 3500 mm. Wysokość jest od ziemi do góry skrzydła, na przykład 1700 mm.
@@ -109,7 +109,7 @@ Przy prętach odstęp jest od osi do osi. Przy blasze laserowej wybierz wzór i 
 Wybierz {1}. Przykład: 3200 × 2700 mm, 3 pola z drzwiami, drzwi pośrodku, światło 1000, wysokość 2100 mm. Pola liczy się od lewej do prawej.
 Wybierz profil ramy. Lico i głębokość wpisuje się ręcznie tylko przy profilu zamkniętym.
 W {1} wartość 0 zostawia szybie resztę wysokości nad drzwiami. Gdy wpiszesz wymiar, wysokość drzwi zostanie policzona. Aby samemu ustalić drzwi, wróć do 0.
-{1} dzieli pola równo. Własne szerokości ustawisz przez {2}. Jeśli suma się nie zgadza, widać różnicę, popraw szerokości.
+{1} dzieli pola równo. Własne szerokości ustawisz przez {2}. Jeśli suma się nie zgadza, widać różnicę, popraw szerokości. Jeśli szerokość pola w świetle po zaokrągleniu wynosi zero, model nie powstanie. Zwiększ szerokość pola.
 Strzałki przesuwają słupek, a suma dwóch sąsiednich pól zostaje bez zmian. Dodaj {3} i wpisz poziom. Usuń lub przesuń rygiel, który przeszkadza.
 Wybierz stronę zawiasów i kierunek, potem otwórz drzwi na próbę. Przy szerokości ramy ponad 4000 mm podział na moduły transportowe wymaga odpowiednio rozmieszczonych słupków pośrednich. Sprawdź ich położenie i ostrzeżenia.
 #window Okno i ścianka szklana
@@ -128,7 +128,7 @@ Wybierz słupy albo zastrzały do ściany. Jeśli tylnej krawędzi nie zamyka ś
 Przy {3} rozstaw osiowy wynosi najwyżej 5 m. Może spaść poniżej docelowych 3 m. {4} dodaje słup. Odczytaj rozstaw przy {5}. W starym projekcie po zmianie zasady rozmieszczenia sprawdź ponownie liczbę słupów.
 Przy szerokości 3000 mm {2} daje z przodu 2 słupy co 2600 mm. Przez {3} będą 3 co 1300 mm. Przy {4} dochodzi tylny rząd: automatycznie 4 słupy. To nie jest obliczenie nośności. Te rozstawy dotyczą domyślnych przekrojów z przykładu.
 Wpisz profile belek głównych i drugorzędnych, rozstaw belek drugorzędnych oraz rodzaj i grubość podłogi.
-Osobno włącz balustradę przednią i boczne i wpisz wysokość. Karta {4} wymienia krawędzie bez zabezpieczenia. Słup nie zabezpiecza krawędzi. Przy ostrzeżeniu o uchu na okrągłym słupku wybierz słupek o płaskiej ściance.
+Osobno włącz balustradę przednią i boczne i wpisz wysokość. Karta {4} wymienia krawędzie bez zabezpieczenia. Słup nie zabezpiecza krawędzi. Przy ostrzeżeniu o uchu na okrągłym słupku wybierz słupek o płaskiej ściance. W razie kolizji mocowań sprawdź rozstaw słupków, uszu balustrady i belek.
 #walk Wybór części schodów i test przejścia
 Wiersz {1} nad modelem pokazuje tylko istniejące części. Kliknij nazwę, aby zobaczyć wymiary, kliknij ponownie, aby ją puścić.
 Pole przy nazwie ukrywa część w 3D, w wykazie cięć i w DXF. Przedmiar i dokumentacja zawsze obejmują całe schody. Gdy brakuje wierszy, zaznacz wszystko.
@@ -141,7 +141,7 @@ Przykład: szerokość 4000, głębokość 3000, pod belką 2500, spadek 5°, wy
 Liczba słupów może być automatyczna. Profile są w ustawieniach zaawansowanych. {5} pojawia się tylko przy pokryciach, które tego wymagają.
 Wybierz grubość płyty lub szkła. Włącz rynnę i stronę rury spustowej. Przy poliwęglanie przeczytaj uwagi o spadku i długości płyty.
 #roof Ruchomy dach i zamknięcia boczne
-W gotowym systemie wpisz wysokość przejścia i liczbę modułów. Gdy moduł przekracza granicę produktu, pojawia się uwaga. {3} zmienia rozpiętość lamel.
+W gotowym systemie wpisz wysokość przejścia i liczbę modułów. Gdy moduł przekracza granicę produktu, pojawia się uwaga. {3} zmienia rozpiętość lamel. Jeśli między belkami brakuje miejsca na lamele, model nie powstanie. Sprawdź wymiary modułu.
 {1} i {2} pokazują położenia skrajne, {3} kąt pośredni. Jeśli kąt jest zablokowany, ustaw {4} na 0 %. Dach z tkaniny pokazuje {5} i {6}.
 Te pola są od 2 modułów. Każdy moduł może mieć własne zamknięcie. Pola tylne są tylko w pergoli wolnostojącej.
 Wybierz zamknięcie każdej strony: roleta, ekran, moskitiera lub szkło. {5} i {6} dzielą szeroki otwór według granicy produktu.
@@ -157,13 +157,13 @@ Przy szkle przesuwnym wybierz luz, liczbę paneli i otwieranie. Sprawdź panele 
 Wybierz {1} i kształt: T pasek z zakładką, L jedno gięcie, U dwa gięcia w tę samą stronę, Z dwa gięcia przeciwne.
 Przykład T: grubość 1, ilość 1, pasek 150 × 20, zakładka 80 × 70 mm. Bez promienia używana jest wartość odniesienia narzędzia. Porównaj ją ze swoim narzędziem.
 Przykład U: długość gięcia 200, ramiona 40, 60 i 40 mm. 90° to kąt prosty. Sprawdź kierunek na części 3D. Ramiona to wymiary zewnętrzne.
-Wybierz {1} i przejdź do {2}. Przez {3} wskaż obrys i zamknij go w pierwszym punkcie. {4} trzyma linie w poziomie lub pionie. Możesz wskazać kierunek i wpisać długość.
+Wybierz {1} i przejdź do {2}. Przez {3} wskaż obrys i zamknij go w pierwszym punkcie. {4} trzyma linie w poziomie lub pionie. Możesz wskazać kierunek i wpisać długość. Jeśli szkic zostanie odrzucony, przeczytaj przyczynę i popraw rysunek.
 Przez {1} wskaż oba końce gięcia na krawędziach. Kliknij linię, aby zmienić kąt i kierunek. {5} usuwa wybrane gięcie. Jeśli powierzchnie się przecinają, skróć ramię lub zwiększ kąt.
 W zapisie PL to obrys, a B gięcie. {3} daje wymiary, rozwinięcie i tabelę gięć. {4} daje obrys cięcia rozwinięcia.
 #cut Czytanie wykazu cięć
 Każdy wiersz podaje kod, część, profil, długość cięcia i ilość. Pod spodem jest miejsce. Kod jest taki sam jak na rysunku części w dokumentacji warsztatowej.
 Długość całkowita jest w CSV i PDF: 800 mm × 3 sztuki = 2400 mm. Gdy ukryto część schodów, ilość ma postać „widoczne / wszystkie”. Liczba sztang do kupienia jest w przedmiarze.
-Cięcia pod kątem i otwory są pod wierszem. „≠” oznacza część, która wygląda tak samo, ale ma inne otwory lub kształt. Nie myl ich. Przy różnych cięciach końców sprawdź, na której ściance jest krótka krawędź.
+Cięcia pod kątem i otwory są pod wierszem. „≠” oznacza część, która wygląda tak samo, ale ma inne otwory lub kształt. Nie myl ich. Przy różnych cięciach końców sprawdź, na której ściance jest krótka krawędź. Jeśli jeden kod części schodów obejmuje różne kąty, sprawdź liczbę sztuk dla każdego kąta na rysunku części w dokumentacji warsztatowej. Pokaż wszystkie części z tym kodem, aby zobaczyć podział na liście cięcia.
 U góry są części cięte w warsztacie, na dole zakupy. W CSV i PDF mówi o tym kolumna {3}.
 Uwagi wyjaśniają pomiar: dłuższy bok przy cięciu pod kątem, szerokość × długość × grubość przy blasze. Spoiny, śruby i kotwy są w {2}. Rzeczywisty kąt skośnego końca pochwytu odczytaj z rysunku części. Sprawdź cięcie z boku na szczególe A lub B.
 Bezpłatnie dostępny jest tylko PDF. W okresie próbnym i w abonamencie nad listą są dwa przyciski. {1} daje tabelę, {2} listę A3 poziomo. Szary przycisk oznacza, że trwa liczenie. Po zmianie wymiaru pobierz plik ponownie.
@@ -175,12 +175,12 @@ Kliknij {1} u góry i wpisz klienta oraz ceny. {2} jest na dole okna.
 W telefonie dotknij {2} pod nazwą produktu. W otwartej części dotknij {3}.
 Wybierz produkt {1}. {2} u góry prowadzi do przycisku pobierania.
 #pack Dokumentacja warsztatowa i pakiety
-{1} u góry otwiera tę część. Poniżej wpisz numer pracy, klienta, budowę i rewizję. Gdy zmienisz wymiar, zmień też rewizję.
+{1} u góry otwiera tę część. Poniżej wpisz numer pracy, klienta, budowę i rewizję. Gdy zmienisz wymiar, zmień też rewizję. Rewizja mieści do 8 znaków, a pozostałe pola projektu po 80.
 {2} zawiera wszystko. {3} wybiera strony cięcia, {4} strony wiercenia. Dokumentacja pozostaje robocza, gdy średnica otworu jest nieznana lub brakuje modelu cięcia końca.
 {1} daje zespoły, {2} montaż na budowie, {3} listę zakupów. Możesz wybrać kilka pakietów.
 W grupach części ✓ wchodzi do pliku, ○ nie. {2} włącza wszystkie. Plik wychodzi w języku z listy {4}. Liczba na przycisku pobierania to liczba stron.
 #modules Transport i plan modułów
-W wynikach balustrad stalowych i aluminiowych. Odczytaj wymiary i masę modułów, połączenia na budowie, kolejność montażu i kontrole. Masa modułu uwzględnia objętość elementu pochwytu.
+W wynikach balustrad stalowych i aluminiowych. Odczytaj wymiary i masę modułów, połączenia na budowie, kolejność montażu i kontrole. Masa modułu uwzględnia objętość elementu pochwytu. Dla aluminium i stali nierdzewnej masa modułu uwzględnia wewnętrzną tuleję na styku poręczy, jeśli ją zastosowano.
 Wpisz największą długość, szerokość, wysokość i masę modułu. Długość domyślna to 3000 mm i obejmuje zagięcia narożne.
 Osobno wpisz wewnętrzne wymiary pojazdu i otwór załadunkowy. Pusty pojazd nie jest sprawdzany.
 Przy noszeniu ręcznym wpisz liczbę osób i ciężar na osobę, przy dźwigu lub wózku udźwig.
@@ -189,8 +189,8 @@ Dodaj przejścia na budowie po kolei, z wymiarami. Pusta trasa lub brak wymiaru 
 {1} nie znaczy zaliczone. Dla {2} uzupełnij grubości ścianek, dla {3} trasę. {4} sprawdza, czy rysunki i listy pochodzą z tego samego modelu.
 #export Pliki DXF, STL i laserowe
 Pliki DXF są w mm. Rzut z góry jest tylko dla schodów, pergoli, witryny i okna. {3} daje model 3D. W programie, który go otwiera, sprawdź znany wymiar.
-Otwórz {1} pod polem wzoru. Wybierz DXF, do którego masz prawo, wpisz kod taki jak CIMS-3040 i kliknij {5}. Wzór zostaje w tej przeglądarce. Otwarte linie są pomijane. Błędna wartość liczbowa powoduje odrzucenie całego wzoru.
-Plik laserowy zawiera tylko linie cięcia blachy. Każda pozycja to osobny plik z kodem i ilością w nazwie. Wersja próbna pozwala na jeden DXF dziennie, dlatego pobierze się tylko pierwsza pozycja.
+Otwórz {1} pod polem wzoru. Wybierz DXF, do którego masz prawo, wpisz kod taki jak CIMS-3040 i kliknij {5}. Wzór zostaje w tej przeglądarce. Otwarte linie są pomijane. Błędna wartość liczbowa powoduje odrzucenie całego wzoru. Program rozpoznaje wzór po zawartości. Dodanie innego DXF z tym samym kodem nie zmienia wcześniejszego projektu. Plik projektu zawiera użyty wzór.
+Plik laserowy zawiera tylko linie cięcia blachy. Każda pozycja to osobny plik z kodem i ilością w nazwie. Wersja próbna pozwala na jeden DXF dziennie, dlatego pobierze się tylko pierwsza pozycja. Wzory o tym samym kodzie rozróżnisz po znakach za # w nazwie pliku. Jeśli na urządzeniu brakuje wzoru, pojawia się ostrzeżenie, a dokument pozostaje w wersji roboczej. Zaimportuj wzór DXF lub wybierz inny.
 #takeoff Przedmiar i plan cięcia sztang
 Na karcie {1} odczytaj masę netto, powierzchnię do pokrycia i liczbę sztang do kupienia. Promień naroży profili nie jest liczony, masa jest o około 3 % większa niż w katalogu. Gdy cięcia końców pręta schodowego nie są równoległe, plan rozkroju uwzględnia dłuższy bok.
 W {1} wpisz swoją długość sztangi i rzaz piły. Przy dodatnim rzazie pręt 6000 mm nie wystarczy na 3000 + 3000 mm.

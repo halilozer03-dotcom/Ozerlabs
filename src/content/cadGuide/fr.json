@@ -35,7 +35,7 @@
      "Saisir les cotes",
      "Largeur (faces extérieures des montants)"
     ],
-    "« Saisir les cotes » mène à la première case de cote. Pour un plan droit, tapez 2400 puis Entrée. Toutes les cotes sont en mm : 2,4 mètres s’écrivent 2400. En version gratuite, une saisie incorrecte rétablit la valeur précédente. Vérifiez la cote après Entrée."
+    "« Saisir les cotes » mène à la première case de cote. Pour un plan droit, tapez 2400 puis Entrée. Toutes les cotes sont en mm : 2,4 mètres s’écrivent 2400. En version gratuite, une saisie incorrecte rétablit la valeur précédente. Vérifiez la cote après Entrée. Échap annule la saisie sans appliquer la valeur."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Enregistrer",
      "Ouvrir"
     ],
-    "Cliquez sur « Autres outils ». « Enregistrer » (Ctrl+S) écrit le travail dans un fichier .cims.json, « Ouvrir » (Ctrl+O) le rouvre. Enregistrer et ouvrir demandent un abonnement ou l’essai. Si une valeur a été remplacée à l’ouverture, l’application le signale. Vérifiez ces champs."
+    "Cliquez sur « Autres outils ». « Enregistrer » (Ctrl+S) écrit le travail dans un fichier .cims.json, « Ouvrir » (Ctrl+O) le rouvre. Enregistrer et ouvrir demandent un abonnement ou l’essai. Si une valeur a été remplacée à l’ouverture, l’application le signale. Vérifiez ces champs. Si le fichier ne contient aucune cote, un message le signale et le projet en cours reste inchangé."
    ],
    [
     [
      "Projets",
      "Enregistrer ce travail dans la liste",
-     "Mettre à jour dans la liste"
+     "Mettre à jour dans la liste",
+     "Enregistrer cette version",
+     "Ouvrir la copie du navigateur"
     ],
-    "La liste « Projets » reste dans ce navigateur. « Enregistrer ce travail dans la liste » ajoute une ligne, « Mettre à jour dans la liste » écrase le travail ouvert. Pour continuer sur un autre appareil, enregistrez dans un fichier."
+    "La liste « Projets » reste dans ce navigateur. « Enregistrer ce travail dans la liste » ajoute une ligne, « Mettre à jour dans la liste » écrase le travail ouvert. Pour continuer sur un autre appareil, enregistrez dans un fichier. Si l’autre onglet modifie ou supprime la copie du même projet, l’enregistrement automatique est suspendu. Cliquez sur « Enregistrer cette version » pour garder la version de cet onglet ou sur « Ouvrir la copie du navigateur » pour reprendre celle du navigateur."
    ],
    [
     [
      "Retirer de la liste",
-     "Valeurs par défaut"
+     "Valeurs par défaut",
+     "Réessayer"
     ],
-    "« Retirer de la liste » supprime la ligne après confirmation. « Valeurs par défaut » efface toutes les cotes de ce produit. Enregistrez d’abord dans un fichier."
+    "« Retirer de la liste » supprime la ligne après confirmation. « Valeurs par défaut » efface toutes les cotes de ce produit. Enregistrez d’abord dans un fichier. Si la dernière sauvegarde est illisible, l’enregistrement automatique est suspendu. Cliquez sur « Réessayer »."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Profilé",
      "Épaisseur (mm)"
     ],
-    "Choisissez d’abord la famille et la dimension extérieure, puis « Épaisseur (mm) ». Exemple : tube 40×20, épaisseur 2 mm. Contrôlez sur le modèle le sens d’un profil rectangulaire."
+    "Choisissez d’abord la famille et la dimension extérieure, puis « Épaisseur (mm) ». Exemple : tube 40×20, épaisseur 2 mm. Contrôlez sur le modèle le sens d’un profil rectangulaire. Pour l’aluminium ou l’inox, choisissez une section en stock dans la liste. Si le profil est ajusté aux dimensions en stock, vérifiez la nouvelle cote."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Profondeur du palier",
      "Jour entre volées"
     ],
-    "Saisissez la profondeur du palier et le jour entre les volées. L’exemple prend 1450 et 130 mm. Le profil du garde-corps peut changer le jour minimal."
+    "Saisissez la profondeur du palier et le jour entre les volées. L’exemple prend 1450 et 130 mm. Le profil du garde-corps peut changer le jour minimal. Au retour à l’escalier standard, la profondeur est ramenée dans la plage de 800 à 2500 mm. Vérifiez la nouvelle cote indiquée."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Rotation (°)",
      "Ligne de foulée depuis le bord intérieur (0 auto)"
     ],
-    "Ces champs apparaissent selon le type. L’application calcule un champ laissé à 0. Après une modification, relisez les alertes de norme et la hauteur du limon."
+    "Ces champs apparaissent selon le type. Dans un champ marqué « 0 auto », saisissez 0 : l’application calcule la valeur. Pour les autres champs, le libellé indique ce que signifie 0. Entrez des nombres entiers pour les quantités. Une valeur hors limites est refusée. Vérifiez la plage indiquée dans l’avertissement. Après une modification, relisez les alertes de norme et la hauteur du limon."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Problèmes à corriger",
      "Informations manquantes"
     ],
-    "Ouvrez l’onglet « Contrôle ». Lisez d’abord les points à corriger, puis les informations manquantes. Un clic sur une ligne mène au champ. Sans modèle valide, les documents restent fermés."
+    "Ouvrez l’onglet « Contrôle ». Lisez d’abord les points à corriger, puis les informations manquantes. Un clic sur une ligne mène au champ. Sans modèle valide, les documents restent fermés. À l’ouverture, le texte non valide du plan libre ou du croquis de tôle est conservé. Corrigez le texte signalé pour obtenir les documents de fabrication."
    ],
    [
     [
      "Épaisseurs de paroi",
-     "Épaisseurs fabriquées (EN 10219) :"
+     "Épaisseurs fabriquées (EN 10219) :",
+     "Sources"
     ],
-    "Cette section n’apparaît que si une épaisseur est nécessaire. Cliquez sur une valeur fabriquée, un second clic l’enlève. Un champ vide prend la valeur standard affichée en gris. S’il montre un point d’interrogation, saisissez la valeur."
+    "Cette section n’apparaît que si une épaisseur est nécessaire. Cliquez sur une valeur fabriquée, un second clic l’enlève. Un champ vide prend la valeur standard affichée en gris. S’il montre un point d’interrogation, saisissez la valeur. Pour une section hors catalogue, saisissez l’épaisseur indiquée par le fournisseur. Pour l’aluminium et l’inox, consultez le tableau via « Sources ». Si une section en stock est demandée, choisissez-la dans la liste."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Plan libre",
      "Plan (mm, R/L virage, @angle pente)"
     ],
-    "Le premier exemple est un plan horizontal avec deux angles à droite. Dans le second, deux volées rampantes rejoignent un palier. En plan rampant, les longueurs vont d’axe à axe. Le côté de passage est à droite du sens de marche. Vérifiez de côté la jonction du palier tournant avec les marches."
+    "Le premier exemple est un plan horizontal avec deux angles à droite. Dans le second, deux volées rampantes rejoignent un palier. En plan rampant, les longueurs vont d’axe à axe. Le côté de passage est à droite du sens de marche. Vérifiez de côté la jonction du palier tournant avec les marches. Le plan libre accepte 30 côtés au maximum. Au-delà, répartissez le tracé sur plusieurs projets."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Répartition des vantaux (service / semi-fixe)",
      "Sens d'ouverture (vu de l'extérieur)"
     ],
-    "Choisissez le nombre de vantaux et la part du vantail principal. Le sens d’ouverture se lit de l’extérieur. Avec un seul vantail, la même liste donne aussi le côté des paumelles."
+    "Choisissez le nombre de vantaux et la part du vantail principal. Le sens d’ouverture se lit de l’extérieur. Avec un seul vantail, la même liste donne aussi le côté des paumelles. Si le cadre du vantail ne laisse aucune largeur intérieure, le modèle n’est pas généré. Vérifiez la largeur du vantail."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Épaisseur du vantail",
      "Section cadre intérieur du vantail (carré)"
     ],
-    "Pour un dormant en tube, la face vue et la profondeur sont dans les réglages détaillés. Avec un tube à ailette, ces cotes viennent du profil. Contrôlez à part le cadre intérieur du vantail."
+    "Pour un dormant en tube, la face vue et la profondeur sont dans les réglages détaillés. Avec un tube à ailette, ces cotes viennent du profil. Contrôlez à part le cadre intérieur du vantail. Si les ancrages du dormant manquent de place près de la quincaillerie ou des bords, vérifiez les cotes du dormant."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Type de verre",
      "Hauteur de la bande haute ajourée"
     ],
-    "Choisissez le remplissage. En demi-vitrage, saisissez le niveau bas du verre. La hauteur de la bande ouverte en haut est dans les réglages détaillés. Si le vitrage ne passe pas, lisez l’alerte. Vérifiez la hauteur d’allège et l’épaisseur du vantail après correction."
+    "Choisissez le remplissage. En demi-vitrage, saisissez le niveau bas du verre. La hauteur de la bande ouverte en haut est dans les réglages détaillés. Si le vantail est trop étroit ou la hauteur insuffisante, il reste sans vitrage. L’alerte indique le numéro du vantail et la largeur minimale ou le manque de hauteur. Vérifiez la hauteur d’allège et l’épaisseur du vantail après correction."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Ajouter une travée",
      "Retirer une travée"
     ],
-    "« Automatique » répartit les travées à égalité. Pour vos propres largeurs, choisissez « Manuel ». Si le total ne convient pas, l’écart s’affiche : corrigez les largeurs."
+    "« Automatique » répartit les travées à égalité. Pour vos propres largeurs, choisissez « Manuel ». Si le total ne convient pas, l’écart s’affiche : corrigez les largeurs. Si la largeur nette de la travée s’arrondit à zéro, le modèle n’est pas généré. Augmentez la largeur de la travée."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Hauteur du garde-corps",
      "Contrôle"
     ],
-    "Activez séparément les garde-corps avant et latéraux et saisissez la hauteur. L’onglet « Contrôle » cite les bords non protégés. Un poteau ne protège pas un bord. Si une alerte concerne la patte d’un poteau rond, choisissez un poteau à face plane."
+    "Activez séparément les garde-corps avant et latéraux et saisissez la hauteur. L’onglet « Contrôle » cite les bords non protégés. Un poteau ne protège pas un bord. Si une alerte concerne la patte d’un poteau rond, choisissez un poteau à face plane. En cas de conflit de fixations, vérifiez les entraxes des poteaux, des pattes et des poutres."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Sens d'ouverture des lames",
      "Écart au mur (habillage composite, 0 = aucun)"
     ],
-    "Pour un système du commerce, saisissez la hauteur de passage et le nombre de modules. Une alerte apparaît si un module dépasse la limite du produit. « Sens des lames » change la portée des lames."
+    "Pour un système du commerce, saisissez la hauteur de passage et le nombre de modules. Une alerte apparaît si un module dépasse la limite du produit. « Sens des lames » change la portée des lames. Si les poutres ne laissent aucune place aux lames, le modèle n’est pas généré. Vérifiez les cotes du module."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Ortho"
     ],
-    "Choisissez « Dessin libre (2D) » et passez en « Dessin 2D ». Avec « PL », cliquez le contour et fermez-le au premier point. « Ortho » garde les lignes horizontales ou verticales. Vous pouvez indiquer la direction et taper la longueur."
+    "Choisissez « Dessin libre (2D) » et passez en « Dessin 2D ». Avec « PL », cliquez le contour et fermez-le au premier point. « Ortho » garde les lignes horizontales ou verticales. Vous pouvez indiquer la direction et taper la longueur. Si le tracé est refusé, lisez le motif indiqué et corrigez le tracé."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Coupes d'extrémité (début / fin)",
      "Perçages"
     ],
-    "Les coupes d’angle et les trous sont sous la ligne. « ≠ » signale une pièce d’aspect identique mais avec d’autres trous ou une autre forme. Ne les mélangez pas. En coupe mixte, vérifiez sur quelle face se trouve le petit côté."
+    "Les coupes d’angle et les trous sont sous la ligne. « ≠ » signale une pièce d’aspect identique mais avec d’autres trous ou une autre forme. Ne les mélangez pas. En coupe mixte, vérifiez sur quelle face se trouve le petit côté. Pour un repère d’escalier avec plusieurs angles, vérifiez la quantité par angle sur le dessin de pièce du dossier de fabrication. Affichez toutes les pièces du repère pour voir la répartition sur la liste de débit."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Chantier",
      "Révision"
     ],
-    "« Dossier de fabrication » en haut ouvre la section. Saisissez dessous la référence, le client, le chantier et la révision. Si une cote change, changez aussi la révision."
+    "« Dossier de fabrication » en haut ouvre la section. Saisissez dessous la référence, le client, le chantier et la révision. Si une cote change, changez aussi la révision. La révision accepte 8 caractères et les autres champs du projet 80 caractères chacun."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Ordre de montage",
      "Contrôles"
     ],
-    "Dans les sorties des garde-corps acier et aluminium. Lisez la taille et le poids des modules, les jonctions sur chantier, l’ordre de montage et les contrôles. Le poids du module tient compte du volume de la pièce de main courante."
+    "Dans les sorties des garde-corps acier et aluminium. Lisez la taille et le poids des modules, les jonctions sur chantier, l’ordre de montage et les contrôles. Le poids du module tient compte du volume de la pièce de main courante. Pour l’aluminium et l’inox, le poids du module inclut le manchon intérieur de jonction de la main courante, s’il y en a un."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Ajouter",
      "Retirer"
     ],
-    "Ouvrez « Ajouter un motif depuis un DXF (votre fichier) » sous le champ du motif. Choisissez un DXF que vous avez le droit d’utiliser, tapez un code comme CIMS-3040 et cliquez sur « Ajouter ». Le motif reste dans ce navigateur. Les lignes ouvertes ne sont pas reprises. Une valeur numérique incorrecte fait rejeter tout le motif."
+    "Ouvrez « Ajouter un motif depuis un DXF (votre fichier) » sous le champ du motif. Choisissez un DXF que vous avez le droit d’utiliser, tapez un code comme CIMS-3040 et cliquez sur « Ajouter ». Le motif reste dans ce navigateur. Les lignes ouvertes ne sont pas reprises. Une valeur numérique incorrecte fait rejeter tout le motif. Le motif est reconnu par son contenu. Ajouter un autre DXF sous le même code ne modifie pas l’ancien projet. Le fichier du projet emporte le motif utilisé."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… repères, un fichier chacun",
      "Télécharger DXF (tôles de fermeture)"
     ],
-    "Le fichier laser ne contient que les contours de la tôle. Chaque repère est un fichier, avec repère et quantité dans le nom. L’essai autorise un DXF par jour : seul le premier repère est téléchargé."
+    "Le fichier laser ne contient que les contours de la tôle. Chaque repère est un fichier, avec repère et quantité dans le nom. L’essai autorise un DXF par jour : seul le premier repère est téléchargé. Pour distinguer les motifs de même code, comparez les caractères après # dans le nom du fichier. Si le motif manque sur cet appareil, une alerte apparaît et le document reste à l’état de brouillon. Importez le motif DXF ou choisissez-en un autre."
    ]
   ]
  },

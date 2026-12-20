@@ -4,7 +4,7 @@ g: Primii pași și ecranul | Întrebări frecvente | Balustrade și sticlă | U
 Aplicația se deschide cu un cont Google. Rămâneți conectat și după ce închideți browserul. Din meniul {2} schimbați contul sau vă deconectați. Dacă aveți lucru nesalvat, aplicația întreabă mai întâi.
 Versiunea gratuită cuprinde doar balustrada de balcon, la care modificați lățimea și înălțimea. Pentru celelalte produse, salvare și desen CAD, apăsați {3} sau faceți un abonament.
 Apăsați numele produsului de sus. În grupul {2} alegeți {3}. Un clic în afara meniului sau tasta Esc îl închide.
-{1} vă duce la prima casetă de cotă. La planul drept scrieți 2400 și apăsați Enter. Toate cotele sunt în mm: 2,4 metri se scriu 2400. În versiunea gratuită, o valoare greșită revine la cea anterioară. Verificați cota după Enter.
+{1} vă duce la prima casetă de cotă. La planul drept scrieți 2400 și apăsați Enter. Toate cotele sunt în mm: 2,4 metri se scriu 2400. În versiunea gratuită, o valoare greșită revine la cea anterioară. Verificați cota după Enter. Esc anulează introducerea fără a aplica valoarea.
 Butonul de stare de sus deschide fila {1}. Citiți avertismentele și corectați-le. Butoanele de descărcare sunt în fila {2}.
 Fila {1} arată lungimea și numărul pieselor. Fila {2} arată barele de cumpărat și costul. Pentru documentul clientului apăsați {3}.
 Lista de limbi de sus schimbă și ecranul, și documentele: PDF, CSV și DXF ies în limba aleasă în acel moment. Nu există o limbă separată pentru documente.
@@ -13,15 +13,15 @@ Atingeți numele produsului de sub model și alegeți din listă. {2} este sus d
 Sub numele produsului găsiți starea și butoanele {2} și {1}. Salvarea, deschiderea și anularea sunt în {3}.
 Pe calculator acestea sunt filele panoului din dreapta. În rândul de file folosiți săgețile stânga și dreapta. Pe telefon aceleași secțiuni vin una sub alta, sub cote, deci derulați în jos.
 #project Salvare, deschidere și anulare
-Apăsați {1}. {2} (Ctrl+S) scrie lucrarea într-un fișier .cims.json, {3} (Ctrl+O) îl deschide din nou. Salvarea și deschiderea cer abonament sau perioada de probă. Dacă la deschidere o valoare a fost înlocuită cu cea implicită, aplicația vă spune. Verificați acele câmpuri.
-Lista {1} rămâne doar în acest browser. {2} adaugă un rând nou, {3} scrie peste lucrarea deschisă. Ca să continuați pe alt dispozitiv, salvați în fișier.
-{1} șterge înregistrarea după confirmare. {2} șterge toate cotele acestui produs. Salvați mai întâi în fișier.
+Apăsați {1}. {2} (Ctrl+S) scrie lucrarea într-un fișier .cims.json, {3} (Ctrl+O) îl deschide din nou. Salvarea și deschiderea cer abonament sau perioada de probă. Dacă la deschidere o valoare a fost înlocuită cu cea implicită, aplicația vă spune. Verificați acele câmpuri. Dacă fișierul nu conține dimensiuni, apare un mesaj și proiectul deschis rămâne neschimbat.
+Lista {1} rămâne doar în acest browser. {2} adaugă un rând nou, {3} scrie peste lucrarea deschisă. Ca să continuați pe alt dispozitiv, salvați în fișier. Dacă în altă filă se modifică sau se șterge copia aceluiași proiect din browser, salvarea automată se oprește. Apăsați {4} pentru a salva versiunea din această filă sau {5} pentru a deschide copia din browser.
+{1} șterge înregistrarea după confirmare. {2} șterge toate cotele acestui produs. Salvați mai întâi în fișier. Dacă ultima salvare nu poate fi citită, salvarea automată se oprește. Apăsați {3}.
 {1} anulează ultima modificare, {2} o aplică din nou. O săgeată ștearsă arată că nu mai există pași în acea direcție.
 #settings Schimbarea cotelor, a modelului și a culorii
 Câmpurile modificate rar sunt în {1}. {3} deschide lista completă de modele, {4} o închide. Unele câmpuri apar numai după o anumită alegere.
 Apăsați o imagine ca să o măriți, {1} aplică modelul. Un model schimbă mai multe cote deodată, așa că recitiți-le după aceea.
 Apăsați {1}. Pe rândul {2} scrieți comanda în engleză „width 2200” și apăsați {3}. Alături apare valoarea aplicată. Îndoirea tablei și desenul CAD au comenzi proprii.
-Alegeți întâi familia de profile și cota exterioară, apoi {6}. Exemplu: țeavă 40×20, perete de 2 mm. Verificați în model cum este orientat un profil dreptunghiular.
+Alegeți întâi familia de profile și cota exterioară, apoi {6}. Exemplu: țeavă 40×20, perete de 2 mm. Verificați în model cum este orientat un profil dreptunghiular. Pentru aluminiu și inox alegeți din listă o secțiune din stoc. Dacă profilul a fost ajustat la dimensiunea din stoc, verificați noua dimensiune.
 Alegeți o culoare gata pregătită sau deschideți {2}. {3} scoate filtrul. Scrieți RAL 7016 sau #383E42 în caseta de cod și apăsați {4}. Culoarea de pe ecran nu este identică cu paletarul fizic.
 Treptele scării și panoul sandviș al pergolei au culoarea lor, separată de structură. Aceste câmpuri apar numai la produsele respective.
 #view Rotirea modelului și măsurarea între două puncte
@@ -35,7 +35,7 @@ Apăsați una dintre imaginile din {1}. {2} și {3} dau toate documentele. Limit
 Introduceți înălțimea de la pardoseala finită la pardoseala finită și cea mai mare contratreaptă admisă. Exemplu: 3432 mm și 156 mm dau 22 de contratrepte. Contratreapta este înălțimea pe verticală a unei trepte.
 Introduceți adâncimea orizontală a treptei și lățimea liberă dintre cele două vange. În exemplu 280 și 1500 mm. Contratreapta reală o citiți pe rândul de informații.
 La tipul U alegeți sensul de întoarcere privind urcarea pe rampa de jos. Cu 11 contratrepte jos, din 22 rămân 11 sus. Rampa de jos are atunci 10 trepte × 280 = 2800 mm în plan.
-Introduceți adâncimea podestului și golul dintre cele două rampe. În exemplu 1450 și 130 mm. Profilul balustradei poate schimba golul minim admis.
+Introduceți adâncimea podestului și golul dintre cele două rampe. În exemplu 1450 și 130 mm. Profilul balustradei poate schimba golul minim admis. La revenirea la scara standard, adâncimea este limitată la 800–2500 mm. Verificați noua valoare din mesaj.
 Dacă sus există o platformă, bifați {1} și introduceți adâncimea și lățimea ei. {4} este latura deschisă, unde se află ușa. Verificați în vederea de sus că este îndreptată spre ușă. La scările standard fără podest superior deschise cu regula veche, verificați regula plăcii frontale superioare.
 Introduceți înălțimea tablei vangei, grosimea treptei și secțiunea stâlpului portant. Profilul stâlpului nu schimbă montanții balustradei.
 Introduceți înălțimea balustradei, profilul montantului, distanța maximă dintre montanți și golul maxim dintre bare.
@@ -46,7 +46,7 @@ Aceste două tipuri dau lista de debitare, cantitățile, dosarul de fabricație
 Aceste patru tipuri dau lista de debitare, cantitățile, DXF și STL. Dosarul de fabricație și oferta: ÎNCĂ NU EXISTĂ.
 Aceste șase tipuri dau numai DXF și STL. Dosarul de fabricație, oferta, lista de debitare și cantitățile: ÎNCĂ NU EXISTĂ. Lungimile curbe de pe ecran sunt măsurate pe linia mediană, fără adaos de îndoire și fără tăierea capetelor. Nu debitați material după ele.
 {3} și {4} sunt doar previzualizări 3D. Alegerea lor închide documentele de fabricație. Ca să obțineți documente alegeți {2}.
-Aceste câmpuri apar în funcție de tip. Câmpul lăsat la 0 este calculat de aplicație. După ce schimbați o valoare, recitiți avertismentele de normă și înălțimea vangei.
+Aceste câmpuri apar în funcție de tip. Introduceți 0 într-un câmp marcat cu „0 automat”, iar aplicația va calcula valoarea. Pentru celelalte câmpuri, eticheta arată ce înseamnă 0. Folosiți numere întregi pentru cantități. Valorile în afara limitelor sunt respinse. Verificați intervalul indicat în avertisment. După ce schimbați o valoare, recitiți avertismentele de normă și înălțimea vangei.
 Cele zece tipuri sunt marcate pe ecran cu {2}: nu fabricați până nu sunt verificate îmbinările și rezistența. O parte ascunsă pe rândul {1} lipsește din DXF și STL. Testul de mers nu există la aceste tipuri.
 Așază pe foi de tablă din stoc tablele de margine și plăcile podestelor și platformelor. Introduceți dimensiunea tablei, marginea și distanța dintre piese, apoi luați DXF sau {6}. Dacă pe ecran scrie că este o schiță de control, nu o trimiteți la tăiere.
 #posts Unde sunt montanții balustradei de balcon?
@@ -64,8 +64,8 @@ Alegeți bara ornamentală și numărul de ornamente pe m². Într-un proiect ve
 Alegeți separat ornamentul dintre două bare, numărul lui pe câmp și friza de sub rigla superioară. Dacă apare un avertisment de gol prea mare, schimbați ornamentul.
 Modele gata făcute: rampă de scară în pantă, volute S cu friză, șiruri cu bare ondulate, volută S mare și bare vază pe zid scund. După aplicare introduceți panta și cotele zidului dumneavoastră.
 #missing Lipsește o cotă sau o piesă?
-Deschideți fila {1}. Citiți întâi ce trebuie corectat, apoi datele lipsă. Un clic pe rând vă duce la câmp. Fără un model valid, descărcările rămân închise.
-Secțiunea apare numai când este nevoie de o grosime de perete. Apăsați una dintre valorile fabricate, apăsați din nou ca să o ștergeți. Un câmp gol folosește valoarea standard scrisă cu gri. Dacă apare un semn de întrebare, scrieți dumneavoastră valoarea.
+Deschideți fila {1}. Citiți întâi ce trebuie corectat, apoi datele lipsă. Un clic pe rând vă duce la câmp. Fără un model valid, descărcările rămân închise. La deschidere se păstrează textul nevalid din planul liber sau din schița tablei. Corectați textul indicat pentru a obține documentele de fabricație.
+Secțiunea apare numai când este nevoie de o grosime de perete. Apăsați una dintre valorile fabricate, apăsați din nou ca să o ștergeți. Un câmp gol folosește valoarea standard scrisă cu gri. Dacă apare un semn de întrebare, scrieți dumneavoastră valoarea. Dacă secțiunea nu apare în tabelul de stoc, introduceți grosimea peretelui indicată de furnizor. Pentru aluminiu și inox consultați tabelul în {3}. La cerere, selectați o secțiune din stoc din listă.
 Piesele de debitat și articolele de cumpărat sunt în tabele separate. Șuruburile, ancorele și sudurile nu sunt în această listă scurtă. Le găsiți în dosarul de fabricație.
 {1} arată sticla, produsele gata făcute și elementele de fixare rămase în afara calculului. Citiți-le în pachetul {3} din {2} și adăugați-le dumneavoastră în ofertă. Programul nu ține evidența stocului.
 Deschideți și citiți lista verificărilor trecute. În fereastra {2}, rândul {3} spune ce nu intră în verificare: rezistența, sudurile și ancorele. Înainte de producție cereți aprobarea unui specialist autorizat.
@@ -75,7 +75,7 @@ Cu {1} ales, scrieți 32 în {2}. Câmpul de lățime devine {3}. Introduceți a
 Priviți din față. Dacă rampa urcă în sens greșit, scrieți −32. Limita este ±45°. La 0 lățimea se măsoară din nou între fețele exterioare ale montanților.
 La {1} scrieți 3000 la lățime și 1200 la ultima latură, apoi alegeți sensul de întoarcere. Verificați colțul de 90° în vederea de sus. Planurile L și U nu au câmp de pantă.
 La {1} scrieți pe rând 2000, 4000 și 2000. Prima și ultima valoare sunt laturile. Toate cotele sunt la exterior.
-Primul exemplu este un plan orizontal cu două întoarceri la dreapta. În al doilea, două rampe înclinate se întâlnesc la un podest orizontal. La planul în pantă lungimile sunt din ax în ax. Partea pe care se merge este la dreapta sensului de mers. Verificați din lateral îmbinarea podestului de întoarcere cu treptele.
+Primul exemplu este un plan orizontal cu două întoarceri la dreapta. În al doilea, două rampe înclinate se întâlnesc la un podest orizontal. La planul în pantă lungimile sunt din ax în ax. Partea pe care se merge este la dreapta sensului de mers. Verificați din lateral îmbinarea podestului de întoarcere cu treptele. Planul liber admite cel mult 30 de laturi. Împărțiți traseele mai lungi în lucrări separate.
 R întoarce 90° la dreapta, L întoarce 90° la stânga. @32 este panta și nu face colț în plan. Planul începe și se termină cu o lungime. Fiecare lungime trebuie să fie de 300–20000 mm. Un text greșit nu se aplică, rămâne ultimul plan valid.
 Alegeți unde se prinde montantul. La montajul înglobat montantul intră în beton și lungimea de debitare se schimbă. {6} apare numai la balustradele lungi, când există o îmbinare între module. Pentru stâlpul de colț din oțel se alege cel mai mic profil tubular pătrat disponibil care acoperă îmbinarea.
 Alegeți secțiunea mâinii curente. {2} apare numai la profile dreptunghiulare, {3} numai când adâncimile diferă. Verificați de sus marginea interioară.
@@ -96,9 +96,9 @@ Cu opțiunea pentru experți scrieți dumneavoastră codul produsului, ancora ș
 În fila cu descărcările citiți codurile, dimensiunile și găurile sticlei. Pozițiile găurilor se măsoară din colțul din stânga jos al panoului. {3} dă lista, {4} desenul de tăiere. Opriți comanda dacă un diametru de gaură nu este definit.
 #door Ușă cu două canaturi
 Alegeți {1} și lăsați ușa de serviciu în {2}. Lățimea și înălțimea sunt la exteriorul tocului, de exemplu 1800 × 2100 mm. Trecerea liberă este mai mică. Apăsați tocul ca să o citiți.
-Alegeți numărul de canaturi și partea canatului principal. Sensul de deschidere este văzut din exterior. La un singur canat aceeași listă dă și partea balamalelor.
-La tocul din țeavă, fața vizibilă și adâncimea sunt în setările avansate. La tocul din țeavă cu aripă aceste cote vin cu profilul. Verificați separat rama interioară a canatului.
-Alegeți umplutura. La jumătate de sticlă introduceți cota de jos a sticlei. Înălțimea benzii deschise de sus este în setările avansate. Dacă sticla nu încape, citiți avertismentul. Verificați cota de jos a sticlei și grosimea canatului după corecție.
+Alegeți numărul de canaturi și partea canatului principal. Sensul de deschidere este văzut din exterior. La un singur canat aceeași listă dă și partea balamalelor. Dacă rama canatului nu lasă lățime liberă, modelul nu este generat. Verificați lățimea canatului.
+La tocul din țeavă, fața vizibilă și adâncimea sunt în setările avansate. La tocul din țeavă cu aripă aceste cote vin cu profilul. Verificați separat rama interioară a canatului. Dacă nu este loc pentru diblurile de cadru între feronerie și margini, verificați dimensiunile cadrului.
+Alegeți umplutura. La jumătate de sticlă introduceți cota de jos a sticlei. Înălțimea benzii deschise de sus este în setările avansate. Dacă lățimea canatului sau înălțimea disponibilă este insuficientă, nu se montează geam. Mesajul indică numărul canatului și lățimea minimă sau lipsa de înălțime. Verificați cota de jos a sticlei și grosimea canatului după corecție.
 Alegeți mânerul, încuietoarea și înălțimea mânerului. Mișcați canatul cu {4} și {5}. Priviți de sus și verificați că nu se lovește nimic.
 #gate Poartă de grădină și poartă culisantă
 În {1} alegeți poarta de grădină sau poarta culisantă. Măsurați trecerea între fețele interioare ale stâlpilor, de exemplu 3500 mm. Înălțimea este de la sol până sus la canat, de exemplu 1700 mm.
@@ -109,7 +109,7 @@ La umplutura cu bare distanța este din ax în ax. La umplutura tăiată cu lase
 Alegeți {1}. Exemplu: 3200 × 2700 mm, 3 câmpuri cu tot cu ușă, ușa la mijloc, lățime liberă 1000, înălțime 2100 mm. Câmpurile se numără de la stânga la dreapta.
 Alegeți profilul ramei. Fața vizibilă și adâncimea se scriu de mână numai la țeava rectangulară.
 În {1}, 0 lasă sticlei înălțimea rămasă deasupra ușii. Dacă scrieți o valoare, înălțimea ușii se calculează. Ca să stabiliți dumneavoastră înălțimea ușii, reveniți la 0.
-{1} împarte câmpurile egal. Pentru lățimi proprii alegeți {2}. Dacă totalul nu iese, se afișează diferența. Corectați lățimile.
+{1} împarte câmpurile egal. Pentru lățimi proprii alegeți {2}. Dacă totalul nu iese, se afișează diferența. Corectați lățimile. Dacă lățimea liberă a traveei se rotunjește la zero, modelul nu este generat. Măriți lățimea traveei.
 Săgețile mută un montant vertical, iar totalul celor două câmpuri vecine rămâne același. Adăugați o traversă cu {3} și scrieți cota ei. Ștergeți sau mutați traversa care se suprapune.
 Alegeți partea balamalelor și sensul de deschidere, apoi deschideți ușa de probă. La rame mai late de 4000 mm, împărțirea în module de transport cere montanți intermediari bine plasați. Verificați pozițiile și avertismentele.
 #window Fereastră și perete interior vitrat
@@ -128,7 +128,7 @@ Alegeți sprijinul pe stâlpi sau pe contrafișe în perete. Dacă latura din sp
 Cu {3}, distanța între axe este de cel mult 5 m. Poate coborî sub ținta de 3 m. {4} adaugă un stâlp. Citiți distanța la {5}. În proiectele vechi, verificați din nou numărul stâlpilor după schimbarea regulii de amplasare.
 La lățimea de 3000 mm {2} dă 2 stâlpi în față la 2600 mm. {3} face 3 stâlpi la 1300 mm. Cu {4} se adaugă rândul din spate și totalul automat este de 4 stâlpi. Acesta nu este un calcul de rezistență. Aceste distanțe sunt valabile pentru secțiunile implicite din exemplu.
 Introduceți secțiunile grinzii principale și ale grinzișoarelor, distanța dintre grinzișoare, tipul și grosimea pardoselii.
-Porniți separat balustrada din față și cele laterale și introduceți înălțimea. Fila {4} arată marginile neprotejate. Un stâlp nu înseamnă că marginea este protejată. La un avertisment privind urechea de pe un stâlp rotund, alegeți un stâlp cu față plană.
+Porniți separat balustrada din față și cele laterale și introduceți înălțimea. Fila {4} arată marginile neprotejate. Un stâlp nu înseamnă că marginea este protejată. La un avertisment privind urechea de pe un stâlp rotund, alegeți un stâlp cu față plană. Dacă prinderile se suprapun, verificați distanțele dintre montanți, urechi și grinzi.
 #walk Alegerea părților scării și testul de mers
 Rândul {1} de deasupra modelului arată numai părțile care există. Apăsați un nume ca să vedeți cotele acelei părți, apăsați din nou ca să renunțați.
 Caseta de lângă nume ascunde partea în 3D, în lista de debitare și în DXF. Cantitățile și dosarul de fabricație cuprind mereu toată scara. Dacă lipsesc rânduri, bifați toate casetele.
@@ -141,7 +141,7 @@ Exemplu: lățime 4000, adâncime 3000, sub grindă 2500, pantă 5°, consolă �
 Numărul de stâlpi poate rămâne automat. Profilele sunt în setările avansate. {5} apare numai la învelitorile care au nevoie.
 Alegeți grosimea panoului sau a sticlei pentru învelitoare. Porniți jgheabul și stabiliți partea burlanului. La policarbonat citiți avertismentele despre pantă și lungimea plăcii.
 #roof Acoperiș mobil și închideri laterale
-La un sistem gata făcut introduceți înălțimea de trecere și numărul de module. Apare un avertisment dacă un modul este mai lat decât permite produsul. {3} schimbă deschiderea pe care o poartă lamelele.
+La un sistem gata făcut introduceți înălțimea de trecere și numărul de module. Apare un avertisment dacă un modul este mai lat decât permite produsul. {3} schimbă deschiderea pe care o poartă lamelele. Dacă grinzile nu lasă loc pentru lamele, modelul nu este generat. Verificați dimensiunile modulului.
 {1} și {2} arată pozițiile de capăt, {3} stabilește un unghi între ele. Dacă unghiul este blocat, puneți {4} la 0%. Acoperișurile din pânză arată {5} și {6}.
 Aceste câmpuri apar de la 2 module în sus. Fiecare modul poate avea închiderea lui. Câmpurile din spate există numai la pergolele de sine stătătoare.
 Alegeți o închidere pentru fiecare latură: rulou, ecran textil, plasă de insecte sau sticlă. {5} și {6} împart o deschidere largă ca să rămână în limita produsului.
@@ -157,13 +157,13 @@ La sticla glisantă alegeți jocul, numărul de panouri și deschiderea. Verific
 Alegeți {1} și forma: T bandă cu ureche, L o îndoire, U două îndoiri în același sens, Z două îndoiri în sensuri opuse.
 Exemplu T: grosime 1, cantitate 1, bandă 150 × 20, ureche 80 × 70 mm. Dacă raza este goală se folosește referința sculei. Comparați-o cu scula dumneavoastră.
 Exemplu U: lungimea îndoirii 200, aripi de 40, 60 și 40 mm. 90° este o îndoire în echer. Verificați sensul pe piesa 3D. Cotele aripilor sunt la exterior.
-Alegeți {1} și treceți la {2}. Cu {3} marcați conturul și închideți-l în primul punct. {4} ține liniile orizontale sau verticale. Puteți arăta direcția și scrie lungimea.
+Alegeți {1} și treceți la {2}. Cu {3} marcați conturul și închideți-l în primul punct. {4} ține liniile orizontale sau verticale. Puteți arăta direcția și scrie lungimea. Dacă schița este respinsă, citiți motivul și corectați desenul.
 Cu {1} arătați pe margini cele două capete ale liniei de îndoire. Apăsați linia ca să-i schimbați unghiul și sensul. {5} scoate îndoirea aleasă. Dacă fețele se intersectează, scurtați o aripă sau măriți unghiul.
 În text PL este conturul, iar B o îndoire. {3} dă cotele, desfășurata și tabelul de îndoire. {4} dă conturul de tăiere al desfășuratei.
 #cut Cum se citește lista de debitare
 Fiecare rând are cod, piesă, profil, lungime de debitare și număr de bucăți. Rândul de dedesubt spune unde se află piesa. Codul este același ca pe desenul piesei din dosarul de fabricație.
 Lungimea totală este în CSV și PDF: 800 mm × 3 bucăți = 2400 mm. Dacă ați ascuns părți ale scării, numărul se citește „vizibil / total”. Câte bare se cumpără scrie în fila cantităților.
-Capetele tăiate în unghi și găurile sunt scrise sub rând. „≠” marchează o piesă care arată la fel, dar are alte găuri sau altă formă. Nu le amestecați. La tăieturi mixte verificați pe ce față se află muchia scurtă.
+Capetele tăiate în unghi și găurile sunt scrise sub rând. „≠” marchează o piesă care arată la fel, dar are alte găuri sau altă formă. Nu le amestecați. La tăieturi mixte verificați pe ce față se află muchia scurtă. Dacă un cod de piesă al scării cuprinde mai multe unghiuri, verificați numărul de bucăți pentru fiecare unghi în desenul piesei din dosarul de fabricație. Afișați toate piesele cu acel cod pentru a vedea distribuția în lista de debitare.
 Sus sunt piesele debitate în atelier, jos articolele de cumpărat. În CSV și PDF coloana {3} spune acest lucru la fiecare rând.
 Notele explică cum se măsoară lungimea de debitare: latura lungă la capete în unghi, lățime × lungime × grosime la tablă. Sudurile, șuruburile și ancorele sunt în {2}. Citiți unghiul real al capătului înclinat al mâinii curente pe desenul piesei. Verificați tăietura laterală în detaliul A sau B.
 În versiunea gratuită aveți doar PDF. În perioada de probă și cu abonament sunt două butoane deasupra listei. {1} dă tabelul, {2} o listă A3 pe orizontală. Un buton gri înseamnă că se mai calculează. Descărcați din nou după ce schimbați o cotă.
@@ -175,12 +175,12 @@ Apăsați {1} sus și introduceți datele clientului și prețurile. {2} este î
 Pe telefon atingeți {2} sub numele produsului. În secțiunea deschisă atingeți {3}.
 Alegeți {1} ca produs. {2} de sus vă duce la butonul de descărcare.
 #pack Dosarul de fabricație și pachetele
-{1} de sus deschide secțiunea. În câmpurile de dedesubt scrieți referința lucrării, clientul, șantierul și revizia. Când schimbați o cotă, schimbați și revizia.
+{1} de sus deschide secțiunea. În câmpurile de dedesubt scrieți referința lucrării, clientul, șantierul și revizia. Când schimbați o cotă, schimbați și revizia. Revizia permite cel mult 8 caractere, iar celelalte câmpuri ale proiectului câte 80.
 {2} conține tot. {3} alege paginile de debitare, {4} paginile de găurire. Dosarul rămâne în stadiu de ciornă dacă diametrul unei găuri nu este cunoscut sau o tăietură de capăt nu este modelată.
 {1} dă subansamblurile, {2} montajul pe șantier, {3} lista de achiziții. Puteți alege mai multe pachete.
 La grupurile de piese ✓ intră în fișier, ○ nu intră. {2} le pornește din nou pe toate. Fișierul iese în limba aleasă în lista {4}. Cifra de pe butonul de descărcare este numărul de pagini.
 #modules Plan de transport și module
-Se află în fila cu descărcările, la balustradele din oțel și din aluminiu. Citiți dimensiunea și greutatea modulelor, îmbinările de pe șantier, ordinea de montaj și verificările. Greutatea modulului ține cont de volumul piesei mâinii curente.
+Se află în fila cu descărcările, la balustradele din oțel și din aluminiu. Citiți dimensiunea și greutatea modulelor, îmbinările de pe șantier, ordinea de montaj și verificările. Greutatea modulului ține cont de volumul piesei mâinii curente. La aluminiu și inox, greutatea modulului include manșonul interior de la îmbinarea mâinii curente, dacă există.
 Introduceți lungimea, lățimea, înălțimea și greutatea maximă a unui modul. Lungimea implicită este de 3000 mm și cuprinde întoarcerile de la colțuri.
 Introduceți separat cotele interioare ale vehiculului și deschiderea de încărcare. Un vehicul necompletat nu se verifică.
 Pentru transport cu mâna scrieți numărul de oameni și sarcina pe persoană, pentru macara sau stivuitor capacitatea.
@@ -189,8 +189,8 @@ Adăugați în ordine trecerile de pe șantier și scrieți cotele lor. Un trase
 {1} nu înseamnă că verificarea a trecut. Pentru {2} completați grosimile de perete, pentru {3} traseul. {4} verifică dacă desenele și listele vin din același model.
 #export Fișiere DXF, STL și laser
 Fișierele DXF sunt în mm. Planul de sus există numai la scară, pergolă, vitrină și fereastră. {3} dă modelul în 3D. Verificați o cotă cunoscută în programul în care îl deschideți.
-Deschideți {1} sub câmpul de model decorativ. Alegeți un DXF pe care aveți dreptul să-l folosiți, scrieți un cod precum CIMS-3040 și apăsați {5}. Modelul rămâne în acest browser. Liniile deschise nu se importă. O valoare numerică greșită duce la respingerea întregului model.
-Fișierul laser conține numai liniile de tăiere ale tablei. Fiecare poziție este un fișier separat, cu codul și numărul de bucăți în nume. În perioada de probă aveți un singur DXF pe zi, deci se descarcă doar prima poziție.
+Deschideți {1} sub câmpul de model decorativ. Alegeți un DXF pe care aveți dreptul să-l folosiți, scrieți un cod precum CIMS-3040 și apăsați {5}. Modelul rămâne în acest browser. Liniile deschise nu se importă. O valoare numerică greșită duce la respingerea întregului model. Modelul este recunoscut după conținut. Adăugarea unui alt DXF cu același cod nu schimbă lucrarea veche. Fișierul proiectului include modelul folosit.
+Fișierul laser conține numai liniile de tăiere ale tablei. Fiecare poziție este un fișier separat, cu codul și numărul de bucăți în nume. În perioada de probă aveți un singur DXF pe zi, deci se descarcă doar prima poziție. Pentru modele cu același cod, comparați caracterele de după # din numele fișierului. Dacă modelul lipsește de pe dispozitiv, apare un avertisment și documentul rămâne în stadiul de ciornă. Importați modelul DXF sau alegeți altul.
 #takeoff Cantități și plan de debitare a barelor
 În fila {1} citiți greutatea netă, suprafața de acoperit și numărul de bare de cumpărat. Raza colțurilor la țevile rectangulare nu se ia în calcul, deci greutatea iese cu circa 3% peste catalog. Dacă tăieturile de la capetele barei de scară nu sunt paralele, planul de debitare folosește fața lungă.
 În {1} scrieți lungimea barei dumneavoastră și tăietura pânzei. Dacă tăierea consumă material, o bară de 6000 mm nu ajunge pentru 3000 + 3000 mm.

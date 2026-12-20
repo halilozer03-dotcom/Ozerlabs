@@ -35,7 +35,7 @@
      "Inserir medidas",
      "Largura (faces exteriores dos montantes)"
     ],
-    "“Inserir medidas” leva-o à primeira caixa de medida. Com planta reta escreva 2400 e carregue em Enter. Todas as medidas são em mm: 2,4 metros escrevem-se 2400. Na versão gratuita, uma entrada inválida repõe o valor anterior. Verifique a medida depois de premir Enter."
+    "“Inserir medidas” leva-o à primeira caixa de medida. Com planta reta escreva 2400 e carregue em Enter. Todas as medidas são em mm: 2,4 metros escrevem-se 2400. Na versão gratuita, uma entrada inválida repõe o valor anterior. Verifique a medida depois de premir Enter. Esc cancela a introdução sem aplicar o valor."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Guardar",
      "Abrir"
     ],
-    "Clique em “Mais opções”. “Guardar” (Ctrl+S) grava o trabalho num ficheiro .cims.json, “Abrir” (Ctrl+O) volta a abri-lo. Guardar e abrir exigem subscrição ou a avaliação. Se ao abrir um valor foi trocado pelo predefinido, a aplicação avisa. Verifique esses campos."
+    "Clique em “Mais opções”. “Guardar” (Ctrl+S) grava o trabalho num ficheiro .cims.json, “Abrir” (Ctrl+O) volta a abri-lo. Guardar e abrir exigem subscrição ou a avaliação. Se ao abrir um valor foi trocado pelo predefinido, a aplicação avisa. Verifique esses campos. Se o ficheiro não contiver medidas, surge um aviso e o projeto aberto fica inalterado."
    ],
    [
     [
      "Projetos",
      "Guardar este trabalho na lista",
-     "Atualizar o trabalho na lista"
+     "Atualizar o trabalho na lista",
+     "Guardar esta versão",
+     "Abrir a cópia do navegador"
     ],
-    "A lista “Projetos” fica só neste navegador. “Guardar este trabalho na lista” acrescenta uma entrada, “Atualizar o trabalho na lista” substitui o trabalho aberto. Para continuar noutro aparelho, guarde num ficheiro."
+    "A lista “Projetos” fica só neste navegador. “Guardar este trabalho na lista” acrescenta uma entrada, “Atualizar o trabalho na lista” substitui o trabalho aberto. Para continuar noutro aparelho, guarde num ficheiro. Se outro separador alterar ou eliminar a cópia do mesmo projeto no navegador, a gravação automática para. Prima “Guardar esta versão” para guardar a versão deste separador ou “Abrir a cópia do navegador” para abrir a cópia do navegador."
    ],
    [
     [
      "Apagar da lista",
-     "Repor padrão"
+     "Repor padrão",
+     "Tentar novamente"
     ],
-    "“Apagar da lista” retira a entrada depois de confirmar. “Repor padrão” apaga todas as medidas deste produto. Guarde antes num ficheiro."
+    "“Apagar da lista” retira a entrada depois de confirmar. “Repor padrão” apaga todas as medidas deste produto. Guarde antes num ficheiro. Se não for possível ler a última versão guardada, a gravação automática para. Prima “Tentar novamente”."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Perfilado",
      "Espessura da parede (mm)"
     ],
-    "Escolha primeiro o tipo de perfil e a medida exterior, depois “Espessura da parede (mm)”. Exemplo: tubo 40×20, parede 2 mm. Confirme no modelo o sentido de um perfil retangular."
+    "Escolha primeiro o tipo de perfil e a medida exterior, depois “Espessura da parede (mm)”. Exemplo: tubo 40×20, parede 2 mm. Confirme no modelo o sentido de um perfil retangular. Para alumínio e aço inoxidável, escolha uma secção em stock na lista. Se o perfil for ajustado à medida em stock, confira a nova medida."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Profundidade do patamar intermédio",
      "Afastamento entre lanços (bomba)"
     ],
-    "Indique a profundidade do patamar e o afastamento entre lanços. No exemplo, 1450 e 130 mm. O perfil do guarda-corpo pode mudar o afastamento mínimo."
+    "Indique a profundidade do patamar e o afastamento entre lanços. No exemplo, 1450 e 130 mm. O perfil do guarda-corpo pode mudar o afastamento mínimo. Ao voltar à escada padrão, a profundidade fica limitada a 800–2500 mm. Confira o novo valor no aviso."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Rotação total (°)",
      "Linha de trânsito a partir do bordo interior (0 automático)"
     ],
-    "Estes campos aparecem conforme o tipo. A aplicação calcula o campo que está a 0. Depois de uma alteração leia de novo os avisos da norma e a altura da viga."
+    "Estes campos aparecem conforme o tipo. Introduza 0 num campo com a indicação “0 automático” e a aplicação calculará o valor. Nos outros campos, o rótulo indica o que significa o 0. Use números inteiros nas quantidades. Os valores fora dos limites são rejeitados. Confira o intervalo indicado no aviso. Depois de uma alteração leia de novo os avisos da norma e a altura da viga."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Problemas a corrigir",
      "Dados em falta"
     ],
-    "Abra o separador “Controlo”. Leia primeiro o que há a corrigir e depois os dados em falta. Clicar numa linha leva ao campo. Sem modelo válido as saídas ficam fechadas."
+    "Abra o separador “Controlo”. Leia primeiro o que há a corrigir e depois os dados em falta. Clicar numa linha leva ao campo. Sem modelo válido as saídas ficam fechadas. Ao abrir o ficheiro, o texto inválido da planta livre ou do esboço da chapa é mantido. Corrija o texto indicado para obter os documentos de fabrico."
    ],
    [
     [
      "Espessuras de parede",
-     "Espessuras fabricadas (EN 10219):"
+     "Espessuras fabricadas (EN 10219):",
+     "Fontes"
     ],
-    "Esta secção só aparece se for precisa uma espessura. Clique num valor fabricado, outro clique retira-o. Um campo vazio usa o valor normal em cinzento. Se mostrar um ponto de interrogação, escreva-o você."
+    "Esta secção só aparece se for precisa uma espessura. Clique num valor fabricado, outro clique retira-o. Um campo vazio usa o valor normal em cinzento. Se mostrar um ponto de interrogação, escreva-o você. Para uma secção fora do catálogo, introduza a espessura da parede indicada pelo fornecedor. Para alumínio e inox, consulte a tabela em “Fontes”. Se for pedida uma secção em stock, escolha-a na lista."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Planta livre",
      "Planta (mm, volta R/L, @ângulo inclinação)"
     ],
-    "O primeiro exemplo é horizontal com duas voltas à direita. No segundo, dois lanços inclinados juntam-se a um patamar. Com inclinação, os comprimentos vão de eixo a eixo. O lado de passagem fica à direita do avanço. Veja de lado a ligação do patamar de mudança de direção aos degraus."
+    "O primeiro exemplo é horizontal com duas voltas à direita. No segundo, dois lanços inclinados juntam-se a um patamar. Com inclinação, os comprimentos vão de eixo a eixo. O lado de passagem fica à direita do avanço. Veja de lado a ligação do patamar de mudança de direção aos degraus. A planta livre admite até 30 lados. Divida os traçados mais longos em trabalhos separados."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Divisão das folhas (principal / secundária)",
      "Sentido de abertura (visto de fora)"
     ],
-    "Escolha o número de folhas e a parte da folha principal. O sentido de abertura vê-se de fora. Com uma folha a mesma lista define também o lado das dobradiças."
+    "Escolha o número de folhas e a parte da folha principal. O sentido de abertura vê-se de fora. Com uma folha a mesma lista define também o lado das dobradiças. Se o aro da folha não deixar largura interior, o modelo não é gerado. Confira a largura da folha."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Espessura da folha",
      "Perfil do quadro interior da folha (quadrado)"
     ],
-    "Num aro de tubo, a face e a profundidade estão nas definições avançadas. Num tubo com aba estas medidas vêm do perfil. Confirme à parte o aro interior da folha."
+    "Num aro de tubo, a face e a profundidade estão nas definições avançadas. Num tubo com aba estas medidas vêm do perfil. Confirme à parte o aro interior da folha. Se faltar espaço para as buchas de aro entre as ferragens e os bordos, confira as medidas do aro."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Tipo de vidro",
      "Altura da faixa superior aberta"
     ],
-    "Escolha o enchimento. Com meio vidro indique a cota inferior do vidro. A altura da faixa aberta em cima está nas definições avançadas. Se o vidro não couber, leia o aviso. Confira a cota inferior do vidro e a espessura da folha após o ajuste."
+    "Escolha o enchimento. Com meio vidro indique a cota inferior do vidro. A altura da faixa aberta em cima está nas definições avançadas. Se a folha for demasiado estreita ou faltar altura, não se coloca vidro. O aviso indica o número da folha e a largura mínima ou a falta de altura. Confira a cota inferior do vidro e a espessura da folha após o ajuste."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Adicionar vão",
      "Eliminar vão"
     ],
-    "“Automático” divide os vãos por igual. Para larguras próprias escolha “Manual”. Se a soma não bater certo aparece a diferença: corrija as larguras."
+    "“Automático” divide os vãos por igual. Para larguras próprias escolha “Manual”. Se a soma não bater certo aparece a diferença: corrija as larguras. Se a largura livre do vão arredondar para zero, o modelo não é gerado. Aumente a largura do vão."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Altura do guarda-corpo",
      "Controlo"
     ],
-    "Ligue em separado os guarda-corpos da frente e dos lados e indique a altura. O separador “Controlo” diz que bordos não estão protegidos. Um pilar não protege um bordo. Se surgir um aviso sobre a patilha de um prumo redondo, escolha um prumo de face plana."
+    "Ligue em separado os guarda-corpos da frente e dos lados e indique a altura. O separador “Controlo” diz que bordos não estão protegidos. Um pilar não protege um bordo. Se surgir um aviso sobre a patilha de um prumo redondo, escolha um prumo de face plana. Em caso de conflito de fixações, verifique as distâncias entre montantes, patilhas e vigas."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Sentido de abertura das lâminas",
      "Folga à parede (revestimento compósito, 0 = nenhuma)"
     ],
-    "Num sistema pronto indique a altura de passagem e o número de módulos. Surge um aviso se um módulo passar o limite do produto. “Direção das lâminas” muda o vão das lâminas."
+    "Num sistema pronto indique a altura de passagem e o número de módulos. Surge um aviso se um módulo passar o limite do produto. “Direção das lâminas” muda o vão das lâminas. Se as vigas não deixarem espaço para as lâminas, o modelo não é gerado. Confira as medidas do módulo."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Orto"
     ],
-    "Escolha “Desenho livre (2D)” e passe a “Desenho 2D”. Com “PL” marque o contorno e feche-o no primeiro ponto. “Orto” mantém as linhas horizontais ou verticais. Pode indicar a direção e escrever o comprimento."
+    "Escolha “Desenho livre (2D)” e passe a “Desenho 2D”. Com “PL” marque o contorno e feche-o no primeiro ponto. “Orto” mantém as linhas horizontais ou verticais. Pode indicar a direção e escrever o comprimento. Se o esboço for rejeitado, leia o motivo e corrija o desenho."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Corte das pontas (início / fim)",
      "Furos"
     ],
-    "Cortes em ângulo e furos estão por baixo da linha. “≠” assinala uma peça que parece igual mas tem outros furos ou outra forma. Não as misture. Em cortes mistos, confira em que face está a aresta curta."
+    "Cortes em ângulo e furos estão por baixo da linha. “≠” assinala uma peça que parece igual mas tem outros furos ou outra forma. Não as misture. Em cortes mistos, confira em que face está a aresta curta. Se um código da escada tiver vários ângulos, confira a quantidade por ângulo no desenho da peça no dossier de fabrico. Mostre todas as peças desse código para ver a distribuição na lista de corte."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Obra",
      "Revisão"
     ],
-    "“Dossier de fabrico” em cima abre a secção. Indique por baixo a referência, o cliente, a obra e a revisão. Se uma medida mudar, mude também a revisão."
+    "“Dossier de fabrico” em cima abre a secção. Indique por baixo a referência, o cliente, a obra e a revisão. Se uma medida mudar, mude também a revisão. A revisão admite até 8 caracteres e os restantes campos do projeto até 80 cada."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Sequência de montagem",
      "Verificações"
     ],
-    "Nas saídas dos guarda-corpos de aço e alumínio. Leia medidas e peso dos módulos, ligações em obra, ordem de montagem e controlos. O peso do módulo considera o volume da peça do corrimão."
+    "Nas saídas dos guarda-corpos de aço e alumínio. Leia medidas e peso dos módulos, ligações em obra, ordem de montagem e controlos. O peso do módulo considera o volume da peça do corrimão. Em alumínio e inox, o peso do módulo inclui a manga interior da emenda do corrimão, se existir."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Adicionar",
      "Remover"
     ],
-    "Abra “Adicionar padrão a partir de um DXF próprio” por baixo do campo do padrão. Escolha um DXF que possa usar, escreva um código como CIMS-3040 e clique em “Adicionar”. O padrão fica neste navegador. As linhas abertas não são aceites. Um valor numérico inválido leva à rejeição de todo o padrão."
+    "Abra “Adicionar padrão a partir de um DXF próprio” por baixo do campo do padrão. Escolha um DXF que possa usar, escreva um código como CIMS-3040 e clique em “Adicionar”. O padrão fica neste navegador. As linhas abertas não são aceites. Um valor numérico inválido leva à rejeição de todo o padrão. O padrão é reconhecido pelo conteúdo. Adicionar um DXF diferente com o mesmo código não altera o trabalho anterior. O ficheiro do projeto inclui o padrão usado."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… posições, um ficheiro cada",
      "Descarregar DXF (chapas de fecho)"
     ],
-    "O ficheiro laser só tem as linhas de corte da chapa. Cada posição é um ficheiro com código e quantidade no nome. A avaliação permite um DXF por dia: só desce a primeira posição."
+    "O ficheiro laser só tem as linhas de corte da chapa. Cada posição é um ficheiro com código e quantidade no nome. A avaliação permite um DXF por dia: só desce a primeira posição. Para distinguir padrões com o mesmo código, compare os caracteres após # no nome do ficheiro. Se faltar o padrão neste dispositivo, surge um aviso e o documento fica em rascunho. Importe o padrão DXF ou escolha outro."
    ]
   ]
  },

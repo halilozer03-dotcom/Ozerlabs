@@ -4,7 +4,7 @@ g: Getting started and screen | Common questions | Railings and glass | Doors, w
 The app opens with a Google account. You stay signed in after closing the browser. Use the {2} menu to switch account or sign out. If there is unsaved work, the app asks first.
 The free version covers balcony railings only, and you change the width and the height. For the other products, saving and CAD drawing, click {3} or subscribe.
 Click the product name at the top. Under {2} choose {3}. Clicking outside or pressing Esc closes the menu.
-{1} takes you to the first dimension box. For a straight plan type 2400 and press Enter. All dimensions are in mm: 2.4 metres is typed as 2400. In the free version, an invalid entry reverts to the previous value. Check the dimension after pressing Enter.
+{1} takes you to the first dimension box. For a straight plan type 2400 and press Enter. All dimensions are in mm: 2.4 metres is typed as 2400. In the free version, an invalid entry reverts to the previous value. Check the dimension after pressing Enter. Press Esc to leave the field without applying the value.
 The status button at the top opens the {1} tab. Read the warnings and fix them. The download buttons are in the {2} tab.
 The {1} tab gives part lengths and quantities. The {2} tab gives the bars to buy and the cost. For the customer document click {3}.
 The language list at the top changes both the screen and the documents: PDF, CSV and DXF come out in the language selected at that moment. There is no separate document language.
@@ -13,15 +13,15 @@ Tap the product name under the model and choose from the list. {2} is at the top
 Under the product name you find the status, {2} and {1} buttons. Saving, opening and undo are under {3}.
 On a computer these are the tabs of the right panel. Use the left and right arrow keys in the tab row. On a phone the same sections follow one another below the dimensions, so scroll down.
 #project Saving, opening and undoing
-Click {1}. {2} (Ctrl+S) writes the job to a .cims.json file, {3} (Ctrl+O) opens it again. Saving and opening need a subscription or the trial. If a value was replaced by a default on opening, the app says so. Check those fields.
-The {1} list stays in this browser only. {2} adds a new entry, {3} overwrites the open job. To continue on another device, save to a file.
-{1} removes the entry after you confirm. {2} clears all dimensions of this product. Save to a file first.
+Click {1}. {2} (Ctrl+S) writes the job to a .cims.json file, {3} (Ctrl+O) opens it again. Saving and opening need a subscription or the trial. If a value was replaced by a default on opening, the app says so. Check those fields. If the file contains no measurements, a message appears and your open project stays unchanged.
+The {1} list stays in this browser only. {2} adds a new entry, {3} overwrites the open job. To continue on another device, save to a file. If another tab changes or deletes the browser’s copy of the same project, autosave stops. Click {4} to save this tab’s version or {5} to return to the browser’s copy.
+{1} removes the entry after you confirm. {2} clears all dimensions of this product. Save to a file first. If the latest save cannot be read, autosave stops. Click {3}.
 {1} reverses the last change, {2} applies it again. A greyed arrow means there is no step left in that direction.
 #settings Changing dimensions, model and colour
 Fields you rarely change are under {1}. {3} opens the full model list, {4} closes it. Some fields appear only after a related choice.
 Click a picture to enlarge it, {1} applies the model. A model changes several dimensions at once, so read them again afterwards.
 Click {1}. In the {2} line type “width 2200” and click {3}. The reply next to it states the value applied. Sheet bending and CAD drawing have their own commands.
-Choose the profile family and the outside size first, then {6}. Example: 40×20 box, 2 mm wall. Check in the model which way a rectangular profile is turned.
+Choose the profile family and the outside size first, then {6}. Example: 40×20 box, 2 mm wall. Check in the model which way a rectangular profile is turned. For aluminium or stainless steel, select a stock section from the list. If the profile is updated to a stock size, check the new dimensions.
 Pick a ready colour or open {2}. {3} clears the filter. Type RAL 7016 or #383E42 in the code box and click {4}. The screen colour is not identical to the physical chart.
 Stair treads and the pergola sandwich panel have their own colour, separate from the frame. These fields appear only for those products.
 #view Turning the model and measuring between two points
@@ -35,7 +35,7 @@ Click one of the pictures under {1}. {2} and {3} give every output. The limits o
 Enter the height from finished floor to finished floor and the largest riser allowed. Example: 3432 mm and 156 mm give 22 risers. A riser is the vertical height of one step.
 Enter the horizontal depth of a tread and the clear width between the two stringers. The example uses 280 and 1500 mm. Read the actual riser in the information line.
 For the U type choose the turn as seen when going up the lower flight. With 11 risers below, 11 of the 22 remain above. The lower flight is then 10 treads × 280 = 2800 mm long in plan.
-Enter the landing depth and the gap between the two flights. The example uses 1450 and 130 mm. The railing profile can change the smallest gap allowed.
+Enter the landing depth and the gap between the two flights. The example uses 1450 and 130 mm. The railing profile can change the smallest gap allowed. When you return to a standard stair, the depth is adjusted to the 800–2500 mm range. Check the new value in the message.
 If there is a platform at the top, tick {1} and enter its depth and width. {4} is the open edge where the door is. Check in the top view that it faces the door. On standard stairs without a top platform opened under the old rule, check the upper end plate rule.
 Enter the stringer plate height, the tread thickness and the section of the load-bearing column. The column profile does not change the railing posts.
 Enter the railing height, the post profile, the largest post spacing and the largest bar gap.
@@ -46,7 +46,7 @@ These two types give the cut list, quantities, fabrication dossier, quote, DXF a
 These four types give the cut list, quantities, DXF and STL. Fabrication dossier and quote: NOT AVAILABLE YET.
 These six types give DXF and STL only. Fabrication dossier, quote, cut list and quantities: NOT AVAILABLE YET. The curved lengths on screen are measured along the centre line, without bending allowance or end cuts. Do not cut material from them.
 {3} and {4} are 3D previews only. Choosing them closes the fabrication outputs. To get documents choose {2}.
-These fields appear depending on the type. The app calculates any field left at 0. After changing a value, read the standard warnings and the stringer height again.
+These fields appear depending on the type. In a field labelled “0 auto”, enter 0 and the app calculates the value. For other fields, the label says what 0 means. Use whole numbers for counts. Out-of-range values are rejected. Check the range shown in the warning. After changing a value, read the standard warnings and the stringer height again.
 The ten types are marked {2} on screen: do not fabricate until connections and strength have been verified. A section hidden in the {1} row is left out of DXF and STL. The walking test is not available for these types.
 This places the edge sheets and plates of landings and platforms on stock sheets. Enter the sheet size, the margin and the spacing, then take the DXF or {6}. If the screen says check draft, do not send it to cutting.
 #posts Where are the balcony railing posts?
@@ -64,8 +64,8 @@ Choose the decorated bar and set how many ornaments per m². In an old project {
 Choose the ornament between two bars, the number per bay and the frieze under the top rail separately. If an opening warning appears, change the ornament.
 Ready models: sloped stair flight, S scrolls with frieze, wavy bar patterns, large S scroll, and vase bars on a low wall. After applying one, enter your own pitch and wall dimensions.
 #missing Is a dimension or part missing?
-Open the {1} tab. Read the items to fix first, then the missing data. Clicking a row takes you to the field. Without a valid model the outputs stay closed.
-This section appears only when a wall thickness is needed. Click one of the manufactured values, click it again to clear it. An empty field uses the standard value shown in grey. If it shows a question mark, enter the value yourself.
+Open the {1} tab. Read the items to fix first, then the missing data. Clicking a row takes you to the field. Without a valid model the outputs stay closed. Opening a file preserves invalid text in a free plan or sheet sketch. Correct the flagged text to get production output.
+This section appears only when a wall thickness is needed. Click one of the manufactured values, click it again to clear it. An empty field uses the standard value shown in grey. If it shows a question mark, enter the value yourself. If the section is not listed, enter the wall thickness specified by your supplier. For aluminium and stainless steel, open {3} to check the table. If prompted for a stock section, select one from the list.
 Parts to cut and items to buy are in separate tables. Bolts, anchors and welds are not in this short list. They are in the fabrication dossier.
 {1} lists glass, ready-made products and fasteners left out of the estimate. Read them in the {3} package of the {2} and add them to the quote yourself. The program does not track stock.
 Open and read the list of passed checks. In the {2} window the {3} line names what is outside the scope: strength, weld and anchor calculations. Have a qualified person approve the job before production.
@@ -75,7 +75,7 @@ With {1} selected, type 32 in {2}. The width field becomes {3}. Enter the horizo
 Look from the front. If the run rises the wrong way, type −32. The limit is ±45°. At 0 the width is again measured between the outer faces of the posts.
 For {1} enter 3000 as width and 1200 as last side, then choose the turn. Check the 90° corner in the top view. L and U plans have no pitch field.
 For {1} enter 2000, 4000 and 2000 in order. The first and last values are the side runs. All are outside dimensions.
-The first example is a level plan with two right turns. In the second, two sloped runs meet a level landing. In a sloped plan lengths are axis to axis. The walking side is to the right of the direction of travel. Check where the turning landing meets the steps in side view.
+The first example is a level plan with two right turns. In the second, two sloped runs meet a level landing. In a sloped plan lengths are axis to axis. The walking side is to the right of the direction of travel. Check where the turning landing meets the steps in side view. A free plan can have up to 30 sides. Split longer runs into separate jobs.
 R turns 90° right, L turns 90° left. @32 is the slope and makes no corner in plan. A plan starts and ends with a length. Each length must be 300–20000 mm. A faulty text is not applied, the last valid plan stays.
 Choose where the post is fixed. With embedded posts the post goes into the concrete and the cut length changes. {6} appears only on long railings, when there is a module joint. For steel corner posts, the smallest available square tube that covers the joint is selected.
 Choose the handrail section. {2} appears only for rectangular profiles, {3} only when the depths differ. Check the inner edge from the top.
@@ -96,9 +96,9 @@ With the expert option you enter the product code, anchor and holes yourself. Ta
 In the outputs tab read the glass codes, sizes and holes. Hole positions are measured from the bottom left corner of the pane. {3} gives the list, {4} the cutting drawing. Hold the order if a hole diameter is not defined.
 #door Double door
 Choose {1} and keep the service door in {2}. Width and height are outside the frame, for example 1800 × 2100 mm. The clear passage is smaller. Click the frame to read it.
-Choose the number of leaves and the share of the main leaf. The opening direction is as seen from outside. With one leaf the same list also sets the hinge side.
-For a box frame the visible face and depth are in the advanced settings. For flanged tube frames these sizes come with the profile. Check the inner frame of the leaf separately.
-Choose the infill. With half glazing enter the level of the glass bottom. The height of the open top band is in the advanced settings. If the glass does not fit, read the warning. Check the adjusted sill height and leaf thickness.
+Choose the number of leaves and the share of the main leaf. The opening direction is as seen from outside. With one leaf the same list also sets the hinge side. If the leaf frame leaves no internal width, the model is not built. Check the leaf width.
+For a box frame the visible face and depth are in the advanced settings. For flanged tube frames these sizes come with the profile. Check the inner frame of the leaf separately. If frame anchors cannot clear the hardware or maintain edge distances, check the frame dimensions.
+Choose the infill. With half glazing enter the level of the glass bottom. The height of the open top band is in the advanced settings. If the leaf is too narrow or there is too little height, no glass is fitted. The warning gives the leaf number and either the minimum width or a notice that the height is insufficient. Check the adjusted sill height and leaf thickness.
 Choose the handle, lock and handle height. Move the leaf with {4} and {5}. Look from the top and check that nothing collides.
 #gate Garden gate and sliding gate
 In {1} choose the garden gate or the sliding gate. Measure the passage between the inner faces of the posts, for example 3500 mm. The height runs from the ground to the top of the leaf, for example 1700 mm.
@@ -109,7 +109,7 @@ For bar infill the spacing is centre to centre. For laser infill choose the patt
 Choose {1}. Example: 3200 × 2700 mm, 3 bays including the door, door in the middle, clear width 1000, height 2100 mm. Bays are counted from left to right.
 Choose the frame profile. Face and depth are entered by hand only for the box profile.
 In {1}, 0 leaves the remaining height above the door to the glass. If you enter a value, the door height is calculated. To set the door height yourself, go back to 0.
-{1} divides the bays evenly. For your own widths choose {2}. If the total does not match, the difference is shown. Correct the widths.
+{1} divides the bays evenly. For your own widths choose {2}. If the total does not match, the difference is shown. Correct the widths. If the clear bay width rounds to zero, the model is not built. Increase the bay width.
 The arrows move a mullion while the total of the two neighbouring bays stays the same. Add a {3} and enter its level. Delete or move a transom that clashes.
 Choose hinge side and opening direction, then open the door to test it. For frames wider than 4000 mm, splitting into transport modules requires suitably placed mullions. Check their positions and the module warnings.
 #window Window and interior partition
@@ -128,7 +128,7 @@ Choose columns or wall brackets as support. If no wall closes the rear edge, say
 With {3}, the maximum centre spacing is 5 m. It may fall below the 3 m target. {4} adds a column. Read the spacing at {5}. In older projects, check the column count again after changing the layout rule.
 At 3000 mm width {2} gives 2 front columns spaced 2600 mm. {3} makes it 3 columns at 1300 mm. With {4} the rear row is added and the automatic total is 4 columns. This is not a load calculation. These spacings apply to the default sections in this example.
 Enter the sections of the main and secondary beams, the secondary beam spacing, and the type and thickness of the deck.
-Switch on the front and side railings separately and enter the height. The {4} tab names unprotected edges. A column does not mean the edge is protected. If a lug warning appears for a round post, choose a post with a flat face.
+Switch on the front and side railings separately and enter the height. The {4} tab names unprotected edges. A column does not mean the edge is protected. If a lug warning appears for a round post, choose a post with a flat face. If fixings clash, check post, lug and beam spacing.
 #walk Selecting stair parts and the walking test
 The {1} row above the model lists only sections that exist. Click a name to see the dimensions of that section, click again to release it.
 The box next to the name hides the section in 3D, in the cut list and in the DXF. Quantities and the fabrication dossier always cover the whole stair. If rows are missing, tick all boxes.
@@ -141,7 +141,7 @@ Example: width 4000, depth 3000, under the beam 2500, pitch 5°, front overhang 
 The number of columns can stay automatic. The profiles are in the advanced settings. {5} appears only for coverings that need it.
 Choose the panel or glass thickness for the covering. Switch on the gutter and set the side of the downpipe. For polycarbonate read the pitch and sheet length warnings.
 #roof Moving roof and side closures
-For a ready-made system enter the passage height and the number of modules. A warning appears if a module is wider than the product allows. {3} changes the span the blades carry.
+For a ready-made system enter the passage height and the number of modules. A warning appears if a module is wider than the product allows. {3} changes the span the blades carry. If the beams leave no room for blades, the model is not built. Check the module dimensions.
 {1} and {2} show the end positions, {3} sets an angle in between. If the angle is locked, set {4} to 0%. Fabric roofs show {5} and {6}.
 These fields appear from 2 modules upwards. Each module can have its own closure. The rear fields exist only for free-standing pergolas.
 Choose a closure for each side: shutter, screen, insect mesh or glass. {5} and {6} divide a wide opening to stay within the product limit.
@@ -157,13 +157,13 @@ For sliding glass choose the clearance, the number of panels and the opening. Ch
 Choose {1} and the shape: T strip with tab, L one bend, U two bends the same way, Z two bends opposite ways.
 T example: thickness 1, quantity 1, strip 150 × 20, tab 80 × 70 mm. An empty radius uses the tool reference. Compare it with your own tool.
 U example: bend length 200, flanges 40, 60 and 40 mm. 90° is a square bend. Check the direction on the 3D part. Flange sizes are outside dimensions.
-Choose {1} and switch to {2}. With {3} click the outline and close it at the first point. {4} keeps lines horizontal or vertical. You can point the direction and type the length.
+Choose {1} and switch to {2}. With {3} click the outline and close it at the first point. {4} keeps lines horizontal or vertical. You can point the direction and type the length. If the sketch is rejected, read the reason shown and correct the sketch.
 With {1} show both ends of the bend line on the edges. Click the line to change its angle and direction. {5} removes the selected bend. If the faces intersect, shorten a flange or open the angle.
 In the text PL is the outline and B a bend. {3} gives the dimensions, the flat pattern and the bend table. {4} gives the cutting outline of the flat pattern.
 #cut Reading the cut list
 Each row has code, part, profile, cut length and quantity. The line below gives the location. The code is the same as on the part drawing in the fabrication dossier.
 The total length is in the CSV and PDF: 800 mm × 3 pieces = 2400 mm. If you hid stair sections, the quantity reads “visible / full”. The number of bars to buy is in the quantities tab.
-Angled ends and holes are written below the row. “≠” marks a part that looks the same but has different holes or shape. Do not mix them. For mixed end cuts, check which face carries the short edge.
+Angled ends and holes are written below the row. “≠” marks a part that looks the same but has different holes or shape. Do not mix them. For mixed end cuts, check which face carries the short edge. If a stair part code covers several angles, check the quantity for each angle on the part drawing in the fabrication dossier. Show all parts with that code to see the breakdown in the cutting list.
 Parts cut in the workshop are at the top, items to buy below. In the CSV and PDF the {3} column states it for every row.
 The notes explain how the cut length is measured: the long side on angled ends, width × length × thickness for sheet. Welds, bolts and anchors are in the {2}. Read the actual angle of the sloping handrail end on the part drawing. Check the side cut in end detail A or B.
 The free version offers PDF only. During the trial or with a subscription, two buttons appear above the list. {1} gives the table, {2} a landscape A3 list. A grey button means the calculation is still running. Download again after changing a dimension.
@@ -175,12 +175,12 @@ Click {1} at the top and enter customer details and prices. {2} is at the bottom
 On a phone tap {2} under the product name. In the section that opens tap {3}.
 Choose {1} as product. {2} at the top takes you to the download button.
 #pack Fabrication dossier and packages
-{1} at the top opens the section. Enter the job reference, customer, site and revision in the fields below. When a dimension changes, change the revision too.
+{1} at the top opens the section. Enter the job reference, customer, site and revision in the fields below. When a dimension changes, change the revision too. The revision takes up to 8 characters and the other project fields take up to 80 each.
 {2} contains everything. {3} selects the cutting pages, {4} the drilling pages. The fabrication file stays in draft if a hole diameter is unknown or an end cut has not been modelled.
 {1} gives the sub-assemblies, {2} the installation on site, {3} the purchase list. You can select several packages.
 In the part groups ✓ goes into the file, ○ does not. {2} switches them all back on. The file comes out in the language chosen in the {4} list. The number on the download button is the page count.
 #modules Transport and module plan
-Found in the outputs tab for steel and aluminium railings. Read the size and weight of the modules, the site joints, the assembly order and the checks. Module weight uses the volume of the handrail piece.
+Found in the outputs tab for steel and aluminium railings. Read the size and weight of the modules, the site joints, the assembly order and the checks. Module weight uses the volume of the handrail piece. For aluminium and stainless steel, the module weight includes the internal handrail joint sleeve if fitted.
 Enter the largest length, width, height and weight of one module. The default length is 3000 mm and includes corner returns.
 Enter the inside dimensions of the vehicle and the loading opening separately. An empty vehicle is not checked.
 For carrying by hand enter the number of people and the load per person, for a crane or forklift the capacity.
@@ -189,8 +189,8 @@ Add the passages on site in order and enter their dimensions. An empty route or 
 {1} does not mean passed. For {2} complete the wall thicknesses, for {3} the route. {4} checks that drawings and lists come from the same model.
 #export DXF, STL and laser files
 DXF files are in mm. A top plan exists only for stairs, pergola, storefront and window. {3} gives the model in 3D. Check one known dimension in the program you open it with.
-Open {1} below the pattern field. Choose a DXF you have the right to use, enter a code such as CIMS-3040 and click {5}. The pattern stays in this browser. Open lines are not imported. An invalid numeric value causes the entire pattern to be rejected.
-The laser file contains only the cutting lines of the sheet. Each item is a separate file with its code and quantity in the file name. The trial allows one DXF per day, so only the first item is downloaded.
+Open {1} below the pattern field. Choose a DXF you have the right to use, enter a code such as CIMS-3040 and click {5}. The pattern stays in this browser. Open lines are not imported. An invalid numeric value causes the entire pattern to be rejected. The app recognises patterns by their content. Adding a different DXF with the same code leaves the old job unchanged. The project file includes the pattern in use.
+The laser file contains only the cutting lines of the sheet. Each item is a separate file with its code and quantity in the file name. The trial allows one DXF per day, so only the first item is downloaded. For patterns with the same code, compare the characters after # in the filename. If the pattern is missing on this device, a warning appears and the document stays in draft. Import the DXF pattern or choose another.
 #takeoff Quantities and bar cutting plan
 In the {1} tab read the net weight, the surface to coat and the number of bars to buy. The corner radius of box sections is ignored, so the weight is about 3% above the catalogue. If the end cuts of a stair baluster are not parallel, the stock plan uses the longer face.
 In {1} enter your own stock length and saw kerf. With a positive saw kerf, a 6000 mm bar is too short for 3000 + 3000 mm.

@@ -35,7 +35,7 @@
      "Maten invoeren",
      "Breedte (buitenkanten van de staanders)"
     ],
-    "“Maten invoeren” brengt u naar het eerste maatvak. Typ bij een rechte plattegrond 2400 en druk op Enter. Alle maten zijn in mm: 2,4 meter typt u als 2400. In de gratis versie komt bij ongeldige invoer de vorige waarde terug. Controleer de maat na Enter."
+    "“Maten invoeren” brengt u naar het eerste maatvak. Typ bij een rechte plattegrond 2400 en druk op Enter. Alle maten zijn in mm: 2,4 meter typt u als 2400. In de gratis versie komt bij ongeldige invoer de vorige waarde terug. Controleer de maat na Enter. Esc annuleert de invoer zonder de waarde toe te passen."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Opslaan",
      "Openen"
     ],
-    "Klik op “Meer opties”. “Opslaan” (Ctrl+S) schrijft het werk naar een .cims.json-bestand, “Openen” (Ctrl+O) opent het weer. Opslaan en openen vragen een abonnement of de proefversie. Is bij het openen een waarde door de standaard vervangen, dan meldt de app dat. Controleer die velden."
+    "Klik op “Meer opties”. “Opslaan” (Ctrl+S) schrijft het werk naar een .cims.json-bestand, “Openen” (Ctrl+O) opent het weer. Opslaan en openen vragen een abonnement of de proefversie. Is bij het openen een waarde door de standaard vervangen, dan meldt de app dat. Controleer die velden. Bevat het bestand geen maten, dan verschijnt er een melding en blijft het geopende project ongewijzigd."
    ],
    [
     [
      "Projecten",
      "Deze opdracht in de lijst opslaan",
-     "Opdracht in de lijst bijwerken"
+     "Opdracht in de lijst bijwerken",
+     "Deze versie opslaan",
+     "Kopie uit de browser openen"
     ],
-    "De lijst “Projecten” blijft alleen in deze browser. “Deze opdracht in de lijst opslaan” voegt een regel toe, “Opdracht in de lijst bijwerken” overschrijft het open werk. Voor een ander apparaat slaat u op naar een bestand."
+    "De lijst “Projecten” blijft alleen in deze browser. “Deze opdracht in de lijst opslaan” voegt een regel toe, “Opdracht in de lijst bijwerken” overschrijft het open werk. Voor een ander apparaat slaat u op naar een bestand. Als een ander tabblad de browserkopie van hetzelfde project wijzigt of verwijdert, stopt het automatisch opslaan. Klik op “Deze versie opslaan” om deze versie op te slaan of op “Kopie uit de browser openen” om de browserkopie te openen."
    ],
    [
     [
      "Uit de lijst verwijderen",
-     "Standaard herstellen"
+     "Standaard herstellen",
+     "Opnieuw proberen"
     ],
-    "“Uit de lijst verwijderen” haalt de regel weg na bevestiging. “Standaard herstellen” wist alle maten van dit product. Sla eerst op naar een bestand."
+    "“Uit de lijst verwijderen” haalt de regel weg na bevestiging. “Standaard herstellen” wist alle maten van dit product. Sla eerst op naar een bestand. Als de laatst opgeslagen versie onleesbaar is, stopt het automatisch opslaan. Klik op “Opnieuw proberen”."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Vormprofiel",
      "Wanddikte (mm)"
     ],
-    "Kies eerst de profielsoort en de buitenmaat, dan “Wanddikte (mm)”. Voorbeeld: koker 40×20, wand 2 mm. Controleer op het model hoe een rechthoekig profiel staat."
+    "Kies eerst de profielsoort en de buitenmaat, dan “Wanddikte (mm)”. Voorbeeld: koker 40×20, wand 2 mm. Controleer op het model hoe een rechthoekig profiel staat. Kies bij aluminium en roestvast staal een profiel uit voorraad in de lijst. Controleer de nieuwe maat als het profiel aan de voorraadmaat is aangepast."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Diepte tussenbordes",
      "Afstand tussen trappen (trapgat)"
     ],
-    "Vul de bordesdiepte en de afstand tussen de trappen in. In het voorbeeld 1450 en 130 mm. Het balustradeprofiel kan de kleinste afstand veranderen."
+    "Vul de bordesdiepte en de afstand tussen de trappen in. In het voorbeeld 1450 en 130 mm. Het balustradeprofiel kan de kleinste afstand veranderen. Bij terugkeer naar de standaardtrap wordt de diepte begrensd tot 800–2500 mm. Controleer de nieuwe waarde in de melding."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Totale draaiing (°)",
      "Looplijn vanaf binnenrand (0 automatisch)"
     ],
-    "Deze velden verschijnen per type. Een veld op 0 rekent de app zelf uit. Lees na een wijziging de normmeldingen en de trapboomhoogte opnieuw."
+    "Deze velden verschijnen per type. Vul 0 in bij een veld met het label “0 automatisch”. De app berekent dan de waarde. Bij de andere velden staat op het label wat 0 betekent. Gebruik hele getallen voor aantallen. Waarden buiten het bereik worden geweigerd. Controleer het bereik in de waarschuwing. Lees na een wijziging de normmeldingen en de trapboomhoogte opnieuw."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Te corrigeren problemen",
      "Ontbrekende gegevens"
     ],
-    "Open het tabblad “Controle”. Lees eerst wat u moet oplossen, dan de ontbrekende gegevens. Een klik op een regel brengt u naar het veld. Zonder geldig model blijft de uitvoer dicht."
+    "Open het tabblad “Controle”. Lees eerst wat u moet oplossen, dan de ontbrekende gegevens. Een klik op een regel brengt u naar het veld. Zonder geldig model blijft de uitvoer dicht. Ongeldige tekst van de vrije plattegrond of plaatschets blijft bij het openen bewaard. Corrigeer de gemelde tekst om productiedocumenten te krijgen."
    ],
    [
     [
      "Wanddiktes",
-     "Geproduceerde dikten (EN 10219):"
+     "Geproduceerde dikten (EN 10219):",
+     "Bronnen"
     ],
-    "Dit deel verschijnt alleen als er een wanddikte nodig is. Klik op een leverbare waarde, nog een klik haalt die weg. Een leeg veld gebruikt de grijze standaardwaarde. Staat er een vraagteken, vul de waarde dan zelf in."
+    "Dit deel verschijnt alleen als er een wanddikte nodig is. Klik op een leverbare waarde, nog een klik haalt die weg. Een leeg veld gebruikt de grijze standaardwaarde. Staat er een vraagteken, vul de waarde dan zelf in. Ontbreekt het profiel in de voorraadtabel, vul dan de wanddikte van uw leverancier in. Bekijk voor aluminium en roestvast staal de tabel via “Bronnen”. Kies op verzoek een voorraadprofiel uit de lijst."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Vrije plattegrond",
      "Plattegrond (mm, R/L draai, @hoek helling)"
     ],
-    "Het eerste voorbeeld is vlak met twee bochten naar rechts. In het tweede komen twee schuine delen op een vlak bordes uit. Bij helling lopen de lengtes van hart tot hart. De loopzijde ligt rechts van de looprichting. Controleer in zijaanzicht hoe het bordes in de bocht op de treden aansluit."
+    "Het eerste voorbeeld is vlak met twee bochten naar rechts. In het tweede komen twee schuine delen op een vlak bordes uit. Bij helling lopen de lengtes van hart tot hart. De loopzijde ligt rechts van de looprichting. Controleer in zijaanzicht hoe het bordes in de bocht op de treden aansluit. Een vrije plattegrond heeft maximaal 30 zijden. Splits langere trajecten op in aparte projecten."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Vleugelverdeling (loop- / standdeur)",
      "Draairichting (van buiten gezien)"
     ],
-    "Kies het aantal vleugels en het deel van de loopdeur. De draairichting is gezien van buiten. Bij één vleugel bepaalt dezelfde lijst ook de scharnierzijde."
+    "Kies het aantal vleugels en het deel van de loopdeur. De draairichting is gezien van buiten. Bij één vleugel bepaalt dezelfde lijst ook de scharnierzijde. Blijft er in het vleugelkader geen vrije breedte over, dan wordt het model niet gemaakt. Controleer de vleugelbreedte."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Vleugeldikte",
      "Profiel binnenframe vleugel (vierkant)"
     ],
-    "Bij een kokerkozijn staan zichtmaat en diepte in de geavanceerde instellingen. Bij buis met lip komen deze maten van het profiel. Controleer het binnenframe van de vleugel apart."
+    "Bij een kokerkozijn staan zichtmaat en diepte in de geavanceerde instellingen. Bij buis met lip komen deze maten van het profiel. Controleer het binnenframe van de vleugel apart. Is er te weinig ruimte voor kozijnankers bij beslag of randen, controleer dan de kozijnmaten."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Glassoort",
      "Hoogte open band boven"
     ],
-    "Kies de vulling. Bij half glas vult u de onderkant van het glas in. De hoogte van de open strook boven staat in de geavanceerde instellingen. Past het glas niet, lees dan de melding. Controleer de aangepaste onderkant van het glas en de vleugeldikte."
+    "Kies de vulling. Bij half glas vult u de onderkant van het glas in. De hoogte van de open strook boven staat in de geavanceerde instellingen. Is de vleugel te smal of is er onvoldoende hoogte, dan wordt er geen glas geplaatst. De melding vermeldt het vleugelnummer en de minimale breedte of het gebrek aan hoogte. Controleer de aangepaste onderkant van het glas en de vleugeldikte."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Vak toevoegen",
      "Vak verwijderen"
     ],
-    "“Automatisch” verdeelt de vakken gelijk. Voor eigen breedtes kiest u “Handmatig”. Klopt de som niet, dan staat het verschil er: pas de breedtes aan."
+    "“Automatisch” verdeelt de vakken gelijk. Voor eigen breedtes kiest u “Handmatig”. Klopt de som niet, dan staat het verschil er: pas de breedtes aan. Wordt de vrije vakbreedte op nul afgerond, dan wordt het model niet gemaakt. Maak het vak breder."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Balustradehoogte",
      "Controle"
     ],
-    "Zet de balustrade voor en opzij apart aan en vul de hoogte in. Het tabblad “Controle” noemt onbeveiligde randen. Een kolom beveiligt geen rand. Kies bij een melding over het bevestigingsoog op een ronde staander een staander met een plat vlak."
+    "Zet de balustrade voor en opzij apart aan en vul de hoogte in. Het tabblad “Controle” noemt onbeveiligde randen. Een kolom beveiligt geen rand. Kies bij een melding over het bevestigingsoog op een ronde staander een staander met een plat vlak. Als de bevestigingen botsen, controleer dan de afstanden tussen staanders, lippen en liggers."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Openingsrichting lamellen",
      "Afstand tot muur (composietbekleding, 0 = geen)"
     ],
-    "Vul bij een kant-en-klaar systeem doorgangshoogte en aantal modules in. Is een module breder dan het product toelaat, dan komt er een melding. “Richting lamellen” verandert de overspanning van de lamellen."
+    "Vul bij een kant-en-klaar systeem doorgangshoogte en aantal modules in. Is een module breder dan het product toelaat, dan komt er een melding. “Richting lamellen” verandert de overspanning van de lamellen. Laten de liggers geen ruimte voor lamellen, dan wordt het model niet gemaakt. Controleer de modulematen."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Ortho"
     ],
-    "Kies “Vrije tekening (2D)” en ga naar “2D-tekening”. Klik met “PL” de omtrek en sluit die op het eerste punt. “Ortho” houdt lijnen horizontaal of verticaal. U kunt de richting aanwijzen en de lengte typen."
+    "Kies “Vrije tekening (2D)” en ga naar “2D-tekening”. Klik met “PL” de omtrek en sluit die op het eerste punt. “Ortho” houdt lijnen horizontaal of verticaal. U kunt de richting aanwijzen en de lengte typen. Wordt de schets afgekeurd, lees dan de reden en verbeter de tekening."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Eindsnede (begin / einde)",
      "Gaten"
     ],
-    "Schuine einden en gaten staan onder de regel. “≠” wijst op een deel dat er gelijk uitziet maar andere gaten of een andere vorm heeft. Verwissel ze niet. Controleer bij verschillende eindsneden op welk vlak de korte rand ligt."
+    "Schuine einden en gaten staan onder de regel. “≠” wijst op een deel dat er gelijk uitziet maar andere gaten of een andere vorm heeft. Verwissel ze niet. Controleer bij verschillende eindsneden op welk vlak de korte rand ligt. Controleer bij meerdere hoeken per traponderdeelcode het aantal per hoek op de onderdeeltekening in het werkplaatsdossier. Toon alle onderdelen met die code voor de verdeling in de zaaglijst."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Bouwplaats",
      "Revisie"
     ],
-    "“Werkplaatsdossier” bovenaan opent dit deel. Vul eronder referentie, klant, bouwplaats en revisie in. Verandert een maat, wijzig dan ook de revisie."
+    "“Werkplaatsdossier” bovenaan opent dit deel. Vul eronder referentie, klant, bouwplaats en revisie in. Verandert een maat, wijzig dan ook de revisie. De revisie bevat maximaal 8 tekens en de overige projectvelden elk 80."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Montagevolgorde",
      "Controles"
     ],
-    "In de uitvoer van stalen en aluminium balustrades. Lees maten en gewicht van de modules, verbindingen op de bouw, montagevolgorde en controles. Het modulegewicht houdt rekening met het volume van het leuningdeel."
+    "In de uitvoer van stalen en aluminium balustrades. Lees maten en gewicht van de modules, verbindingen op de bouw, montagevolgorde en controles. Het modulegewicht houdt rekening met het volume van het leuningdeel. Bij aluminium en roestvast staal telt de binnenhuls van de handregelverbinding mee in het modulegewicht als die aanwezig is."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Toevoegen",
      "Verwijderen"
     ],
-    "Open “Patroon uit eigen DXF toevoegen” onder het patroonveld. Kies een DXF die u mag gebruiken, typ een code zoals CIMS-3040 en klik op “Toevoegen”. Het patroon blijft in deze browser. Open lijnen worden overgeslagen. Bij een ongeldig getal wordt het hele patroon geweigerd."
+    "Open “Patroon uit eigen DXF toevoegen” onder het patroonveld. Kies een DXF die u mag gebruiken, typ een code zoals CIMS-3040 en klik op “Toevoegen”. Het patroon blijft in deze browser. Open lijnen worden overgeslagen. Bij een ongeldig getal wordt het hele patroon geweigerd. De inhoud bepaalt welk patroon het is. Een andere DXF met dezelfde code verandert het oude project niet. Het projectbestand bevat het gebruikte patroon."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… posities, elk een eigen bestand",
      "DXF downloaden (afsluitplaten)"
     ],
-    "Het laserbestand bevat alleen de snijlijnen van de plaat. Elke positie is een eigen bestand met code en aantal in de naam. De proefversie geeft één DXF per dag, dus alleen de eerste positie komt binnen."
+    "Het laserbestand bevat alleen de snijlijnen van de plaat. Elke positie is een eigen bestand met code en aantal in de naam. De proefversie geeft één DXF per dag, dus alleen de eerste positie komt binnen. Vergelijk bij gelijke codes de tekens na # in de bestandsnaam. Ontbreekt het patroon op dit apparaat, dan verschijnt een waarschuwing en blijft het document een concept. Importeer het DXF-patroon of kies een ander."
    ]
   ]
  },

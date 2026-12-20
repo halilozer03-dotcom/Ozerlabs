@@ -4,7 +4,7 @@ g: Başlangıç ve ekran | Sık sorulanlar | Korkuluk ve cam | Kapı, pencere ve
 Uygulama Google hesabıyla açılır. Oturum tarayıcıyı kapatınca da sürer. {2} menüsünden hesap değiştirir veya çıkarsınız. Kaydetmediğiniz iş varsa uygulama önce sorar.
 Ücretsiz sürümde yalnız balkon korkuluğu açıktır, genişliği ve yüksekliği değiştirirsiniz. Öteki ürünler, kayıt ve CAD çizimi için {3} düğmesine basın ya da abone olun.
 Üstteki ürün adına basın. {2} grubundan {3} seçin. Dışarı tıklamak veya Esc menüyü kapatır.
-{1} sizi ilk ölçü kutusuna götürür. Düz planda 2400 yazıp Enter’a basın. Bütün ölçüler mm’dir: 2,4 metre için 2400 yazılır. Ücretsiz sürümde geçersiz giriş eski değere döner. Enter’dan sonra ölçüyü kontrol edin.
+{1} sizi ilk ölçü kutusuna götürür. Düz planda 2400 yazıp Enter’a basın. Bütün ölçüler mm’dir: 2,4 metre için 2400 yazılır. Ücretsiz sürümde geçersiz giriş eski değere döner. Enter’dan sonra ölçüyü kontrol edin. Esc ile çıkarsanız yazdığınız değer uygulanmaz.
 Üstteki durum düğmesi {1} sekmesini açar. Uyarıları okuyup düzeltin. İndirme düğmeleri {2} sekmesindedir.
 {1} sekmesinde parça boyu ve adedi, {2} sekmesinde satın alınacak boylar ve maliyet vardır. Müşteri belgesi için {3} düğmesine basın.
 Üstteki dil listesi ekranı da belgeleri de çevirir: PDF, CSV ve DXF o anda seçili dilde çıkar. Ayrı bir belge dili ayarı yoktur.
@@ -13,15 +13,15 @@ Modelin altındaki ürün adına dokunun ve listeden seçin. {2} en üstte, sac 
 Ürün adının altında durum, {2} ve {1} düğmeleri durur. Kaydetme, açma ve geri alma {3} içindedir.
 Bilgisayarda bunlar sağ panelin sekmeleridir. Sekme satırında sağ ve sol ok tuşlarıyla gezilir. Telefonda aynı bölümler ölçülerin altında alt alta dizilir, aşağı kaydırın.
 #project Kaydetme, açma ve geri alma
-{1} düğmesine basın. {2} (Ctrl+S) işi .cims.json dosyasına yazar, {3} (Ctrl+O) geri açar. Kayıt ve açma abonelik veya deneme ister. Açarken bir değer varsayılanla değiştirildiyse uygulama yazar, o alanları kontrol edin.
-{1} listesi yalnız bu tarayıcıdadır. {2} yeni satır ekler, {3} açık işin üzerine yazar. Başka cihazda sürdürmek için dosyaya kaydedin.
-{1} onaydan sonra kaydı kaldırır. {2} bu ürünün bütün ölçülerini siler. Önce dosyaya kaydedin.
+{1} düğmesine basın. {2} (Ctrl+S) işi .cims.json dosyasına yazar, {3} (Ctrl+O) geri açar. Kayıt ve açma abonelik veya deneme ister. Açarken bir değer varsayılanla değiştirildiyse uygulama yazar, o alanları kontrol edin. Dosyada ölçü yoksa uyarı çıkar ve açık iş değişmez.
+{1} listesi yalnız bu tarayıcıdadır. {2} yeni satır ekler, {3} açık işin üzerine yazar. Başka cihazda sürdürmek için dosyaya kaydedin. Aynı iş iki sekmede açıksa diğer sekmede kayıt değiştiğinde veya silindiğinde otomatik kayıt durur. Bu sekmedeki işi yazmak için {4}, tarayıcıdaki kopyaya dönmek için {5} düğmesine basın.
+{1} onaydan sonra kaydı kaldırır. {2} bu ürünün bütün ölçülerini siler. Önce dosyaya kaydedin. Son kayıt okunamazsa otomatik kayıt durur. {3} düğmesine basın.
 {1} son değişikliği geri alır, {2} geri aldığınızı yeniden uygular. Soluk ok, o yönde adım kalmadığını gösterir.
 #settings Ölçü, model ve renk değiştirme
 Seyrek değişen alanlar {1} altındadır. Modellerin hepsini {3} açar, {4} kapatır. Bazı alanlar yalnız ilgili seçimden sonra görünür.
 Resme basınca büyür, {1} düğmesi modeli uygular. Model birden çok ölçüyü değiştirir. Uyguladıktan sonra ölçüleri yeniden okuyun.
 {1} düğmesine basın. {2} satırına “genişliği 2200 yap” yazıp {3} düğmesine basın. Yanındaki yanıt hangi değerin uygulandığını söyler. Sac büküm ve CAD çizimin kendi komutları vardır.
-Önce profil ailesini ve dış ölçüyü, sonra {6} alanını seçin. Örnek: 40×20 kutu, et 2 mm. Dikdörtgen profilin yönünü modelde kontrol edin.
+Önce profil ailesini ve dış ölçüyü, sonra {6} alanını seçin. Örnek: 40×20 kutu, et 2 mm. Dikdörtgen profilin yönünü modelde kontrol edin. Alüminyum ve paslanmazda listeden stok kesit seçin. Profil stok ölçüsüne göre güncellendiyse yeni ölçüyü kontrol edin.
 Hazır bir renk seçin ya da {2} bölümünü açın. {3} süzgeci kaldırır. Kod kutusuna RAL 7016 veya #383E42 yazıp {4} düğmesine basın. Ekran rengi kartelayla birebir değildir.
 Merdiven basamağının ve pergola sandviç panelinin rengi gövdeden ayrıdır. Bu alanlar yalnız o ürünlerde görünür.
 #view Modeli döndürme ve iki nokta ölçme
@@ -35,7 +35,7 @@ Merdiven basamağının ve pergola sandviç panelinin rengi gövdeden ayrıdır.
 Bitmiş döşemeden bitmiş döşemeye yüksekliği ve izin verilen en büyük rıhtı yazın. Örnek: 3432 mm ve 156 mm, 22 rıht verir. Rıht bir basamağın düşey yüksekliğidir.
 Basamağın yatay derinliğini ve iki limon arasındaki net eni girin. Örnekte 280 ve 1500 mm. Gerçek rıhtı bilgi satırından okuyun.
 U tipinde dönüş yönünü alt koldan çıkarken seçin. Alt kola 11 rıht verirseniz 22 rıhttan 11’i üst kola kalır. Alt kolda 10 basamak × 280 = 2800 mm yatay boy çıkar.
-Sahanlığın derinliğini ve iki kol arasındaki boşluğu girin. Örnekte 1450 ve 130 mm. Korkuluk profili boşluğun alt sınırını değiştirebilir.
+Sahanlığın derinliğini ve iki kol arasındaki boşluğu girin. Örnekte 1450 ve 130 mm. Korkuluk profili boşluğun alt sınırını değiştirebilir. Standart merdivene dönünce derinlik 800–2500 mm aralığına çekilir. Uyarıdaki yeni değeri kontrol edin.
 Varışta platform varsa {1} kutusunu işaretleyin, derinliğini ve enini yazın. {4} kapının açıldığı açık kenardır. Üstten görünüşte kapıya baktığını kontrol edin. Eski kuralla açılan, üst platformsuz standart merdivende üst alın platinesi kuralını kontrol edin.
 Limon sacının yüksekliğini, basamak kalınlığını ve taşıyıcı kolonun kesitini girin. Kolon profili korkuluk dikmesini değiştirmez.
 Korkuluk yüksekliğini, dikme profilini, en büyük dikme aralığını ve çubuk boşluğunu girin.
@@ -46,7 +46,7 @@ Bu iki tipte kesim listesi, metraj, imalat dosyası, teklif, DXF ve STL çıkar.
 Bu dört tipte kesim listesi, metraj, DXF ve STL çıkar. İmalat dosyası ve teklif HENÜZ YOK.
 Bu altı tipte yalnız DXF ve STL çıkar. İmalat dosyası, teklif, kesim listesi ve metraj HENÜZ YOK. Ekrandaki yay boyları parçanın orta çizgisinden ölçülür, büküm payı ve uç kesimi içermez. Bu boylarla malzeme kesmeyin.
 {3} ve {4} yalnız 3B önizlemedir. Seçilince imalat çıktıları kapanır. Belge almak için {2} seçin.
-Bu alanlar tipe göre görünür. 0 yazılan alanı uygulama kendisi hesaplar. Ölçüyü değiştirince norm uyarılarını ve limon yüksekliğini yeniden okuyun.
+Bu alanlar tipe göre görünür. Adında “0 otomatik” yazan alana 0 girerseniz değeri uygulama hesaplar. Öbür alanlarda 0’ın ne demek olduğu alanın adında yazar. Adetleri tam sayı yazın. Sınır dışı değer uygulanmaz. Uyarıdaki aralığı kontrol edin. Ölçüyü değiştirince norm uyarılarını ve limon yüksekliğini yeniden okuyun.
 On tip ekranda {2} diye işaretlidir: bağlantılar ve dayanım doğrulanmadan imalata verilmez. {1} satırında gizlediğiniz bölüm DXF ve STL’e girmez. Yürüme testi bu tiplerde yoktur.
 Sahanlık ve platformun çevre sacları ile plakalarını stok saca yerleştirir. Sac ölçüsünü, kenar payını ve aralığı girin, sonra DXF veya {6} alın. Ekranda kontrol taslağı yazıyorsa kesime göndermeyin.
 #posts Balkon korkuluğunun dikmeleri nerede?
@@ -64,8 +64,8 @@ Uç ve köşe dikmelerinin top başlığını {3} ile açar, {2} ile kaldırırs
 İki çubuk arasındaki süsü, açıklık başına adedini ve üst lamanın altındaki frizi ayrı seçin. Boşluk uyarısı çıkarsa süsü değiştirin.
 Hazır modeller: eğimli merdiven kolu, frizli S volüt, dalgalı çubuk dizileri, büyük S volüt ve duvar üstü vazo çubuk. Uyguladıktan sonra eğimi ve duvar ölçülerini kendi işinize göre girin.
 #missing Eksik ölçü veya parça var mı?
-{1} sekmesini açın. Önce düzeltilecekleri, sonra eksik bilgileri okuyun. Satıra basınca ilgili alana gidersiniz. Geçerli model yoksa çıktılar kapalıdır.
-Bu bölüm yalnız et kalınlığı gerektiğinde görünür. Üretilen değerlerden birine basın, aynı değere ikinci basış seçimi kaldırır. Boş alanda soluk yazılan standart değer kullanılır. Soru işareti varsa değeri siz yazın.
+{1} sekmesini açın. Önce düzeltilecekleri, sonra eksik bilgileri okuyun. Satıra basınca ilgili alana gidersiniz. Geçerli model yoksa çıktılar kapalıdır. Dosyadan gelen geçersiz serbest plan veya sac çizimi metni korunur. İmalat çıktısı için uyarıda belirtilen metni düzeltin.
+Bu bölüm yalnız et kalınlığı gerektiğinde görünür. Üretilen değerlerden birine basın, aynı değere ikinci basış seçimi kaldırır. Boş alanda soluk yazılan standart değer kullanılır. Soru işareti varsa değeri siz yazın. Kesit stok tablosunda yoksa tedarikçinin verdiği et kalınlığını girin. Alüminyum ve paslanmazda {3} bölümünden tabloya bakın. Stok kesit istenirse listeden seçin.
 Kesilecek parçalar ile satın alınacaklar ayrı tablodadır. Cıvata, ankraj ve kaynaklar bu sade listede yer almaz, imalat dosyasındadır.
 {1} satırında hesaba girmeyen cam, hazır ürün ve bağlantı elemanları yazar. Bunları {2} içindeki {3} paketinden okuyup teklife siz ekleyin. Program depo stoku tutmaz.
 Geçen denetimlerin listesini açıp okuyun. {2} penceresindeki {3} satırı kapsam dışını yazar: dayanım, kaynak ve ankraj hesabı. Üretimden önce yetkili uzmana onaylatın.
@@ -75,7 +75,7 @@ Geçen denetimlerin listesini açıp okuyun. {2} penceresindeki {3} satırı kap
 Önden bakın. Kol ters yöne yükseliyorsa −32 yazın. Sınır ±45°. Açı 0 olunca genişlik yeniden dikme dış yüzleri arasıdır.
 {1} için genişliğe 3000, son kenara 1200 yazın ve dönüş yönünü seçin. Üstten görünüşte 90° köşeyi kontrol edin. L ve U planda eğim alanı yoktur.
 {1} için sırayla 2000, 4000, 2000 yazın. İlk ve son ölçü yan kollardır. Bütün ölçüler dıştan dışadır.
-İlk örnek iki sağ dönüşlü yatay plandır. İkinci örnekte iki eğimli kol, yatay bir sahanlıkla birleşir. Eğimli planda boylar eksenden eksenedir. Yürüme tarafı gidişin sağındadır. Dönüş sahanlığı ile basamakların birleşimini yandan kontrol edin.
+İlk örnek iki sağ dönüşlü yatay plandır. İkinci örnekte iki eğimli kol, yatay bir sahanlıkla birleşir. Eğimli planda boylar eksenden eksenedir. Yürüme tarafı gidişin sağındadır. Dönüş sahanlığı ile basamakların birleşimini yandan kontrol edin. Serbest planda en çok 30 kenar olabilir. Daha uzun hattı ayrı işlere bölün.
 R sağa, L sola 90° döner. @32 eğimdir, planda köşe yapmaz. Plan boyla başlar, boyla biter. Her boy 300–20000 mm olmalıdır. Hatalı metin uygulanmaz, son geçerli plan kalır.
 Dikmenin nereye bağlandığını seçin. Gömme seçilince dikme betonun içine iner, kesim boyu değişir. {6} yalnız uzun korkulukta, modül birleşimi oluşunca görünür. Çelik köşe dikmesinde birleşimi örten en küçük uygun stok kare profil seçilir.
 Küpeşte kesitini seçin. {2} yalnız dikdörtgen profilde, {3} yalnız derinlikler farklıysa görünür. İç kenarı üstten kontrol edin.
@@ -96,9 +96,9 @@ Uzman seçeneğinde ürün kodunu, ankrajı ve delikleri siz yazarsınız. Değe
 Çıktılar sekmesinde cam kodlarını, ölçüleri ve delikleri okuyun. Delik yerleri camın sol alt köşesindendir. {3} listeyi, {4} kesim çizimini verir. Çapı belirsiz delik varsa siparişi bekletin.
 #door Çift kanatlı kapı
 {1} seçin, {2} alanında servis kapısını bırakın. Genişlik ve yükseklik kasanın dışındandır, örneğin 1800 × 2100 mm. Net geçiş daha küçüktür, kasaya tıklayıp okuyun.
-Kanat sayısını ve ana kanadın payını seçin. Açılma yönü dışarıdan bakışa göredir. Tek kanatta aynı liste menteşe tarafını da verir.
-Kutu kasada görünen yüz ve derinlik ayrıntılı ayarlardadır. Kanatlı boru kasada bu ölçüler profille gelir. Kanat iç çerçevesini ayrıca kontrol edin.
-Dolguyu seçin. Yarım camda camın alt kotunu girin. Üst açık bandın yüksekliği ayrıntılı ayarlardadır. Cam sığmazsa uyarıyı okuyun. Düzeltilen cam alt kotunu ve kanat kalınlığını kontrol edin.
+Kanat sayısını ve ana kanadın payını seçin. Açılma yönü dışarıdan bakışa göredir. Tek kanatta aynı liste menteşe tarafını da verir. Kanat çerçevesinde iç genişlik kalmazsa model üretilmez. Kanat enini kontrol edin.
+Kutu kasada görünen yüz ve derinlik ayrıntılı ayarlardadır. Kanatlı boru kasada bu ölçüler profille gelir. Kanat iç çerçevesini ayrıca kontrol edin. Kasa ankrajları donanım ve kenar paylarıyla birlikte sığmıyorsa kasa ölçülerini kontrol edin.
+Dolguyu seçin. Yarım camda camın alt kotunu girin. Üst açık bandın yüksekliği ayrıntılı ayarlardadır. Kanat çok darsa veya yükseklik yetmiyorsa cam konmaz. Uyarıda kanat numarasına ve gereken en küçük genişliğe ya da yükseklik sorununa bakın. Düzeltilen cam alt kotunu ve kanat kalınlığını kontrol edin.
 Kolu, kilidi ve kol yüksekliğini seçin. {4} ve {5} ile kanadı hareket ettirin. Üstten bakıp çarpma olmadığını kontrol edin.
 #gate Bahçe kapısı ve sürgülü kapı
 {1} alanında bahçe kapısını veya sürgülü kapıyı seçin. Geçişi direklerin iç yüzleri arasından ölçün, örneğin 3500 mm. Yükseklik zeminden kanat üstünedir, örneğin 1700 mm.
@@ -109,7 +109,7 @@ Direk kesiti, montajı, kanat çerçevesi ve alttaki dolu bölge ayrıntılı ay
 {1} seçin. Örnek: 3200 × 2700 mm, kapı dahil 3 bölme, kapı ortada, temiz eni 1000, yüksekliği 2100 mm. Bölmeler soldan sağa sayılır.
 Şase profilini seçin. Çerçeve yüzü ve derinliği yalnız kutu profilde elle girilir.
 {1} alanında 0, kapının üstünde kalan boyu cama bırakır. Buraya ölçü yazarsanız kapı yüksekliği hesaplanır. Kapı yüksekliğini kendiniz vermek için yeniden 0 yazın.
-{1} bölmeleri eşit dağıtır. Özel en için {2} seçin. Toplam tutmazsa fark yazılır, enleri düzeltin.
+{1} bölmeleri eşit dağıtır. Özel en için {2} seçin. Toplam tutmazsa fark yazılır, enleri düzeltin. Bölmenin net eni sıfıra yuvarlanırsa model üretilmez. Bölme enini artırın.
 Oklar dikey kaydı taşır, iki komşu bölmenin toplamı değişmez. {3} ekleyip kotunu yazın. Çakışan kaydı silin veya kotunu düzeltin.
 Menteşe tarafını ve açılma yönünü seçin, kapıyı açıp deneyin. Çerçeve eni 4000 mm’yi aşarsa taşıma modülleri için uygun ara dikme gerekir. Dikme yerlerini ve modül uyarılarını kontrol edin.
 #window Pencere ve iç bölme
@@ -128,7 +128,7 @@ Taşıyıcıyı kolonlu veya duvardan payandalı seçin. Arka kenarı duvar kapa
 {3} ile aks aralığı en çok 5 m’dir. Aralık 3 m hedefinin altına inebilir. {4} bir kolon ekler. Aralığı {5} satırında okuyun. Eski projede yerleşim kuralını değiştirirseniz kolonları yeniden sayın.
 3000 mm genişlikte {2} önde 2 kolon ve 2600 mm aralık verir. {3} ile 3 kolon olur, aralık 1300 mm’ye iner. {4} seçilince arka sıra da gelir, otomatikte toplam 4 kolon çıkar. Bu bir taşıma hesabı değildir. Bu aralıklar örnekteki varsayılan kesitler içindir.
 Ana ve ikincil kirişin kesitini, ikincil kiriş aralığını, döşemenin türünü ve kalınlığını girin.
-Ön ve yan korkulukları ayrı açın, yüksekliği girin. {4} sekmesi korunmayan kenarları yazar. Kolon olması kenarın korunduğu anlamına gelmez. Yuvarlak dikmede kulak uyarısı çıkarsa düz yüzlü dikme seçin.
+Ön ve yan korkulukları ayrı açın, yüksekliği girin. {4} sekmesi korunmayan kenarları yazar. Kolon olması kenarın korunduğu anlamına gelmez. Yuvarlak dikmede kulak uyarısı çıkarsa düz yüzlü dikme seçin. Bağlantılar çakışıyorsa dikme, kulak ve kiriş aralıklarını kontrol edin.
 #walk Merdivende parça seçimi ve yürüme testi
 Modelin üstündeki {1} satırında yalnız var olan bölümler durur. Ada basınca bölümün ölçüleri çıkar, yeniden basınca seçim kalkar.
 Addaki kutu bölümü 3B’de, kesim listesinde ve DXF’te gizler. Metraj ve imalat dosyası bütün merdivenden hesaplanır. Satır eksikse bütün kutuları açın.
@@ -141,7 +141,7 @@ Sonuç satırına basınca denetimler açılır: baş yüksekliği, çarpılacak
 Kolon sayısı otomatik kalabilir. Profiller ayrıntılı ayarlardadır. {5} yalnız kaplaması gerektiren çatılarda görünür.
 Kaplamaya göre panel veya cam kalınlığını seçin. Oluğu açıp iniş borusunun tarafını belirleyin. Polikarbonatta eğim ve levha boyu uyarılarını okuyun.
 #roof Hareketli çatı ve yan kapamalar
-Hazır sistemde geçiş yüksekliğini ve modül sayısını girin. Modül eni ürünün sınırını aşarsa uyarı çıkar. {3} lamelin taşıdığı açıklığı değiştirir.
+Hazır sistemde geçiş yüksekliğini ve modül sayısını girin. Modül eni ürünün sınırını aşarsa uyarı çıkar. {3} lamelin taşıdığı açıklığı değiştirir. Kirişler arasında lamele yer kalmazsa model üretilmez. Modül ölçülerini kontrol edin.
 {1} ve {2} uç durumları gösterir, {3} ara açıyı verir. Açı kilitliyse {4} çubuğunu %0’a getirin. Kumaş çatıda {5} ve {6} düğmeleri çıkar.
 Bu alanlar modül sayısı 2 veya daha çok olunca görünür. Her modülün kapamasını ayrı seçebilirsiniz. Arka alanlar yalnız bağımsız pergolada vardır.
 Her cephenin kapamasını seçin: panjur, perde, sineklik veya cam. {5} ve {6} geniş açıklığı ürün sınırına göre böler.
@@ -157,13 +157,13 @@ Sürme camda açıklıktan düşülecek payı, panel sayısını ve açılışı
 {1} seçin ve şekli belirleyin: T kulaklı şerit, L tek büküm, U aynı yöne iki büküm, Z ters yöne iki büküm.
 T örneği: kalınlık 1, adet 1, şerit 150 × 20, kulak 80 × 70 mm. Yarıçap boşsa takım referansı kullanılır. Bu değeri kendi takımınızla karşılaştırın.
 U örneği: büküm boyu 200, kanatlar 40, 60 ve 40 mm. 90° dik bükümdür. Yönü 3B parçada kontrol edin. Kanat ölçüleri dış ölçüdür.
-{1} seçip {2} görünümüne geçin. {3} ile dış çizgiyi tıklayın ve ilk noktaya dönerek kapatın. {4} çizgiyi yatay veya dikey tutar. Yön gösterip boyu yazabilirsiniz.
+{1} seçip {2} görünümüne geçin. {3} ile dış çizgiyi tıklayın ve ilk noktaya dönerek kapatın. {4} çizgiyi yatay veya dikey tutar. Yön gösterip boyu yazabilirsiniz. Çizim uygulanmazsa uyarıdaki nedeni okuyup çizimi düzeltin.
 {1} ile büküm çizgisinin iki ucunu kenarlarda gösterin. Çizgiye tıklayıp açısını ve yönünü değiştirin. {5} seçili bükümü kaldırır. Yüzler iç içe geçerse kanadı kısaltın veya açıyı büyütün.
 Metinde PL dış çizgiyi, B bükümü yazar. {3} ölçüleri, açınımı ve büküm tablosunu verir. {4} düğmesi lazer için açınımın kesim çizgisini verir.
 #cut Kesim listesini okuma
 Her satırda kod, parça, profil, kesim boyu ve adet vardır. Altındaki satır parçanın yerini yazar. Kod, imalat dosyasındaki parça resmiyle aynıdır.
 Toplam boy CSV ve PDF’tedir: 800 mm × 3 adet = 2400 mm. Merdivende bölüm gizlediyseniz adet “görünen / tam” yazılır. Satın alınacak boy sayısını metrajdan okuyun.
-Açılı uçlar ve delikler satırın altında yazar. “≠” işareti aynı görünen ama deliği veya şekli farklı parçayı gösterir. Bu parçaları karıştırmayın. Karma kesimde kısa kenarın hangi yüzde olduğunu kontrol edin.
+Açılı uçlar ve delikler satırın altında yazar. “≠” işareti aynı görünen ama deliği veya şekli farklı parçayı gösterir. Bu parçaları karıştırmayın. Karma kesimde kısa kenarın hangi yüzde olduğunu kontrol edin. Merdivende aynı pozda farklı açılar varsa imalat dosyasındaki parça resminde her açının adedini kontrol edin. Kesim listesinde dağılımı görmek için pozun tüm parçalarını gösterin.
 Üstte atölyede kesilecekler, altta satın alınacaklar vardır. CSV ve PDF’te {3} sütunu bunu her satırda yazar.
 Notlar kesim boyunun nasıl ölçüldüğünü açıklar: açılı uçta uzun kenar, sacda en × boy × kalınlık. Kaynak, cıvata ve ankraj listesi {2} içindedir. Eğik küpeşte ucunun gerçek açısını parça resminde okuyun. Yandan kesimi A veya B uç detayında kontrol edin.
 Ücretsiz sürümde yalnız PDF alabilirsiniz. Denemede ve abonelikte listenin üstünde iki düğme vardır. {1} tabloyu, {2} yatay A3 listeyi verir. Düğme soluksa hesap sürüyordur. Ölçü değişince dosyayı yeniden indirin.
@@ -175,12 +175,12 @@ Sağ panelde {1} sekmesini açın. {2} düğmesi listenin üstündedir.
 Telefonda ürün adının altındaki {2} düğmesine dokunun. Açılan bölümde {3} düğmesine basın.
 Üründen {1} seçin. Üstteki {2} düğmesi sizi indirme düğmesine götürür.
 #pack İmalat dosyası ve paketler
-Üstteki {1} düğmesi bölümü açar. Alttaki alanlara işin referansını, müşteriyi, şantiyeyi ve revizyonu yazın. Ölçü değişince revizyonu da değiştirin.
+Üstteki {1} düğmesi bölümü açar. Alttaki alanlara işin referansını, müşteriyi, şantiyeyi ve revizyonu yazın. Ölçü değişince revizyonu da değiştirin. Revizyon en çok 8, diğer proje alanlarının her biri en çok 80 karakter alır.
 {2} her şeyi içerir. {3} kesim sayfalarını, {4} delik sayfalarını seçer. Delik çapı bilinmiyorsa veya uç kesimi modellenmemişse imalat dosyası taslak kalır.
 {1} alt montajları, {2} şantiyede kurulumu, {3} sipariş listesini verir. Birden çok paket seçebilirsiniz.
 Parça grubunda ✓ dosyaya girer, ○ girmez. Hepsini {2} ile geri açın. Dosya, {4} listesinde seçili dilde çıkar. İndirme düğmesindeki sayı sayfa adedidir.
 #modules Taşıma ve modül planı
-Çelik ve alüminyum korkulukta çıktılar sekmesindedir. Modüllerin ölçüsünü ve ağırlığını, şantiyedeki birleşimleri, montaj sırasını ve denetimleri okuyun. Modül ağırlığında küpeştenin parça hacmi kullanılır.
+Çelik ve alüminyum korkulukta çıktılar sekmesindedir. Modüllerin ölçüsünü ve ağırlığını, şantiyedeki birleşimleri, montaj sırasını ve denetimleri okuyun. Modül ağırlığında küpeştenin parça hacmi kullanılır. Alüminyum ve paslanmazda varsa küpeşte ekindeki iç manşon da modül ağırlığına girer.
 Tek modülün en büyük boyunu, enini, yüksekliğini ve ağırlığını girin. Boy varsayılan 3000 mm’dir ve köşe dönüşünü içerir.
 Aracın iç ölçülerini ve yükleme kapısının açıklığını ayrı yazın. Araç boş bırakılırsa denetlenmez.
 Elle taşımada kişi sayısını ve kişi başına yükü, vinç veya forkliftte kapasiteyi yazın.
@@ -189,8 +189,8 @@ Elle taşımada kişi sayısını ve kişi başına yükü, vinç veya forkliftt
 {1} sonucu geçti demek değildir. {2} için et kalınlıklarını, {3} için güzergâhı tamamlayın. {4} çizim ile listelerin aynı modelden çıktığını denetler.
 #export DXF, STL ve lazer dosyaları
 DXF dosyaları mm ölçülüdür. Üstten plan yalnız merdiven, pergola, camekan ve pencerede vardır. {3} modeli 3B verir. Açtığınız programda bilinen bir ölçüyü kontrol edin.
-Desen alanının altında {1} bölümünü açın. Kullanma hakkınız olan DXF’i seçin, CIMS-3040 gibi bir kod yazın ve {5} düğmesine basın. Desen bu tarayıcıda saklanır. Açık çizgiler alınmaz. Sayısal değer hatalıysa desenin tamamı reddedilir.
-Lazer dosyasında yalnız sacın kesim çizgileri vardır. Her poz ayrı dosyadır, poz kodu ve adet dosya adında yazar. Denemede günde tek DXF hakkı olduğundan yalnız ilk poz iner.
+Desen alanının altında {1} bölümünü açın. Kullanma hakkınız olan DXF’i seçin, CIMS-3040 gibi bir kod yazın ve {5} düğmesine basın. Desen bu tarayıcıda saklanır. Açık çizgiler alınmaz. Sayısal değer hatalıysa desenin tamamı reddedilir. Desen içeriğiyle tanınır. Aynı kodla farklı bir DXF eklemek eski işi değiştirmez. İş dosyası kullanılan deseni de taşır.
+Lazer dosyasında yalnız sacın kesim çizgileri vardır. Her poz ayrı dosyadır, poz kodu ve adet dosya adında yazar. Denemede günde tek DXF hakkı olduğundan yalnız ilk poz iner. Aynı kodlu desenleri ayırmak için dosya adında # işaretinden sonraki karakterlere bakın. Desen bu cihazda yoksa uyarı çıkar ve belge taslak kalır. Deseni DXF’ten içe aktarın veya başka desen seçin.
 #takeoff Metraj ve boy kesim planı
 {1} sekmesinde net ağırlığı, boyanacak yüzeyi ve satın alınacak boy sayısını okuyun. Kutu profilde köşe yarıçapı hesaba katılmaz, ağırlık katalogdan yaklaşık %3 fazla çıkar. Merdiven çubuğunun uç kesimleri paralel değilse stok planında uzun yüz esas alınır.
 {1} bölümünde kendi stok boyunuzu ve testere payınızı yazın. Testere payı sıfırdan büyükse 6000 mm stoktan 3000 + 3000 mm çıkmaz.

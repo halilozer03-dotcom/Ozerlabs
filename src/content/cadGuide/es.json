@@ -35,7 +35,7 @@
      "Introducir medidas",
      "Ancho (caras exteriores de los montantes)"
     ],
-    "“Introducir medidas” le lleva a la primera casilla de medida. Con planta recta escriba 2400 y pulse Intro. Todas las medidas van en mm: 2,4 metros se escriben 2400. En la versión gratuita, una entrada no válida recupera el valor anterior. Compruebe la medida tras pulsar Intro."
+    "“Introducir medidas” le lleva a la primera casilla de medida. Con planta recta escriba 2400 y pulse Intro. Todas las medidas van en mm: 2,4 metros se escriben 2400. En la versión gratuita, una entrada no válida recupera el valor anterior. Compruebe la medida tras pulsar Intro. Esc cancela la entrada sin aplicar el valor."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Guardar",
      "Abrir"
     ],
-    "Pulse “Más opciones”. “Guardar” (Ctrl+S) guarda el trabajo en un archivo .cims.json, “Abrir” (Ctrl+O) lo vuelve a abrir. Guardar y abrir exigen suscripción o la prueba. Si al abrir un valor se cambió por el predeterminado, la aplicación lo avisa. Revise esos campos."
+    "Pulse “Más opciones”. “Guardar” (Ctrl+S) guarda el trabajo en un archivo .cims.json, “Abrir” (Ctrl+O) lo vuelve a abrir. Guardar y abrir exigen suscripción o la prueba. Si al abrir un valor se cambió por el predeterminado, la aplicación lo avisa. Revise esos campos. Si el archivo no contiene medidas, aparece un aviso y el proyecto abierto sigue sin cambios."
    ],
    [
     [
      "Proyectos",
      "Guardar este trabajo en la lista",
-     "Actualizar el trabajo en la lista"
+     "Actualizar el trabajo en la lista",
+     "Guardar esta versión",
+     "Abrir la copia del navegador"
     ],
-    "La lista “Proyectos” queda solo en este navegador. “Guardar este trabajo en la lista” añade una entrada, “Actualizar el trabajo en la lista” sobrescribe el trabajo abierto. Para seguir en otro dispositivo, guarde en un archivo."
+    "La lista “Proyectos” queda solo en este navegador. “Guardar este trabajo en la lista” añade una entrada, “Actualizar el trabajo en la lista” sobrescribe el trabajo abierto. Para seguir en otro dispositivo, guarde en un archivo. Si otra pestaña modifica o elimina la copia del mismo proyecto en el navegador, se detiene el guardado automático. Pulse “Guardar esta versión” para guardar la versión de esta pestaña o “Abrir la copia del navegador” para abrir la del navegador."
    ],
    [
     [
      "Borrar de la lista",
-     "Valores por defecto"
+     "Valores por defecto",
+     "Reintentar"
     ],
-    "“Borrar de la lista” quita la entrada tras confirmar. “Valores por defecto” borra todas las medidas de este producto. Guarde antes en un archivo."
+    "“Borrar de la lista” quita la entrada tras confirmar. “Valores por defecto” borra todas las medidas de este producto. Guarde antes en un archivo. Si no se puede leer la última versión guardada, se detiene el guardado automático. Pulse “Reintentar”."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Perfilado",
      "Espesor de pared (mm)"
     ],
-    "Elija primero el tipo de perfil y la medida exterior, luego “Espesor de pared (mm)”. Ejemplo: tubo 40×20, pared 2 mm. Compruebe en el modelo hacia dónde queda un perfil rectangular."
+    "Elija primero el tipo de perfil y la medida exterior, luego “Espesor de pared (mm)”. Ejemplo: tubo 40×20, pared 2 mm. Compruebe en el modelo hacia dónde queda un perfil rectangular. Para aluminio y acero inoxidable, elija una sección en stock de la lista. Si el perfil se ajusta a una medida en stock, revise la nueva medida."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Fondo del rellano intermedio",
      "Separación entre tramos (ojo)"
     ],
-    "Escriba el fondo del rellano y la separación entre tramos. En el ejemplo, 1450 y 130 mm. El perfil de la barandilla puede cambiar la separación mínima."
+    "Escriba el fondo del rellano y la separación entre tramos. En el ejemplo, 1450 y 130 mm. El perfil de la barandilla puede cambiar la separación mínima. Al volver a la escalera estándar, el fondo se limita al intervalo de 800 a 2500 mm. Revise el nuevo valor del aviso."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Giro total (°)",
      "Línea de huella desde el borde interior (0 automático)"
     ],
-    "Estos campos aparecen según el tipo. La aplicación calcula el campo que está a 0. Tras un cambio, lea otra vez los avisos de norma y la altura de la zanca."
+    "Estos campos aparecen según el tipo. Introduzca 0 en un campo con la etiqueta “0 automático” y la aplicación calculará el valor. En los demás campos, la etiqueta indica qué significa el 0. Use números enteros para las cantidades. Los valores fuera de rango se rechazan. Revise el rango indicado en el aviso. Tras un cambio, lea otra vez los avisos de norma y la altura de la zanca."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Problemas por corregir",
      "Datos faltantes"
     ],
-    "Abra la pestaña “Control”. Lea primero lo que hay que corregir y luego los datos que faltan. Al pulsar una fila va al campo. Sin modelo válido, las salidas están cerradas."
+    "Abra la pestaña “Control”. Lea primero lo que hay que corregir y luego los datos que faltan. Al pulsar una fila va al campo. Sin modelo válido, las salidas están cerradas. Al abrir el archivo se conserva el texto no válido de la planta libre o del croquis de chapa. Corrija el texto indicado para obtener los documentos de fabricación."
    ],
    [
     [
      "Espesores de pared",
-     "Espesores fabricados (EN 10219):"
+     "Espesores fabricados (EN 10219):",
+     "Fuentes"
     ],
-    "Esta sección solo aparece si hace falta un espesor. Pulse un valor fabricado; otro clic lo quita. Un campo vacío usa el valor estándar en gris. Si muestra un signo de interrogación, escríbalo usted."
+    "Esta sección solo aparece si hace falta un espesor. Pulse un valor fabricado; otro clic lo quita. Un campo vacío usa el valor estándar en gris. Si muestra un signo de interrogación, escríbalo usted. Si la sección no figura en la tabla, introduzca el espesor de pared indicado por su proveedor. Para aluminio e inoxidable, consulte la tabla en “Fuentes”. Si se pide una sección en stock, elíjala en la lista."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Planta libre",
      "Planta (mm, giro R/L, @ángulo pendiente)"
     ],
-    "El primer ejemplo es horizontal con dos giros a la derecha. En el segundo, dos tramos inclinados se unen a un rellano. Con pendiente, las longitudes van de eje a eje. El lado de paso queda a la derecha del avance. Revise de lado la unión del descansillo de giro con los peldaños."
+    "El primer ejemplo es horizontal con dos giros a la derecha. En el segundo, dos tramos inclinados se unen a un rellano. Con pendiente, las longitudes van de eje a eje. El lado de paso queda a la derecha del avance. Revise de lado la unión del descansillo de giro con los peldaños. La planta libre admite hasta 30 lados. Divida los trazados más largos en trabajos separados."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Reparto de hojas (principal / secundaria)",
      "Sentido de apertura (visto desde fuera)"
     ],
-    "Elija el número de hojas y la parte de la hoja principal. El sentido de apertura se mira desde fuera. Con una hoja, la misma lista fija el lado de las bisagras."
+    "Elija el número de hojas y la parte de la hoja principal. El sentido de apertura se mira desde fuera. Con una hoja, la misma lista fija el lado de las bisagras. Si el marco de la hoja no deja ancho interior, no se genera el modelo. Revise el ancho de la hoja."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Espesor de hoja",
      "Perfil del bastidor interior de hoja (cuadrado)"
     ],
-    "En marco de tubo, la cara vista y la profundidad están en los ajustes avanzados. En tubo con aleta esas medidas vienen del perfil. Revise aparte el marco interior de la hoja."
+    "En marco de tubo, la cara vista y la profundidad están en los ajustes avanzados. En tubo con aleta esas medidas vienen del perfil. Revise aparte el marco interior de la hoja. Si no hay espacio para los anclajes del marco por los herrajes o los márgenes, revise las medidas del marco."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Tipo de vidrio",
      "Altura de la banda superior abierta"
     ],
-    "Elija el relleno. Con medio vidrio escriba el nivel inferior del vidrio. La altura de la banda abierta superior está en los ajustes avanzados. Si el vidrio no cabe, lea el aviso. Revise la altura corregida del antepecho y el espesor de la hoja."
+    "Elija el relleno. Con medio vidrio escriba el nivel inferior del vidrio. La altura de la banda abierta superior está en los ajustes avanzados. Si la hoja es demasiado estrecha o falta altura, no se coloca vidrio. El aviso indica el número de hoja y el ancho mínimo o la falta de altura. Revise la altura corregida del antepecho y el espesor de la hoja."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Añadir vano",
      "Eliminar vano"
     ],
-    "“Automático” reparte los vanos por igual. Para anchos propios elija “Manual”. Si la suma no cuadra, aparece la diferencia: corrija los anchos."
+    "“Automático” reparte los vanos por igual. Para anchos propios elija “Manual”. Si la suma no cuadra, aparece la diferencia: corrija los anchos. Si el ancho libre del vano se redondea a cero, no se genera el modelo. Aumente el ancho del vano."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Altura de barandilla",
      "Control"
     ],
-    "Active por separado las barandillas delantera y laterales y escriba la altura. La pestaña “Control” nombra los bordes sin protección. Una columna no protege un borde. Si aparece un aviso sobre la orejeta de un poste redondo, elija un poste de cara plana."
+    "Active por separado las barandillas delantera y laterales y escriba la altura. La pestaña “Control” nombra los bordes sin protección. Una columna no protege un borde. Si aparece un aviso sobre la orejeta de un poste redondo, elija un poste de cara plana. Si las fijaciones interfieren, revise las distancias entre montantes, orejetas y vigas."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Sentido de apertura de las lamas",
      "Separación del muro (revestimiento de composite, 0 = ninguna)"
     ],
-    "En un sistema comercial escriba la altura de paso y el número de módulos. Sale un aviso si un módulo supera el límite del producto. “Dirección de las lamas” cambia la luz de las lamas."
+    "En un sistema comercial escriba la altura de paso y el número de módulos. Sale un aviso si un módulo supera el límite del producto. “Dirección de las lamas” cambia la luz de las lamas. Si las vigas no dejan espacio para las lamas, no se genera el modelo. Revise las medidas del módulo."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Orto"
     ],
-    "Elija “Dibujo libre (2D)” y pase a “Dibujo 2D”. Con “PL” marque el contorno y ciérrelo en el primer punto. “Orto” mantiene las líneas horizontales o verticales. Puede señalar la dirección y escribir el largo."
+    "Elija “Dibujo libre (2D)” y pase a “Dibujo 2D”. Con “PL” marque el contorno y ciérrelo en el primer punto. “Orto” mantiene las líneas horizontales o verticales. Puede señalar la dirección y escribir el largo. Si se rechaza el croquis, lea el motivo y corrija el dibujo."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Corte de extremos (inicio / fin)",
      "Taladros"
     ],
-    "Los cortes en ángulo y los taladros van debajo de la fila. “≠” señala una pieza que parece igual pero tiene otros taladros u otra forma. No las mezcle. En cortes mixtos, compruebe en qué cara está el borde corto."
+    "Los cortes en ángulo y los taladros van debajo de la fila. “≠” señala una pieza que parece igual pero tiene otros taladros u otra forma. No las mezcle. En cortes mixtos, compruebe en qué cara está el borde corto. Si un código de pieza de escalera reúne varios ángulos, revise la cantidad por ángulo en el plano de pieza del dossier de fabricación. Muestre todas las piezas del código para ver el desglose en la lista de corte."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Obra",
      "Revisión"
     ],
-    "“Dossier de fabricación” arriba abre la sección. Escriba debajo referencia, cliente, obra y revisión. Si cambia una medida, cambie también la revisión."
+    "“Dossier de fabricación” arriba abre la sección. Escriba debajo referencia, cliente, obra y revisión. Si cambia una medida, cambie también la revisión. La revisión admite hasta 8 caracteres y los demás campos del proyecto, 80 cada uno."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Secuencia de montaje",
      "Comprobaciones"
     ],
-    "En las salidas de las barandillas de acero y aluminio. Lea medidas y peso de los módulos, uniones en obra, orden de montaje y controles. El peso del módulo tiene en cuenta el volumen de la pieza del pasamanos."
+    "En las salidas de las barandillas de acero y aluminio. Lea medidas y peso de los módulos, uniones en obra, orden de montaje y controles. El peso del módulo tiene en cuenta el volumen de la pieza del pasamanos. En aluminio e inoxidable, el peso del módulo incluye el manguito interior del empalme del pasamanos si lo hay."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Añadir",
      "Quitar"
     ],
-    "Abra “Añadir patrón desde un DXF propio” bajo el campo del dibujo. Elija un DXF que pueda usar, escriba un código como CIMS-3040 y pulse “Añadir”. El dibujo queda en este navegador. Las líneas abiertas no se importan. Un valor numérico incorrecto hace que se rechace todo el patrón."
+    "Abra “Añadir patrón desde un DXF propio” bajo el campo del dibujo. Elija un DXF que pueda usar, escriba un código como CIMS-3040 y pulse “Añadir”. El dibujo queda en este navegador. Las líneas abiertas no se importan. Un valor numérico incorrecto hace que se rechace todo el patrón. El motivo se reconoce por su contenido. Añadir otro DXF con el mismo código no altera el trabajo anterior. El archivo del proyecto incluye el motivo utilizado."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… marcas, un archivo cada una",
      "Descargar DXF (chapas de cierre)"
     ],
-    "El archivo láser solo lleva las líneas de corte de la chapa. Cada posición es un archivo con su código y cantidad en el nombre. La prueba permite un DXF al día: solo baja la primera posición."
+    "El archivo láser solo lleva las líneas de corte de la chapa. Cada posición es un archivo con su código y cantidad en el nombre. La prueba permite un DXF al día: solo baja la primera posición. Para distinguir motivos con el mismo código, compare lo que sigue a # en el nombre del archivo. Si falta el motivo en este dispositivo, aparece un aviso y el documento queda en borrador. Importe el motivo DXF o elija otro."
    ]
   ]
  },

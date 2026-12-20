@@ -4,7 +4,7 @@ g: Inizio e schermo | Domande frequenti | Parapetti e vetro | Porte, finestre e 
 L’app si apre con un account Google. La sessione resta attiva anche dopo la chiusura del browser. Nel menu {2} può cambiare account o uscire. Se c’è lavoro non salvato, l’app chiede prima.
 La versione gratuita contiene solo il parapetto per balcone, di cui si cambiano larghezza e altezza. Per gli altri prodotti, il salvataggio e il disegno CAD prema {3} o si abboni.
 Prema il nome del prodotto in alto. In {2} scelga {3}. Un clic fuori o Esc chiude il menu.
-{1} porta alla prima casella di misura. Con pianta diritta scriva 2400 e prema Invio. Tutte le misure sono in mm: 2,4 metri si scrivono 2400. Nella versione gratuita, se il dato non è valido torna il valore precedente. Verifichi la quota dopo Invio.
+{1} porta alla prima casella di misura. Con pianta diritta scriva 2400 e prema Invio. Tutte le misure sono in mm: 2,4 metri si scrivono 2400. Nella versione gratuita, se il dato non è valido torna il valore precedente. Verifichi la quota dopo Invio. Esc annulla l’inserimento senza applicare il valore.
 Il pulsante di stato in alto apre la scheda {1}. Legga gli avvisi e li corregga. I pulsanti per scaricare sono nella scheda {2}.
 La scheda {1} dà lunghezze e quantità. La scheda {2} dà le barre da comprare e il costo. Per il documento del cliente prema {3}.
 L’elenco delle lingue in alto cambia schermo e documenti: PDF, CSV e DXF escono nella lingua scelta in quel momento. Non c’è una lingua separata per i documenti.
@@ -13,15 +13,15 @@ Tocchi il nome del prodotto sotto il modello e scelga dall’elenco. {2} è in c
 Sotto il nome del prodotto ci sono lo stato, {2} e {1}. Salvare, aprire e annullare sono in {3}.
 Sul computer sono le schede del pannello di destra. Con le frecce sinistra e destra si passa dall’una all’altra. Sul telefono le stesse sezioni sono una sotto l’altra dopo le misure: scorra verso il basso.
 #project Salvare, aprire e annullare
-Prema {1}. {2} (Ctrl+S) scrive il lavoro in un file .cims.json, {3} (Ctrl+O) lo riapre. Salvare e aprire richiedono l’abbonamento o la prova. Se all’apertura un valore è stato sostituito da quello predefinito, l’app lo dice. Controlli quei campi.
-L’elenco {1} resta solo in questo browser. {2} aggiunge una voce, {3} sovrascrive il lavoro aperto. Per continuare su un altro dispositivo salvi in un file.
-{1} toglie la voce dopo la conferma. {2} cancella tutte le misure di questo prodotto. Salvi prima in un file.
+Prema {1}. {2} (Ctrl+S) scrive il lavoro in un file .cims.json, {3} (Ctrl+O) lo riapre. Salvare e aprire richiedono l’abbonamento o la prova. Se all’apertura un valore è stato sostituito da quello predefinito, l’app lo dice. Controlli quei campi. Se il file non contiene misure, compare un avviso e il progetto aperto rimane invariato.
+L’elenco {1} resta solo in questo browser. {2} aggiunge una voce, {3} sovrascrive il lavoro aperto. Per continuare su un altro dispositivo salvi in un file. Se un’altra scheda modifica o elimina la copia dello stesso progetto nel browser, il salvataggio automatico si interrompe. Prema {4} per salvare la versione di questa scheda o {5} per aprire la copia del browser.
+{1} toglie la voce dopo la conferma. {2} cancella tutte le misure di questo prodotto. Salvi prima in un file. Se l’ultimo salvataggio è illeggibile, il salvataggio automatico si interrompe. Prema {3}.
 {1} annulla l’ultima modifica, {2} la ripete. Una freccia grigia significa che non ci sono altri passi in quella direzione.
 #settings Cambiare misure, modello e colore
 I campi poco usati sono in {1}. {3} apre tutti i modelli, {4} chiude l’elenco. Alcuni campi compaiono solo dopo la scelta collegata.
 Prema un’immagine per ingrandirla, {1} applica il modello. Un modello cambia più misure: le rilegga dopo.
 Prema {1}. Nella riga {2} scriva il comando inglese “width 2200” e prema {3}. Accanto compare il valore applicato. La piega della lamiera e il disegno CAD hanno comandi propri.
-Scelga prima il tipo di profilo e la misura esterna, poi {6}. Esempio: tubo 40×20, spessore 2 mm. Controlli sul modello il verso di un profilo rettangolare.
+Scelga prima il tipo di profilo e la misura esterna, poi {6}. Esempio: tubo 40×20, spessore 2 mm. Controlli sul modello il verso di un profilo rettangolare. Per alluminio e acciaio inox scelga una sezione a magazzino dall’elenco. Se il profilo viene adattato alla misura disponibile, verifichi la nuova misura.
 Scelga un colore pronto o apra {2}. {3} toglie il filtro. Scriva RAL 7016 o #383E42 nella casella del codice e prema {4}. Il colore sullo schermo non è identico alla mazzetta.
 I gradini e il pannello sandwich della pergola hanno un colore proprio. Questi campi ci sono solo per quei prodotti.
 #view Ruotare il modello e misurare tra due punti
@@ -35,7 +35,7 @@ Prema una delle immagini in {1}. {2} e {3} danno tutti i documenti. I limiti deg
 Inserisca l’altezza da pavimento finito a pavimento finito e l’alzata massima ammessa. Esempio: 3432 mm e 156 mm danno 22 alzate. L’alzata è l’altezza verticale di un gradino.
 Inserisca la pedata e la larghezza netta tra i due cosciali. Nell’esempio 280 e 1500 mm. Legga l’alzata reale nella riga informativa.
 Nel tipo a U scelga il verso come si vede salendo la rampa inferiore. Con 11 alzate sotto ne restano 11 su 22 sopra. La rampa inferiore misura allora 10 gradini × 280 = 2800 mm in pianta.
-Inserisca la profondità del pianerottolo e la distanza tra le rampe. Nell’esempio 1450 e 130 mm. Il profilo del parapetto può cambiare la distanza minima.
+Inserisca la profondità del pianerottolo e la distanza tra le rampe. Nell’esempio 1450 e 130 mm. Il profilo del parapetto può cambiare la distanza minima. Tornando alla scala standard, la profondità viene limitata a 800–2500 mm. Verifichi il nuovo valore nell’avviso.
 Se in cima c’è una piattaforma, spunti {1} e inserisca profondità e larghezza. {4} è il lato aperto davanti alla porta. Lo controlli nella vista dall’alto. Per le scale standard senza pianerottolo superiore aperte con la vecchia regola, verifichi la regola della piastra di testa superiore.
 Inserisca l’altezza della lamiera del cosciale, lo spessore del gradino e il profilo della colonna portante. Questo profilo non cambia i montanti del parapetto.
 Inserisca l’altezza del parapetto, il profilo dei montanti, il loro interasse massimo e la luce massima tra le barre.
@@ -46,7 +46,7 @@ Questi due tipi danno distinta di taglio, computo, fascicolo di produzione, prev
 Questi quattro tipi danno distinta di taglio, computo, DXF e STL. Fascicolo di produzione e preventivo: NON ANCORA DISPONIBILI.
 Questi sei tipi danno solo DXF e STL. Fascicolo di produzione, preventivo, distinta di taglio e computo: NON ANCORA DISPONIBILI. Le lunghezze curve sullo schermo sono misurate sull’asse, senza ritiro di piega né tagli di testa. Non tagli materiale con queste lunghezze.
 {3} e {4} sono solo anteprime 3D. Sceglierle chiude i documenti di produzione. Per averli scelga {2}.
-Questi campi compaiono secondo il tipo. L’app calcola da sola un campo a 0. Dopo una modifica rilegga gli avvisi di norma e l’altezza del cosciale.
+Questi campi compaiono secondo il tipo. Inserisca 0 in un campo con la dicitura “0 automatico” e l’app calcolerà il valore. Negli altri campi, l’etichetta indica cosa significa 0. Usi numeri interi per le quantità. I valori fuori limite vengono rifiutati. Verifichi l’intervallo indicato nell’avviso. Dopo una modifica rilegga gli avvisi di norma e l’altezza del cosciale.
 I dieci tipi portano la scritta {2}: non produrre prima di aver verificato giunti e resistenza. Una parte nascosta nella riga {1} non entra in DXF e STL. La prova di cammino non c’è per questi tipi.
 Qui le lamiere di bordo e le piastre dei pianerottoli vengono disposte sulle lamiere di magazzino. Inserisca formato, margine e distanza, poi prenda il DXF o {6}. Se c’è scritto bozza di controllo, non mandi al taglio.
 #posts Dove sono i montanti del parapetto per balcone?
@@ -64,8 +64,8 @@ Scelga la barra decorativa e i decori per m². In un vecchio progetto {2} conser
 Scelga separatamente il decoro tra due barre, il numero per campata e il fregio sotto il corrente superiore. Se appare un avviso di apertura, cambi decoro.
 Modelli pronti: rampa inclinata, volute a S con fregio, barre ondulate, grande voluta a S e barre a vaso su muretto. Poi inserisca la sua pendenza e le misure del muro.
 #missing Manca una misura o un pezzo?
-Apra la scheda {1}. Legga prima ciò che va corretto, poi i dati mancanti. Un clic sulla riga porta al campo. Senza modello valido le uscite restano chiuse.
-Questa sezione compare solo se serve uno spessore. Prema un valore prodotto, un secondo clic lo toglie. Un campo vuoto usa il valore standard in grigio. Se c’è un punto interrogativo, lo inserisca lei.
+Apra la scheda {1}. Legga prima ciò che va corretto, poi i dati mancanti. Un clic sulla riga porta al campo. Senza modello valido le uscite restano chiuse. Quando si apre il file si conserva il testo non valido della pianta libera o dello schizzo della lamiera. Corregga il testo indicato per ottenere i documenti di produzione.
+Questa sezione compare solo se serve uno spessore. Prema un valore prodotto, un secondo clic lo toglie. Un campo vuoto usa il valore standard in grigio. Se c’è un punto interrogativo, lo inserisca lei. Se la sezione è assente dal catalogo, inserisca lo spessore indicato dal fornitore. Per alluminio e inox consulti la tabella in {3}. Se richiesta, scelga una sezione a magazzino dall’elenco.
 I pezzi da tagliare e gli articoli da comprare sono in tabelle separate. Bulloni, ancoraggi e saldature non sono in questo elenco breve ma nel fascicolo di produzione.
 {1} indica vetro, prodotti finiti e ferramenta fuori dal calcolo. Li legga nel pacchetto {3} di {2} e li aggiunga lei al preventivo. Il programma non gestisce il magazzino.
 Apra e legga l’elenco dei controlli superati. In {2} la riga {3} dice cosa resta fuori: resistenza, saldature e ancoraggi. Faccia approvare il lavoro da un tecnico prima di produrre.
@@ -75,7 +75,7 @@ Con {1} scriva 32 in {2}. Il campo della larghezza diventa {3}. Scriva lì la lu
 Guardi di fronte. Se sale dalla parte sbagliata scriva −32. Il limite è ±45°. Con 0 la larghezza torna tra le facce esterne dei montanti.
 Per {1} inserisca 3000 di larghezza e 1200 per l’ultimo lato, poi il verso. Controlli l’angolo di 90° dall’alto. Le piante L e U non hanno il campo della pendenza.
 Per {1} inserisca in ordine 2000, 4000 e 2000. Il primo e l’ultimo valore sono i lati. Tutte le misure sono esterne.
-Il primo esempio è orizzontale con due svolte a destra. Nel secondo due rampe inclinate incontrano un pianerottolo. Con pendenza le lunghezze vanno da asse ad asse. Il lato di passaggio è a destra del senso di marcia. Controlli di lato il raccordo del pianerottolo di svolta con i gradini.
+Il primo esempio è orizzontale con due svolte a destra. Nel secondo due rampe inclinate incontrano un pianerottolo. Con pendenza le lunghezze vanno da asse ad asse. Il lato di passaggio è a destra del senso di marcia. Controlli di lato il raccordo del pianerottolo di svolta con i gradini. La pianta libera ammette al massimo 30 lati. Divida i tracciati più lunghi in lavori separati.
 R gira di 90° a destra, L a sinistra. @32 è la pendenza e non fa angolo in pianta. Si comincia e si finisce con una lunghezza. Ogni lunghezza va da 300 a 20000 mm. Un testo errato non viene applicato e resta l’ultima pianta valida.
 Scelga dove si fissa il montante. Annegato entra nel calcestruzzo e cambia la lunghezza di taglio. {6} compare solo nei parapetti lunghi con giunto tra moduli. Per il montante d’angolo in acciaio si sceglie il tubolare quadro più piccolo disponibile che copra il giunto.
 Scelga il profilo del corrimano. {2} compare solo per profili rettangolari, {3} solo se le profondità sono diverse. Controlli il bordo interno dall’alto.
@@ -96,9 +96,9 @@ Con l’opzione esperto inserisce lei codice, ancoraggio e fori. Prenda i valori
 Nelle uscite legga codici, misure e fori. I fori sono quotati dall’angolo in basso a sinistra del vetro. {3} dà l’elenco, {4} il disegno di taglio. Se manca un diametro, sospenda l’ordine.
 #door Porta a due ante
 Scelga {1} e lasci la porta di servizio in {2}. Larghezza e altezza sono all’esterno del telaio, per esempio 1800 × 2100 mm. Il passaggio netto è minore: prema il telaio per leggerlo.
-Scelga il numero di ante e la quota dell’anta principale. Il verso di apertura si guarda da fuori. Con un’anta lo stesso elenco fissa anche il lato delle cerniere.
-Per il telaio in tubo, faccia e profondità sono nelle impostazioni avanzate. Con il tubo ad aletta queste misure vengono dal profilo. Controlli a parte il telaio interno dell’anta.
-Scelga il riempimento. Con mezzo vetro inserisca la quota inferiore del vetro. L’altezza della fascia aperta in alto è nelle impostazioni avanzate. Se il vetro non entra, legga l’avviso. Verifichi la quota inferiore del vetro e lo spessore dell’anta dopo la correzione.
+Scelga il numero di ante e la quota dell’anta principale. Il verso di apertura si guarda da fuori. Con un’anta lo stesso elenco fissa anche il lato delle cerniere. Se il telaio dell’anta non lascia larghezza interna, il modello non viene generato. Verifichi la larghezza dell’anta.
+Per il telaio in tubo, faccia e profondità sono nelle impostazioni avanzate. Con il tubo ad aletta queste misure vengono dal profilo. Controlli a parte il telaio interno dell’anta. Se manca spazio per i fissaggi del telaio fisso tra ferramenta e bordi, verifichi le misure del telaio.
+Scelga il riempimento. Con mezzo vetro inserisca la quota inferiore del vetro. L’altezza della fascia aperta in alto è nelle impostazioni avanzate. Se l’anta è troppo stretta o l’altezza è insufficiente, il vetro non viene inserito. L’avviso indica il numero dell’anta e la larghezza minima o la mancanza di altezza. Verifichi la quota inferiore del vetro e lo spessore dell’anta dopo la correzione.
 Scelga maniglia, serratura e altezza. Muova l’anta con {4} e {5}. Guardi dall’alto che nulla si tocchi.
 #gate Cancello a battente e scorrevole
 In {1} scelga il cancello a battente o scorrevole. Misuri il passaggio tra le facce interne dei pali, per esempio 3500 mm. L’altezza va da terra al bordo superiore dell’anta, per esempio 1700 mm.
@@ -109,7 +109,7 @@ Con le barre la distanza è da asse ad asse. Con la lamiera laser scelga motivo 
 Scelga {1}. Esempio: 3200 × 2700 mm, 3 campi con la porta, porta al centro, luce 1000, altezza 2100 mm. I campi si contano da sinistra a destra.
 Scelga il profilo del telaio. Faccia e profondità si inseriscono a mano solo per il tubo.
 In {1}, 0 lascia al vetro l’altezza rimasta sopra la porta. Se scrive un valore, l’altezza della porta viene calcolata. Per fissare lei la porta rimetta 0.
-{1} divide i campi in parti uguali. Per larghezze sue scelga {2}. Se la somma non torna appare la differenza: corregga le larghezze.
+{1} divide i campi in parti uguali. Per larghezze sue scelga {2}. Se la somma non torna appare la differenza: corregga le larghezze. Se la larghezza netta della campata si arrotonda a zero, il modello non viene generato. Aumenti la larghezza della campata.
 Le frecce spostano un montante senza cambiare la somma dei due campi vicini. Aggiunga {3} e scriva la quota. Tolga o sposti un traverso che disturba.
 Scelga lato cerniere e verso, poi apra la porta per provare. Oltre 4000 mm di larghezza del telaio, la divisione in moduli di trasporto richiede montanti intermedi ben posizionati. Verifichi la posizione e gli avvisi.
 #window Finestra e parete vetrata
@@ -128,7 +128,7 @@ Scelga colonne o saette a muro. Se nessun muro chiude il bordo posteriore, lo in
 Con {3} l’interasse massimo è 5 m. Può scendere sotto l’obiettivo di 3 m. {4} aggiunge un pilastro. Legga l’interasse in {5}. Nei vecchi progetti ricontrolli il numero dei pilastri dopo aver cambiato la regola di disposizione.
 Con 3000 mm di larghezza {2} dà 2 colonne davanti a 2600 mm. Con {3} diventano 3 a 1300 mm. Con {4} si aggiunge la fila posteriore: 4 colonne in automatico. Non è un calcolo di carico. Questi interassi valgono per le sezioni predefinite dell’esempio.
 Inserisca i profili di travi e travetti, l’interasse dei travetti, tipo e spessore del piano.
-Attivi separatamente i parapetti davanti e ai lati e inserisca l’altezza. La scheda {4} indica i bordi non protetti. Una colonna non protegge un bordo. Se compare un avviso sulla staffa del montante tondo, scelga un montante a faccia piana.
+Attivi separatamente i parapetti davanti e ai lati e inserisca l’altezza. La scheda {4} indica i bordi non protetti. Una colonna non protegge un bordo. Se compare un avviso sulla staffa del montante tondo, scelga un montante a faccia piana. In caso di interferenza tra fissaggi verifichi le distanze fra montanti, alette e travi.
 #walk Scegliere parti della scala e prova di cammino
 La riga {1} sopra il modello mostra solo le parti presenti. Prema un nome per vederne le misure, di nuovo per lasciarlo.
 La casella accanto al nome nasconde la parte in 3D, nella distinta e nel DXF. Computo e fascicolo coprono sempre tutta la scala. Se mancano righe, spunti tutto.
@@ -141,7 +141,7 @@ Esempio: larghezza 4000, profondità 3000, sotto trave 2500, pendenza 5°, sport
 Il numero di colonne può restare automatico. I profili sono nelle impostazioni avanzate. {5} compare solo per le coperture che lo richiedono.
 Scelga lo spessore del pannello o del vetro. Attivi la gronda e il lato del pluviale. Per il policarbonato legga gli avvisi su pendenza e lunghezza lastra.
 #roof Tetto mobile e chiusure laterali
-Per un sistema pronto inserisca altezza di passaggio e numero di moduli. Appare un avviso se un modulo supera il limite del prodotto. {3} cambia la luce delle lamelle.
+Per un sistema pronto inserisca altezza di passaggio e numero di moduli. Appare un avviso se un modulo supera il limite del prodotto. {3} cambia la luce delle lamelle. Se le travi non lasciano spazio alle lamelle, il modello non viene generato. Verifichi le misure del modulo.
 {1} e {2} mostrano le posizioni estreme, {3} un angolo intermedio. Se l’angolo è bloccato metta {4} a 0 %. Un tetto in tessuto mostra {5} e {6}.
 Questi campi compaiono da 2 moduli in su. Ogni modulo può avere la sua chiusura. I campi posteriori ci sono solo per la pergola autoportante.
 Scelga la chiusura di ogni lato: tapparella, tenda, zanzariera o vetro. {5} e {6} dividono un’apertura larga secondo il limite del prodotto.
@@ -157,13 +157,13 @@ Per il vetro scorrevole scelga gioco, numero di pannelli e apertura. Controlli i
 Scelga {1} e la forma: T striscia con linguetta, L una piega, U due pieghe dallo stesso lato, Z due pieghe opposte.
 Esempio T: spessore 1, quantità 1, striscia 150 × 20, linguetta 80 × 70 mm. Senza raggio vale il riferimento dell’utensile. Lo confronti con il suo utensile.
 Esempio U: lunghezza di piega 200, ali 40, 60 e 40 mm. 90° è a squadra. Controlli il verso sul pezzo 3D. Le ali sono misure esterne.
-Scelga {1} e passi a {2}. Con {3} prema i punti del contorno e lo chiuda sul primo. {4} tiene le linee orizzontali o verticali. Può indicare la direzione e scrivere la lunghezza.
+Scelga {1} e passi a {2}. Con {3} prema i punti del contorno e lo chiuda sul primo. {4} tiene le linee orizzontali o verticali. Può indicare la direzione e scrivere la lunghezza. Se lo schizzo viene rifiutato, legga il motivo e corregga il disegno.
 Con {1} indichi i due estremi della piega sui bordi. Prema la linea per cambiare angolo e verso. {5} toglie la piega scelta. Se le facce si intersecano, accorci un’ala o apra l’angolo.
 Nel testo PL è il contorno e B una piega. {3} dà misure, sviluppo e tabella delle pieghe. {4} dà il contorno di taglio dello sviluppo.
 #cut Leggere la distinta di taglio
 Ogni riga dà codice, pezzo, profilo, lunghezza di taglio e quantità. Sotto c’è la posizione. Il codice è lo stesso del disegno del pezzo nel fascicolo di produzione.
 La lunghezza totale è nel CSV e nel PDF: 800 mm × 3 pezzi = 2400 mm. Se ha nascosto parti della scala, la quantità è “visibile / totale”. Le barre da comprare sono nel computo.
-Tagli inclinati e fori sono sotto la riga. “≠” segnala un pezzo che sembra uguale ma ha fori o forma diversi. Non li confonda. Con tagli misti controlli su quale faccia si trova il lato corto.
+Tagli inclinati e fori sono sotto la riga. “≠” segnala un pezzo che sembra uguale ma ha fori o forma diversi. Non li confonda. Con tagli misti controlli su quale faccia si trova il lato corto. Se un codice della scala comprende più angoli, verifichi le quantità per angolo sul disegno del pezzo nel fascicolo di produzione. Mostri tutti i pezzi del codice per vedere la ripartizione nella lista di taglio.
 In alto i pezzi tagliati in officina, in basso gli acquisti. Nel CSV e nel PDF lo dice la colonna {3}.
 Le note spiegano la misura: lato lungo per i tagli inclinati, larghezza × lunghezza × spessore per la lamiera. Saldature, bulloni e ancoraggi sono in {2}. Legga l’angolo reale dell’estremità inclinata del corrimano sul disegno del pezzo. Verifichi il taglio laterale nel dettaglio A o B.
 La versione gratuita offre solo il PDF. In prova e in abbonamento ci sono due pulsanti sopra la lista. {1} dà la tabella, {2} un elenco A3 orizzontale. Un pulsante grigio significa che il calcolo è in corso. Scarichi di nuovo dopo aver cambiato una misura.
@@ -175,12 +175,12 @@ Prema {1} in alto e inserisca cliente e prezzi. {2} è in fondo alla finestra.
 Sul telefono tocchi {2} sotto il nome del prodotto. Nella sezione aperta tocchi {3}.
 Scelga il prodotto {1}. {2} in alto porta al pulsante per scaricare.
 #pack Fascicolo di produzione e pacchetti
-{1} in alto apre la sezione. Inserisca sotto riferimento, cliente, cantiere e revisione. Se cambia una misura, cambi anche la revisione.
+{1} in alto apre la sezione. Inserisca sotto riferimento, cliente, cantiere e revisione. Se cambia una misura, cambi anche la revisione. La revisione ammette fino a 8 caratteri e gli altri campi del progetto fino a 80 ciascuno.
 {2} contiene tutto. {3} sceglie le pagine di taglio, {4} quelle di foratura. Il fascicolo resta in bozza se il diametro di un foro è ignoto o un taglio di estremità non è modellato.
 {1} dà i sottoassiemi, {2} il montaggio in cantiere, {3} l’elenco acquisti. Può scegliere più pacchetti.
 Nei gruppi di pezzi ✓ entra nel file, ○ no. {2} li riattiva tutti. Il file esce nella lingua dell’elenco {4}. Il numero sul pulsante per scaricare è quello delle pagine.
 #modules Trasporto e piano dei moduli
-Nelle uscite dei parapetti in acciaio e alluminio. Legga misure e peso dei moduli, giunti in cantiere, ordine di montaggio e controlli. Il peso del modulo tiene conto del volume del pezzo di corrimano.
+Nelle uscite dei parapetti in acciaio e alluminio. Legga misure e peso dei moduli, giunti in cantiere, ordine di montaggio e controlli. Il peso del modulo tiene conto del volume del pezzo di corrimano. Per alluminio e inox il peso del modulo include l’eventuale manicotto interno del giunto del corrimano.
 Inserisca lunghezza, larghezza, altezza e peso massimi di un modulo. La lunghezza iniziale è 3000 mm e comprende i risvolti d’angolo.
 Inserisca separatamente le misure interne del veicolo e l’apertura di carico. Se vuoto, il veicolo non viene controllato.
 Per il trasporto a mano inserisca persone e carico a persona, per gru o muletto la portata.
@@ -189,8 +189,8 @@ Aggiunga i passaggi del cantiere in ordine e con le misure. Un percorso vuoto o 
 {1} non vuol dire superato. Per {2} completi gli spessori, per {3} il percorso. {4} controlla che disegni ed elenchi vengano dallo stesso modello.
 #export File DXF, STL e laser
 I DXF sono in mm. La pianta dall’alto c’è solo per scala, pergola, vetrina e finestra. {3} dà il modello in 3D. Controlli una misura nota nel programma che lo apre.
-Apra {1} sotto il campo del motivo. Scelga un DXF che ha il diritto di usare, scriva un codice come CIMS-3040 e prema {5}. Il motivo resta in questo browser. Le linee aperte non vengono prese. Un valore numerico errato fa scartare tutto il motivo.
-Il file laser contiene solo le linee di taglio della lamiera. Ogni posizione è un file con codice e quantità nel nome. La prova consente un DXF al giorno: scende solo la prima posizione.
+Apra {1} sotto il campo del motivo. Scelga un DXF che ha il diritto di usare, scriva un codice come CIMS-3040 e prema {5}. Il motivo resta in questo browser. Le linee aperte non vengono prese. Un valore numerico errato fa scartare tutto il motivo. Il motivo è riconosciuto dal contenuto. Aggiungere un DXF diverso con lo stesso codice non modifica il vecchio lavoro. Il file di progetto include il motivo usato.
+Il file laser contiene solo le linee di taglio della lamiera. Ogni posizione è un file con codice e quantità nel nome. La prova consente un DXF al giorno: scende solo la prima posizione. Per distinguere motivi con lo stesso codice, confronti i caratteri dopo # nel nome del file. Se il motivo manca su questo dispositivo, appare un avviso e il documento resta in bozza. Importi il motivo DXF o ne scelga un altro.
 #takeoff Computo e piano di taglio delle barre
 Nella scheda {1} legga peso netto, superficie da trattare e barre da comprare. Il raggio d’angolo dei tubi non è considerato: il peso supera il catalogo di circa il 3 %. Se i tagli alle estremità della barra della scala non sono paralleli, il piano di taglio usa il lato lungo.
 In {1} inserisca la sua lunghezza di barra e il taglio della sega. Con uno spessore di taglio positivo, una barra da 6000 mm non basta per 3000 + 3000 mm.
