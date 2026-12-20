@@ -7,18 +7,22 @@ import { Link } from 'react-router-dom'
 import Icon from './Icon.jsx'
 import { BLOG_LABELS } from '../content/blogLabels.js'
 import { contentLang } from '../i18n/locales.js'
+import { CAD_GUIDE } from '../content/blog.js'
+import { guideLink } from '../content/cadGuide/link.js'
 
 export { BLOG_LABELS }
 
 /* Yazılar yalnız fr/en/tr: ek dilde İngilizcesi gösterilir; başlık ve özet
    kendi dil etiketini taşır (ekran okuyucu doğru telaffuz etsin). Kart
-   altındaki "tüm yazılar" ziyaretçinin dilinde kalır. */
+   altındaki "tüm yazılar" ziyaretçinin dilinde kalır. CAD kılavuzunun kendi kitabı olan dillerde
+   kart da o dildedir ve bağlantı dili taşır. */
 export function PostCard({ post, lang }) {
-  const cl = contentLang(lang)
-  const localized = post[cl] || post.en
+  const manual = post.slug === CAD_GUIDE ? guideLink(lang) : null
+  const cl = manual?.lang || contentLang(lang)
+  const localized = post[cl] || manual || post.en
 
   return (
-    <Link to={`/blog/${post.slug}`} className="card card--interactive">
+    <Link to={manual?.to || `/blog/${post.slug}`} className="card card--interactive">
       <time className="post-card__date" dateTime={post.date}>
         {post.date}
       </time>

@@ -4,7 +4,8 @@ import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
 import { blogPostTitle } from '../content/brand.js'
 import { lazy, Suspense } from 'react'
-import { posts, CAD_GUIDE, guideTitle } from '../content/blog.js'
+import { posts, CAD_GUIDE } from '../content/blog.js'
+import { guideLink } from '../content/cadGuide/link.js'
 import { BLOG_LABELS } from './BlogShared.jsx'
 import { contentLang } from '../i18n/locales.js'
 import manuals from '../content/cadGuide/interface.json'
@@ -24,6 +25,7 @@ export default function BlogPost() {
   const chosen = Object.hasOwn(manuals, requested) ? requested : lang
   const cl = guide && Object.hasOwn(manuals, chosen) ? chosen : contentLang(lang)
   const strings = guide ? manuals[cl].strings : null
+  const manual = guideLink(lang)
   const localized = guide ? { title: strings[0], content: strings[17], excerpt: strings[17] } : post ? post[cl] || post.en : null
   const labels = BLOG_LABELS[lang] || BLOG_LABELS.en
 
@@ -66,8 +68,8 @@ export default function BlogPost() {
           ) : (
             <>
               {['ozerlabs-cad-interface-visite-guidee', 'ozerlabs-cad-logiciel-cao-metallerie', 'liste-de-debit-plan-de-coupe-chutes'].includes(slug) && (
-                <Link to={`/blog/${CAD_GUIDE}`} className="btn btn--secondary" style={{ marginBottom: 'var(--space-6)' }}>
-                  {guideTitle[cl]} →
+                <Link to={manual.to} lang={manual.lang} dir="auto" className="btn btn--secondary" style={{ marginBottom: 'var(--space-6)' }}>
+                  {manual.title} →
                 </Link>
               )}
               <div className="prose" dangerouslySetInnerHTML={{ __html: marked.parse(localized.content) }} />

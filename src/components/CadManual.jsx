@@ -1,6 +1,7 @@
 import { useState, useLayoutEffect, useRef, lazy, Suspense } from 'react'
 import { chapterLinks } from '../content/cadGuide/search.js'
 import languages from '../content/cadGuide/interface.json'
+import { quick, related, examples as typed } from '../content/cadGuide/map.js'
 import '../styles/cadManual.css'
 
 const loaders = import.meta.glob('../content/cadGuide/??.json')
@@ -13,30 +14,6 @@ const books = Object.fromEntries(Object.keys(languages).map(lang => [
 export default function CadManual(props) {
   const Book = books[props.lang] || books.en
   return <Suspense fallback={<p role="status">{props.intro}</p>}><Book {...props} /></Suspense>
-}
-const examples = {
-  'slope-6': ['2000 R 4000 R 2000', '3000@32 L 1200 L 3000@32'],
-  'draw-3': ['REC', '0,0', '@200,100'],
-  'entities-1': ['@100,0', '@100<30'],
-  'holes-1': ['DELIK', '@20,20'],
-  'settings-5': ['7016', '#383d42'],
-}
-const quick = ['start', 'stairs', 'posts', 'slope', 'quote', 'display']
-// Connect steps that span different parts of the desktop and mobile layouts.
-const related = {
-  start: ['mobile', 'project', 'settings'], settings: ['posts', 'slope'],
-  stairs: ['walk', 'missing', 'cut'], posts: ['ferforje', 'slope', 'missing'],
-  ferforje: ['posts', 'missing'], missing: ['cut', 'pack', 'takeoff'],
-  slope: ['posts', 'well', 'modules'], well: ['stairs', 'slope'], aluminium: ['posts', 'export'],
-  glass: ['slope', 'missing'], door: ['gate', 'export'], gate: ['door', 'export'],
-  storefront: ['window', 'cut'], window: ['storefront'], fence: ['posts', 'cut'],
-  mezzanine: ['missing', 'pack'], walk: ['stairs', 'missing'], pergola: ['roof', 'quote'],
-  roof: ['custom', 'pergola'], custom: ['roof'], sheet: ['export', 'print'],
-  cut: ['takeoff', 'print'], pack: ['modules', 'print'], modules: ['slope', 'missing'],
-  export: ['layers', 'licence'], takeoff: ['prices', 'quote'], prices: ['quote'],
-  quote: ['takeoff', 'print', 'licence'], draw: ['entities', 'snap', 'layers'],
-  entities: ['modify', 'holes'], modify: ['snap'], holes: ['layers'], layers: ['export'],
-  licence: ['help'], help: ['start', 'display'], display: ['view', 'project', 'help'],
 }
 function Reader({ lang, book, intro, images, switchLanguage }) {
   const [checked, setChecked] = useState(() => {
@@ -53,8 +30,9 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
   const [copied, setCopied] = useState('')
   const [zoom, setZoom] = useState(null)
   const dialog = useRef(null)
-  const [, find, hint, index, none, copy, done, enlarge, close, clear, count, launch, languageTitle, completed, reset, prev, next] = languages[lang].strings
-  const results = chapterLinks(book, search)
+  const [, find, hint, index, none, copy, done, enlarge, close, clear, count, launch, languageTitle, completed, reset, prev, next, , practice, untranslated] = languages[lang].strings
+  const examples = typed(lang)
+  const results = chapterLinks(book, search, lang)
   const shot = (image) => images?.[lang]?.[image] || '/cad/' + lang + '/' + image + '.webp'
 
   useLayoutEffect(() => {
@@ -121,7 +99,7 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
             {results.map(({ id, title, group }, i) => (
               <div key={id}>
                 {results[i - 1]?.group !== group && <strong>{group}</strong>}
-                <a href={'#' + id}>{title}</a>
+                <a href={'#' + id}><bdi>{title}</bdi></a>
               </div>
             ))}
           </nav>
@@ -130,7 +108,7 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
           <div className="manual-quick">
             {quick.map(id => <a href={'#' + id} key={id}>{book.find(c => c.id === id).title} {rtl ? "←" : "→"}</a>)}
           </div>
-          {book.map(({ id, title, group, image, steps }, n) => (
+          {book.map(({ id, title, group, image, english, steps }, n) => (
             <section key={id} id={id} tabIndex={-1} aria-labelledby={id + '-heading'}>
               <div className="manual-tools">
                 <span>{String(n + 1).padStart(2, '0')} / {group}</span>
@@ -145,7 +123,8 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
                   <span>{enlarge} ↗</span>
                 </button>
               )}
-              {id === 'start' && <p className="manual-notice">{languages[lang].strings[23]}</p>}
+              {id === 'start' && <p className="manual-notice">{practice}</p>}
+              {english && <p className="manual-notice">{untranslated}</p>}
               <div className="manual-progress">
                 <span aria-live="polite">{completed} · {steps.filter((_, i) => checked.has(id + '-' + (i + 1))).length} / {steps.length}</span>
                 {steps.some((_, i) => checked.has(id + '-' + (i + 1))) &&
@@ -166,7 +145,7 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
                       <span>{i + 1}</span>
                     </label>
                     <div>
-                      <div className="manual-controls">{controls.map((s, j) => <span key={j}>{s}</span>)}</div>
+                      <div className="manual-controls">{controls.map((s, j) => <span key={j} dir="auto">{s}</span>)}</div>
                       <p>{body}</p>
                       {examples[ref] && <div dir="ltr" className="manual-examples">
                         {examples[ref].map(value => <code key={value}>{value}</code>)}
