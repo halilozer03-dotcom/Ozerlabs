@@ -200,7 +200,7 @@ W {2} wczytaj plik albo wklej z Excela i kliknij {5}. Kolumny: profil, cena, jed
 Gdy podano link CSV lub JSON, {2} pobiera ceny stamtąd, w innym razie prosi o plik. Gdy linku nie da się odczytać, zostają stare ceny. Sprawdź wiek listy.
 Wpisz cenę za kg materiału spoza listy, za m² powierzchni oraz godziny i stawkę robocizny. Puste pola nie są liczone. Szkło, gotowe wyroby i łączniki nie są wliczone.
 #quote Oferta dla klienta z wymiarami
-Kliknij {1} u góry. Wpisz klienta, budowę, projekt, numer, ofertę i ważność. Gięcie blachy i dziesięć nowych typów schodów nie mają oferty.
+Kliknij {1} u góry. Wpisz klienta, budowę, nazwę projektu, numer referencyjny, numer oferty i termin ważności. Gięcie blachy i dziesięć nowych typów schodów nie mają oferty.
 {1} tworzy wiersze z przedmiaru i zastępuje wpisane, dlatego kliknij go najpierw. Potem dodaj resztę przez {2}. Znak ✕ na końcu usuwa wiersz.
 Wpisz ilość 2 i cenę 125. Gdy {4} zostanie puste, policzy się 250 €. Kwota wpisana ręcznie zastępuje obliczenie.
 Wybierz stawkę VAT. {2} pokazuje tylko sumę bez VAT. W uwagach podaj termin i płatność.
