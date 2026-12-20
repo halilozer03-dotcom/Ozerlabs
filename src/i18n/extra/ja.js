@@ -46,7 +46,7 @@ export const site = {
       visualLink: "BENDIQの対応機種を確認する",
     },
     cad: {
-      visualAlt: "Ozerlabs CAD に表示した、可動ルーバー付きの壁付けパーゴラ（3モジュール）の3Dモデル",
+      visualAlt: "Ozerlabs CAD の画面には、ルーバーを閉じた3モジュールの壁付けパーゴラが表示され、正面の左右にギロチンガラス、中央に左にスライドして開くガラス引き戸があります。",
       visualCaption: "金属製品を3Dで作図します。",
       browser: "ブラウザ（スマホ・タブレット）",
       visualLink: "Ozerlabs CADの詳細を見る",

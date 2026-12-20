@@ -46,7 +46,7 @@ export const site = {
       visualLink: "Ver as plataformas do BENDIQ",
     },
     cad: {
-      visualAlt: "Vista 3D no Ozerlabs CAD de um pergolado de 3 módulos fixado à parede, com lâminas orientáveis",
+      visualAlt: "O Ozerlabs CAD mostra um pergolado de 3 módulos fixado à parede, com as lâminas fechadas e, na frente, vidro guilhotina dos dois lados e uma porta de vidro de correr no centro que se abre para a esquerda.",
       visualCaption: "Desenhe estruturas metálicas em 3D.",
       browser: "Navegador (celular, tablet)",
       visualLink: "Conhecer o Ozerlabs CAD",

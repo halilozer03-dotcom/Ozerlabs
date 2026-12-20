@@ -46,7 +46,7 @@ export const site = {
       visualLink: "Zobacz, gdzie działa BENDIQ",
     },
     cad: {
-      visualAlt: "Model 3D pergoli przyściennej z 3 modułów z regulowanymi lamelami w Ozerlabs CAD",
+      visualAlt: "Na ekranie Ozerlabs CAD widać trzymodułową pergolę przyścienną z zamkniętymi lamelami, a z przodu po obu stronach szkło gilotynowe i pośrodku szklane drzwi przesuwane w lewo.",
       visualCaption: "Rysuj konstrukcje metalowe w 3D.",
       browser: "Przeglądarka (telefon, tablet)",
       visualLink: "Poznaj Ozerlabs CAD",

@@ -46,7 +46,7 @@ export const site = {
       visualLink: "Vedeți platformele pentru BENDIQ",
     },
     cad: {
-      visualAlt: "Model 3D în Ozerlabs CAD al unei pergole fixate pe perete, cu 3 module și lamele orientabile",
+      visualAlt: "Pe ecranul Ozerlabs CAD se vede o pergolă din 3 module fixată de perete, cu lamelele închise, iar în față are sticlă ghilotină pe ambele părți și o ușă culisantă din sticlă în centru, care se deschide spre stânga.",
       visualCaption: "Desenați structuri metalice în 3D.",
       browser: "Browser (telefon, tabletă)",
       visualLink: "Descoperiți Ozerlabs CAD",

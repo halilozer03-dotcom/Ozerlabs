@@ -46,7 +46,7 @@ export const site = {
       visualLink: "Ver las plataformas de BENDIQ",
     },
     cad: {
-      visualAlt: "Vista 3D en Ozerlabs CAD de una pérgola adosada de 3 módulos con lamas orientables",
+      visualAlt: "Ozerlabs CAD muestra una pérgola adosada de 3 módulos con las lamas cerradas y, en el frente, vidrio guillotina a ambos lados y una puerta corredera de vidrio en el centro que se abre hacia la izquierda.",
       visualCaption: "Dibuje estructuras metálicas en 3D.",
       browser: "Navegador (móvil, tableta)",
       visualLink: "Conocer Ozerlabs CAD",

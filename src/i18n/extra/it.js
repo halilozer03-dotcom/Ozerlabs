@@ -46,7 +46,7 @@ export const site = {
       visualLink: "Vedi le piattaforme per BENDIQ",
     },
     cad: {
-      visualAlt: "Vista 3D in Ozerlabs CAD di una pergola addossata a 3 moduli con lamelle orientabili",
+      visualAlt: "Ozerlabs CAD mostra una pergola addossata a 3 moduli con le lamelle chiuse e, sul fronte, vetrate a ghigliottina ai lati e una porta scorrevole in vetro al centro che si apre verso sinistra.",
       visualCaption: "Disegna strutture metalliche in 3D.",
       browser: "Browser (telefono, tablet)",
       visualLink: "Scopri Ozerlabs CAD",

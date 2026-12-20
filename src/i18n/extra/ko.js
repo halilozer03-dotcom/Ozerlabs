@@ -46,7 +46,7 @@ export const site = {
       visualLink: "BENDIQ 지원 플랫폼 보기",
     },
     cad: {
-      visualAlt: "Ozerlabs CAD에 표시된 각도 조절식 루버가 있는 벽 부착형 퍼걸러의 3D 모델(모듈 3개)",
+      visualAlt: "Ozerlabs CAD 화면에는 루버가 닫힌 3개 모듈의 벽 부착형 퍼걸러가 보이며, 정면 양쪽에는 길로틴 유리가, 중앙에는 왼쪽으로 열리는 미닫이 유리문이 있습니다.",
       visualCaption: "금속 구조물을 3D로 그립니다.",
       browser: "브라우저(스마트폰, 태블릿)",
       visualLink: "Ozerlabs CAD 알아보기",

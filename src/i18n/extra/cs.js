@@ -46,7 +46,7 @@ export const site = {
       visualLink: "Zobrazit platformy pro BENDIQ",
     },
     cad: {
-      visualAlt: "3D model pergoly u stěny se 3 moduly a naklápěcími lamelami v Ozerlabs CAD",
+      visualAlt: "Na obrazovce Ozerlabs CAD je třímodulová pergola kotvená ke stěně se zavřenými lamelami, v čele má po obou stranách svisle posuvné zasklení a uprostřed prosklené dveře posuvné doleva.",
       visualCaption: "Kreslete kovové konstrukce ve 3D.",
       browser: "Prohlížeč (telefon, tablet)",
       visualLink: "Prohlédnout si Ozerlabs CAD",

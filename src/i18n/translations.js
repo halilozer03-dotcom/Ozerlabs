@@ -46,7 +46,7 @@ export const translations = {
         visualLink: "Voir les plateformes de BENDIQ",
       },
       cad: {
-        visualAlt: "Vue 3D dans Ozerlabs CAD d’une pergola adossée à 3 modules avec lames orientables",
+        visualAlt: "Ozerlabs CAD affiche une pergola adossée à 3 modules, lames fermées, avec en façade un vitrage guillotine de chaque côté et une baie coulissante centrale qui s’ouvre vers la gauche.",
         visualCaption: "Dessinez vos ouvrages métalliques en 3D.",
         browser: "Navigateur (téléphone, tablette)",
         visualLink: "Découvrir Ozerlabs CAD",
@@ -271,7 +271,7 @@ export const translations = {
         visualLink: "See where to use BENDIQ",
       },
       cad: {
-        visualAlt: "Ozerlabs CAD showing a wall-mounted pergola with 3 modules and adjustable louvers in 3D",
+        visualAlt: "Ozerlabs CAD shows a 3-module wall-mounted pergola with closed louvers, vertical sliding (guillotine) glass on each side of the front opening and a central glass door that slides to the left.",
         visualCaption: "Draw metalwork in 3D.",
         browser: "Browser (phone, tablet)",
         visualLink: "Explore Ozerlabs CAD",
@@ -496,7 +496,7 @@ export const translations = {
         visualLink: "BENDIQ’in çalıştığı platformları görün",
       },
       cad: {
-        visualAlt: "Ozerlabs CAD ekranında duvara bitişik, hareketli lamelli 3 modüllü pergolanın 3B modeli",
+        visualAlt: "Ozerlabs CAD ekranındaki duvara bitişik 3 modüllü pergolanın lamelleri kapalı, ön cephesinde sağda ve solda giyotin cam, ortada sola açılan sürme cam kapı var.",
         visualCaption: "Metal doğramaları 3 boyutlu çizin.",
         browser: "Tarayıcı (telefon, tablet)",
         visualLink: "Ozerlabs CAD’i inceleyin",

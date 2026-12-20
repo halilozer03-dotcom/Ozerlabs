@@ -47,7 +47,7 @@ export const site = {
       visualLink: "BENDIQ-in işlədiyi platformalara baxın",
     },
     cad: {
-      visualAlt: "Ozerlabs CAD ekranında divara bitişik, hərəkətli lamelləri olan 3 modullu perqolanın 3D modeli",
+      visualAlt: "Ozerlabs CAD ekranındakı divara bitişik 3 modullu perqolanın lamelləri bağlıdır, ön tərəfdə sağda və solda gilyotin şüşə, ortada isə sola sürüşərək açılan şüşə qapı var.",
       visualCaption: "Metal konstruksiyaları 3D formatında çəkin.",
       browser: "Brauzer (telefon, planşet)",
       visualLink: "Ozerlabs CAD ilə tanış olun",

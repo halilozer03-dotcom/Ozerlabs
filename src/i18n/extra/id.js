@@ -46,7 +46,7 @@ export const site = {
       visualLink: "Lihat platform BENDIQ",
     },
     cad: {
-      visualAlt: "Model 3D pergola 3 modul yang terpasang di dinding dengan bilah yang dapat dimiringkan di Ozerlabs CAD",
+      visualAlt: "Layar Ozerlabs CAD menampilkan pergola 3 modul yang terpasang di dinding dengan bilah atap tertutup, kaca geser vertikal di kiri dan kanan bagian depan, serta pintu kaca di tengah yang bergeser ke kiri.",
       visualCaption: "Gambar konstruksi logam dalam 3D.",
       browser: "Peramban (ponsel, tablet)",
       visualLink: "Pelajari Ozerlabs CAD",

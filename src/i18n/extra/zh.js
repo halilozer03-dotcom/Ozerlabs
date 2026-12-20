@@ -45,7 +45,7 @@ export const site = {
       visualLink: "查看 BENDIQ 支持的平台",
     },
     cad: {
-      visualAlt: "Ozerlabs CAD 中的靠墙式凉棚三维模型，由 3 个模块组成，百叶角度可调",
+      visualAlt: "Ozerlabs CAD 屏幕上显示一座由 3 个模块组成的靠墙式凉棚，顶部百叶已闭合，正面两侧为升降玻璃，中间是向左开启的推拉玻璃门。",
       visualCaption: "绘制金属构件的三维图。",
       browser: "浏览器（手机、平板）",
       visualLink: "了解 Ozerlabs CAD",

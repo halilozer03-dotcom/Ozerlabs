@@ -45,7 +45,7 @@ export const site = {
       visualLink: "Plattformen für BENDIQ ansehen",
     },
     cad: {
-      visualAlt: "Ozerlabs CAD zeigt eine wandmontierte Pergola mit 3 Modulen und verstellbaren Lamellen in 3D",
+      visualAlt: "Ozerlabs CAD zeigt eine wandmontierte Pergola mit 3 Modulen und geschlossenen Lamellen, vorne links und rechts mit Vertikalschiebeverglasung und mittig mit einer Schiebetür aus Glas, die sich nach links öffnet.",
       visualCaption: "Zeichnen Sie Metallkonstruktionen in 3D.",
       browser: "Browser (Smartphone, Tablet)",
       visualLink: "Ozerlabs CAD kennenlernen",
