@@ -35,7 +35,7 @@
      "Wpisz wymiary",
      "Szerokość (zewnętrzne lica słupków)"
     ],
-    "„Wpisz wymiary” prowadzi do pierwszego pola wymiaru. Przy rzucie prostym wpisz 2400 i naciśnij Enter. Wszystkie wymiary są w mm: 2,4 metra to 2400. W wersji bezpłatnej błędny wpis przywraca poprzednią wartość. Po naciśnięciu Enter sprawdź wymiar."
+    "„Wpisz wymiary” prowadzi do pierwszego pola wymiaru. Przy rzucie prostym wpisz 2400 i naciśnij Enter. Wszystkie wymiary są w mm: 2,4 metra to 2400. W wersji bezpłatnej błędny wpis przywraca poprzednią wartość. Po naciśnięciu Enter sprawdź wymiar. Esc anuluje wpis bez zastosowania wartości."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Zapisz",
      "Otwórz"
     ],
-    "Kliknij „Więcej opcji”. „Zapisz” (Ctrl+S) zapisuje pracę w pliku .cims.json, „Otwórz” (Ctrl+O) otwiera ją ponownie. Zapis i otwieranie wymagają abonamentu lub wersji próbnej. Jeśli przy otwarciu wartość zastąpiono domyślną, aplikacja to napisze. Sprawdź te pola."
+    "Kliknij „Więcej opcji”. „Zapisz” (Ctrl+S) zapisuje pracę w pliku .cims.json, „Otwórz” (Ctrl+O) otwiera ją ponownie. Zapis i otwieranie wymagają abonamentu lub wersji próbnej. Jeśli przy otwarciu wartość zastąpiono domyślną, aplikacja to napisze. Sprawdź te pola. Jeśli plik nie zawiera wymiarów, pojawia się komunikat, a otwarty projekt pozostaje bez zmian."
    ],
    [
     [
      "Projekty",
      "Zapisz to zlecenie na liście",
-     "Aktualizuj zlecenie na liście"
+     "Aktualizuj zlecenie na liście",
+     "Zapisz tę wersję",
+     "Otwórz kopię z przeglądarki"
     ],
-    "Lista „Projekty” jest tylko w tej przeglądarce. „Zapisz to zlecenie na liście” dodaje nową pozycję, „Aktualizuj zlecenie na liście” nadpisuje otwartą pracę. Aby pracować na innym urządzeniu, zapisz do pliku."
+    "Lista „Projekty” jest tylko w tej przeglądarce. „Zapisz to zlecenie na liście” dodaje nową pozycję, „Aktualizuj zlecenie na liście” nadpisuje otwartą pracę. Aby pracować na innym urządzeniu, zapisz do pliku. Gdy inna karta zmieni lub usunie kopię tego samego projektu w przeglądarce, automatyczny zapis zostaje zatrzymany. Kliknij „Zapisz tę wersję”, aby zapisać wersję z tej karty, lub „Otwórz kopię z przeglądarki”, aby otworzyć kopię z przeglądarki."
    ],
    [
     [
      "Usuń z listy",
-     "Przywróć domyślne"
+     "Przywróć domyślne",
+     "Ponów"
     ],
-    "„Usuń z listy” usuwa pozycję po potwierdzeniu. „Przywróć domyślne” kasuje wszystkie wymiary tego produktu. Najpierw zapisz do pliku."
+    "„Usuń z listy” usuwa pozycję po potwierdzeniu. „Przywróć domyślne” kasuje wszystkie wymiary tego produktu. Najpierw zapisz do pliku. Jeśli nie można odczytać ostatniego zapisu, automatyczny zapis zostaje zatrzymany. Kliknij „Ponów”."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Kształtowy",
      "Grubość ścianki (mm)"
     ],
-    "Najpierw wybierz rodzaj profilu i wymiar zewnętrzny, potem „Grubość ścianki (mm)”. Przykład: profil 40×20, ścianka 2 mm. Sprawdź na modelu, jak obrócony jest profil prostokątny."
+    "Najpierw wybierz rodzaj profilu i wymiar zewnętrzny, potem „Grubość ścianki (mm)”. Przykład: profil 40×20, ścianka 2 mm. Sprawdź na modelu, jak obrócony jest profil prostokątny. Dla aluminium i stali nierdzewnej wybierz dostępny przekrój z listy. Po dostosowaniu profilu do dostępnego wymiaru sprawdź nowy wymiar."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Głębokość spocznika",
      "Odstęp między biegami (dusza)"
     ],
-    "Wpisz głębokość spocznika i odstęp między biegami. W przykładzie 1450 i 130 mm. Profil balustrady może zmienić najmniejszy odstęp."
+    "Wpisz głębokość spocznika i odstęp między biegami. W przykładzie 1450 i 130 mm. Profil balustrady może zmienić najmniejszy odstęp. Po powrocie do schodów standardowych głębokość jest ograniczana do zakresu 800–2500 mm. Sprawdź nową wartość w komunikacie."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Całkowity obrót (°)",
      "Linia biegu od krawędzi wewnętrznej (0 automatycznie)"
     ],
-    "Pola zależą od typu. Pole z 0 aplikacja liczy sama. Po zmianie przeczytaj ponownie uwagi normowe i wysokość policzka."
+    "Pola zależą od typu. Wpisz 0 w polu oznaczonym „0 automatycznie”, a aplikacja obliczy wartość. W pozostałych polach etykieta wyjaśnia, co oznacza 0. Ilości podawaj w liczbach całkowitych. Wartości spoza zakresu są odrzucane. Sprawdź zakres podany w ostrzeżeniu. Po zmianie przeczytaj ponownie uwagi normowe i wysokość policzka."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Problemy do poprawy",
      "Brakujące dane"
     ],
-    "Otwórz kartę „Kontrola”. Najpierw przeczytaj błędy, potem brakujące dane. Kliknięcie wiersza prowadzi do pola. Bez poprawnego modelu wyniki są zamknięte."
+    "Otwórz kartę „Kontrola”. Najpierw przeczytaj błędy, potem brakujące dane. Kliknięcie wiersza prowadzi do pola. Bez poprawnego modelu wyniki są zamknięte. Po otwarciu pliku nieprawidłowy tekst rzutu dowolnego lub szkicu blachy zostaje zachowany. Popraw wskazany tekst, aby uzyskać dokumenty produkcyjne."
    ],
    [
     [
      "Grubości ścianek",
-     "Produkowane grubości (EN 10219):"
+     "Produkowane grubości (EN 10219):",
+     "Źródła"
     ],
-    "Ta część pojawia się tylko, gdy potrzebna jest grubość ścianki. Kliknij produkowaną wartość, drugie kliknięcie ją cofa. Puste pole bierze wartość standardową podaną na szaro. Jeśli jest tam znak zapytania, wpisz wartość."
+    "Ta część pojawia się tylko, gdy potrzebna jest grubość ścianki. Kliknij produkowaną wartość, drugie kliknięcie ją cofa. Puste pole bierze wartość standardową podaną na szaro. Jeśli jest tam znak zapytania, wpisz wartość. Jeśli w tabeli brakuje przekroju, wpisz grubość ścianki podaną przez dostawcę. Dla aluminium i stali nierdzewnej sprawdź tabelę w „Źródła”. Na żądanie wybierz dostępny przekrój z listy."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Rzut dowolny",
      "Rzut (mm, skręt R/L, @kąt nachylenia)"
     ],
-    "Pierwszy przykład jest poziomy z dwoma skrętami w prawo. W drugim dwa pochyłe biegi łączą się z poziomym spocznikiem. Przy nachyleniu długości liczy się od osi do osi. Strona przejścia jest po prawej w kierunku ruchu. Sprawdź z boku połączenie spocznika na zakręcie ze stopniami."
+    "Pierwszy przykład jest poziomy z dwoma skrętami w prawo. W drugim dwa pochyłe biegi łączą się z poziomym spocznikiem. Przy nachyleniu długości liczy się od osi do osi. Strona przejścia jest po prawej w kierunku ruchu. Sprawdź z boku połączenie spocznika na zakręcie ze stopniami. Rzut dowolny może mieć do 30 boków. Dłuższy przebieg podziel na osobne projekty."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Podział skrzydeł (czynne / bierne)",
      "Kierunek otwierania (widok z zewnątrz)"
     ],
-    "Wybierz liczbę skrzydeł i udział skrzydła czynnego. Kierunek otwierania patrzy się z zewnątrz. Przy jednym skrzydle ta sama lista ustala też stronę zawiasów."
+    "Wybierz liczbę skrzydeł i udział skrzydła czynnego. Kierunek otwierania patrzy się z zewnątrz. Przy jednym skrzydle ta sama lista ustala też stronę zawiasów. Jeśli wewnątrz ramy skrzydła nie ma prześwitu, model nie powstanie. Sprawdź szerokość skrzydła."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Grubość skrzydła",
      "Profil ramy wewnętrznej skrzydła (kwadratowy)"
     ],
-    "Dla ościeżnicy z profilu lico i głębokość są w ustawieniach zaawansowanych. Przy rurze z półką te wymiary daje profil. Ramę wewnętrzną skrzydła sprawdź osobno."
+    "Dla ościeżnicy z profilu lico i głębokość są w ustawieniach zaawansowanych. Przy rurze z półką te wymiary daje profil. Ramę wewnętrzną skrzydła sprawdź osobno. Jeśli przy okuciach lub krawędziach brakuje miejsca na kotwy ościeżnicy, sprawdź wymiary ościeżnicy."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Rodzaj szkła",
      "Wysokość górnego otwartego pasa"
     ],
-    "Wybierz wypełnienie. Przy szkle w połowie wpisz poziom dolnej krawędzi szyby. Wysokość otwartego pasa u góry jest w ustawieniach zaawansowanych. Jeśli szkło się nie mieści, przeczytaj ostrzeżenie. Sprawdź skorygowany poziom dołu szkła i grubość skrzydła."
+    "Wybierz wypełnienie. Przy szkle w połowie wpisz poziom dolnej krawędzi szyby. Wysokość otwartego pasa u góry jest w ustawieniach zaawansowanych. Jeśli skrzydło jest za wąskie lub brakuje wysokości, szyba nie zostanie wstawiona. Komunikat podaje numer skrzydła oraz minimalną szerokość lub informację o zbyt małej wysokości. Sprawdź skorygowany poziom dołu szkła i grubość skrzydła."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Dodaj pole",
      "Usuń pole"
     ],
-    "„Automatycznie” dzieli pola równo. Własne szerokości ustawisz przez „Ręcznie”. Jeśli suma się nie zgadza, widać różnicę, popraw szerokości."
+    "„Automatycznie” dzieli pola równo. Własne szerokości ustawisz przez „Ręcznie”. Jeśli suma się nie zgadza, widać różnicę, popraw szerokości. Jeśli szerokość pola w świetle po zaokrągleniu wynosi zero, model nie powstanie. Zwiększ szerokość pola."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Wysokość balustrady",
      "Kontrola"
     ],
-    "Osobno włącz balustradę przednią i boczne i wpisz wysokość. Karta „Kontrola” wymienia krawędzie bez zabezpieczenia. Słup nie zabezpiecza krawędzi. Przy ostrzeżeniu o uchu na okrągłym słupku wybierz słupek o płaskiej ściance."
+    "Osobno włącz balustradę przednią i boczne i wpisz wysokość. Karta „Kontrola” wymienia krawędzie bez zabezpieczenia. Słup nie zabezpiecza krawędzi. Przy ostrzeżeniu o uchu na okrągłym słupku wybierz słupek o płaskiej ściance. W razie kolizji mocowań sprawdź rozstaw słupków, uszu balustrady i belek."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Kierunek otwierania lameli",
      "Odstęp od ściany (okładzina kompozytowa, 0 = brak)"
     ],
-    "W gotowym systemie wpisz wysokość przejścia i liczbę modułów. Gdy moduł przekracza granicę produktu, pojawia się uwaga. „Kierunek lameli” zmienia rozpiętość lamel."
+    "W gotowym systemie wpisz wysokość przejścia i liczbę modułów. Gdy moduł przekracza granicę produktu, pojawia się uwaga. „Kierunek lameli” zmienia rozpiętość lamel. Jeśli między belkami brakuje miejsca na lamele, model nie powstanie. Sprawdź wymiary modułu."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Orto"
     ],
-    "Wybierz „Rysunek dowolny (2D)” i przejdź do „Rysunek 2D”. Przez „PL” wskaż obrys i zamknij go w pierwszym punkcie. „Orto” trzyma linie w poziomie lub pionie. Możesz wskazać kierunek i wpisać długość."
+    "Wybierz „Rysunek dowolny (2D)” i przejdź do „Rysunek 2D”. Przez „PL” wskaż obrys i zamknij go w pierwszym punkcie. „Orto” trzyma linie w poziomie lub pionie. Możesz wskazać kierunek i wpisać długość. Jeśli szkic zostanie odrzucony, przeczytaj przyczynę i popraw rysunek."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Cięcie końców (początek / koniec)",
      "Otwory"
     ],
-    "Cięcia pod kątem i otwory są pod wierszem. „≠” oznacza część, która wygląda tak samo, ale ma inne otwory lub kształt. Nie myl ich. Przy różnych cięciach końców sprawdź, na której ściance jest krótka krawędź."
+    "Cięcia pod kątem i otwory są pod wierszem. „≠” oznacza część, która wygląda tak samo, ale ma inne otwory lub kształt. Nie myl ich. Przy różnych cięciach końców sprawdź, na której ściance jest krótka krawędź. Jeśli jeden kod części schodów obejmuje różne kąty, sprawdź liczbę sztuk dla każdego kąta na rysunku części w dokumentacji warsztatowej. Pokaż wszystkie części z tym kodem, aby zobaczyć podział na liście cięcia."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Budowa",
      "Rewizja"
     ],
-    "„Dokumentacja warsztatowa” u góry otwiera tę część. Poniżej wpisz numer pracy, klienta, budowę i rewizję. Gdy zmienisz wymiar, zmień też rewizję."
+    "„Dokumentacja warsztatowa” u góry otwiera tę część. Poniżej wpisz numer pracy, klienta, budowę i rewizję. Gdy zmienisz wymiar, zmień też rewizję. Rewizja mieści do 8 znaków, a pozostałe pola projektu po 80."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Kolejność montażu",
      "Sprawdzenia"
     ],
-    "W wynikach balustrad stalowych i aluminiowych. Odczytaj wymiary i masę modułów, połączenia na budowie, kolejność montażu i kontrole. Masa modułu uwzględnia objętość elementu pochwytu."
+    "W wynikach balustrad stalowych i aluminiowych. Odczytaj wymiary i masę modułów, połączenia na budowie, kolejność montażu i kontrole. Masa modułu uwzględnia objętość elementu pochwytu. Dla aluminium i stali nierdzewnej masa modułu uwzględnia wewnętrzną tuleję na styku poręczy, jeśli ją zastosowano."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Dodaj",
      "Usuń"
     ],
-    "Otwórz „Dodaj wzór z własnego pliku DXF” pod polem wzoru. Wybierz DXF, do którego masz prawo, wpisz kod taki jak CIMS-3040 i kliknij „Dodaj”. Wzór zostaje w tej przeglądarce. Otwarte linie są pomijane. Błędna wartość liczbowa powoduje odrzucenie całego wzoru."
+    "Otwórz „Dodaj wzór z własnego pliku DXF” pod polem wzoru. Wybierz DXF, do którego masz prawo, wpisz kod taki jak CIMS-3040 i kliknij „Dodaj”. Wzór zostaje w tej przeglądarce. Otwarte linie są pomijane. Błędna wartość liczbowa powoduje odrzucenie całego wzoru. Program rozpoznaje wzór po zawartości. Dodanie innego DXF z tym samym kodem nie zmienia wcześniejszego projektu. Plik projektu zawiera użyty wzór."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… pozycji, każda w osobnym pliku",
      "Pobierz DXF (blachy zamykające)"
     ],
-    "Plik laserowy zawiera tylko linie cięcia blachy. Każda pozycja to osobny plik z kodem i ilością w nazwie. Wersja próbna pozwala na jeden DXF dziennie, dlatego pobierze się tylko pierwsza pozycja."
+    "Plik laserowy zawiera tylko linie cięcia blachy. Każda pozycja to osobny plik z kodem i ilością w nazwie. Wersja próbna pozwala na jeden DXF dziennie, dlatego pobierze się tylko pierwsza pozycja. Wzory o tym samym kodzie rozróżnisz po znakach za # w nazwie pliku. Jeśli na urządzeniu brakuje wzoru, pojawia się ostrzeżenie, a dokument pozostaje w wersji roboczej. Zaimportuj wzór DXF lub wybierz inny."
    ]
   ]
  },

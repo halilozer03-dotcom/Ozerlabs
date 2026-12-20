@@ -35,7 +35,7 @@
      "Enter dimensions",
      "Width (outside faces of posts)"
     ],
-    "“Enter dimensions” takes you to the first dimension box. For a straight plan type 2400 and press Enter. All dimensions are in mm: 2.4 metres is typed as 2400. In the free version, an invalid entry reverts to the previous value. Check the dimension after pressing Enter."
+    "“Enter dimensions” takes you to the first dimension box. For a straight plan type 2400 and press Enter. All dimensions are in mm: 2.4 metres is typed as 2400. In the free version, an invalid entry reverts to the previous value. Check the dimension after pressing Enter. Press Esc to leave the field without applying the value."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Save",
      "Open"
     ],
-    "Click “More tools”. “Save” (Ctrl+S) writes the job to a .cims.json file, “Open” (Ctrl+O) opens it again. Saving and opening need a subscription or the trial. If a value was replaced by a default on opening, the app says so. Check those fields."
+    "Click “More tools”. “Save” (Ctrl+S) writes the job to a .cims.json file, “Open” (Ctrl+O) opens it again. Saving and opening need a subscription or the trial. If a value was replaced by a default on opening, the app says so. Check those fields. If the file contains no measurements, a message appears and your open project stays unchanged."
    ],
    [
     [
      "Projects",
      "Save this job to the list",
-     "Update the job in the list"
+     "Update the job in the list",
+     "Save this version",
+     "Open the browser’s copy"
     ],
-    "The “Projects” list stays in this browser only. “Save this job to the list” adds a new entry, “Update the job in the list” overwrites the open job. To continue on another device, save to a file."
+    "The “Projects” list stays in this browser only. “Save this job to the list” adds a new entry, “Update the job in the list” overwrites the open job. To continue on another device, save to a file. If another tab changes or deletes the browser’s copy of the same project, autosave stops. Click “Save this version” to save this tab’s version or “Open the browser’s copy” to return to the browser’s copy."
    ],
    [
     [
      "Delete from list",
-     "Reset to default"
+     "Reset to default",
+     "Retry"
     ],
-    "“Delete from list” removes the entry after you confirm. “Reset to default” clears all dimensions of this product. Save to a file first."
+    "“Delete from list” removes the entry after you confirm. “Reset to default” clears all dimensions of this product. Save to a file first. If the latest save cannot be read, autosave stops. Click “Retry”."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Shaped",
      "Wall thickness (mm)"
     ],
-    "Choose the profile family and the outside size first, then “Wall thickness (mm)”. Example: 40×20 box, 2 mm wall. Check in the model which way a rectangular profile is turned."
+    "Choose the profile family and the outside size first, then “Wall thickness (mm)”. Example: 40×20 box, 2 mm wall. Check in the model which way a rectangular profile is turned. For aluminium or stainless steel, select a stock section from the list. If the profile is updated to a stock size, check the new dimensions."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Mid landing depth",
      "Gap between flights (well)"
     ],
-    "Enter the landing depth and the gap between the two flights. The example uses 1450 and 130 mm. The railing profile can change the smallest gap allowed."
+    "Enter the landing depth and the gap between the two flights. The example uses 1450 and 130 mm. The railing profile can change the smallest gap allowed. When you return to a standard stair, the depth is adjusted to the 800–2500 mm range. Check the new value in the message."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Total rotation (°)",
      "Walking line from inner edge (0 auto)"
     ],
-    "These fields appear depending on the type. The app calculates any field left at 0. After changing a value, read the standard warnings and the stringer height again."
+    "These fields appear depending on the type. In a field labelled “0 auto”, enter 0 and the app calculates the value. For other fields, the label says what 0 means. Use whole numbers for counts. Out-of-range values are rejected. Check the range shown in the warning. After changing a value, read the standard warnings and the stringer height again."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Issues to fix",
      "Missing data"
     ],
-    "Open the “Check” tab. Read the items to fix first, then the missing data. Clicking a row takes you to the field. Without a valid model the outputs stay closed."
+    "Open the “Check” tab. Read the items to fix first, then the missing data. Clicking a row takes you to the field. Without a valid model the outputs stay closed. Opening a file preserves invalid text in a free plan or sheet sketch. Correct the flagged text to get production output."
    ],
    [
     [
      "Wall thicknesses",
-     "Produced thicknesses (EN 10219):"
+     "Produced thicknesses (EN 10219):",
+     "Sources"
     ],
-    "This section appears only when a wall thickness is needed. Click one of the manufactured values, click it again to clear it. An empty field uses the standard value shown in grey. If it shows a question mark, enter the value yourself."
+    "This section appears only when a wall thickness is needed. Click one of the manufactured values, click it again to clear it. An empty field uses the standard value shown in grey. If it shows a question mark, enter the value yourself. If the section is not listed, enter the wall thickness specified by your supplier. For aluminium and stainless steel, open “Sources” to check the table. If prompted for a stock section, select one from the list."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Free plan",
      "Plan (mm, R/L turn, @angle pitch)"
     ],
-    "The first example is a level plan with two right turns. In the second, two sloped runs meet a level landing. In a sloped plan lengths are axis to axis. The walking side is to the right of the direction of travel. Check where the turning landing meets the steps in side view."
+    "The first example is a level plan with two right turns. In the second, two sloped runs meet a level landing. In a sloped plan lengths are axis to axis. The walking side is to the right of the direction of travel. Check where the turning landing meets the steps in side view. A free plan can have up to 30 sides. Split longer runs into separate jobs."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Leaf ratio (main / second leaf)",
      "Opening direction (seen from outside)"
     ],
-    "Choose the number of leaves and the share of the main leaf. The opening direction is as seen from outside. With one leaf the same list also sets the hinge side."
+    "Choose the number of leaves and the share of the main leaf. The opening direction is as seen from outside. With one leaf the same list also sets the hinge side. If the leaf frame leaves no internal width, the model is not built. Check the leaf width."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Leaf thickness",
      "Leaf inner frame profile (square)"
     ],
-    "For a box frame the visible face and depth are in the advanced settings. For flanged tube frames these sizes come with the profile. Check the inner frame of the leaf separately."
+    "For a box frame the visible face and depth are in the advanced settings. For flanged tube frames these sizes come with the profile. Check the inner frame of the leaf separately. If frame anchors cannot clear the hardware or maintain edge distances, check the frame dimensions."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Glass type",
      "Top open band height"
     ],
-    "Choose the infill. With half glazing enter the level of the glass bottom. The height of the open top band is in the advanced settings. If the glass does not fit, read the warning. Check the adjusted sill height and leaf thickness."
+    "Choose the infill. With half glazing enter the level of the glass bottom. The height of the open top band is in the advanced settings. If the leaf is too narrow or there is too little height, no glass is fitted. The warning gives the leaf number and either the minimum width or a notice that the height is insufficient. Check the adjusted sill height and leaf thickness."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Add bay",
      "Delete bay"
     ],
-    "“Automatic” divides the bays evenly. For your own widths choose “Manual”. If the total does not match, the difference is shown. Correct the widths."
+    "“Automatic” divides the bays evenly. For your own widths choose “Manual”. If the total does not match, the difference is shown. Correct the widths. If the clear bay width rounds to zero, the model is not built. Increase the bay width."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Railing height",
      "Check"
     ],
-    "Switch on the front and side railings separately and enter the height. The “Check” tab names unprotected edges. A column does not mean the edge is protected. If a lug warning appears for a round post, choose a post with a flat face."
+    "Switch on the front and side railings separately and enter the height. The “Check” tab names unprotected edges. A column does not mean the edge is protected. If a lug warning appears for a round post, choose a post with a flat face. If fixings clash, check post, lug and beam spacing."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Blade opening direction",
      "Wall gap (composite cladding, 0 = none)"
     ],
-    "For a ready-made system enter the passage height and the number of modules. A warning appears if a module is wider than the product allows. “Louvre blade direction” changes the span the blades carry."
+    "For a ready-made system enter the passage height and the number of modules. A warning appears if a module is wider than the product allows. “Louvre blade direction” changes the span the blades carry. If the beams leave no room for blades, the model is not built. Check the module dimensions."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Ortho"
     ],
-    "Choose “Free drawing (2D)” and switch to “2D drawing”. With “PL” click the outline and close it at the first point. “Ortho” keeps lines horizontal or vertical. You can point the direction and type the length."
+    "Choose “Free drawing (2D)” and switch to “2D drawing”. With “PL” click the outline and close it at the first point. “Ortho” keeps lines horizontal or vertical. You can point the direction and type the length. If the sketch is rejected, read the reason shown and correct the sketch."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "End cut (start / end)",
      "Holes"
     ],
-    "Angled ends and holes are written below the row. “≠” marks a part that looks the same but has different holes or shape. Do not mix them. For mixed end cuts, check which face carries the short edge."
+    "Angled ends and holes are written below the row. “≠” marks a part that looks the same but has different holes or shape. Do not mix them. For mixed end cuts, check which face carries the short edge. If a stair part code covers several angles, check the quantity for each angle on the part drawing in the fabrication dossier. Show all parts with that code to see the breakdown in the cutting list."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Site",
      "Revision"
     ],
-    "“Fabrication dossier” at the top opens the section. Enter the job reference, customer, site and revision in the fields below. When a dimension changes, change the revision too."
+    "“Fabrication dossier” at the top opens the section. Enter the job reference, customer, site and revision in the fields below. When a dimension changes, change the revision too. The revision takes up to 8 characters and the other project fields take up to 80 each."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Assembly sequence",
      "Checks"
     ],
-    "Found in the outputs tab for steel and aluminium railings. Read the size and weight of the modules, the site joints, the assembly order and the checks. Module weight uses the volume of the handrail piece."
+    "Found in the outputs tab for steel and aluminium railings. Read the size and weight of the modules, the site joints, the assembly order and the checks. Module weight uses the volume of the handrail piece. For aluminium and stainless steel, the module weight includes the internal handrail joint sleeve if fitted."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Add",
      "Remove"
     ],
-    "Open “Add a pattern from DXF (your own file)” below the pattern field. Choose a DXF you have the right to use, enter a code such as CIMS-3040 and click “Add”. The pattern stays in this browser. Open lines are not imported. An invalid numeric value causes the entire pattern to be rejected."
+    "Open “Add a pattern from DXF (your own file)” below the pattern field. Choose a DXF you have the right to use, enter a code such as CIMS-3040 and click “Add”. The pattern stays in this browser. Open lines are not imported. An invalid numeric value causes the entire pattern to be rejected. The app recognises patterns by their content. Adding a different DXF with the same code leaves the old job unchanged. The project file includes the pattern in use."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… items, one file each",
      "Download DXF (closure sheets)"
     ],
-    "The laser file contains only the cutting lines of the sheet. Each item is a separate file with its code and quantity in the file name. The trial allows one DXF per day, so only the first item is downloaded."
+    "The laser file contains only the cutting lines of the sheet. Each item is a separate file with its code and quantity in the file name. The trial allows one DXF per day, so only the first item is downloaded. For patterns with the same code, compare the characters after # in the filename. If the pattern is missing on this device, a warning appears and the document stays in draft. Import the DXF pattern or choose another."
    ]
   ]
  },

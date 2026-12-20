@@ -35,7 +35,7 @@
      "Ölçüleri gir",
      "Genişlik (dikme dış yüzleri arası)"
     ],
-    "“Ölçüleri gir” sizi ilk ölçü kutusuna götürür. Düz planda 2400 yazıp Enter’a basın. Bütün ölçüler mm’dir: 2,4 metre için 2400 yazılır. Ücretsiz sürümde geçersiz giriş eski değere döner. Enter’dan sonra ölçüyü kontrol edin."
+    "“Ölçüleri gir” sizi ilk ölçü kutusuna götürür. Düz planda 2400 yazıp Enter’a basın. Bütün ölçüler mm’dir: 2,4 metre için 2400 yazılır. Ücretsiz sürümde geçersiz giriş eski değere döner. Enter’dan sonra ölçüyü kontrol edin. Esc ile çıkarsanız yazdığınız değer uygulanmaz."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Kaydet",
      "Aç"
     ],
-    "“Diğer işlemler” düğmesine basın. “Kaydet” (Ctrl+S) işi .cims.json dosyasına yazar, “Aç” (Ctrl+O) geri açar. Kayıt ve açma abonelik veya deneme ister. Açarken bir değer varsayılanla değiştirildiyse uygulama yazar, o alanları kontrol edin."
+    "“Diğer işlemler” düğmesine basın. “Kaydet” (Ctrl+S) işi .cims.json dosyasına yazar, “Aç” (Ctrl+O) geri açar. Kayıt ve açma abonelik veya deneme ister. Açarken bir değer varsayılanla değiştirildiyse uygulama yazar, o alanları kontrol edin. Dosyada ölçü yoksa uyarı çıkar ve açık iş değişmez."
    ],
    [
     [
      "Projeler",
      "Bu işi listeye kaydet",
-     "Listedeki işi güncelle"
+     "Listedeki işi güncelle",
+     "Buradakini kaydet",
+     "Tarayıcıdaki kaydı aç"
     ],
-    "“Projeler” listesi yalnız bu tarayıcıdadır. “Bu işi listeye kaydet” yeni satır ekler, “Listedeki işi güncelle” açık işin üzerine yazar. Başka cihazda sürdürmek için dosyaya kaydedin."
+    "“Projeler” listesi yalnız bu tarayıcıdadır. “Bu işi listeye kaydet” yeni satır ekler, “Listedeki işi güncelle” açık işin üzerine yazar. Başka cihazda sürdürmek için dosyaya kaydedin. Aynı iş iki sekmede açıksa diğer sekmede kayıt değiştiğinde veya silindiğinde otomatik kayıt durur. Bu sekmedeki işi yazmak için “Buradakini kaydet”, tarayıcıdaki kopyaya dönmek için “Tarayıcıdaki kaydı aç” düğmesine basın."
    ],
    [
     [
      "Listeden sil",
-     "Varsayılana dön"
+     "Varsayılana dön",
+     "Yeniden dene"
     ],
-    "“Listeden sil” onaydan sonra kaydı kaldırır. “Varsayılana dön” bu ürünün bütün ölçülerini siler. Önce dosyaya kaydedin."
+    "“Listeden sil” onaydan sonra kaydı kaldırır. “Varsayılana dön” bu ürünün bütün ölçülerini siler. Önce dosyaya kaydedin. Son kayıt okunamazsa otomatik kayıt durur. “Yeniden dene” düğmesine basın."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Şekilli",
      "Et kalınlığı (mm)"
     ],
-    "Önce profil ailesini ve dış ölçüyü, sonra “Et kalınlığı (mm)” alanını seçin. Örnek: 40×20 kutu, et 2 mm. Dikdörtgen profilin yönünü modelde kontrol edin."
+    "Önce profil ailesini ve dış ölçüyü, sonra “Et kalınlığı (mm)” alanını seçin. Örnek: 40×20 kutu, et 2 mm. Dikdörtgen profilin yönünü modelde kontrol edin. Alüminyum ve paslanmazda listeden stok kesit seçin. Profil stok ölçüsüne göre güncellendiyse yeni ölçüyü kontrol edin."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Ara sahanlık derinliği",
      "Kollar arası boşluk (jour)"
     ],
-    "Sahanlığın derinliğini ve iki kol arasındaki boşluğu girin. Örnekte 1450 ve 130 mm. Korkuluk profili boşluğun alt sınırını değiştirebilir."
+    "Sahanlığın derinliğini ve iki kol arasındaki boşluğu girin. Örnekte 1450 ve 130 mm. Korkuluk profili boşluğun alt sınırını değiştirebilir. Standart merdivene dönünce derinlik 800–2500 mm aralığına çekilir. Uyarıdaki yeni değeri kontrol edin."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Toplam dönüş (°)",
      "İçten yürüyüş hattı (0 otomatik)"
     ],
-    "Bu alanlar tipe göre görünür. 0 yazılan alanı uygulama kendisi hesaplar. Ölçüyü değiştirince norm uyarılarını ve limon yüksekliğini yeniden okuyun."
+    "Bu alanlar tipe göre görünür. Adında “0 otomatik” yazan alana 0 girerseniz değeri uygulama hesaplar. Öbür alanlarda 0’ın ne demek olduğu alanın adında yazar. Adetleri tam sayı yazın. Sınır dışı değer uygulanmaz. Uyarıdaki aralığı kontrol edin. Ölçüyü değiştirince norm uyarılarını ve limon yüksekliğini yeniden okuyun."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Düzeltme gerektiren sorunlar",
      "Eksik bilgiler"
     ],
-    "“Kontrol” sekmesini açın. Önce düzeltilecekleri, sonra eksik bilgileri okuyun. Satıra basınca ilgili alana gidersiniz. Geçerli model yoksa çıktılar kapalıdır."
+    "“Kontrol” sekmesini açın. Önce düzeltilecekleri, sonra eksik bilgileri okuyun. Satıra basınca ilgili alana gidersiniz. Geçerli model yoksa çıktılar kapalıdır. Dosyadan gelen geçersiz serbest plan veya sac çizimi metni korunur. İmalat çıktısı için uyarıda belirtilen metni düzeltin."
    ],
    [
     [
      "Et kalınlıkları",
-     "Üretilen kalınlıklar (EN 10219):"
+     "Üretilen kalınlıklar (EN 10219):",
+     "Kaynaklar"
     ],
-    "Bu bölüm yalnız et kalınlığı gerektiğinde görünür. Üretilen değerlerden birine basın, aynı değere ikinci basış seçimi kaldırır. Boş alanda soluk yazılan standart değer kullanılır. Soru işareti varsa değeri siz yazın."
+    "Bu bölüm yalnız et kalınlığı gerektiğinde görünür. Üretilen değerlerden birine basın, aynı değere ikinci basış seçimi kaldırır. Boş alanda soluk yazılan standart değer kullanılır. Soru işareti varsa değeri siz yazın. Kesit stok tablosunda yoksa tedarikçinin verdiği et kalınlığını girin. Alüminyum ve paslanmazda “Kaynaklar” bölümünden tabloya bakın. Stok kesit istenirse listeden seçin."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Serbest plan",
      "Plan (mm, R/L dönüş, @açı eğim)"
     ],
-    "İlk örnek iki sağ dönüşlü yatay plandır. İkinci örnekte iki eğimli kol, yatay bir sahanlıkla birleşir. Eğimli planda boylar eksenden eksenedir. Yürüme tarafı gidişin sağındadır. Dönüş sahanlığı ile basamakların birleşimini yandan kontrol edin."
+    "İlk örnek iki sağ dönüşlü yatay plandır. İkinci örnekte iki eğimli kol, yatay bir sahanlıkla birleşir. Eğimli planda boylar eksenden eksenedir. Yürüme tarafı gidişin sağındadır. Dönüş sahanlığı ile basamakların birleşimini yandan kontrol edin. Serbest planda en çok 30 kenar olabilir. Daha uzun hattı ayrı işlere bölün."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Kanat oranı (ana kanat / ikinci kanat)",
      "Açılma yönü (dışarıdan bakınca)"
     ],
-    "Kanat sayısını ve ana kanadın payını seçin. Açılma yönü dışarıdan bakışa göredir. Tek kanatta aynı liste menteşe tarafını da verir."
+    "Kanat sayısını ve ana kanadın payını seçin. Açılma yönü dışarıdan bakışa göredir. Tek kanatta aynı liste menteşe tarafını da verir. Kanat çerçevesinde iç genişlik kalmazsa model üretilmez. Kanat enini kontrol edin."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Kanat kalınlığı",
      "Kanat iç çerçeve profili (kare)"
     ],
-    "Kutu kasada görünen yüz ve derinlik ayrıntılı ayarlardadır. Kanatlı boru kasada bu ölçüler profille gelir. Kanat iç çerçevesini ayrıca kontrol edin."
+    "Kutu kasada görünen yüz ve derinlik ayrıntılı ayarlardadır. Kanatlı boru kasada bu ölçüler profille gelir. Kanat iç çerçevesini ayrıca kontrol edin. Kasa ankrajları donanım ve kenar paylarıyla birlikte sığmıyorsa kasa ölçülerini kontrol edin."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Cam tipi",
      "Üst açık bant yüksekliği"
     ],
-    "Dolguyu seçin. Yarım camda camın alt kotunu girin. Üst açık bandın yüksekliği ayrıntılı ayarlardadır. Cam sığmazsa uyarıyı okuyun. Düzeltilen cam alt kotunu ve kanat kalınlığını kontrol edin."
+    "Dolguyu seçin. Yarım camda camın alt kotunu girin. Üst açık bandın yüksekliği ayrıntılı ayarlardadır. Kanat çok darsa veya yükseklik yetmiyorsa cam konmaz. Uyarıda kanat numarasına ve gereken en küçük genişliğe ya da yükseklik sorununa bakın. Düzeltilen cam alt kotunu ve kanat kalınlığını kontrol edin."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Bölme ekle",
      "Bölme sil"
     ],
-    "“Otomatik” bölmeleri eşit dağıtır. Özel en için “Elle” seçin. Toplam tutmazsa fark yazılır, enleri düzeltin."
+    "“Otomatik” bölmeleri eşit dağıtır. Özel en için “Elle” seçin. Toplam tutmazsa fark yazılır, enleri düzeltin. Bölmenin net eni sıfıra yuvarlanırsa model üretilmez. Bölme enini artırın."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Korkuluk yüksekliği",
      "Kontrol"
     ],
-    "Ön ve yan korkulukları ayrı açın, yüksekliği girin. “Kontrol” sekmesi korunmayan kenarları yazar. Kolon olması kenarın korunduğu anlamına gelmez. Yuvarlak dikmede kulak uyarısı çıkarsa düz yüzlü dikme seçin."
+    "Ön ve yan korkulukları ayrı açın, yüksekliği girin. “Kontrol” sekmesi korunmayan kenarları yazar. Kolon olması kenarın korunduğu anlamına gelmez. Yuvarlak dikmede kulak uyarısı çıkarsa düz yüzlü dikme seçin. Bağlantılar çakışıyorsa dikme, kulak ve kiriş aralıklarını kontrol edin."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Lamel açılma yönü",
      "Duvar boşluğu (kompozit kaplamalı, 0 = yok)"
     ],
-    "Hazır sistemde geçiş yüksekliğini ve modül sayısını girin. Modül eni ürünün sınırını aşarsa uyarı çıkar. “Lamel boyu yönü” lamelin taşıdığı açıklığı değiştirir."
+    "Hazır sistemde geçiş yüksekliğini ve modül sayısını girin. Modül eni ürünün sınırını aşarsa uyarı çıkar. “Lamel boyu yönü” lamelin taşıdığı açıklığı değiştirir. Kirişler arasında lamele yer kalmazsa model üretilmez. Modül ölçülerini kontrol edin."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "ÇİZ",
      "Dik"
     ],
-    "“Serbest çizim (2B)” seçip “2B çizim” görünümüne geçin. “ÇİZ” ile dış çizgiyi tıklayın ve ilk noktaya dönerek kapatın. “Dik” çizgiyi yatay veya dikey tutar. Yön gösterip boyu yazabilirsiniz."
+    "“Serbest çizim (2B)” seçip “2B çizim” görünümüne geçin. “ÇİZ” ile dış çizgiyi tıklayın ve ilk noktaya dönerek kapatın. “Dik” çizgiyi yatay veya dikey tutar. Yön gösterip boyu yazabilirsiniz. Çizim uygulanmazsa uyarıdaki nedeni okuyup çizimi düzeltin."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Uç kesimi (baş / son)",
      "Delik"
     ],
-    "Açılı uçlar ve delikler satırın altında yazar. “≠” işareti aynı görünen ama deliği veya şekli farklı parçayı gösterir. Bu parçaları karıştırmayın. Karma kesimde kısa kenarın hangi yüzde olduğunu kontrol edin."
+    "Açılı uçlar ve delikler satırın altında yazar. “≠” işareti aynı görünen ama deliği veya şekli farklı parçayı gösterir. Bu parçaları karıştırmayın. Karma kesimde kısa kenarın hangi yüzde olduğunu kontrol edin. Merdivende aynı pozda farklı açılar varsa imalat dosyasındaki parça resminde her açının adedini kontrol edin. Kesim listesinde dağılımı görmek için pozun tüm parçalarını gösterin."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Şantiye",
      "Revizyon"
     ],
-    "Üstteki “İmalat dosyası” düğmesi bölümü açar. Alttaki alanlara işin referansını, müşteriyi, şantiyeyi ve revizyonu yazın. Ölçü değişince revizyonu da değiştirin."
+    "Üstteki “İmalat dosyası” düğmesi bölümü açar. Alttaki alanlara işin referansını, müşteriyi, şantiyeyi ve revizyonu yazın. Ölçü değişince revizyonu da değiştirin. Revizyon en çok 8, diğer proje alanlarının her biri en çok 80 karakter alır."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Montaj sırası",
      "Denetimler"
     ],
-    "Çelik ve alüminyum korkulukta çıktılar sekmesindedir. Modüllerin ölçüsünü ve ağırlığını, şantiyedeki birleşimleri, montaj sırasını ve denetimleri okuyun. Modül ağırlığında küpeştenin parça hacmi kullanılır."
+    "Çelik ve alüminyum korkulukta çıktılar sekmesindedir. Modüllerin ölçüsünü ve ağırlığını, şantiyedeki birleşimleri, montaj sırasını ve denetimleri okuyun. Modül ağırlığında küpeştenin parça hacmi kullanılır. Alüminyum ve paslanmazda varsa küpeşte ekindeki iç manşon da modül ağırlığına girer."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Ekle",
      "Kaldır"
     ],
-    "Desen alanının altında “DXF'ten desen ekle (kendi dosyan)” bölümünü açın. Kullanma hakkınız olan DXF’i seçin, CIMS-3040 gibi bir kod yazın ve “Ekle” düğmesine basın. Desen bu tarayıcıda saklanır. Açık çizgiler alınmaz. Sayısal değer hatalıysa desenin tamamı reddedilir."
+    "Desen alanının altında “DXF'ten desen ekle (kendi dosyan)” bölümünü açın. Kullanma hakkınız olan DXF’i seçin, CIMS-3040 gibi bir kod yazın ve “Ekle” düğmesine basın. Desen bu tarayıcıda saklanır. Açık çizgiler alınmaz. Sayısal değer hatalıysa desenin tamamı reddedilir. Desen içeriğiyle tanınır. Aynı kodla farklı bir DXF eklemek eski işi değiştirmez. İş dosyası kullanılan deseni de taşır."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… poz, her biri ayrı dosya",
      "DXF indir (kapama sacları)"
     ],
-    "Lazer dosyasında yalnız sacın kesim çizgileri vardır. Her poz ayrı dosyadır, poz kodu ve adet dosya adında yazar. Denemede günde tek DXF hakkı olduğundan yalnız ilk poz iner."
+    "Lazer dosyasında yalnız sacın kesim çizgileri vardır. Her poz ayrı dosyadır, poz kodu ve adet dosya adında yazar. Denemede günde tek DXF hakkı olduğundan yalnız ilk poz iner. Aynı kodlu desenleri ayırmak için dosya adında # işaretinden sonraki karakterlere bakın. Desen bu cihazda yoksa uyarı çıkar ve belge taslak kalır. Deseni DXF’ten içe aktarın veya başka desen seçin."
    ]
   ]
  },

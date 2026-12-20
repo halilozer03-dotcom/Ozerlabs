@@ -35,7 +35,7 @@
      "Introduceți cote",
      "Lățime (fețele exterioare ale montanților)"
     ],
-    "„Introduceți cote” vă duce la prima casetă de cotă. La planul drept scrieți 2400 și apăsați Enter. Toate cotele sunt în mm: 2,4 metri se scriu 2400. În versiunea gratuită, o valoare greșită revine la cea anterioară. Verificați cota după Enter."
+    "„Introduceți cote” vă duce la prima casetă de cotă. La planul drept scrieți 2400 și apăsați Enter. Toate cotele sunt în mm: 2,4 metri se scriu 2400. În versiunea gratuită, o valoare greșită revine la cea anterioară. Verificați cota după Enter. Esc anulează introducerea fără a aplica valoarea."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Salvează",
      "Deschide"
     ],
-    "Apăsați „Alte opțiuni”. „Salvează” (Ctrl+S) scrie lucrarea într-un fișier .cims.json, „Deschide” (Ctrl+O) îl deschide din nou. Salvarea și deschiderea cer abonament sau perioada de probă. Dacă la deschidere o valoare a fost înlocuită cu cea implicită, aplicația vă spune. Verificați acele câmpuri."
+    "Apăsați „Alte opțiuni”. „Salvează” (Ctrl+S) scrie lucrarea într-un fișier .cims.json, „Deschide” (Ctrl+O) îl deschide din nou. Salvarea și deschiderea cer abonament sau perioada de probă. Dacă la deschidere o valoare a fost înlocuită cu cea implicită, aplicația vă spune. Verificați acele câmpuri. Dacă fișierul nu conține dimensiuni, apare un mesaj și proiectul deschis rămâne neschimbat."
    ],
    [
     [
      "Proiecte",
      "Salvează această lucrare în listă",
-     "Actualizează lucrarea din listă"
+     "Actualizează lucrarea din listă",
+     "Salvează această versiune",
+     "Deschide copia din browser"
     ],
-    "Lista „Proiecte” rămâne doar în acest browser. „Salvează această lucrare în listă” adaugă un rând nou, „Actualizează lucrarea din listă” scrie peste lucrarea deschisă. Ca să continuați pe alt dispozitiv, salvați în fișier."
+    "Lista „Proiecte” rămâne doar în acest browser. „Salvează această lucrare în listă” adaugă un rând nou, „Actualizează lucrarea din listă” scrie peste lucrarea deschisă. Ca să continuați pe alt dispozitiv, salvați în fișier. Dacă în altă filă se modifică sau se șterge copia aceluiași proiect din browser, salvarea automată se oprește. Apăsați „Salvează această versiune” pentru a salva versiunea din această filă sau „Deschide copia din browser” pentru a deschide copia din browser."
    ],
    [
     [
      "Șterge din listă",
-     "Valori implicite"
+     "Valori implicite",
+     "Reîncercați"
     ],
-    "„Șterge din listă” șterge înregistrarea după confirmare. „Valori implicite” șterge toate cotele acestui produs. Salvați mai întâi în fișier."
+    "„Șterge din listă” șterge înregistrarea după confirmare. „Valori implicite” șterge toate cotele acestui produs. Salvați mai întâi în fișier. Dacă ultima salvare nu poate fi citită, salvarea automată se oprește. Apăsați „Reîncercați”."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Profilat",
      "Grosimea peretelui (mm)"
     ],
-    "Alegeți întâi familia de profile și cota exterioară, apoi „Grosimea peretelui (mm)”. Exemplu: țeavă 40×20, perete de 2 mm. Verificați în model cum este orientat un profil dreptunghiular."
+    "Alegeți întâi familia de profile și cota exterioară, apoi „Grosimea peretelui (mm)”. Exemplu: țeavă 40×20, perete de 2 mm. Verificați în model cum este orientat un profil dreptunghiular. Pentru aluminiu și inox alegeți din listă o secțiune din stoc. Dacă profilul a fost ajustat la dimensiunea din stoc, verificați noua dimensiune."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Adâncimea podestului intermediar",
      "Distanța între rampe (gol)"
     ],
-    "Introduceți adâncimea podestului și golul dintre cele două rampe. În exemplu 1450 și 130 mm. Profilul balustradei poate schimba golul minim admis."
+    "Introduceți adâncimea podestului și golul dintre cele două rampe. În exemplu 1450 și 130 mm. Profilul balustradei poate schimba golul minim admis. La revenirea la scara standard, adâncimea este limitată la 800–2500 mm. Verificați noua valoare din mesaj."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Rotire totală (°)",
      "Linia pasului de la marginea interioară (0 automat)"
     ],
-    "Aceste câmpuri apar în funcție de tip. Câmpul lăsat la 0 este calculat de aplicație. După ce schimbați o valoare, recitiți avertismentele de normă și înălțimea vangei."
+    "Aceste câmpuri apar în funcție de tip. Introduceți 0 într-un câmp marcat cu „0 automat”, iar aplicația va calcula valoarea. Pentru celelalte câmpuri, eticheta arată ce înseamnă 0. Folosiți numere întregi pentru cantități. Valorile în afara limitelor sunt respinse. Verificați intervalul indicat în avertisment. După ce schimbați o valoare, recitiți avertismentele de normă și înălțimea vangei."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Probleme de corectat",
      "Date lipsă"
     ],
-    "Deschideți fila „Verificare”. Citiți întâi ce trebuie corectat, apoi datele lipsă. Un clic pe rând vă duce la câmp. Fără un model valid, descărcările rămân închise."
+    "Deschideți fila „Verificare”. Citiți întâi ce trebuie corectat, apoi datele lipsă. Un clic pe rând vă duce la câmp. Fără un model valid, descărcările rămân închise. La deschidere se păstrează textul nevalid din planul liber sau din schița tablei. Corectați textul indicat pentru a obține documentele de fabricație."
    ],
    [
     [
      "Grosimi de perete",
-     "Grosimi fabricate (EN 10219):"
+     "Grosimi fabricate (EN 10219):",
+     "Surse"
     ],
-    "Secțiunea apare numai când este nevoie de o grosime de perete. Apăsați una dintre valorile fabricate, apăsați din nou ca să o ștergeți. Un câmp gol folosește valoarea standard scrisă cu gri. Dacă apare un semn de întrebare, scrieți dumneavoastră valoarea."
+    "Secțiunea apare numai când este nevoie de o grosime de perete. Apăsați una dintre valorile fabricate, apăsați din nou ca să o ștergeți. Un câmp gol folosește valoarea standard scrisă cu gri. Dacă apare un semn de întrebare, scrieți dumneavoastră valoarea. Dacă secțiunea nu apare în tabelul de stoc, introduceți grosimea peretelui indicată de furnizor. Pentru aluminiu și inox consultați tabelul în „Surse”. La cerere, selectați o secțiune din stoc din listă."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Plan liber",
      "Plan (mm, întoarcere R/L, @unghi pantă)"
     ],
-    "Primul exemplu este un plan orizontal cu două întoarceri la dreapta. În al doilea, două rampe înclinate se întâlnesc la un podest orizontal. La planul în pantă lungimile sunt din ax în ax. Partea pe care se merge este la dreapta sensului de mers. Verificați din lateral îmbinarea podestului de întoarcere cu treptele."
+    "Primul exemplu este un plan orizontal cu două întoarceri la dreapta. În al doilea, două rampe înclinate se întâlnesc la un podest orizontal. La planul în pantă lungimile sunt din ax în ax. Partea pe care se merge este la dreapta sensului de mers. Verificați din lateral îmbinarea podestului de întoarcere cu treptele. Planul liber admite cel mult 30 de laturi. Împărțiți traseele mai lungi în lucrări separate."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Împărțirea canaturilor (principal / secundar)",
      "Sensul de deschidere (văzut din exterior)"
     ],
-    "Alegeți numărul de canaturi și partea canatului principal. Sensul de deschidere este văzut din exterior. La un singur canat aceeași listă dă și partea balamalelor."
+    "Alegeți numărul de canaturi și partea canatului principal. Sensul de deschidere este văzut din exterior. La un singur canat aceeași listă dă și partea balamalelor. Dacă rama canatului nu lasă lățime liberă, modelul nu este generat. Verificați lățimea canatului."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Grosimea canatului",
      "Profilul ramei interioare a canatului (pătrat)"
     ],
-    "La tocul din țeavă, fața vizibilă și adâncimea sunt în setările avansate. La tocul din țeavă cu aripă aceste cote vin cu profilul. Verificați separat rama interioară a canatului."
+    "La tocul din țeavă, fața vizibilă și adâncimea sunt în setările avansate. La tocul din țeavă cu aripă aceste cote vin cu profilul. Verificați separat rama interioară a canatului. Dacă nu este loc pentru diblurile de cadru între feronerie și margini, verificați dimensiunile cadrului."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Tip de sticlă",
      "Înălțimea benzii superioare deschise"
     ],
-    "Alegeți umplutura. La jumătate de sticlă introduceți cota de jos a sticlei. Înălțimea benzii deschise de sus este în setările avansate. Dacă sticla nu încape, citiți avertismentul. Verificați cota de jos a sticlei și grosimea canatului după corecție."
+    "Alegeți umplutura. La jumătate de sticlă introduceți cota de jos a sticlei. Înălțimea benzii deschise de sus este în setările avansate. Dacă lățimea canatului sau înălțimea disponibilă este insuficientă, nu se montează geam. Mesajul indică numărul canatului și lățimea minimă sau lipsa de înălțime. Verificați cota de jos a sticlei și grosimea canatului după corecție."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Adaugă câmp",
      "Șterge câmpul"
     ],
-    "„Automat” împarte câmpurile egal. Pentru lățimi proprii alegeți „Manual”. Dacă totalul nu iese, se afișează diferența. Corectați lățimile."
+    "„Automat” împarte câmpurile egal. Pentru lățimi proprii alegeți „Manual”. Dacă totalul nu iese, se afișează diferența. Corectați lățimile. Dacă lățimea liberă a traveei se rotunjește la zero, modelul nu este generat. Măriți lățimea traveei."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Înălțimea balustradei",
      "Verificare"
     ],
-    "Porniți separat balustrada din față și cele laterale și introduceți înălțimea. Fila „Verificare” arată marginile neprotejate. Un stâlp nu înseamnă că marginea este protejată. La un avertisment privind urechea de pe un stâlp rotund, alegeți un stâlp cu față plană."
+    "Porniți separat balustrada din față și cele laterale și introduceți înălțimea. Fila „Verificare” arată marginile neprotejate. Un stâlp nu înseamnă că marginea este protejată. La un avertisment privind urechea de pe un stâlp rotund, alegeți un stâlp cu față plană. Dacă prinderile se suprapun, verificați distanțele dintre montanți, urechi și grinzi."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Sens de deschidere a lamelelor",
      "Distanță față de perete (placare compozită, 0 = fără spațiu)"
     ],
-    "La un sistem gata făcut introduceți înălțimea de trecere și numărul de module. Apare un avertisment dacă un modul este mai lat decât permite produsul. „Direcția lamelelor” schimbă deschiderea pe care o poartă lamelele."
+    "La un sistem gata făcut introduceți înălțimea de trecere și numărul de module. Apare un avertisment dacă un modul este mai lat decât permite produsul. „Direcția lamelelor” schimbă deschiderea pe care o poartă lamelele. Dacă grinzile nu lasă loc pentru lamele, modelul nu este generat. Verificați dimensiunile modulului."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Orto"
     ],
-    "Alegeți „Desen liber (2D)” și treceți la „Desen 2D”. Cu „PL” marcați conturul și închideți-l în primul punct. „Orto” ține liniile orizontale sau verticale. Puteți arăta direcția și scrie lungimea."
+    "Alegeți „Desen liber (2D)” și treceți la „Desen 2D”. Cu „PL” marcați conturul și închideți-l în primul punct. „Orto” ține liniile orizontale sau verticale. Puteți arăta direcția și scrie lungimea. Dacă schița este respinsă, citiți motivul și corectați desenul."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Tăierea capetelor (început / sfârșit)",
      "Găuri"
     ],
-    "Capetele tăiate în unghi și găurile sunt scrise sub rând. „≠” marchează o piesă care arată la fel, dar are alte găuri sau altă formă. Nu le amestecați. La tăieturi mixte verificați pe ce față se află muchia scurtă."
+    "Capetele tăiate în unghi și găurile sunt scrise sub rând. „≠” marchează o piesă care arată la fel, dar are alte găuri sau altă formă. Nu le amestecați. La tăieturi mixte verificați pe ce față se află muchia scurtă. Dacă un cod de piesă al scării cuprinde mai multe unghiuri, verificați numărul de bucăți pentru fiecare unghi în desenul piesei din dosarul de fabricație. Afișați toate piesele cu acel cod pentru a vedea distribuția în lista de debitare."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Șantier",
      "Revizie"
     ],
-    "„Dosar de fabricație” de sus deschide secțiunea. În câmpurile de dedesubt scrieți referința lucrării, clientul, șantierul și revizia. Când schimbați o cotă, schimbați și revizia."
+    "„Dosar de fabricație” de sus deschide secțiunea. În câmpurile de dedesubt scrieți referința lucrării, clientul, șantierul și revizia. Când schimbați o cotă, schimbați și revizia. Revizia permite cel mult 8 caractere, iar celelalte câmpuri ale proiectului câte 80."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Ordinea de montaj",
      "Verificări"
     ],
-    "Se află în fila cu descărcările, la balustradele din oțel și din aluminiu. Citiți dimensiunea și greutatea modulelor, îmbinările de pe șantier, ordinea de montaj și verificările. Greutatea modulului ține cont de volumul piesei mâinii curente."
+    "Se află în fila cu descărcările, la balustradele din oțel și din aluminiu. Citiți dimensiunea și greutatea modulelor, îmbinările de pe șantier, ordinea de montaj și verificările. Greutatea modulului ține cont de volumul piesei mâinii curente. La aluminiu și inox, greutatea modulului include manșonul interior de la îmbinarea mâinii curente, dacă există."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Adaugă",
      "Elimină"
     ],
-    "Deschideți „Adaugă model din DXF (fișier propriu)” sub câmpul de model decorativ. Alegeți un DXF pe care aveți dreptul să-l folosiți, scrieți un cod precum CIMS-3040 și apăsați „Adaugă”. Modelul rămâne în acest browser. Liniile deschise nu se importă. O valoare numerică greșită duce la respingerea întregului model."
+    "Deschideți „Adaugă model din DXF (fișier propriu)” sub câmpul de model decorativ. Alegeți un DXF pe care aveți dreptul să-l folosiți, scrieți un cod precum CIMS-3040 și apăsați „Adaugă”. Modelul rămâne în acest browser. Liniile deschise nu se importă. O valoare numerică greșită duce la respingerea întregului model. Modelul este recunoscut după conținut. Adăugarea unui alt DXF cu același cod nu schimbă lucrarea veche. Fișierul proiectului include modelul folosit."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… poziții, fiecare în fișier separat",
      "Descarcă DXF (table de închidere)"
     ],
-    "Fișierul laser conține numai liniile de tăiere ale tablei. Fiecare poziție este un fișier separat, cu codul și numărul de bucăți în nume. În perioada de probă aveți un singur DXF pe zi, deci se descarcă doar prima poziție."
+    "Fișierul laser conține numai liniile de tăiere ale tablei. Fiecare poziție este un fișier separat, cu codul și numărul de bucăți în nume. În perioada de probă aveți un singur DXF pe zi, deci se descarcă doar prima poziție. Pentru modele cu același cod, comparați caracterele de după # din numele fișierului. Dacă modelul lipsește de pe dispozitiv, apare un avertisment și documentul rămâne în stadiul de ciornă. Importați modelul DXF sau alegeți altul."
    ]
   ]
  },

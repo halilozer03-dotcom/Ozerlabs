@@ -35,7 +35,7 @@
      "Maße eingeben",
      "Breite (Außenseiten der Pfosten)"
     ],
-    "„Maße eingeben“ führt zum ersten Maßfeld. Tippen Sie bei geradem Grundriss 2400 und drücken Sie Enter. Alle Maße sind in mm: 2,4 Meter werden als 2400 eingegeben. In der kostenlosen Version wird bei ungültiger Eingabe der alte Wert wiederhergestellt. Prüfen Sie das Maß nach der Eingabetaste."
+    "„Maße eingeben“ führt zum ersten Maßfeld. Tippen Sie bei geradem Grundriss 2400 und drücken Sie Enter. Alle Maße sind in mm: 2,4 Meter werden als 2400 eingegeben. In der kostenlosen Version wird bei ungültiger Eingabe der alte Wert wiederhergestellt. Prüfen Sie das Maß nach der Eingabetaste. Esc verwirft die Eingabe."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Speichern",
      "Öffnen"
     ],
-    "Klicken Sie auf „Weitere Werkzeuge“. „Speichern“ (Strg+S) schreibt die Arbeit in eine .cims.json-Datei, „Öffnen“ (Strg+O) öffnet sie wieder. Speichern und Öffnen erfordern ein Abo oder die Testversion. Wurde beim Öffnen ein Wert durch den Standard ersetzt, meldet die App das. Prüfen Sie diese Felder."
+    "Klicken Sie auf „Weitere Werkzeuge“. „Speichern“ (Strg+S) schreibt die Arbeit in eine .cims.json-Datei, „Öffnen“ (Strg+O) öffnet sie wieder. Speichern und Öffnen erfordern ein Abo oder die Testversion. Wurde beim Öffnen ein Wert durch den Standard ersetzt, meldet die App das. Prüfen Sie diese Felder. Enthält die Datei keine Maße, erscheint ein Hinweis. Das offene Projekt bleibt unverändert."
    ],
    [
     [
      "Projekte",
      "Diesen Auftrag in der Liste speichern",
-     "Auftrag in der Liste aktualisieren"
+     "Auftrag in der Liste aktualisieren",
+     "Diese Version speichern",
+     "Browserversion öffnen"
     ],
-    "Die Liste „Projekte“ liegt nur in diesem Browser. „Diesen Auftrag in der Liste speichern“ legt einen neuen Eintrag an, „Auftrag in der Liste aktualisieren“ überschreibt die offene Arbeit. Für ein anderes Gerät speichern Sie in eine Datei."
+    "Die Liste „Projekte“ liegt nur in diesem Browser. „Diesen Auftrag in der Liste speichern“ legt einen neuen Eintrag an, „Auftrag in der Liste aktualisieren“ überschreibt die offene Arbeit. Für ein anderes Gerät speichern Sie in eine Datei. Ändert oder löscht ein anderer Tab die Browserkopie desselben Projekts, stoppt das automatische Speichern. Mit „Diese Version speichern“ speichern Sie die Version dieses Tabs, mit „Browserversion öffnen“ öffnen Sie die Browserkopie."
    ],
    [
     [
      "Aus der Liste löschen",
-     "Auf Standard"
+     "Auf Standard",
+     "Erneut versuchen"
     ],
-    "„Aus der Liste löschen“ entfernt den Eintrag nach Rückfrage. „Auf Standard“ löscht alle Maße dieses Produkts. Speichern Sie vorher in eine Datei."
+    "„Aus der Liste löschen“ entfernt den Eintrag nach Rückfrage. „Auf Standard“ löscht alle Maße dieses Produkts. Speichern Sie vorher in eine Datei. Ist der letzte Speicherstand nicht lesbar, stoppt das automatische Speichern. Klicken Sie auf „Erneut versuchen“."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Formprofil",
      "Wandstärke (mm)"
     ],
-    "Wählen Sie zuerst Profilart und Außenmaß, dann „Wandstärke (mm)“. Beispiel: Rohr 40×20, Wand 2 mm. Prüfen Sie am Modell, wie ein Rechteckprofil gedreht ist."
+    "Wählen Sie zuerst Profilart und Außenmaß, dann „Wandstärke (mm)“. Beispiel: Rohr 40×20, Wand 2 mm. Prüfen Sie am Modell, wie ein Rechteckprofil gedreht ist. Wählen Sie bei Aluminium und Edelstahl einen Lagerquerschnitt aus der Liste. Prüfen Sie nach einer Anpassung an das Lagermaß die neuen Maße."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Tiefe Zwischenpodest",
      "Abstand zwischen Läufen (Auge)"
     ],
-    "Geben Sie die Podesttiefe und den Abstand zwischen den Läufen ein. Im Beispiel 1450 und 130 mm. Das Geländerprofil kann den kleinsten Abstand verändern."
+    "Geben Sie die Podesttiefe und den Abstand zwischen den Läufen ein. Im Beispiel 1450 und 130 mm. Das Geländerprofil kann den kleinsten Abstand verändern. Beim Wechsel zurück zur Standardtreppe wird die Tiefe auf 800–2500 mm begrenzt. Prüfen Sie den neuen Wert im Hinweis."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Gesamtdrehung (°)",
      "Lauflinie ab Innenkante (0 automatisch)"
     ],
-    "Diese Felder erscheinen je nach Typ. Ein Feld mit 0 berechnet die App selbst. Lesen Sie nach einer Änderung die Normhinweise und die Wangenhöhe erneut."
+    "Diese Felder erscheinen je nach Typ. Geben Sie in Feldern mit der Beschriftung „0 automatisch“ eine 0 ein. Die App berechnet dann den Wert. Bei anderen Feldern steht in der Beschriftung, was 0 bedeutet. Geben Sie Anzahlen ganzzahlig ein. Werte außerhalb der Grenzen werden abgelehnt. Prüfen Sie den in der Warnung angegebenen Bereich. Lesen Sie nach einer Änderung die Normhinweise und die Wangenhöhe erneut."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Zu korrigierende Probleme",
      "Fehlende Daten"
     ],
-    "Öffnen Sie den Reiter „Prüfung“. Lesen Sie zuerst die Fehler, dann die fehlenden Angaben. Ein Klick auf eine Zeile führt zum Feld. Ohne gültiges Modell bleiben die Ausgaben gesperrt."
+    "Öffnen Sie den Reiter „Prüfung“. Lesen Sie zuerst die Fehler, dann die fehlenden Angaben. Ein Klick auf eine Zeile führt zum Feld. Ohne gültiges Modell bleiben die Ausgaben gesperrt. Ungültiger Text im freien Grundriss oder in der Blechskizze bleibt beim Öffnen erhalten. Korrigieren Sie den gemeldeten Text, um Fertigungsunterlagen zu erhalten."
    ],
    [
     [
      "Wandstärken",
-     "Hergestellte Wandstärken (EN 10219):"
+     "Hergestellte Wandstärken (EN 10219):",
+     "Quellen"
     ],
-    "Dieser Abschnitt erscheint nur, wenn eine Wanddicke nötig ist. Klicken Sie auf einen lieferbaren Wert, ein zweiter Klick hebt ihn auf. Ein leeres Feld nutzt den grau angezeigten Standardwert. Steht dort ein Fragezeichen, geben Sie den Wert selbst ein."
+    "Dieser Abschnitt erscheint nur, wenn eine Wanddicke nötig ist. Klicken Sie auf einen lieferbaren Wert, ein zweiter Klick hebt ihn auf. Ein leeres Feld nutzt den grau angezeigten Standardwert. Steht dort ein Fragezeichen, geben Sie den Wert selbst ein. Bei nicht gelistetem Querschnitt geben Sie die Wandstärke laut Lieferant ein. Für Aluminium und Edelstahl finden Sie die Tabelle unter „Quellen“. Wählen Sie bei Aufforderung einen Lagerquerschnitt aus der Liste."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Freier Grundriss",
      "Grundriss (mm, R/L Abbiegung, @Winkel Neigung)"
     ],
-    "Das erste Beispiel ist waagerecht mit zwei Rechtsecken. Im zweiten treffen zwei geneigte Läufe auf ein waagerechtes Podest. Bei Neigung gelten die Längen von Achse zu Achse. Die Gehseite liegt rechts der Laufrichtung. Prüfen Sie den Anschluss des Wendepodests an die Stufen in der Seitenansicht."
+    "Das erste Beispiel ist waagerecht mit zwei Rechtsecken. Im zweiten treffen zwei geneigte Läufe auf ein waagerechtes Podest. Bei Neigung gelten die Längen von Achse zu Achse. Die Gehseite liegt rechts der Laufrichtung. Prüfen Sie den Anschluss des Wendepodests an die Stufen in der Seitenansicht. Ein freier Grundriss hat höchstens 30 Seiten. Teilen Sie längere Verläufe auf mehrere Projekte auf."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Flügelteilung (Gang- / Standflügel)",
      "Öffnungsrichtung (von außen gesehen)"
     ],
-    "Wählen Sie die Flügelzahl und den Anteil des Gangflügels. Die Öffnungsrichtung gilt von außen gesehen. Bei einem Flügel legt dieselbe Liste auch die Bandseite fest."
+    "Wählen Sie die Flügelzahl und den Anteil des Gangflügels. Die Öffnungsrichtung gilt von außen gesehen. Bei einem Flügel legt dieselbe Liste auch die Bandseite fest. Bleibt im Flügelrahmen keine lichte Breite, wird das Modell nicht erstellt. Prüfen Sie die Flügelbreite."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Flügeldicke",
      "Flügel-Innenrahmenprofil (quadratisch)"
     ],
-    "Bei der Kastenzarge stehen Ansichtsbreite und Tiefe in den erweiterten Einstellungen. Beim Rohr mit Steg kommen diese Maße vom Profil. Prüfen Sie den Innenrahmen des Flügels gesondert."
+    "Bei der Kastenzarge stehen Ansichtsbreite und Tiefe in den erweiterten Einstellungen. Beim Rohr mit Steg kommen diese Maße vom Profil. Prüfen Sie den Innenrahmen des Flügels gesondert. Reicht der Abstand der Zargenanker zu Beschlägen oder Kanten nicht aus, prüfen Sie die Zargenmaße."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Glasart",
      "Höhe oberes offenes Band"
     ],
-    "Wählen Sie die Füllung. Bei halber Verglasung geben Sie die Unterkante des Glases ein. Die Höhe des offenen Streifens oben steht in den erweiterten Einstellungen. Passt das Glas nicht, lesen Sie den Hinweis. Prüfen Sie die korrigierte Brüstungshöhe und Flügeldicke."
+    "Wählen Sie die Füllung. Bei halber Verglasung geben Sie die Unterkante des Glases ein. Die Höhe des offenen Streifens oben steht in den erweiterten Einstellungen. Ist der Flügel zu schmal oder die Höhe zu gering, bleibt er ohne Verglasung. Der Hinweis nennt die Flügelnummer und die Mindestbreite oder die fehlende Höhe. Prüfen Sie die korrigierte Brüstungshöhe und Flügeldicke."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Feld hinzufügen",
      "Feld löschen"
     ],
-    "„Automatisch“ teilt die Felder gleich auf. Für eigene Breiten wählen Sie „Manuell“. Stimmt die Summe nicht, steht die Differenz da. Korrigieren Sie die Breiten."
+    "„Automatisch“ teilt die Felder gleich auf. Für eigene Breiten wählen Sie „Manuell“. Stimmt die Summe nicht, steht die Differenz da. Korrigieren Sie die Breiten. Wird die lichte Feldbreite auf null gerundet, wird das Modell nicht erstellt. Verbreitern Sie das Feld."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Geländerhöhe",
      "Prüfung"
     ],
-    "Schalten Sie vorderes und seitliches Geländer einzeln ein und geben Sie die Höhe ein. Der Reiter „Prüfung“ nennt ungesicherte Kanten. Eine Stütze sichert keine Kante. Bei einem Laschenhinweis für einen Rundpfosten wählen Sie einen Pfosten mit ebener Fläche."
+    "Schalten Sie vorderes und seitliches Geländer einzeln ein und geben Sie die Höhe ein. Der Reiter „Prüfung“ nennt ungesicherte Kanten. Eine Stütze sichert keine Kante. Bei einem Laschenhinweis für einen Rundpfosten wählen Sie einen Pfosten mit ebener Fläche. Bei kollidierenden Befestigungen prüfen Sie die Pfosten-, Laschen- und Trägerabstände."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Öffnungsrichtung der Lamellen",
      "Wandabstand (Verbundverkleidung, 0 = keiner)"
     ],
-    "Geben Sie beim fertigen System Durchgangshöhe und Modulzahl ein. Ist ein Modul breiter als zulässig, erscheint ein Hinweis. „Lamellenrichtung“ ändert die Spannweite der Lamellen."
+    "Geben Sie beim fertigen System Durchgangshöhe und Modulzahl ein. Ist ein Modul breiter als zulässig, erscheint ein Hinweis. „Lamellenrichtung“ ändert die Spannweite der Lamellen. Lassen die Träger keinen Platz für Lamellen, wird das Modell nicht erstellt. Prüfen Sie die Modulmaße."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Ortho"
     ],
-    "Wählen Sie „Freie Zeichnung (2D)“ und wechseln Sie zu „2D-Zeichnung“. Klicken Sie mit „PL“ den Umriss und schließen Sie ihn am ersten Punkt. „Ortho“ hält Linien waagerecht oder senkrecht. Sie können die Richtung zeigen und die Länge tippen."
+    "Wählen Sie „Freie Zeichnung (2D)“ und wechseln Sie zu „2D-Zeichnung“. Klicken Sie mit „PL“ den Umriss und schließen Sie ihn am ersten Punkt. „Ortho“ hält Linien waagerecht oder senkrecht. Sie können die Richtung zeigen und die Länge tippen. Wird die Skizze abgelehnt, lesen Sie den Grund und korrigieren Sie die Skizze."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Endschnitt (Anfang / Ende)",
      "Bohrungen"
     ],
-    "Schräge Enden und Löcher stehen unter der Zeile. „≠“ kennzeichnet ein gleich aussehendes Teil mit anderen Löchern oder anderer Form. Nicht verwechseln. Prüfen Sie bei unterschiedlichen Endschnitten, auf welcher Fläche die kurze Kante liegt."
+    "Schräge Enden und Löcher stehen unter der Zeile. „≠“ kennzeichnet ein gleich aussehendes Teil mit anderen Löchern oder anderer Form. Nicht verwechseln. Prüfen Sie bei unterschiedlichen Endschnitten, auf welcher Fläche die kurze Kante liegt. Prüfen Sie bei mehreren Winkeln je Treppenposition die Stückzahl pro Winkel auf der Teilezeichnung der Fertigungsunterlagen. Blenden Sie für die Aufschlüsselung in der Zuschnittliste alle Teile der Position ein."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Baustelle",
      "Revision"
     ],
-    "„Fertigungsunterlagen“ oben öffnet den Abschnitt. Tragen Sie darunter Referenz, Kunde, Baustelle und Stand ein. Ändert sich ein Maß, ändern Sie auch den Stand."
+    "„Fertigungsunterlagen“ oben öffnet den Abschnitt. Tragen Sie darunter Referenz, Kunde, Baustelle und Stand ein. Ändert sich ein Maß, ändern Sie auch den Stand. Der Stand umfasst höchstens 8 Zeichen, die übrigen Projektfelder jeweils 80."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Montagereihenfolge",
      "Prüfungen"
     ],
-    "Bei Stahl- und Aluminiumgeländern in den Ausgaben. Lesen Sie Maße und Gewicht der Module, Stöße vor Ort, Montagefolge und Prüfungen. Das Modulgewicht berücksichtigt das Volumen des Handlaufteils."
+    "Bei Stahl- und Aluminiumgeländern in den Ausgaben. Lesen Sie Maße und Gewicht der Module, Stöße vor Ort, Montagefolge und Prüfungen. Das Modulgewicht berücksichtigt das Volumen des Handlaufteils. Bei Aluminium und Edelstahl zählt die Innenhülse am Handlaufstoß, sofern vorhanden, zum Modulgewicht."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Hinzufügen",
      "Entfernen"
     ],
-    "Öffnen Sie „Muster aus eigener DXF hinzufügen“ unter dem Musterfeld. Wählen Sie eine DXF, die Sie verwenden dürfen, tippen Sie einen Code wie CIMS-3040 und klicken Sie auf „Hinzufügen“. Das Muster bleibt in diesem Browser. Offene Linien werden nicht übernommen. Ein ungültiger Zahlenwert führt zur Ablehnung des gesamten Musters."
+    "Öffnen Sie „Muster aus eigener DXF hinzufügen“ unter dem Musterfeld. Wählen Sie eine DXF, die Sie verwenden dürfen, tippen Sie einen Code wie CIMS-3040 und klicken Sie auf „Hinzufügen“. Das Muster bleibt in diesem Browser. Offene Linien werden nicht übernommen. Ein ungültiger Zahlenwert führt zur Ablehnung des gesamten Musters. Das Muster wird am Inhalt erkannt. Eine andere DXF mit demselben Code ändert das alte Projekt nicht. Die Projektdatei enthält das verwendete Muster."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… Positionen, je eine Datei",
      "DXF herunterladen (Abschlussbleche)"
     ],
-    "Die Laserdatei enthält nur die Schnittlinien des Blechs. Jede Position ist eine eigene Datei, Code und Stückzahl stehen im Dateinamen. Die Testversion erlaubt eine DXF pro Tag, deshalb kommt nur die erste Position."
+    "Die Laserdatei enthält nur die Schnittlinien des Blechs. Jede Position ist eine eigene Datei, Code und Stückzahl stehen im Dateinamen. Die Testversion erlaubt eine DXF pro Tag, deshalb kommt nur die erste Position. Unterscheiden Sie Muster mit gleichem Code am Zusatz nach # im Dateinamen. Fehlt das Muster auf diesem Gerät, erscheint eine Warnung und das Dokument bleibt ein Entwurf. Importieren Sie das DXF-Muster oder wählen Sie ein anderes."
    ]
   ]
  },

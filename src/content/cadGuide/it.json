@@ -35,7 +35,7 @@
      "Inserisci misure",
      "Larghezza (facce esterne dei montanti)"
     ],
-    "“Inserisci misure” porta alla prima casella di misura. Con pianta diritta scriva 2400 e prema Invio. Tutte le misure sono in mm: 2,4 metri si scrivono 2400. Nella versione gratuita, se il dato non è valido torna il valore precedente. Verifichi la quota dopo Invio."
+    "“Inserisci misure” porta alla prima casella di misura. Con pianta diritta scriva 2400 e prema Invio. Tutte le misure sono in mm: 2,4 metri si scrivono 2400. Nella versione gratuita, se il dato non è valido torna il valore precedente. Verifichi la quota dopo Invio. Esc annulla l’inserimento senza applicare il valore."
    ],
    [
     [
@@ -105,22 +105,25 @@
      "Salva",
      "Apri"
     ],
-    "Prema “Altri strumenti”. “Salva” (Ctrl+S) scrive il lavoro in un file .cims.json, “Apri” (Ctrl+O) lo riapre. Salvare e aprire richiedono l’abbonamento o la prova. Se all’apertura un valore è stato sostituito da quello predefinito, l’app lo dice. Controlli quei campi."
+    "Prema “Altri strumenti”. “Salva” (Ctrl+S) scrive il lavoro in un file .cims.json, “Apri” (Ctrl+O) lo riapre. Salvare e aprire richiedono l’abbonamento o la prova. Se all’apertura un valore è stato sostituito da quello predefinito, l’app lo dice. Controlli quei campi. Se il file non contiene misure, compare un avviso e il progetto aperto rimane invariato."
    ],
    [
     [
      "Progetti",
      "Salva questo lavoro nell'elenco",
-     "Aggiorna il lavoro nell'elenco"
+     "Aggiorna il lavoro nell'elenco",
+     "Salva questa versione",
+     "Apri la copia del browser"
     ],
-    "L’elenco “Progetti” resta solo in questo browser. “Salva questo lavoro nell'elenco” aggiunge una voce, “Aggiorna il lavoro nell'elenco” sovrascrive il lavoro aperto. Per continuare su un altro dispositivo salvi in un file."
+    "L’elenco “Progetti” resta solo in questo browser. “Salva questo lavoro nell'elenco” aggiunge una voce, “Aggiorna il lavoro nell'elenco” sovrascrive il lavoro aperto. Per continuare su un altro dispositivo salvi in un file. Se un’altra scheda modifica o elimina la copia dello stesso progetto nel browser, il salvataggio automatico si interrompe. Prema “Salva questa versione” per salvare la versione di questa scheda o “Apri la copia del browser” per aprire la copia del browser."
    ],
    [
     [
      "Elimina dall'elenco",
-     "Ripristina"
+     "Ripristina",
+     "Riprova"
     ],
-    "“Elimina dall'elenco” toglie la voce dopo la conferma. “Ripristina” cancella tutte le misure di questo prodotto. Salvi prima in un file."
+    "“Elimina dall'elenco” toglie la voce dopo la conferma. “Ripristina” cancella tutte le misure di questo prodotto. Salvi prima in un file. Se l’ultimo salvataggio è illeggibile, il salvataggio automatico si interrompe. Prema “Riprova”."
    ],
    [
     [
@@ -171,7 +174,7 @@
      "Sagomato",
      "Spessore parete (mm)"
     ],
-    "Scelga prima il tipo di profilo e la misura esterna, poi “Spessore parete (mm)”. Esempio: tubo 40×20, spessore 2 mm. Controlli sul modello il verso di un profilo rettangolare."
+    "Scelga prima il tipo di profilo e la misura esterna, poi “Spessore parete (mm)”. Esempio: tubo 40×20, spessore 2 mm. Controlli sul modello il verso di un profilo rettangolare. Per alluminio e acciaio inox scelga una sezione a magazzino dall’elenco. Se il profilo viene adattato alla misura disponibile, verifichi la nuova misura."
    ],
    [
     [
@@ -279,7 +282,7 @@
      "Profondità pianerottolo intermedio",
      "Distanza tra le rampe (pozzo)"
     ],
-    "Inserisca la profondità del pianerottolo e la distanza tra le rampe. Nell’esempio 1450 e 130 mm. Il profilo del parapetto può cambiare la distanza minima."
+    "Inserisca la profondità del pianerottolo e la distanza tra le rampe. Nell’esempio 1450 e 130 mm. Il profilo del parapetto può cambiare la distanza minima. Tornando alla scala standard, la profondità viene limitata a 800–2500 mm. Verifichi il nuovo valore nell’avviso."
    ],
    [
     [
@@ -385,7 +388,7 @@
      "Rotazione totale (°)",
      "Linea di calpestio dal bordo interno (0 automatico)"
     ],
-    "Questi campi compaiono secondo il tipo. L’app calcola da sola un campo a 0. Dopo una modifica rilegga gli avvisi di norma e l’altezza del cosciale."
+    "Questi campi compaiono secondo il tipo. Inserisca 0 in un campo con la dicitura “0 automatico” e l’app calcolerà il valore. Negli altri campi, l’etichetta indica cosa significa 0. Usi numeri interi per le quantità. I valori fuori limite vengono rifiutati. Verifichi l’intervallo indicato nell’avviso. Dopo una modifica rilegga gli avvisi di norma e l’altezza del cosciale."
    ],
    [
     [
@@ -530,14 +533,15 @@
      "Problemi da correggere",
      "Dati mancanti"
     ],
-    "Apra la scheda “Controllo”. Legga prima ciò che va corretto, poi i dati mancanti. Un clic sulla riga porta al campo. Senza modello valido le uscite restano chiuse."
+    "Apra la scheda “Controllo”. Legga prima ciò che va corretto, poi i dati mancanti. Un clic sulla riga porta al campo. Senza modello valido le uscite restano chiuse. Quando si apre il file si conserva il testo non valido della pianta libera o dello schizzo della lamiera. Corregga il testo indicato per ottenere i documenti di produzione."
    ],
    [
     [
      "Spessori di parete",
-     "Spessori prodotti (EN 10219):"
+     "Spessori prodotti (EN 10219):",
+     "Fonti"
     ],
-    "Questa sezione compare solo se serve uno spessore. Prema un valore prodotto, un secondo clic lo toglie. Un campo vuoto usa il valore standard in grigio. Se c’è un punto interrogativo, lo inserisca lei."
+    "Questa sezione compare solo se serve uno spessore. Prema un valore prodotto, un secondo clic lo toglie. Un campo vuoto usa il valore standard in grigio. Se c’è un punto interrogativo, lo inserisca lei. Se la sezione è assente dal catalogo, inserisca lo spessore indicato dal fornitore. Per alluminio e inox consulti la tabella in “Fonti”. Se richiesta, scelga una sezione a magazzino dall’elenco."
    ],
    [
     [
@@ -617,7 +621,7 @@
      "Pianta libera",
      "Pianta (mm, svolta R/L, @angolo pendenza)"
     ],
-    "Il primo esempio è orizzontale con due svolte a destra. Nel secondo due rampe inclinate incontrano un pianerottolo. Con pendenza le lunghezze vanno da asse ad asse. Il lato di passaggio è a destra del senso di marcia. Controlli di lato il raccordo del pianerottolo di svolta con i gradini."
+    "Il primo esempio è orizzontale con due svolte a destra. Nel secondo due rampe inclinate incontrano un pianerottolo. Con pendenza le lunghezze vanno da asse ad asse. Il lato di passaggio è a destra del senso di marcia. Controlli di lato il raccordo del pianerottolo di svolta con i gradini. La pianta libera ammette al massimo 30 lati. Divida i tracciati più lunghi in lavori separati."
    ],
    [
     [
@@ -794,7 +798,7 @@
      "Ripartizione ante (principale / secondaria)",
      "Senso di apertura (visto dall'esterno)"
     ],
-    "Scelga il numero di ante e la quota dell’anta principale. Il verso di apertura si guarda da fuori. Con un’anta lo stesso elenco fissa anche il lato delle cerniere."
+    "Scelga il numero di ante e la quota dell’anta principale. Il verso di apertura si guarda da fuori. Con un’anta lo stesso elenco fissa anche il lato delle cerniere. Se il telaio dell’anta non lascia larghezza interna, il modello non viene generato. Verifichi la larghezza dell’anta."
    ],
    [
     [
@@ -804,7 +808,7 @@
      "Spessore anta",
      "Profilo telaio interno dell'anta (quadro)"
     ],
-    "Per il telaio in tubo, faccia e profondità sono nelle impostazioni avanzate. Con il tubo ad aletta queste misure vengono dal profilo. Controlli a parte il telaio interno dell’anta."
+    "Per il telaio in tubo, faccia e profondità sono nelle impostazioni avanzate. Con il tubo ad aletta queste misure vengono dal profilo. Controlli a parte il telaio interno dell’anta. Se manca spazio per i fissaggi del telaio fisso tra ferramenta e bordi, verifichi le misure del telaio."
    ],
    [
     [
@@ -814,7 +818,7 @@
      "Tipo di vetro",
      "Altezza fascia superiore aperta"
     ],
-    "Scelga il riempimento. Con mezzo vetro inserisca la quota inferiore del vetro. L’altezza della fascia aperta in alto è nelle impostazioni avanzate. Se il vetro non entra, legga l’avviso. Verifichi la quota inferiore del vetro e lo spessore dell’anta dopo la correzione."
+    "Scelga il riempimento. Con mezzo vetro inserisca la quota inferiore del vetro. L’altezza della fascia aperta in alto è nelle impostazioni avanzate. Se l’anta è troppo stretta o l’altezza è insufficiente, il vetro non viene inserito. L’avviso indica il numero dell’anta e la larghezza minima o la mancanza di altezza. Verifichi la quota inferiore del vetro e lo spessore dell’anta dopo la correzione."
    ],
    [
     [
@@ -908,7 +912,7 @@
      "Aggiungi campata",
      "Elimina campata"
     ],
-    "“Automatico” divide i campi in parti uguali. Per larghezze sue scelga “Manuale”. Se la somma non torna appare la differenza: corregga le larghezze."
+    "“Automatico” divide i campi in parti uguali. Per larghezze sue scelga “Manuale”. Se la somma non torna appare la differenza: corregga le larghezze. Se la larghezza netta della campata si arrotonda a zero, il modello non viene generato. Aumenti la larghezza della campata."
    ],
    [
     [
@@ -1071,7 +1075,7 @@
      "Altezza parapetto",
      "Controllo"
     ],
-    "Attivi separatamente i parapetti davanti e ai lati e inserisca l’altezza. La scheda “Controllo” indica i bordi non protetti. Una colonna non protegge un bordo. Se compare un avviso sulla staffa del montante tondo, scelga un montante a faccia piana."
+    "Attivi separatamente i parapetti davanti e ai lati e inserisca l’altezza. La scheda “Controllo” indica i bordi non protetti. Una colonna non protegge un bordo. Se compare un avviso sulla staffa del montante tondo, scelga un montante a faccia piana. In caso di interferenza tra fissaggi verifichi le distanze fra montanti, alette e travi."
    ]
   ]
  },
@@ -1189,7 +1193,7 @@
      "Verso di apertura lamelle",
      "Distanza dal muro (rivestimento composito, 0 = nessuna)"
     ],
-    "Per un sistema pronto inserisca altezza di passaggio e numero di moduli. Appare un avviso se un modulo supera il limite del prodotto. “Direzione delle lamelle” cambia la luce delle lamelle."
+    "Per un sistema pronto inserisca altezza di passaggio e numero di moduli. Appare un avviso se un modulo supera il limite del prodotto. “Direzione delle lamelle” cambia la luce delle lamelle. Se le travi non lasciano spazio alle lamelle, il modello non viene generato. Verifichi le misure del modulo."
    ],
    [
     [
@@ -1343,7 +1347,7 @@
      "PL",
      "Orto"
     ],
-    "Scelga “Disegno libero (2D)” e passi a “Disegno 2D”. Con “PL” prema i punti del contorno e lo chiuda sul primo. “Orto” tiene le linee orizzontali o verticali. Può indicare la direzione e scrivere la lunghezza."
+    "Scelga “Disegno libero (2D)” e passi a “Disegno 2D”. Con “PL” prema i punti del contorno e lo chiuda sul primo. “Orto” tiene le linee orizzontali o verticali. Può indicare la direzione e scrivere la lunghezza. Se lo schizzo viene rifiutato, legga il motivo e corregga il disegno."
    ],
    [
     [
@@ -1394,7 +1398,7 @@
      "Taglio estremità (inizio / fine)",
      "Fori"
     ],
-    "Tagli inclinati e fori sono sotto la riga. “≠” segnala un pezzo che sembra uguale ma ha fori o forma diversi. Non li confonda. Con tagli misti controlli su quale faccia si trova il lato corto."
+    "Tagli inclinati e fori sono sotto la riga. “≠” segnala un pezzo che sembra uguale ma ha fori o forma diversi. Non li confonda. Con tagli misti controlli su quale faccia si trova il lato corto. Se un codice della scala comprende più angoli, verifichi le quantità per angolo sul disegno del pezzo nel fascicolo di produzione. Mostri tutti i pezzi del codice per vedere la ripartizione nella lista di taglio."
    ],
    [
     [
@@ -1485,7 +1489,7 @@
      "Cantiere",
      "Revisione"
     ],
-    "“Fascicolo di produzione” in alto apre la sezione. Inserisca sotto riferimento, cliente, cantiere e revisione. Se cambia una misura, cambi anche la revisione."
+    "“Fascicolo di produzione” in alto apre la sezione. Inserisca sotto riferimento, cliente, cantiere e revisione. Se cambia una misura, cambi anche la revisione. La revisione ammette fino a 8 caratteri e gli altri campi del progetto fino a 80 ciascuno."
    ],
    [
     [
@@ -1528,7 +1532,7 @@
      "Sequenza di montaggio",
      "Verifiche"
     ],
-    "Nelle uscite dei parapetti in acciaio e alluminio. Legga misure e peso dei moduli, giunti in cantiere, ordine di montaggio e controlli. Il peso del modulo tiene conto del volume del pezzo di corrimano."
+    "Nelle uscite dei parapetti in acciaio e alluminio. Legga misure e peso dei moduli, giunti in cantiere, ordine di montaggio e controlli. Il peso del modulo tiene conto del volume del pezzo di corrimano. Per alluminio e inox il peso del modulo include l’eventuale manicotto interno del giunto del corrimano."
    ],
    [
     [
@@ -1614,7 +1618,7 @@
      "Aggiungi",
      "Rimuovi"
     ],
-    "Apra “Aggiungi motivo da un tuo DXF” sotto il campo del motivo. Scelga un DXF che ha il diritto di usare, scriva un codice come CIMS-3040 e prema “Aggiungi”. Il motivo resta in questo browser. Le linee aperte non vengono prese. Un valore numerico errato fa scartare tutto il motivo."
+    "Apra “Aggiungi motivo da un tuo DXF” sotto il campo del motivo. Scelga un DXF che ha il diritto di usare, scriva un codice come CIMS-3040 e prema “Aggiungi”. Il motivo resta in questo browser. Le linee aperte non vengono prese. Un valore numerico errato fa scartare tutto il motivo. Il motivo è riconosciuto dal contenuto. Aggiungere un DXF diverso con lo stesso codice non modifica il vecchio lavoro. Il file di progetto include il motivo usato."
    ],
    [
     [
@@ -1622,7 +1626,7 @@
      "… posizioni, un file ciascuna",
      "Scarica DXF (lamiere di chiusura)"
     ],
-    "Il file laser contiene solo le linee di taglio della lamiera. Ogni posizione è un file con codice e quantità nel nome. La prova consente un DXF al giorno: scende solo la prima posizione."
+    "Il file laser contiene solo le linee di taglio della lamiera. Ogni posizione è un file con codice e quantità nel nome. La prova consente un DXF al giorno: scende solo la prima posizione. Per distinguere motivi con lo stesso codice, confronti i caratteri dopo # nel nome del file. Se il motivo manca su questo dispositivo, appare un avviso e il documento resta in bozza. Importi il motivo DXF o ne scelga un altro."
    ]
   ]
  },

@@ -14,8 +14,8 @@ desk.cta, qd.btn, ux.more
 desk.tab.check, desk.tab.outputs, desk.tab.cut, desk.tab.metraj
 project|0|
 ux.more, proj.save, proj.open
-plist.button, plist.save, plist.update
-plist.delete, desk.reset
+plist.button, plist.save, plist.update, proj.keepHere, proj.openOther
+plist.delete, desk.reset, ux.retry
 proj.undo, proj.redo
 settings|0|types
 field.advanced, f.model, opt.showAll, opt.hide
@@ -65,7 +65,7 @@ f.ferBetween, f.ferBetweenPerBay, f.ferFrieze
 model.ferStair, model.ferBalcony, model.ferWavy, model.ferWavy2, model.ferScroll, model.ferWall
 missing|1|
 desk.tab.check, status.group.fix, status.group.missing
-mfg.wallTitle, mfg.wall.catalog
+mfg.wallTitle, mfg.wall.catalog, stock.sources
 desk.tab.cut, cut.sec.parts, cut.sec.buy
 mt.skipped, desk.cta, fab.pkg.order
 status.group.passed, about.button, about.unchecked

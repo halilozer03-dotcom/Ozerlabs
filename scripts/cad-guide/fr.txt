@@ -4,7 +4,7 @@ g: Démarrage et écran | Questions fréquentes | Garde-corps et verre | Portes,
 L’application s’ouvre avec un compte Google. La session reste ouverte après la fermeture du navigateur. Le menu {2} permet de changer de compte ou de se déconnecter. Si un travail n’est pas enregistré, l’application demande d’abord.
 La version gratuite ne contient que le garde-corps de balcon, dont vous modifiez la largeur et la hauteur. Pour les autres produits, l’enregistrement et le dessin CAO, cliquez sur {3} ou abonnez-vous.
 Cliquez sur le nom du produit en haut. Dans {2}, choisissez {3}. Un clic à l’extérieur ou Échap ferme le menu.
-{1} mène à la première case de cote. Pour un plan droit, tapez 2400 puis Entrée. Toutes les cotes sont en mm : 2,4 mètres s’écrivent 2400. En version gratuite, une saisie incorrecte rétablit la valeur précédente. Vérifiez la cote après Entrée.
+{1} mène à la première case de cote. Pour un plan droit, tapez 2400 puis Entrée. Toutes les cotes sont en mm : 2,4 mètres s’écrivent 2400. En version gratuite, une saisie incorrecte rétablit la valeur précédente. Vérifiez la cote après Entrée. Échap annule la saisie sans appliquer la valeur.
 Le bouton d’état en haut ouvre l’onglet {1}. Lisez les alertes et corrigez-les. Les boutons de téléchargement sont dans l’onglet {2}.
 L’onglet {1} donne les longueurs et les quantités. L’onglet {2} donne les barres à acheter et le coût. Pour le document client, cliquez sur {3}.
 La liste des langues en haut change l’écran et les documents : PDF, CSV et DXF sortent dans la langue choisie à ce moment. Il n’y a pas de réglage séparé pour les documents.
@@ -13,15 +13,15 @@ Touchez le nom du produit sous le modèle et choisissez dans la liste. {2} est t
 Sous le nom du produit se trouvent l’état, {2} et {1}. L’enregistrement, l’ouverture et l’annulation sont dans {3}.
 Sur ordinateur, ce sont les onglets du panneau de droite. Les flèches gauche et droite passent d’un onglet à l’autre. Sur téléphone, les mêmes sections se suivent sous les cotes : faites défiler vers le bas.
 #project Enregistrer, ouvrir et annuler
-Cliquez sur {1}. {2} (Ctrl+S) écrit le travail dans un fichier .cims.json, {3} (Ctrl+O) le rouvre. Enregistrer et ouvrir demandent un abonnement ou l’essai. Si une valeur a été remplacée à l’ouverture, l’application le signale. Vérifiez ces champs.
-La liste {1} reste dans ce navigateur. {2} ajoute une ligne, {3} écrase le travail ouvert. Pour continuer sur un autre appareil, enregistrez dans un fichier.
-{1} supprime la ligne après confirmation. {2} efface toutes les cotes de ce produit. Enregistrez d’abord dans un fichier.
+Cliquez sur {1}. {2} (Ctrl+S) écrit le travail dans un fichier .cims.json, {3} (Ctrl+O) le rouvre. Enregistrer et ouvrir demandent un abonnement ou l’essai. Si une valeur a été remplacée à l’ouverture, l’application le signale. Vérifiez ces champs. Si le fichier ne contient aucune cote, un message le signale et le projet en cours reste inchangé.
+La liste {1} reste dans ce navigateur. {2} ajoute une ligne, {3} écrase le travail ouvert. Pour continuer sur un autre appareil, enregistrez dans un fichier. Si l’autre onglet modifie ou supprime la copie du même projet, l’enregistrement automatique est suspendu. Cliquez sur {4} pour garder la version de cet onglet ou sur {5} pour reprendre celle du navigateur.
+{1} supprime la ligne après confirmation. {2} efface toutes les cotes de ce produit. Enregistrez d’abord dans un fichier. Si la dernière sauvegarde est illisible, l’enregistrement automatique est suspendu. Cliquez sur {3}.
 {1} annule la dernière modification, {2} la rétablit. Une flèche grisée indique qu’il n’y a plus d’étape dans ce sens.
 #settings Modifier les cotes, le modèle et la couleur
 Les champs peu utilisés sont dans {1}. {3} ouvre tous les modèles, {4} referme la liste. Certains champs n’apparaissent qu’après le choix correspondant.
 Cliquez sur une image pour l’agrandir, {1} applique le modèle. Un modèle change plusieurs cotes : relisez-les ensuite.
 Cliquez sur {1}. Dans la ligne {2}, tapez « largeur 2200 » puis cliquez sur {3}. La réponse à côté indique la valeur appliquée. Le pliage et le dessin CAO ont leurs propres commandes.
-Choisissez d’abord la famille et la dimension extérieure, puis {6}. Exemple : tube 40×20, épaisseur 2 mm. Contrôlez sur le modèle le sens d’un profil rectangulaire.
+Choisissez d’abord la famille et la dimension extérieure, puis {6}. Exemple : tube 40×20, épaisseur 2 mm. Contrôlez sur le modèle le sens d’un profil rectangulaire. Pour l’aluminium ou l’inox, choisissez une section en stock dans la liste. Si le profil est ajusté aux dimensions en stock, vérifiez la nouvelle cote.
 Choisissez une couleur prête ou ouvrez {2}. {3} retire le filtre. Tapez RAL 7016 ou #383E42 dans la case du code et cliquez sur {4}. La couleur à l’écran n’est pas identique au nuancier.
 Les marches d’escalier et le panneau sandwich de la pergola ont leur propre couleur. Ces champs n’existent que pour ces produits.
 #view Tourner le modèle et mesurer entre deux points
@@ -35,7 +35,7 @@ Cliquez sur une des images de {1}. {2} et {3} donnent tous les documents. Les li
 Saisissez la hauteur de sol fini à sol fini et la hauteur de marche maximale. Exemple : 3432 mm et 156 mm donnent 22 hauteurs. Une hauteur est la montée verticale d’une marche.
 Saisissez le giron et la largeur libre entre les deux limons. L’exemple prend 280 et 1500 mm. Lisez la hauteur réelle dans la ligne d’information.
 Pour le type en U, choisissez le sens en montant la volée basse. Avec 11 hauteurs en bas, il en reste 11 sur 22 en haut. La volée basse mesure alors 10 marches × 280 = 2800 mm en plan.
-Saisissez la profondeur du palier et le jour entre les volées. L’exemple prend 1450 et 130 mm. Le profil du garde-corps peut changer le jour minimal.
+Saisissez la profondeur du palier et le jour entre les volées. L’exemple prend 1450 et 130 mm. Le profil du garde-corps peut changer le jour minimal. Au retour à l’escalier standard, la profondeur est ramenée dans la plage de 800 à 2500 mm. Vérifiez la nouvelle cote indiquée.
 S’il y a une plateforme à l’arrivée, cochez {1} puis saisissez sa profondeur et sa largeur. {4} est le côté ouvert, devant la porte. Vérifiez-le en vue de dessus. Sur un escalier standard sans palier haut ouvert avec l’ancienne règle, vérifiez la règle de la platine d’about supérieure.
 Saisissez la hauteur de la tôle de limon, l’épaisseur des marches et la section du poteau porteur. Ce profil ne change pas les montants du garde-corps.
 Saisissez la hauteur du garde-corps, le profil des montants, leur entraxe maximal et le vide maximal entre barreaux.
@@ -46,7 +46,7 @@ Ces deux types donnent la liste de débit, le métré, le dossier de fabrication
 Ces quatre types donnent la liste de débit, le métré, le DXF et le STL. Dossier de fabrication et devis : PAS ENCORE DISPONIBLES.
 Ces six types donnent seulement le DXF et le STL. Dossier de fabrication, devis, liste de débit et métré : PAS ENCORE DISPONIBLES. Les longueurs courbes à l’écran sont mesurées sur l’axe, sans perte au pli ni coupe d’extrémité. Ne débitez rien avec ces longueurs.
 {3} et {4} sont de simples aperçus 3D. Les choisir ferme les documents de fabrication. Pour les obtenir, choisissez {2}.
-Ces champs apparaissent selon le type. L’application calcule un champ laissé à 0. Après une modification, relisez les alertes de norme et la hauteur du limon.
+Ces champs apparaissent selon le type. Dans un champ marqué « 0 auto », saisissez 0 : l’application calcule la valeur. Pour les autres champs, le libellé indique ce que signifie 0. Entrez des nombres entiers pour les quantités. Une valeur hors limites est refusée. Vérifiez la plage indiquée dans l’avertissement. Après une modification, relisez les alertes de norme et la hauteur du limon.
 Ces dix types portent la mention {2} : ne fabriquez pas avant d’avoir vérifié les assemblages et la résistance. Une partie masquée dans la ligne {1} n’entre ni dans le DXF ni dans le STL. Le test de marche n’existe pas pour ces types.
 Cet onglet place les tôles de rive et les platines des paliers sur les tôles en stock. Saisissez le format, la marge et l’écart, puis prenez le DXF ou {6}. Si l’écran indique un brouillon de contrôle, n’envoyez pas à la découpe.
 #posts Où sont les montants du garde-corps de balcon ?
@@ -64,8 +64,8 @@ Choisissez le barreau décoré et le nombre de décors par m². Dans un ancien p
 Choisissez séparément le décor entre deux barreaux, le nombre par travée et la frise sous la lisse haute. Si une alerte de vide apparaît, changez de décor.
 Modèles prêts : volée rampante, volutes en S avec frise, barreaux ondulés, grande volute en S et barreaux vase sur muret. Saisissez ensuite votre pente et les cotes de votre mur.
 #missing Manque-t-il une cote ou une pièce ?
-Ouvrez l’onglet {1}. Lisez d’abord les points à corriger, puis les informations manquantes. Un clic sur une ligne mène au champ. Sans modèle valide, les documents restent fermés.
-Cette section n’apparaît que si une épaisseur est nécessaire. Cliquez sur une valeur fabriquée, un second clic l’enlève. Un champ vide prend la valeur standard affichée en gris. S’il montre un point d’interrogation, saisissez la valeur.
+Ouvrez l’onglet {1}. Lisez d’abord les points à corriger, puis les informations manquantes. Un clic sur une ligne mène au champ. Sans modèle valide, les documents restent fermés. À l’ouverture, le texte non valide du plan libre ou du croquis de tôle est conservé. Corrigez le texte signalé pour obtenir les documents de fabrication.
+Cette section n’apparaît que si une épaisseur est nécessaire. Cliquez sur une valeur fabriquée, un second clic l’enlève. Un champ vide prend la valeur standard affichée en gris. S’il montre un point d’interrogation, saisissez la valeur. Pour une section hors catalogue, saisissez l’épaisseur indiquée par le fournisseur. Pour l’aluminium et l’inox, consultez le tableau via {3}. Si une section en stock est demandée, choisissez-la dans la liste.
 Les pièces à couper et les articles à acheter sont dans deux tableaux. Boulons, ancrages et soudures ne sont pas dans cette liste courte : ils sont dans le dossier de fabrication.
 {1} indique le verre, les produits finis et la visserie hors calcul. Lisez-les dans le lot {3} du {2} et ajoutez-les vous-même au devis. Le logiciel ne gère pas le stock.
 Ouvrez et lisez la liste des contrôles réussis. Dans {2}, la ligne {3} indique ce qui est hors périmètre : résistance, soudures et ancrages. Faites valider par une personne qualifiée avant de fabriquer.
@@ -75,7 +75,7 @@ Avec {1}, tapez 32 dans {2}. Le champ de largeur devient {3}. Saisissez-y la lon
 Regardez de face. Si la pente monte du mauvais côté, tapez −32. La limite est ±45°. À 0, la largeur redevient la cote entre faces extérieures des montants.
 Pour {1}, saisissez 3000 en largeur et 1200 pour le dernier côté, puis le sens. Contrôlez l’angle de 90° en vue de dessus. Les plans L et U n’ont pas de champ de pente.
 Pour {1}, saisissez dans l’ordre 2000, 4000 et 2000. La première et la dernière valeur sont les retours. Toutes les cotes sont hors tout.
-Le premier exemple est un plan horizontal avec deux angles à droite. Dans le second, deux volées rampantes rejoignent un palier. En plan rampant, les longueurs vont d’axe à axe. Le côté de passage est à droite du sens de marche. Vérifiez de côté la jonction du palier tournant avec les marches.
+Le premier exemple est un plan horizontal avec deux angles à droite. Dans le second, deux volées rampantes rejoignent un palier. En plan rampant, les longueurs vont d’axe à axe. Le côté de passage est à droite du sens de marche. Vérifiez de côté la jonction du palier tournant avec les marches. Le plan libre accepte 30 côtés au maximum. Au-delà, répartissez le tracé sur plusieurs projets.
 R tourne de 90° à droite, L à gauche. @32 est la pente et ne crée pas d’angle en plan. Un plan commence et finit par une longueur. Chaque longueur va de 300 à 20000 mm. Un texte faux n’est pas appliqué, le dernier plan valide reste.
 Choisissez la fixation du montant. En pose scellée, le montant entre dans le béton et sa longueur de coupe change. {6} n’apparaît que sur un long garde-corps avec jonction de modules. Pour le poteau d’angle en acier, le plus petit tube carré de stock couvrant la jonction est retenu.
 Choisissez la section de la main courante. {2} n’apparaît que pour un profil rectangulaire, {3} que si les profondeurs diffèrent. Contrôlez le bord intérieur de dessus.
@@ -96,9 +96,9 @@ Avec l’option expert, vous saisissez la référence, l’ancrage et les perça
 Dans les sorties, lisez les repères, les dimensions et les trous. Les trous sont cotés depuis l’angle bas gauche du verre. {3} donne la liste, {4} le dessin de découpe. Suspendez la commande si un diamètre manque.
 #door Porte à deux vantaux
 Choisissez {1} et gardez la porte de service dans {2}. Largeur et hauteur sont hors tout du dormant, par exemple 1800 × 2100 mm. Le passage libre est plus petit : cliquez sur le dormant pour le lire.
-Choisissez le nombre de vantaux et la part du vantail principal. Le sens d’ouverture se lit de l’extérieur. Avec un seul vantail, la même liste donne aussi le côté des paumelles.
-Pour un dormant en tube, la face vue et la profondeur sont dans les réglages détaillés. Avec un tube à ailette, ces cotes viennent du profil. Contrôlez à part le cadre intérieur du vantail.
-Choisissez le remplissage. En demi-vitrage, saisissez le niveau bas du verre. La hauteur de la bande ouverte en haut est dans les réglages détaillés. Si le vitrage ne passe pas, lisez l’alerte. Vérifiez la hauteur d’allège et l’épaisseur du vantail après correction.
+Choisissez le nombre de vantaux et la part du vantail principal. Le sens d’ouverture se lit de l’extérieur. Avec un seul vantail, la même liste donne aussi le côté des paumelles. Si le cadre du vantail ne laisse aucune largeur intérieure, le modèle n’est pas généré. Vérifiez la largeur du vantail.
+Pour un dormant en tube, la face vue et la profondeur sont dans les réglages détaillés. Avec un tube à ailette, ces cotes viennent du profil. Contrôlez à part le cadre intérieur du vantail. Si les ancrages du dormant manquent de place près de la quincaillerie ou des bords, vérifiez les cotes du dormant.
+Choisissez le remplissage. En demi-vitrage, saisissez le niveau bas du verre. La hauteur de la bande ouverte en haut est dans les réglages détaillés. Si le vantail est trop étroit ou la hauteur insuffisante, il reste sans vitrage. L’alerte indique le numéro du vantail et la largeur minimale ou le manque de hauteur. Vérifiez la hauteur d’allège et l’épaisseur du vantail après correction.
 Choisissez la poignée, la serrure et la hauteur. Faites bouger le vantail avec {4} et {5}. Regardez de dessus que rien ne se touche.
 #gate Portail battant et portail coulissant
 Dans {1}, choisissez le portail battant ou coulissant. Mesurez le passage entre les faces intérieures des poteaux, par exemple 3500 mm. La hauteur va du sol au haut du vantail, par exemple 1700 mm.
@@ -109,7 +109,7 @@ Avec des barreaux, l’écartement est d’axe à axe. Avec une tôle laser, cho
 Choisissez {1}. Exemple : 3200 × 2700 mm, 3 travées avec la porte, porte au centre, largeur libre 1000, hauteur 2100 mm. Les travées se comptent de gauche à droite.
 Choisissez le profil du châssis. La face et la profondeur ne se saisissent à la main que pour le tube.
 Dans {1}, 0 laisse au vitrage la hauteur restante au-dessus de la porte. Si vous saisissez une valeur, la hauteur de porte est calculée. Pour fixer vous-même la porte, remettez 0.
-{1} répartit les travées à égalité. Pour vos propres largeurs, choisissez {2}. Si le total ne convient pas, l’écart s’affiche : corrigez les largeurs.
+{1} répartit les travées à égalité. Pour vos propres largeurs, choisissez {2}. Si le total ne convient pas, l’écart s’affiche : corrigez les largeurs. Si la largeur nette de la travée s’arrondit à zéro, le modèle n’est pas généré. Augmentez la largeur de la travée.
 Les flèches déplacent un montant sans changer le total des deux travées voisines. Ajoutez une {3} et saisissez son niveau. Supprimez ou déplacez une traverse en conflit.
 Choisissez le côté des paumelles et le sens, puis ouvrez la porte pour essayer. Au-delà de 4000 mm de large, la division en modules de transport exige des montants intermédiaires bien placés. Vérifiez leur position et les alertes.
 #window Fenêtre et cloison vitrée
@@ -128,7 +128,7 @@ Choisissez des poteaux ou des consoles au mur. Si aucun mur ne ferme le bord arr
 Avec {3}, l’entraxe maximal est de 5 m. Il peut descendre sous la cible de 3 m. {4} ajoute un poteau. Lisez l’entraxe sous {5}. Dans un ancien projet, recomptez les poteaux après un changement de règle d’implantation.
 Pour 3000 mm de large, {2} donne 2 poteaux avant à 2600 mm d’entraxe. {3} en met 3, à 1300 mm. Avec {4}, la rangée arrière s’ajoute : 4 poteaux au total en automatique. Ce n’est pas un calcul de charge. Ces entraxes correspondent aux sections par défaut de l’exemple.
 Saisissez la section des poutres et des solives, l’entraxe des solives, le type et l’épaisseur du plancher.
-Activez séparément les garde-corps avant et latéraux et saisissez la hauteur. L’onglet {4} cite les bords non protégés. Un poteau ne protège pas un bord. Si une alerte concerne la patte d’un poteau rond, choisissez un poteau à face plane.
+Activez séparément les garde-corps avant et latéraux et saisissez la hauteur. L’onglet {4} cite les bords non protégés. Un poteau ne protège pas un bord. Si une alerte concerne la patte d’un poteau rond, choisissez un poteau à face plane. En cas de conflit de fixations, vérifiez les entraxes des poteaux, des pattes et des poutres.
 #walk Choisir une partie d’escalier et test de marche
 La ligne {1} au-dessus du modèle ne montre que les parties existantes. Un clic sur un nom affiche ses cotes, un second clic la libère.
 La case à côté du nom masque la partie en 3D, dans la liste de débit et dans le DXF. Le métré et le dossier de fabrication couvrent toujours tout l’escalier. S’il manque des lignes, recochez tout.
@@ -141,7 +141,7 @@ Exemple : largeur 4000, profondeur 3000, sous poutre 2500, pente 5°, débord av
 Le nombre de poteaux peut rester automatique. Les profils sont dans les réglages détaillés. {5} n’apparaît que pour les couvertures qui en ont besoin.
 Choisissez l’épaisseur du panneau ou du verre. Activez la gouttière et le côté de la descente. Pour le polycarbonate, lisez les alertes de pente et de longueur de plaque.
 #roof Toit mobile et fermetures latérales
-Pour un système du commerce, saisissez la hauteur de passage et le nombre de modules. Une alerte apparaît si un module dépasse la limite du produit. {3} change la portée des lames.
+Pour un système du commerce, saisissez la hauteur de passage et le nombre de modules. Une alerte apparaît si un module dépasse la limite du produit. {3} change la portée des lames. Si les poutres ne laissent aucune place aux lames, le modèle n’est pas généré. Vérifiez les cotes du module.
 {1} et {2} montrent les positions extrêmes, {3} règle un angle intermédiaire. Si l’angle est verrouillé, mettez {4} à 0 %. Un toit en toile affiche {5} et {6}.
 Ces champs apparaissent à partir de 2 modules. Chaque module peut avoir sa fermeture. Les champs arrière n’existent que pour la pergola autoportante.
 Choisissez la fermeture de chaque face : volet, store, moustiquaire ou verre. {5} et {6} divisent une grande ouverture selon la limite du produit.
@@ -157,13 +157,13 @@ Pour le verre coulissant, choisissez le jeu, le nombre de panneaux et l’ouvert
 Choisissez {1} et la forme : T bande avec patte, L un pli, U deux plis du même côté, Z deux plis opposés.
 Exemple T : épaisseur 1, quantité 1, bande 150 × 20, patte 80 × 70 mm. Sans rayon saisi, la référence de l’outil est utilisée. Comparez-la avec votre outil.
 Exemple U : longueur de pli 200, ailes 40, 60 et 40 mm. 90° est un pli d’équerre. Contrôlez le sens sur la pièce 3D. Les ailes sont en cotes extérieures.
-Choisissez {1} et passez en {2}. Avec {3}, cliquez le contour et fermez-le au premier point. {4} garde les lignes horizontales ou verticales. Vous pouvez indiquer la direction et taper la longueur.
+Choisissez {1} et passez en {2}. Avec {3}, cliquez le contour et fermez-le au premier point. {4} garde les lignes horizontales ou verticales. Vous pouvez indiquer la direction et taper la longueur. Si le tracé est refusé, lisez le motif indiqué et corrigez le tracé.
 Avec {1}, montrez les deux bouts du pli sur les bords. Cliquez sur la ligne pour changer l’angle et le sens. {5} retire le pli choisi. Si les faces se traversent, raccourcissez une aile ou ouvrez l’angle.
 Dans le texte, PL est le contour et B un pli. {3} donne les cotes, le développé et le tableau des plis. {4} donne le contour de découpe du développé.
 #cut Lire la liste de débit
 Chaque ligne donne le repère, la pièce, le profil, la longueur de coupe et la quantité. La ligne dessous donne l’emplacement. Le repère est celui du plan de pièce dans le dossier de fabrication.
 La longueur totale est dans le CSV et le PDF : 800 mm × 3 pièces = 2400 mm. Si vous avez masqué des parties d’escalier, la quantité s’écrit « visible / total ». Le nombre de barres à acheter est dans le métré.
-Les coupes d’angle et les trous sont sous la ligne. « ≠ » signale une pièce d’aspect identique mais avec d’autres trous ou une autre forme. Ne les mélangez pas. En coupe mixte, vérifiez sur quelle face se trouve le petit côté.
+Les coupes d’angle et les trous sont sous la ligne. « ≠ » signale une pièce d’aspect identique mais avec d’autres trous ou une autre forme. Ne les mélangez pas. En coupe mixte, vérifiez sur quelle face se trouve le petit côté. Pour un repère d’escalier avec plusieurs angles, vérifiez la quantité par angle sur le dessin de pièce du dossier de fabrication. Affichez toutes les pièces du repère pour voir la répartition sur la liste de débit.
 En haut les pièces coupées à l’atelier, en bas les achats. Dans le CSV et le PDF, la colonne {3} l’indique à chaque ligne.
 Les notes expliquent la mesure : grand côté pour une coupe biaise, largeur × longueur × épaisseur pour une tôle. Soudures, boulons et ancrages sont dans le {2}. Lisez l’angle réel du bout incliné de la main courante sur le dessin de pièce. Vérifiez la coupe de profil au détail A ou B.
 En version gratuite, seul le PDF est disponible. En essai ou avec un abonnement, deux boutons se trouvent au-dessus de la liste. {1} donne le tableau, {2} une liste A3 paysage. Un bouton grisé signifie que le calcul est en cours. Téléchargez de nouveau après un changement de cote.
@@ -175,12 +175,12 @@ Cliquez sur {1} en haut, saisissez le client et les prix. {2} est en bas de la f
 Sur téléphone, touchez {2} sous le nom du produit. Dans la section ouverte, touchez {3}.
 Choisissez le produit {1}. {2} en haut mène au bouton de téléchargement.
 #pack Dossier de fabrication et lots
-{1} en haut ouvre la section. Saisissez dessous la référence, le client, le chantier et la révision. Si une cote change, changez aussi la révision.
+{1} en haut ouvre la section. Saisissez dessous la référence, le client, le chantier et la révision. Si une cote change, changez aussi la révision. La révision accepte 8 caractères et les autres champs du projet 80 caractères chacun.
 {2} contient tout. {3} choisit les pages de débit, {4} les pages de perçage. Le dossier reste en brouillon si un diamètre de perçage est inconnu ou si une coupe d’extrémité n’est pas modélisée.
 {1} donne les sous-ensembles, {2} la pose sur chantier, {3} la liste d’achats. Vous pouvez choisir plusieurs lots.
 Dans les groupes de pièces, ✓ entre dans le fichier, ○ n’y entre pas. {2} les réactive tous. Le fichier sort dans la langue de la liste {4}. Le nombre sur le bouton de téléchargement est le nombre de pages.
 #modules Transport et plan de modules
-Dans les sorties des garde-corps acier et aluminium. Lisez la taille et le poids des modules, les jonctions sur chantier, l’ordre de montage et les contrôles. Le poids du module tient compte du volume de la pièce de main courante.
+Dans les sorties des garde-corps acier et aluminium. Lisez la taille et le poids des modules, les jonctions sur chantier, l’ordre de montage et les contrôles. Le poids du module tient compte du volume de la pièce de main courante. Pour l’aluminium et l’inox, le poids du module inclut le manchon intérieur de jonction de la main courante, s’il y en a un.
 Saisissez la longueur, la largeur, la hauteur et le poids maximaux d’un module. La longueur par défaut est 3000 mm, retours d’angle compris.
 Saisissez séparément les cotes intérieures du véhicule et son ouverture de chargement. Un véhicule vide n’est pas contrôlé.
 Pour un portage à la main, saisissez le nombre de personnes et la charge par personne. Pour une grue ou un chariot, la capacité.
@@ -189,8 +189,8 @@ Ajoutez les passages du chantier dans l’ordre avec leurs cotes. Un trajet vide
 {1} ne veut pas dire réussi. Pour {2}, complétez les épaisseurs, pour {3} le trajet. {4} contrôle que dessins et listes viennent du même modèle.
 #export Fichiers DXF, STL et laser
 Les DXF sont en mm. Le plan de dessus n’existe que pour l’escalier, la pergola, la vitrine et la fenêtre. {3} donne le modèle en 3D. Contrôlez une cote connue dans le logiciel qui l’ouvre.
-Ouvrez {1} sous le champ du motif. Choisissez un DXF que vous avez le droit d’utiliser, tapez un code comme CIMS-3040 et cliquez sur {5}. Le motif reste dans ce navigateur. Les lignes ouvertes ne sont pas reprises. Une valeur numérique incorrecte fait rejeter tout le motif.
-Le fichier laser ne contient que les contours de la tôle. Chaque repère est un fichier, avec repère et quantité dans le nom. L’essai autorise un DXF par jour : seul le premier repère est téléchargé.
+Ouvrez {1} sous le champ du motif. Choisissez un DXF que vous avez le droit d’utiliser, tapez un code comme CIMS-3040 et cliquez sur {5}. Le motif reste dans ce navigateur. Les lignes ouvertes ne sont pas reprises. Une valeur numérique incorrecte fait rejeter tout le motif. Le motif est reconnu par son contenu. Ajouter un autre DXF sous le même code ne modifie pas l’ancien projet. Le fichier du projet emporte le motif utilisé.
+Le fichier laser ne contient que les contours de la tôle. Chaque repère est un fichier, avec repère et quantité dans le nom. L’essai autorise un DXF par jour : seul le premier repère est téléchargé. Pour distinguer les motifs de même code, comparez les caractères après # dans le nom du fichier. Si le motif manque sur cet appareil, une alerte apparaît et le document reste à l’état de brouillon. Importez le motif DXF ou choisissez-en un autre.
 #takeoff Métré et plan de coupe des barres
 Dans l’onglet {1}, lisez le poids net, la surface à traiter et le nombre de barres à acheter. Le rayon d’angle des tubes est ignoré : le poids dépasse le catalogue d’environ 3 %. Si les coupes du barreau d’escalier ne sont pas parallèles, le plan de débit retient la face longue.
 Dans {1}, saisissez votre longueur de barre et votre trait de scie. Avec un trait de scie non nul, une barre de 6000 mm ne suffit pas pour 3000 + 3000 mm.
