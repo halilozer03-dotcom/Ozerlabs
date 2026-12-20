@@ -7,14 +7,13 @@ import Logo from './Logo.jsx'
 import Icon from './Icon.jsx'
 
 /** Menü tek kaynaktan üretilir: masaüstü ve çekmece aynı listeyi kullanır.
-    BENDIQ ilk öğe (kullanıcı kararı 15.11.2026: BENDIQ yeniden ön planda;
-    07.10'da METALIQ öne alınmıştı). Geri kalanı sayfadaki bölüm sırasıdır. */
+    İlk öğe BENDIQ, CAD bağlantısı ürün sayfasına gider. */
 export const NAV_ITEMS = [
   { key: 'bendiq', path: '/bendiq' },
   { key: 'projects', section: 'projeler' },
   { key: 'services', section: 'hizmetler' },
   { key: 'solutions', section: 'cozumler' },
-  { key: 'metaliq', path: '/cad' }, // Ozerlabs CAD tanıtım sayfası (15.12.2026)
+  { key: 'cadShowcase', path: '/cad' }, // Ozerlabs CAD tanıtım sayfası (15.12.2026)
   { key: 'about', section: 'hakkimda' },
   { key: 'pricing', section: 'fiyatlandirma' },
   { key: 'blog', path: '/blog' },

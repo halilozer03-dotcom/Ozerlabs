@@ -11,7 +11,7 @@ export const site = {
       "웹사이트, iOS/Android 앱, AI 기반 시스템. 설계부터 출시까지 담당자는 한 명: 중개자도, 예상 밖의 일도 없습니다.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "일하는 방식",
     services: "서비스",
@@ -37,12 +37,20 @@ export const site = {
   hero: {
     badge: "웹 · 모바일 · 인공지능",
     titleLines: ["목업도 아니고,", "약속도 아닙니다.", "작동하는 제품입니다."],
-    sub: "웹사이트, iOS/Android 앱, AI 기반 시스템. 첫 스케치부터 출시까지 담당자는 한 명: 중개자도, 예상 밖의 청구서도 없습니다.",
+    sub: "웹사이트, iOS/Android 앱, AI 기반 시스템. 판금 절곡 계산은 BENDIQ로, 금속 설계는 Ozerlabs CAD로 합니다.",
     ctaPrimary: "무료 견적 요청",
     segments: { label: "작업 사례:", industry: "산업용 솔루션", local: "지역 사업장 솔루션" },
-    visualAlt: "BENDIQ 배너와 그 아래 앱 메인 화면: 위쪽에 전개 길이 306.8 mm, 길이 400 mm, 무게 1.93 kg, 립이 있는 C형강 치수(20, 40, 200, 40, 20 mm)와 3D·4D 버튼.",
-    visualCaption: "신규: iPhone과 Linux용 BENDIQ",
-    visualLink: "Android, iPhone, Windows, Linux용 BENDIQ 보기",
+    bendiq: {
+      visualAlt: "BENDIQ 배너와 그 아래 앱 메인 화면: 위쪽에 전개 길이 306.8 mm, 길이 400 mm, 무게 1.93 kg, 립이 있는 C형강 치수(20, 40, 200, 40, 20 mm)와 3D·4D 버튼.",
+      visualCaption: "절곡 전 판재의 전개 길이를 계산합니다.",
+      visualLink: "BENDIQ 지원 플랫폼 보기",
+    },
+    cad: {
+      visualAlt: "Ozerlabs CAD 화면에는 루버가 닫힌 3개 모듈의 벽 부착형 퍼걸러가 보이며, 정면 양쪽에는 길로틴 유리가, 중앙에는 왼쪽으로 열리는 미닫이 유리문이 있습니다.",
+      visualCaption: "금속 구조물을 3D로 그립니다.",
+      browser: "브라우저(스마트폰, 태블릿)",
+      visualLink: "Ozerlabs CAD 알아보기",
+    },
   },
   about: {
     eyebrow: "누가",
@@ -73,7 +81,7 @@ export const site = {
     ],
   },
   banner: { tagline: "아이디어를 제품으로, 제품을 성과로." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · 금속 가공을 위한 자체 소프트웨어",
     title: "3D 화면만이 아닙니다: 작업장으로 가는 도면과 문서",
     sub: "제작자가 치수를 입력하면 Ozerlabs CAD가 3D로 모델링하고 절단 목록, PDF 제작 도면 묶음, AutoCAD와 레이저 절단용 DXF를 만듭니다.",
@@ -96,8 +104,9 @@ export const site = {
         ["DC-01", "난간살", "12×12", "750", "16"],
         ["DP-01", "베이스 플레이트, 구멍 4 × Ø13", "강판 10 mm", "120 × 120", "3"],
         ["A-M12", "M12 앵커 볼트(구매품)", "—", "—", "12"],
+        ["PA-M12", "M12 와셔(구매품)", "—", "—", "12"],
       ],
-      note: "같은 난간을 2800 mm로 하면 두 모듈로 나뉘고 목록이 다시 계산됩니다: 손잡이 2 × 1400 mm, 난간살 22개, 베이스 플레이트 4개, 이음판과 연결판, M12 체결류(볼트 4, 너트 4, 와셔 8), 앵커 20개.",
+      note: "같은 난간을 3200 mm로 하면 두 모듈로 나뉘고 목록이 다시 계산됩니다: 손잡이 2 × 1600 mm, 난간살 24개, 베이스 플레이트 4개, 이음판과 연결판, M8 체결류(볼트 4, 너트 4, 와셔 8), 앵커 20개.",
     },
     model: {
       title: "Ozerlabs CAD를 3D로 체험하기",
@@ -112,7 +121,7 @@ export const site = {
         { key: "dossier", caption: "표지: 상태와 구성", alt: "제작 도면 묶음 표지: 문서 상태, 제작할 부품, 구성" },
         { key: "platine", caption: "베이스 플레이트: X/Y 구멍 치수", alt: "120 × 120 × 10 베이스 플레이트 도면, Ø13 구멍 4개와 X/Y 위치" },
         { key: "module", caption: "용접 모듈: 번호와 용접", alt: "용접한 난간 모듈 도면, 원 안의 부품 번호, 치수 980, 980, 2080 mm" },
-        { key: "laser", caption: "레이저 절단: 강판만, 940 × 770 mm", alt: "난간 강판 SP-01, 940 × 770 mm, 따낸 부분 73곳: Ozerlabs CAD DXF의 TOLE·TOLE-PERCAGE 레이어" },
+        { key: "laser", caption: "다른 프로젝트의 레이저 절단 강판, 940 × 770 mm", alt: "난간 강판 SP-01, 940 × 770 mm, 따낸 부분 73곳: Ozerlabs CAD DXF의 TOLE·TOLE-PERCAGE 레이어" },
       ],
     },
     types: {
@@ -135,7 +144,7 @@ export const site = {
   sectionLabels: { about: "일하는 방식", services: "서비스", projects: "프로젝트", pricing: "범위", contact: "문의" },
   sections: {
     services: { title: "사업을 키우는 디지털 솔루션", sub: "랜딩 페이지부터 주문 시스템까지: 템플릿을 잘라 붙이지 않고 필요에 맞게 만듭니다." },
-    projects: { title: "납품 완료, 운영 중, 매일 사용", sub: "데모가 아닙니다. 실제 고객, 실제 사용자입니다.", statusLive: "운영 중", statusDesign: "개발 중", statusMaintenance: "점검 중", view: "프로젝트 보기", noLink: "고객 프로젝트", filterLabel: "프로젝트 필터", filterAll: "전체", filterIndustry: "산업", filterLocal: "지역 사업장", watch: "소개 보기" },
+    projects: { title: "납품 완료, 운영 중, 매일 사용", sub: "데모가 아닙니다. 실제 고객, 실제 사용자입니다.", statusLive: "운영 중", statusDesign: "개발 중", statusMaintenance: "점검 중", view: "프로젝트 보기", noLink: "고객 프로젝트", filterLabel: "프로젝트 필터", filterAll: "전체", filterIndustry: "산업", filterLocal: "지역 사업장" },
     why: { title: "코드를 쓰는 사람과 직접 이야기합니다", sub: "당신과 코드 사이에 에이전시는 없습니다. 네 단계로, 다음에 무엇이 오는지 항상 알 수 있습니다." },
     pricing: { title: "받게 될 것을 미리 말씀드립니다", sub: "프로젝트마다 범위가 다릅니다. 상담 후 고정 가격의 서면 견적을 드립니다." },
     blog: { title: "작업장 노트", sub: "실제 제품을 설계하고 납품하며 배운 것들." },
@@ -185,7 +194,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "신규, Linux: Snap Store, Windows와 같은 화면. Android: Google Play. iPhone과 iPad: App Store 없이 Safari에서 app.ozerlabs.com으로 엽니다. Windows: Microsoft Store. Windows와 Linux는 컴퓨터 라이선스를 공유하고, 휴대폰은 별도 라이선스입니다.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows용 BENDIQ 새 화면(영어 표시): 위쪽 명령 막대, 왼쪽 U형강 치수, 가운데 치수가 들어간 기술 도면, 오른쪽 절단 길이·무게와 DXF, 1:1, PDF, 인쇄 버튼.", title: "BENDIQ", segments: ["industry"], desc: "프레스 브레이크 굽힘 계산: 내 기계에서 배운 전개 길이와 굽힘 공제값, 치수가 들어간 2D 도면, 실제 반경으로 그린 3D, 충돌 시뮬레이터가 있는 프레스 브레이크 전체 4D, 레이저용 DXF, 1:1 형판, PDF. 18개 언어(컴퓨터는 27개). Android, iPhone·iPad, Windows, Linux 지원.", meta: ["2026"], path: "/bendiq" },
-    { tag: "업종 전문 소프트웨어 · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "금속 가공용 3D 설계 소프트웨어: 난간, 계단, 문과 대문, 울타리, 중이층, 퍼걸러. 절단 목록, DXF, 제작 도면 묶음 포함.", meta: ["2026"], path: "/cad" },
+    { tag: "업종 전문 소프트웨어 · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "금속 가공용 3D 설계 소프트웨어: 난간, 계단, 문과 대문, 울타리, 중이층, 퍼걸러. 절단 목록, DXF, 제작 도면 묶음 포함.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "장인과 소규모 사업자를 위한 전자 청구서: 견적, 선금, 최종 청구서와 대변 전표, EN 16931로 검증한 Factur-X 청구서, 회계사용 FEC 내보내기.", meta: ["2026"] },
     { tag: "고객 사이트 · WEB", title: "HD Auto", segments: ["local"], desc: "자동차 정비소 소개 사이트. 서비스 소개와 방문 예약.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "고객 사이트 · WEB", title: "Maison Fairouz", segments: ["local"], desc: "수제 중동 과자점의 3개 언어 소개 사이트. 작품 갤러리와 관리 화면 포함.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

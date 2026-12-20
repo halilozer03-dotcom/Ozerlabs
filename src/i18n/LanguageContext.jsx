@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, useEffect } from 'react'
+import { createContext, useContext, useState, useEffect, useLayoutEffect } from 'react'
 import { translations } from './translations.js'
 import { LANG_CODES, localeOf } from './locales.js'
 import { isLoaded, loadLocale } from './registry.js'
@@ -162,7 +162,8 @@ export function LanguageProvider({ children }) {
       })
   }
 
-  useEffect(() => {
+  // İlk boyamada da ürünler ve metin doğru yönde yer alsın.
+  useLayoutEffect(() => {
     belgeyeYaz(etkin)
   }, [etkin])
 

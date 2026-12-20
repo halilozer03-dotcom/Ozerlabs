@@ -10,7 +10,7 @@ export const site = {
       'Websites, iOS/Android-Apps und KI-gestützte Systeme. Vom Entwurf bis zum Livegang ein einziger Ansprechpartner — ohne Zwischenhändler, ohne böse Überraschungen.',
   },
   nav: {
-    metaliq: 'CAD',
+    cadShowcase: 'CAD',
     bendiq: 'BENDIQ',
     about: 'Arbeitsweise',
     services: 'Leistungen',
@@ -36,12 +36,20 @@ export const site = {
   hero: {
     badge: 'Web · Mobile · Künstliche Intelligenz',
     titleLines: ['Kein Mockup,', 'kein Versprechen —', 'ein Produkt, das läuft.'],
-    sub: 'Websites, iOS/Android-Apps und KI-gestützte Systeme. Vom ersten Entwurf bis zum Livegang ein einziger Ansprechpartner — ohne Zwischenhändler, ohne überraschende Rechnungen.',
+    sub: "Websites, iOS/Android-Apps und KI-gestützte Systeme. BENDIQ für die Biegeberechnung und Ozerlabs CAD für den Metallbau.",
     ctaPrimary: 'Kostenloses Angebot anfordern',
     segments: { label: 'Unsere Arbeiten:', industry: 'Lösungen für die Industrie', local: 'Lösungen für lokale Betriebe' },
-    visualAlt: 'BENDIQ-Banner, darunter der Hauptbildschirm der App: oben Abwicklung 306,8 mm, Länge 400 mm und Gewicht 1,93 kg, Maße eines C-Profils mit Kantung (20, 40, 200, 40, 20 mm) und die Schaltflächen 3D und 4D.',
-    visualCaption: 'Neu: BENDIQ auf iPhone und Linux',
-    visualLink: 'BENDIQ für Android, iPhone, Windows und Linux entdecken',
+    bendiq: {
+      visualAlt: "BENDIQ-Banner, darunter der Hauptbildschirm der App: oben Abwicklung 306,8 mm, Länge 400 mm und Gewicht 1,93 kg, Maße eines C-Profils mit Kantung (20, 40, 200, 40, 20 mm) und die Schaltflächen 3D und 4D.",
+      visualCaption: "Berechnen Sie die Abwicklung beim Abkanten.",
+      visualLink: "Plattformen für BENDIQ ansehen",
+    },
+    cad: {
+      visualAlt: "Ozerlabs CAD zeigt eine wandmontierte Pergola mit 3 Modulen und geschlossenen Lamellen, vorne links und rechts mit Vertikalschiebeverglasung und mittig mit einer Schiebetür aus Glas, die sich nach links öffnet.",
+      visualCaption: "Zeichnen Sie Metallkonstruktionen in 3D.",
+      browser: "Browser (Smartphone, Tablet)",
+      visualLink: "Ozerlabs CAD kennenlernen",
+    },
   },
   about: {
     eyebrow: 'Wer',
@@ -72,7 +80,7 @@ export const site = {
     ],
   },
   banner: { tagline: 'Wir machen aus einer Idee ein Produkt und aus einem Produkt Ergebnisse.' },
-  metaliq: {
+  cadShowcase: {
     eyebrow: 'Ozerlabs CAD · unsere Software für den Metallbau',
     title: 'Nicht nur eine 3D-Ansicht: die Unterlagen für die Fertigung',
     sub: 'Der Metallbauer gibt seine Maße ein. Ozerlabs CAD modelliert das Bauteil in 3D und erstellt die Zuschnittliste, die Fertigungsmappe als PDF und DXF-Dateien für AutoCAD und den Laserzuschnitt.',
@@ -95,8 +103,9 @@ export const site = {
         ['DC-01', 'Stab', '12×12', '750', '16'],
         ['DP-01', 'Fußplatte, 4 Bohrungen Ø13', 'Blech 10 mm', '120 × 120', '3'],
         ['A-M12', 'Ankerstange M12 (Zukauf)', '—', '—', '12'],
+        ['PA-M12', 'Unterlegscheibe M12 (Zukauf)', '—', '—', '12'],
       ],
-      note: 'Dasselbe Geländer mit 2800 mm wird zu zwei Modulen und die Liste wird neu berechnet: Handlauf 2 × 1400 mm, 22 Stäbe, 4 Fußplatten, Stoßlaschen und Stoßplatte, Verschraubung M12 (4 Schrauben, 4 Muttern, 8 Scheiben) und 20 Anker.',
+      note: 'Dasselbe Geländer mit 3200 mm wird zu zwei Modulen und die Liste wird neu berechnet: Handlauf 2 × 1600 mm, 24 Stäbe, 4 Fußplatten, Stoßlaschen und Stoßplatte, Verschraubung M8 (4 Schrauben, 4 Muttern, 8 Scheiben) und 20 Anker.',
     },
     model: {
       title: 'Ozerlabs CAD in 3D ausprobieren',
@@ -111,7 +120,7 @@ export const site = {
         { key: 'dossier', caption: 'Deckblatt: Status und Inhalt der Mappe', alt: 'Deckblatt der Fertigungsmappe: Status der Mappe, zu fertigende Teile und Inhalt' },
         { key: 'platine', caption: 'Fußplatte: Bohrungen in X/Y bemaßt', alt: 'Zeichnung der Fußplatte 120 × 120 × 10 mit vier Bohrungen Ø13 und ihren X/Y-Positionen' },
         { key: 'module', caption: 'Geschweißtes Modul: Positionen und Nähte', alt: 'Zeichnung des geschweißten Geländermoduls, Teilepositionen in Kreisen, Maße 980, 980 und 2080 mm' },
-        { key: 'laser', caption: 'Laserzuschnitt: nur das Blech, 940 × 770 mm', alt: 'Blech SP-01 des Geländers, 940 × 770 mm, mit seinen 73 Ausschnitten: Layer TOLE und TOLE-PERCAGE der Ozerlabs CAD-DXF' },
+        { key: 'laser', caption: 'Laserzuschnitt aus einem anderen Projekt, 940 × 770 mm', alt: 'Blech SP-01 des Geländers, 940 × 770 mm, mit seinen 73 Ausschnitten: Layer TOLE und TOLE-PERCAGE der Ozerlabs CAD-DXF' },
       ],
     },
     types: {
@@ -134,7 +143,7 @@ export const site = {
   sectionLabels: { about: 'Arbeitsweise', services: 'Leistungen', projects: 'Projekte', pricing: 'Umfang', contact: 'Kontakt' },
   sections: {
     services: { title: 'Digitale Lösungen, die Ihr Geschäft wachsen lassen', sub: 'Von der Landingpage bis zum Bestellsystem — gebaut für Ihren Bedarf, nie aus einer Vorlage geschnitten.' },
-    projects: { title: 'Ausgeliefert, online, täglich genutzt', sub: 'Keine Demos: echte Kunden, echte Nutzer.', statusLive: 'Online', statusDesign: 'In Entwicklung', statusMaintenance: 'In Wartung', view: 'Projekt ansehen', noLink: 'Kundenprojekt', filterLabel: 'Projekte filtern', filterAll: 'Alle', filterIndustry: 'Industrie', filterLocal: 'Lokale Betriebe', watch: 'Präsentation ansehen' },
+    projects: { title: 'Ausgeliefert, online, täglich genutzt', sub: 'Keine Demos: echte Kunden, echte Nutzer.', statusLive: 'Online', statusDesign: 'In Entwicklung', statusMaintenance: 'In Wartung', view: 'Projekt ansehen', noLink: 'Kundenprojekt', filterLabel: 'Projekte filtern', filterAll: 'Alle', filterIndustry: 'Industrie', filterLocal: 'Lokale Betriebe' },
     why: { title: 'Sie sprechen mit der Person, die den Code schreibt', sub: 'Keine Agentur zwischen Ihnen und dem Code. Vier Schritte, und Sie wissen immer, was als Nächstes kommt.' },
     pricing: { title: 'Was Sie bekommen, im Voraus benannt', sub: 'Jedes Projekt hat seinen eigenen Umfang. Nach einem Gespräch erhalten Sie ein schriftliches Festpreisangebot.' },
     blog: { title: 'Notizen aus der Werkstatt', sub: 'Was ich beim Entwerfen und Ausliefern echter Produkte lerne.' },
@@ -184,7 +193,7 @@ export const site = {
   },
   projects: [
     { tag: 'ANDROID · IOS · WINDOWS · LINUX', logo: '/bendiq-logo.webp', cover: '/bendiq-kapak.webp', screen: '/bendiq-4d-pres.webp', platformNote: 'Neu, Linux: Snap Store, gleiche Oberfläche wie unter Windows. Android: Google Play. iPhone und iPad: öffnet sich in Safari unter app.ozerlabs.com, ohne App Store. Windows: Microsoft Store. Windows und Linux teilen sich die Computer-Lizenz; das Telefon hat seine eigene.', platformShot: '/bendiq/en/win.webp', platformShotAlt: 'Neue BENDIQ-Oberfläche unter Windows (englische Ansicht): Befehlsleiste oben, Maße eines U-Profils links, bemaßte technische Zeichnung in der Mitte, Zuschnittlänge, Gewicht und die Schaltflächen DXF, 1:1, PDF und Drucken rechts.', title: 'BENDIQ', segments: ['industry'], desc: 'Biegeberechnung für Abkantpressen: Abwicklung und Biegeverkürzung, gelernt von Ihrer eigenen Maschine, bemaßte 2D-Zeichnung, 3D mit echtem Radius, die komplette Abkantpresse in 4D mit Kollisionssimulator, DXF für den Laser, 1:1-Schablone und PDF. 18 Sprachen (27 am Computer). Für Android, iPhone und iPad, Windows und Linux.', meta: ['2026'], path: '/bendiq' },
-    { tag: 'BRANCHENSOFTWARE · WEB', title: 'Ozerlabs CAD', segments: ['industry'], cover: '/showcase/metaliq/cover.webp', desc: '3D-Konstruktionssoftware für den Metallbau: Geländer, Treppen, Türen und Tore, Zäune, Zwischengeschosse und Pergolen, mit Zuschnittliste, DXF und Fertigungsmappe.', meta: ['2026'], path: '/cad' },
+    { tag: 'BRANCHENSOFTWARE · WEB', title: 'Ozerlabs CAD', segments: ['industry'], cover: '/showcase/ozerlabs-cad/cover.webp', desc: '3D-Konstruktionssoftware für den Metallbau: Geländer, Treppen, Türen und Tore, Zäune, Zwischengeschosse und Pergolen, mit Zuschnittliste, DXF und Fertigungsmappe.', meta: ['2026'], path: '/cad' },
     { tag: 'SAAS · WEB', title: 'FacturIQ', segments: ['local'], logo: '/brand/facturiq.webp', status: 'design', desc: 'E-Rechnungen für Handwerk und Kleinbetriebe: Angebote, Anzahlung, Schlussrechnung und Gutschrift, Factur-X-Rechnungen geprüft nach EN 16931, FEC-Export für den Steuerberater.', meta: ['2026'] },
     { tag: 'KUNDENWEBSITE · WEB', title: 'HD Auto', segments: ['local'], desc: 'Präsentationswebsite für eine Autowerkstatt, mit Vorstellung der Leistungen und Terminbuchung.', meta: ['2026'], logo: '/brand/hd-auto.webp', url: 'https://wwwhdauto.com' },
     { tag: 'KUNDENWEBSITE · WEB', title: 'Maison Fairouz', segments: ['local'], desc: 'Dreisprachige Präsentationswebsite für eine handwerkliche orientalische Konditorei, mit Galerie der Kreationen und Verwaltungsbereich.', meta: ['2026'], logo: '/brand/maison-fairouz.webp', url: 'https://maisonfairouz.com' },

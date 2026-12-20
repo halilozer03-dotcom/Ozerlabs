@@ -398,7 +398,7 @@ for (const l of LANGS) {
 
 /* 12. denetim — Ozerlabs CAD sayfası (src/content/cadPage.js): fr/en/tr aynı
    şekilde; her ana dilde ekran kareleri var; ek dilde sayfa İngilizce
-   gösterildiği için bunu söyleyen not (metaliq.pageNote) boş olamaz. */
+   gösterildiği için bunu söyleyen not (cadShowcase.pageNote) boş olamaz. */
 const cadRef = sekil(cadPage[LANG])
 for (const l of CORE_LANGS) {
   if (!cadPage[l]) throw new Error(`prerender: cadPage.${l} yok`)
@@ -412,7 +412,7 @@ for (const l of CORE_LANGS) {
   }
 }
 for (const l of EXTRA_LANGS) {
-  if (!translations[l].metaliq.pageNote.trim()) throw new Error(`prerender: translations.${l}.metaliq.pageNote boş — ek dilde /cad sayfasının İngilizce olduğu yazılmalı`)
+  if (!translations[l].cadShowcase.pageNote.trim()) throw new Error(`prerender: translations.${l}.cadShowcase.pageNote boş — ek dilde /cad sayfasının İngilizce olduğu yazılmalı`)
 }
 
 /* Dizine girmesi istenen rotalar — sitemap de bu listeden üretilir. */

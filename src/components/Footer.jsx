@@ -35,7 +35,7 @@ export default function Footer() {
     { label: t.nav.projects, to: { pathname: '/', hash: '#projeler' } },
     { label: t.nav.services, to: { pathname: '/', hash: '#hizmetler' } },
     { label: t.nav.solutions, to: { pathname: '/', hash: '#cozumler' } },
-    { label: t.nav.metaliq, to: { pathname: '/', hash: '#metaliq' } },
+    { label: t.nav.cadShowcase, to: { pathname: '/', hash: '#ozerlabs-cad' } },
     { label: t.nav.about, to: { pathname: '/', hash: '#hakkimda' } },
     { label: t.nav.pricing, to: { pathname: '/', hash: '#fiyatlandirma' } },
   ]

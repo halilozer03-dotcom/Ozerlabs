@@ -11,7 +11,7 @@ export const site = {
       "Webサイト、iOS/Androidアプリ、AIを活用したシステム。設計から公開まで窓口はひとり。仲介なし、想定外もなし。",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "進め方",
     services: "サービス",
@@ -37,12 +37,20 @@ export const site = {
   hero: {
     badge: "Web · モバイル · 人工知能",
     titleLines: ["モックアップでも、", "約束でもない。", "動くプロダクトです。"],
-    sub: "Webサイト、iOS/Androidアプリ、AIを活用したシステム。最初のラフから公開まで窓口はひとり。仲介なし、想定外の請求もなし。",
+    sub: "Webサイト、iOS/Androidアプリ、AIを活用したシステム。曲げ計算のBENDIQと金属製図のOzerlabs CAD。",
     ctaPrimary: "無料で見積もりを依頼",
     segments: { label: "実績：", industry: "製造業向けソリューション", local: "地域のお店向けソリューション" },
-    visualAlt: "BENDIQ のバナーと、その下にアプリのメイン画面。上部に展開長 306.8 mm、長さ 400 mm、重量 1.93 kg、リップ付き C 形材の寸法（20、40、200、40、20 mm）と 3D・4D ボタン。",
-    visualCaption: "新着：BENDIQ が iPhone と Linux に対応",
-    visualLink: "Android・iPhone・Windows・Linux 版 BENDIQ を見る",
+    bendiq: {
+      visualAlt: "BENDIQ のバナーと、その下にアプリのメイン画面。上部に展開長 306.8 mm、長さ 400 mm、重量 1.93 kg、リップ付き C 形材の寸法（20、40、200、40、20 mm）と 3D・4D ボタン。",
+      visualCaption: "曲げ加工前の板金の展開長を計算します。",
+      visualLink: "BENDIQの対応機種を確認する",
+    },
+    cad: {
+      visualAlt: "Ozerlabs CAD の画面には、ルーバーを閉じた3モジュールの壁付けパーゴラが表示され、正面の左右にギロチンガラス、中央に左にスライドして開くガラス引き戸があります。",
+      visualCaption: "金属製品を3Dで作図します。",
+      browser: "ブラウザ（スマホ・タブレット）",
+      visualLink: "Ozerlabs CADの詳細を見る",
+    },
   },
   about: {
     eyebrow: "誰が",
@@ -73,7 +81,7 @@ export const site = {
     ],
   },
   banner: { tagline: "アイデアをプロダクトに、プロダクトを成果に。" },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · 金物・鉄工向けの自社ソフトウェア",
     title: "3D 表示だけではありません。工場に渡す書類まで",
     sub: "職人が寸法を入力すると、Ozerlabs CAD が 3D でモデル化し、切断リスト、PDF の製作図一式、AutoCAD とレーザー切断用の DXF を出力します。",
@@ -96,8 +104,9 @@ export const site = {
         ["DC-01", "格子", "12×12", "750", "16"],
         ["DP-01", "ベースプレート、穴 4 × Ø13", "鋼板 10 mm", "120 × 120", "3"],
         ["A-M12", "M12 アンカーボルト（購入品）", "—", "—", "12"],
+        ["PA-M12", "M12 ワッシャー（購入品）", "—", "—", "12"],
       ],
-      note: "同じ手すりを 2800 mm にすると2ユニットに分かれ、リストが再計算されます：笠木 2 × 1400 mm、格子 22 本、ベースプレート 4 枚、継手プレートと連結プレート、M12 ボルト類（ボルト 4、ナット 4、ワッシャー 8）、アンカー 20 本。",
+      note: "同じ手すりを 3200 mm にすると2ユニットに分かれ、リストが再計算されます：笠木 2 × 1600 mm、格子 24 本、ベースプレート 4 枚、継手プレートと連結プレート、M8 ボルト類（ボルト 4、ナット 4、ワッシャー 8）、アンカー 20 本。",
     },
     model: {
       title: "Ozerlabs CAD を 3D で試す",
@@ -112,7 +121,7 @@ export const site = {
         { key: "dossier", caption: "表紙：状態と内容", alt: "製作図一式の表紙：書類の状態、製作する部品、内容" },
         { key: "platine", caption: "ベースプレート：X/Y の穴寸法", alt: "120 × 120 × 10 のベースプレート図、Ø13 の穴 4 つとその X/Y 位置" },
         { key: "module", caption: "溶接ユニット：番号と溶接", alt: "溶接した手すりユニットの図、丸囲みの部品番号、寸法 980・980・2080 mm" },
-        { key: "laser", caption: "レーザー切断：鋼板のみ、940 × 770 mm", alt: "手すりの鋼板 SP-01、940 × 770 mm、73 か所の抜き：Ozerlabs CAD の DXF の TOLE と TOLE-PERCAGE レイヤー" },
+        { key: "laser", caption: "別の案件のレーザー切断鋼板、940 × 770 mm", alt: "手すりの鋼板 SP-01、940 × 770 mm、73 か所の抜き：Ozerlabs CAD の DXF の TOLE と TOLE-PERCAGE レイヤー" },
       ],
     },
     types: {
@@ -135,7 +144,7 @@ export const site = {
   sectionLabels: { about: "進め方", services: "サービス", projects: "実績", pricing: "範囲", contact: "お問い合わせ" },
   sections: {
     services: { title: "ビジネスを伸ばすデジタルソリューション", sub: "ランディングページから注文システムまで。テンプレートの切り貼りではなく、ご要望に合わせて作ります。" },
-    projects: { title: "納品済み、公開中、毎日使われています", sub: "デモではありません。実際のお客様と実際のユーザーです。", statusLive: "公開中", statusDesign: "開発中", statusMaintenance: "メンテナンス中", view: "プロジェクトを見る", noLink: "クライアント案件", filterLabel: "実績を絞り込む", filterAll: "すべて", filterIndustry: "製造業", filterLocal: "地域のお店", watch: "紹介を見る" },
+    projects: { title: "納品済み、公開中、毎日使われています", sub: "デモではありません。実際のお客様と実際のユーザーです。", statusLive: "公開中", statusDesign: "開発中", statusMaintenance: "メンテナンス中", view: "プロジェクトを見る", noLink: "クライアント案件", filterLabel: "実績を絞り込む", filterAll: "すべて", filterIndustry: "製造業", filterLocal: "地域のお店" },
     why: { title: "コードを書く本人と話せます", sub: "あなたとコードの間に代理店はいません。4つのステップで、次に何が来るかいつも分かります。" },
     pricing: { title: "受け取るものを、先にお伝えします", sub: "プロジェクトごとに範囲は異なります。お話のあと、固定価格の書面見積もりをお送りします。" },
     blog: { title: "工房ノート", sub: "実際のプロダクトを設計し届ける中で学んだこと。" },
@@ -185,7 +194,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "新着、Linux：Snap Store、Windows と同じ画面。Android：Google Play。iPhone と iPad：App Store を使わず、Safari で app.ozerlabs.com を開きます。Windows：Microsoft Store。Windows と Linux はパソコン用ライセンスを共有し、スマホは別ライセンスです。", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Windows 版 BENDIQ の新しい画面（英語表示）：上にコマンドバー、左に U 形材の寸法、中央に寸法入りの技術図面、右に切断長・重量と DXF・1:1・PDF・印刷ボタン。", title: "BENDIQ", segments: ["industry"], desc: "プレスブレーキの曲げ計算：自社の機械から学習した展開長と曲げ減算値、寸法入り 2D 図、実際の R で描く 3D、衝突シミュレーター付きでプレスブレーキ全体を表示する 4D、レーザー用 DXF、1:1 型紙、PDF。18 言語（パソコン版は 27）。Android、iPhone・iPad、Windows、Linux に対応。", meta: ["2026"], path: "/bendiq" },
-    { tag: "業界向けソフト · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "金物・鉄工向け 3D 設計ソフト：手すり、階段、扉と門扉、フェンス、中二階、パーゴラ。切断リスト、DXF、製作図一式付き。", meta: ["2026"], path: "/cad" },
+    { tag: "業界向けソフト · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "金物・鉄工向け 3D 設計ソフト：手すり、階段、扉と門扉、フェンス、中二階、パーゴラ。切断リスト、DXF、製作図一式付き。", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "職人と小規模事業者向けの電子請求書：見積もり、前受金、最終請求書、赤伝、EN 16931 で検証した Factur-X 請求書、会計士向け FEC 出力。", meta: ["2026"] },
     { tag: "クライアントサイト · WEB", title: "HD Auto", segments: ["local"], desc: "自動車整備工場の紹介サイト。サービス紹介と来店予約。", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "クライアントサイト · WEB", title: "Maison Fairouz", segments: ["local"], desc: "手作りの中東菓子店の3言語紹介サイト。作品ギャラリーと管理画面付き。", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },

@@ -11,7 +11,7 @@ export const site = {
       "Situs web, aplikasi iOS/Android, dan sistem berbasis AI. Dari desain hingga tayang, satu kontak saja: tanpa perantara, tanpa kejutan.",
   },
   nav: {
-    metaliq: "CAD",
+    cadShowcase: "CAD",
     bendiq: "BENDIQ",
     about: "Cara kerja",
     services: "Layanan",
@@ -37,12 +37,20 @@ export const site = {
   hero: {
     badge: "Web · Seluler · Kecerdasan buatan",
     titleLines: ["Bukan maket,", "bukan janji:", "produk yang berjalan."],
-    sub: "Situs web, aplikasi iOS/Android, dan sistem berbasis AI. Dari sketsa pertama hingga tayang, satu kontak saja: tanpa perantara, tanpa tagihan tak terduga.",
+    sub: "Situs web, aplikasi iOS/Android, dan sistem berbasis AI. BENDIQ untuk perhitungan tekuk pelat dan Ozerlabs CAD untuk desain konstruksi logam.",
     ctaPrimary: "Minta penawaran gratis",
     segments: { label: "Karya kami:", industry: "Solusi untuk industri", local: "Solusi untuk usaha lokal" },
-    visualAlt: "Banner BENDIQ dan di bawahnya layar utama aplikasi: di atas bentangan 306,8 mm, panjang 400 mm dan berat 1,93 kg, ukuran profil C berbibir (20, 40, 200, 40, 20 mm) serta tombol 3D dan 4D.",
-    visualCaption: "Baru: BENDIQ di iPhone dan Linux",
-    visualLink: "Kenali BENDIQ di Android, iPhone, Windows, dan Linux",
+    bendiq: {
+      visualAlt: "Banner BENDIQ dan di bawahnya layar utama aplikasi: di atas bentangan 306,8 mm, panjang 400 mm dan berat 1,93 kg, ukuran profil C berbibir (20, 40, 200, 40, 20 mm) serta tombol 3D dan 4D.",
+      visualCaption: "Hitung panjang pelat sebelum ditekuk.",
+      visualLink: "Lihat platform BENDIQ",
+    },
+    cad: {
+      visualAlt: "Layar Ozerlabs CAD menampilkan pergola 3 modul yang terpasang di dinding dengan bilah atap tertutup, kaca geser vertikal di kiri dan kanan bagian depan, serta pintu kaca di tengah yang bergeser ke kiri.",
+      visualCaption: "Gambar konstruksi logam dalam 3D.",
+      browser: "Peramban (ponsel, tablet)",
+      visualLink: "Pelajari Ozerlabs CAD",
+    },
   },
   about: {
     eyebrow: "Siapa",
@@ -73,7 +81,7 @@ export const site = {
     ],
   },
   banner: { tagline: "Kami mengubah ide menjadi produk, dan produk menjadi hasil." },
-  metaliq: {
+  cadShowcase: {
     eyebrow: "Ozerlabs CAD · perangkat lunak kami untuk konstruksi logam",
     title: "Bukan sekadar tampilan 3D: dokumen yang masuk ke bengkel",
     sub: "Tukang las memasukkan ukurannya. Ozerlabs CAD memodelkan pekerjaan dalam 3D dan membuat daftar potong, berkas produksi PDF, serta file DXF untuk AutoCAD dan potong laser.",
@@ -96,8 +104,9 @@ export const site = {
         ["DC-01", "Jeruji", "12×12", "750", "16"],
         ["DP-01", "Pelat dasar, 4 lubang Ø13", "Pelat 10 mm", "120 × 120", "3"],
         ["A-M12", "Batang angkur M12 (dibeli)", "—", "—", "12"],
+        ["PA-M12", "Ring M12 (dibeli)", "—", "—", "12"],
       ],
-      note: "Pagar yang sama sepanjang 2800 mm menjadi dua modul dan daftarnya dihitung ulang: pegangan tangan 2 × 1400 mm, 22 jeruji, 4 pelat dasar, pelat sambung dan pelat penghubung, baut M12 (4 baut, 4 mur, 8 ring) dan 20 angkur.",
+      note: "Pagar yang sama sepanjang 3200 mm menjadi dua modul dan daftarnya dihitung ulang: pegangan tangan 2 × 1600 mm, 24 jeruji, 4 pelat dasar, pelat sambung dan pelat penghubung, baut M8 (4 baut, 4 mur, 8 ring) dan 20 angkur.",
     },
     model: {
       title: "Coba Ozerlabs CAD dalam 3D",
@@ -112,7 +121,7 @@ export const site = {
         { key: "dossier", caption: "Sampul: status dan isi berkas", alt: "Sampul berkas produksi: status berkas, bagian yang akan dibuat, dan isi" },
         { key: "platine", caption: "Pelat dasar: lubang berukuran X/Y", alt: "Gambar pelat dasar 120 × 120 × 10 dengan empat lubang Ø13 dan posisi X/Y-nya" },
         { key: "module", caption: "Modul las: posisi dan las", alt: "Gambar modul pagar yang dilas, posisi bagian di dalam lingkaran, ukuran 980, 980 dan 2080 mm" },
-        { key: "laser", caption: "Potong laser: hanya pelat, 940 × 770 mm", alt: "Pelat SP-01 pagar, 940 × 770 mm, dengan 73 potongannya: layer TOLE dan TOLE-PERCAGE dari DXF Ozerlabs CAD" },
+        { key: "laser", caption: "Pelat potong laser dari proyek lain, 940 × 770 mm", alt: "Pelat SP-01 pagar, 940 × 770 mm, dengan 73 potongannya: layer TOLE dan TOLE-PERCAGE dari DXF Ozerlabs CAD" },
       ],
     },
     types: {
@@ -135,7 +144,7 @@ export const site = {
   sectionLabels: { about: "Cara kerja", services: "Layanan", projects: "Proyek", pricing: "Cakupan", contact: "Kontak" },
   sections: {
     services: { title: "Solusi digital yang menumbuhkan usaha Anda", sub: "Dari landing page hingga sistem pemesanan: dibangun untuk kebutuhan Anda, tidak pernah dipotong dari templat." },
-    projects: { title: "Diserahkan, tayang, dipakai setiap hari", sub: "Bukan demo: klien nyata, pengguna nyata.", statusLive: "Tayang", statusDesign: "Dalam pengembangan", statusMaintenance: "Dalam pemeliharaan", view: "Lihat proyek", noLink: "Proyek klien", filterLabel: "Saring proyek", filterAll: "Semua", filterIndustry: "Industri", filterLocal: "Usaha lokal", watch: "Lihat presentasi" },
+    projects: { title: "Diserahkan, tayang, dipakai setiap hari", sub: "Bukan demo: klien nyata, pengguna nyata.", statusLive: "Tayang", statusDesign: "Dalam pengembangan", statusMaintenance: "Dalam pemeliharaan", view: "Lihat proyek", noLink: "Proyek klien", filterLabel: "Saring proyek", filterAll: "Semua", filterIndustry: "Industri", filterLocal: "Usaha lokal" },
     why: { title: "Anda berbicara dengan penulis kodenya", sub: "Tidak ada agensi di antara Anda dan kode. Empat langkah, dan Anda selalu tahu langkah berikutnya." },
     pricing: { title: "Yang Anda dapat, dijelaskan di awal", sub: "Setiap proyek punya cakupannya sendiri. Setelah berbincang, Anda menerima penawaran tertulis dengan harga tetap." },
     blog: { title: "Catatan dari bengkel", sub: "Yang saya pelajari saat merancang dan menyerahkan produk nyata." },
@@ -185,7 +194,7 @@ export const site = {
   },
   projects: [
     { tag: "ANDROID · IOS · WINDOWS · LINUX", logo: "/bendiq-logo.webp", cover: "/bendiq-kapak.webp", screen: "/bendiq-4d-pres.webp", platformNote: "Baru, Linux: Snap Store, antarmuka sama dengan Windows. Android: Google Play. iPhone dan iPad: terbuka di Safari di app.ozerlabs.com, tanpa App Store. Windows: Microsoft Store. Windows dan Linux berbagi lisensi komputer; ponsel punya lisensinya sendiri.", platformShot: "/bendiq/en/win.webp", platformShotAlt: "Antarmuka baru BENDIQ di Windows (tampilan bahasa Inggris): bilah perintah di atas, ukuran profil U di kiri, gambar teknik berukuran di tengah, panjang potong, berat, dan tombol DXF, 1:1, PDF, serta Cetak di kanan.", title: "BENDIQ", segments: ["industry"], desc: "Perhitungan tekuk untuk mesin tekuk (press brake): bentangan dan pengurangan tekuk yang dipelajari dari mesin Anda sendiri, gambar 2D berukuran, 3D dengan radius sebenarnya, seluruh mesin tekuk dalam 4D dengan simulator tabrakan, DXF untuk laser, templat 1:1, dan PDF. 18 bahasa (27 di komputer). Di Android, iPhone dan iPad, Windows, dan Linux.", meta: ["2026"], path: "/bendiq" },
-    { tag: "PERANGKAT LUNAK SEKTORAL · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/metaliq/cover.webp", desc: "Perangkat lunak desain 3D untuk konstruksi logam: pagar balkon, tangga, pintu dan gerbang, pagar, mezanin, dan pergola, dengan daftar potong, DXF, dan berkas produksi.", meta: ["2026"], path: "/cad" },
+    { tag: "PERANGKAT LUNAK SEKTORAL · WEB", title: "Ozerlabs CAD", segments: ["industry"], cover: "/showcase/ozerlabs-cad/cover.webp", desc: "Perangkat lunak desain 3D untuk konstruksi logam: pagar balkon, tangga, pintu dan gerbang, pagar, mezanin, dan pergola, dengan daftar potong, DXF, dan berkas produksi.", meta: ["2026"], path: "/cad" },
     { tag: "SAAS · WEB", title: "FacturIQ", segments: ["local"], logo: "/brand/facturiq.webp", status: "design", desc: "Faktur elektronik untuk perajin dan usaha kecil: penawaran, uang muka, faktur akhir dan nota kredit, faktur Factur-X yang divalidasi menurut EN 16931, ekspor FEC untuk akuntan.", meta: ["2026"] },
     { tag: "SITUS KLIEN · WEB", title: "HD Auto", segments: ["local"], desc: "Situs profil untuk bengkel mobil, dengan penjelasan layanan dan pemesanan janji temu.", meta: ["2026"], logo: "/brand/hd-auto.webp", url: "https://wwwhdauto.com" },
     { tag: "SITUS KLIEN · WEB", title: "Maison Fairouz", segments: ["local"], desc: "Situs profil tiga bahasa untuk toko kue oriental buatan tangan, dengan galeri kreasi dan area administrasi.", meta: ["2026"], logo: "/brand/maison-fairouz.webp", url: "https://maisonfairouz.com" },
