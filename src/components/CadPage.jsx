@@ -12,7 +12,7 @@ import {
   CAD_MOBILE_W,
   CAD_MOBILE_H,
 } from '../content/cadPage.js'
-import { CAD_GUIDE, guideTitle } from '../content/blog.js'
+import { guideLink } from '../content/cadGuide/link.js'
 import Reveal from './Reveal.jsx'
 import SectionHead from './SectionHead.jsx'
 import Icon from './Icon.jsx'
@@ -58,6 +58,7 @@ function Points({ items }) {
 export default function CadPage() {
   const { lang, t } = useLanguage()
   const cl = contentLang(lang)
+  const guide = guideLink(lang)
   const p = cadPage[cl]
   const note = cl !== lang ? t.metaliq?.pageNote : ''
 
@@ -89,7 +90,7 @@ export default function CadPage() {
               <OutLink href={CAD_STORE} className="btn btn--secondary">
                 {p.hero.ctaStore}
               </OutLink>
-              <Link to={`/blog/${CAD_GUIDE}`} className="btn btn--ghost">{guideTitle[cl]} →</Link>
+              <Link to={guide.to} lang={guide.lang} dir="auto" className="btn btn--ghost">{guide.title} →</Link>
             </div>
 
             <ul className="bq-trust">

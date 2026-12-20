@@ -1,0 +1,2313 @@
+[
+ {
+  "id": "start",
+  "group": "Início e ecrã",
+  "title": "Criar o primeiro projeto passo a passo",
+  "image": "main",
+  "steps": [
+   [
+    [
+     "Entre com o Google",
+     "Conta",
+     "Entrar com outra conta",
+     "Terminar sessão"
+    ],
+    "A aplicação abre com uma conta Google. A sessão continua aberta depois de fechar o navegador. No menu “Conta” pode mudar de conta ou sair. Se houver trabalho por guardar, a aplicação pergunta primeiro."
+   ],
+   [
+    [
+     "Grátis",
+     "Guarda-corpo de varanda",
+     "Teste grátis de 14 dias sem cartão"
+    ],
+    "A versão gratuita só tem o guarda-corpo de varanda, onde muda a largura e a altura. Para os outros produtos, guardar e desenhar em CAD, clique em “Teste grátis de 14 dias sem cartão” ou subscreva."
+   ],
+   [
+    [
+     "Produtos",
+     "Guarda-corpos",
+     "Guarda-corpo de varanda"
+    ],
+    "Clique no nome do produto em cima. Em “Guarda-corpos” escolha “Guarda-corpo de varanda”. Um clique fora ou Esc fecha o menu."
+   ],
+   [
+    [
+     "Inserir medidas",
+     "Largura (faces exteriores dos montantes)"
+    ],
+    "“Inserir medidas” leva-o à primeira caixa de medida. Com planta reta escreva 2400 e carregue em Enter. Todas as medidas são em mm: 2,4 metros escrevem-se 2400. Na versão gratuita, uma entrada inválida repõe o valor anterior. Verifique a medida depois de premir Enter."
+   ],
+   [
+    [
+     "Controlo",
+     "Saídas"
+    ],
+    "O botão de estado em cima abre o separador “Controlo”. Leia os avisos e corrija-os. Os botões para descarregar estão no separador “Saídas”."
+   ],
+   [
+    [
+     "Lista de corte",
+     "Medições / Orçamento",
+     "Criar orçamento"
+    ],
+    "O separador “Lista de corte” dá comprimentos e quantidades. O separador “Medições / Orçamento” dá as barras a comprar e o custo. Para o documento do cliente clique em “Criar orçamento”."
+   ],
+   [
+    [
+     "Idioma",
+     "Fechar"
+    ],
+    "A lista de idiomas em cima muda o ecrã e os documentos: PDF, CSV e DXF saem no idioma escolhido nesse momento. Não há um idioma separado para os documentos."
+   ]
+  ]
+ },
+ {
+  "id": "mobile",
+  "group": "Início e ecrã",
+  "title": "Onde estão os botões no telemóvel?",
+  "image": "mobile",
+  "steps": [
+   [
+    [
+     "Produtos",
+     "Desenho CAD",
+     "⛶ Ecrã inteiro"
+    ],
+    "Toque no nome do produto por baixo do modelo e escolha na lista. “Desenho CAD” está no topo e a quinagem de chapa no fim. “⛶ Ecrã inteiro” amplia o modelo."
+   ],
+   [
+    [
+     "Dossier de fabrico",
+     "Criar orçamento",
+     "Mais opções"
+    ],
+    "Por baixo do nome do produto estão o estado, “Criar orçamento” e “Dossier de fabrico”. Guardar, abrir e anular estão em “Mais opções”."
+   ],
+   [
+    [
+     "Controlo",
+     "Saídas",
+     "Lista de corte",
+     "Medições / Orçamento"
+    ],
+    "No computador são os separadores do painel da direita. As setas esquerda e direita passam de um a outro. No telemóvel as mesmas secções seguem-se por baixo das medidas: deslize para baixo."
+   ]
+  ]
+ },
+ {
+  "id": "project",
+  "group": "Início e ecrã",
+  "title": "Guardar, abrir e anular",
+  "steps": [
+   [
+    [
+     "Mais opções",
+     "Guardar",
+     "Abrir"
+    ],
+    "Clique em “Mais opções”. “Guardar” (Ctrl+S) grava o trabalho num ficheiro .cims.json, “Abrir” (Ctrl+O) volta a abri-lo. Guardar e abrir exigem subscrição ou a avaliação. Se ao abrir um valor foi trocado pelo predefinido, a aplicação avisa. Verifique esses campos."
+   ],
+   [
+    [
+     "Projetos",
+     "Guardar este trabalho na lista",
+     "Atualizar o trabalho na lista"
+    ],
+    "A lista “Projetos” fica só neste navegador. “Guardar este trabalho na lista” acrescenta uma entrada, “Atualizar o trabalho na lista” substitui o trabalho aberto. Para continuar noutro aparelho, guarde num ficheiro."
+   ],
+   [
+    [
+     "Apagar da lista",
+     "Repor padrão"
+    ],
+    "“Apagar da lista” retira a entrada depois de confirmar. “Repor padrão” apaga todas as medidas deste produto. Guarde antes num ficheiro."
+   ],
+   [
+    [
+     "Anular (Ctrl+Z)",
+     "Refazer (Ctrl+Y)"
+    ],
+    "“Anular (Ctrl+Z)” anula a última alteração, “Refazer (Ctrl+Y)” volta a aplicá-la. Uma seta cinzenta indica que não há mais passos nesse sentido."
+   ]
+  ]
+ },
+ {
+  "id": "settings",
+  "group": "Início e ecrã",
+  "title": "Mudar medidas, modelo e cor",
+  "image": "types",
+  "steps": [
+   [
+    [
+     "Definições avançadas",
+     "Modelo (desenho pronto)",
+     "Mostrar todos",
+     "Ocultar"
+    ],
+    "Os campos pouco usados estão em “Definições avançadas”. “Mostrar todos” abre todos os modelos, “Ocultar” fecha a lista. Alguns campos só aparecem depois da escolha ligada a eles."
+   ],
+   [
+    [
+     "Escolher este",
+     "Selecionado",
+     "Fechar"
+    ],
+    "Clique numa imagem para a ampliar, “Escolher este” aplica o modelo. Um modelo muda várias medidas: leia-as outra vez depois."
+   ],
+   [
+    [
+     "Mais opções",
+     "Comando:",
+     "Aplicar"
+    ],
+    "Clique em “Mais opções”. Na linha “Comando” escreva o comando em inglês “width 2200” e clique em “Aplicar”. Ao lado aparece o valor aplicado. A quinagem e o desenho CAD têm comandos próprios."
+   ],
+   [
+    [
+     "Tubo quadrado",
+     "Tubo retangular",
+     "Barra chata",
+     "Tubo redondo",
+     "Perfilado",
+     "Espessura da parede (mm)"
+    ],
+    "Escolha primeiro o tipo de perfil e a medida exterior, depois “Espessura da parede (mm)”. Exemplo: tubo 40×20, parede 2 mm. Confirme no modelo o sentido de um perfil retangular."
+   ],
+   [
+    [
+     "Acabamento",
+     "Escolher na carta RAL",
+     "Todas",
+     "Aplicar"
+    ],
+    "Escolha uma cor pronta ou abra “Escolher na carta RAL”. “Todas” retira o filtro. Escreva RAL 7016 ou #383E42 na caixa do código e clique em “Aplicar”. A cor no ecrã não é igual à do catálogo."
+   ],
+   [
+    [
+     "Cor do degrau / grelha",
+     "Cor do painel de cobertura"
+    ],
+    "Os degraus e o painel sanduíche da pérgola têm cor própria. Estes campos só existem nesses produtos."
+   ]
+  ]
+ },
+ {
+  "id": "view",
+  "group": "Início e ecrã",
+  "title": "Rodar o modelo e medir entre dois pontos",
+  "steps": [
+   [
+    [
+     "3D",
+     "Frente",
+     "Trás",
+     "Planta",
+     "Lateral"
+    ],
+    "Em “3D” arraste para rodar e use a roda ou dois dedos para aproximar. Com as vistas fixas confirme em separado o alçado, a planta e o lado."
+   ],
+   [
+    [
+     "⤢ Ajustar",
+     "⛶ Ecrã inteiro",
+     "✕ Fechar",
+     "Tentar novamente"
+    ],
+    "“⤢ Ajustar” ou um duplo clique mostra o modelo inteiro. “⛶ Ecrã inteiro” amplia, “✕ Fechar” volta atrás. Se a vista não carregar, clique em “Tentar novamente”."
+   ],
+   [
+    [
+     "Cotas",
+     "Soldaduras",
+     "Realista"
+    ],
+    "“Cotas” mostra as cotas, “Soldaduras” os cordões de soldadura. “Realista” esconde as arestas e a grelha do chão. Clique num lado ou numa peça para ver as suas medidas."
+   ],
+   [
+    [
+     "📏 Medir"
+    ],
+    "Clique em “📏 Medir” e depois em dois pontos. Marcas: □ canto, △ meio da aresta, ⧖ sobre a aresta, × face. Esc apaga a medição. No fim desligue o botão."
+   ]
+  ]
+ },
+ {
+  "id": "stairs",
+  "group": "Perguntas frequentes",
+  "title": "Como faço uma escada?",
+  "image": "guide-stairs",
+  "steps": [
+   [
+    [
+     "Produtos",
+     "Estruturas",
+     "Escada"
+    ],
+    "No menu de produtos escolha “Escada” em “Estruturas”. Se só precisa de um guarda-corpo inclinado, indique um ângulo no guarda-corpo de varanda."
+   ],
+   [
+    [
+     "Tipo de escada",
+     "Reta",
+     "Em U · 180°"
+    ],
+    "Clique numa das imagens de “Tipo de escada”. “Reta” e “Em U · 180°” dão todos os documentos. Os limites dos outros dez tipos estão no capítulo seguinte."
+   ],
+   [
+    [
+     "Altura do piso (total)",
+     "Espelho máximo"
+    ],
+    "Indique a altura de pavimento acabado a pavimento acabado e o espelho máximo permitido. Exemplo: 3432 mm e 156 mm dão 22 espelhos. O espelho é a altura vertical de um degrau."
+   ],
+   [
+    [
+     "Profundidade do cobertor",
+     "Largura livre do lanço (entre vigas de escada)"
+    ],
+    "Indique o cobertor e a largura livre entre as duas vigas de escada. No exemplo, 280 e 1500 mm. Leia o espelho real na linha de informação."
+   ],
+   [
+    [
+     "Sentido da volta (subindo do lanço inferior)",
+     "Espelhos do lanço inferior"
+    ],
+    "No tipo em U escolha o sentido como se vê ao subir o lanço inferior. Com 11 espelhos em baixo ficam 11 de 22 em cima. O lanço inferior mede então 10 degraus × 280 = 2800 mm em planta."
+   ],
+   [
+    [
+     "Profundidade do patamar intermédio",
+     "Afastamento entre lanços (bomba)"
+    ],
+    "Indique a profundidade do patamar e o afastamento entre lanços. No exemplo, 1450 e 130 mm. O perfil do guarda-corpo pode mudar o afastamento mínimo."
+   ],
+   [
+    [
+     "Plataforma de chegada superior (1.º piso)",
+     "Profundidade da plataforma (na direção do lanço)",
+     "Largura da plataforma",
+     "Porta do edifício / borda de saída"
+    ],
+    "Se houver plataforma em cima, marque “Plataforma de chegada superior (1.º piso)” e indique profundidade e largura. “Porta do edifício / borda de saída” é o lado aberto em frente da porta. Confirme na vista de cima. Nas escadas normais sem patamar superior abertas com a regra antiga, confira a regra da chapa de topo superior."
+   ],
+   [
+    [
+     "Altura da chapa da viga de escada",
+     "Espessura do degrau / grelha",
+     "Perfil do pilar (quadrado)"
+    ],
+    "Indique a altura da chapa da viga de escada, a espessura do degrau e o perfil do pilar. Este perfil não muda os prumos do guarda-corpo."
+   ],
+   [
+    [
+     "Altura do guarda-corpo",
+     "Perfil do montante do guarda-corpo",
+     "Afastamento dos montantes do guarda-corpo (máx.)",
+     "Folga entre barras do guarda-corpo (máx.)"
+    ],
+    "Indique a altura do guarda-corpo, o perfil dos prumos, o afastamento máximo e a folga máxima entre barras."
+   ],
+   [
+    [
+     "Controlo",
+     "Lista de corte",
+     "Dossier de fabrico",
+     "Dossier completo"
+    ],
+    "Resolva os avisos e compare as linhas de “Lista de corte” com o modelo. Depois clique em “Dossier de fabrico” e descarregue o pacote “Dossier completo”."
+   ]
+  ]
+ },
+ {
+  "id": "plans",
+  "group": "Perguntas frequentes",
+  "title": "Os 12 tipos de escada e os seus documentos",
+  "steps": [
+   [
+    [
+     "Tipo de escada",
+     "Reta",
+     "Reta com patamar intermédio",
+     "Em L · 90°",
+     "Em U · 180°",
+     "Três lanços · C",
+     "Três lanços · S",
+     "L · degraus em leque",
+     "U · degraus em leque",
+     "C · leque duplo",
+     "S · leque duplo",
+     "Caracol · poste central",
+     "Helicoidal · bomba aberta"
+    ],
+    "Em “Tipo de escada” há 12 imagens. Ao clicar numa, as medidas são refeitas para esse tipo. Guarde o trabalho antes de mudar."
+   ],
+   [
+    [
+     "Reta",
+     "Em U · 180°"
+    ],
+    "Estes dois tipos dão lista de corte, medições, dossier de fabrico, orçamento, DXF e STL."
+   ],
+   [
+    [
+     "Reta com patamar intermédio",
+     "Em L · 90°",
+     "Três lanços · C",
+     "Três lanços · S"
+    ],
+    "Estes quatro tipos dão lista de corte, medições, DXF e STL. Dossier de fabrico e orçamento: AINDA NÃO DISPONÍVEIS."
+   ],
+   [
+    [
+     "L · degraus em leque",
+     "U · degraus em leque",
+     "C · leque duplo",
+     "S · leque duplo",
+     "Caracol · poste central",
+     "Helicoidal · bomba aberta"
+    ],
+    "Estes seis tipos dão só DXF e STL. Dossier de fabrico, orçamento, lista de corte e medições: AINDA NÃO DISPONÍVEIS. Os comprimentos curvos no ecrã são medidos no eixo, sem perda de quinagem nem cortes de ponta. Não corte material com eles."
+   ],
+   [
+    [
+     "Modelo de guarda",
+     "Metal",
+     "Vidro",
+     "Ferro forjado"
+    ],
+    "“Vidro” e “Ferro forjado” são só pré-visualizações 3D. Ao escolhê-las, os documentos de fabrico fecham. Para os obter escolha “Metal”."
+   ],
+   [
+    [
+     "Espelhos do primeiro lanço · 0 automático",
+     "Profundidade do patamar de canto · 0 quadrado",
+     "Degraus por 90°",
+     "Rotação total (°)",
+     "Linha de trânsito a partir do bordo interior (0 automático)"
+    ],
+    "Estes campos aparecem conforme o tipo. A aplicação calcula o campo que está a 0. Depois de uma alteração leia de novo os avisos da norma e a altura da viga."
+   ],
+   [
+    [
+     "Partes",
+     "Projeto preliminar · Fabrico bloqueado",
+     "Controlo"
+    ],
+    "Os dez tipos têm a indicação “Projeto preliminar · Fabrico bloqueado”: não fabrique antes de verificar ligações e resistência. Uma parte escondida na linha “Partes” não entra no DXF nem no STL. O teste de passagem não existe nestes tipos."
+   ],
+   [
+    [
+     "Peças para corte a laser",
+     "Largura da chapa",
+     "Comprimento da chapa",
+     "Margem do bordo",
+     "Afastamento entre peças",
+     "PDF da distribuição"
+    ],
+    "Aqui as chapas de bordo e as placas dos patamares são dispostas em chapas de armazém. Indique formato, margem e espaço e tire o DXF ou “PDF da distribuição”. Se disser rascunho de controlo, não envie para corte."
+   ]
+  ]
+ },
+ {
+  "id": "posts",
+  "group": "Perguntas frequentes",
+  "title": "Onde estão os prumos do guarda-corpo de varanda?",
+  "image": "guide-posts",
+  "steps": [
+   [
+    [
+     "Guarda-corpo de varanda",
+     "Inserir medidas"
+    ],
+    "Escolha “Guarda-corpo de varanda” no menu de produtos. Com “Inserir medidas” indica a largura."
+   ],
+   [
+    [
+     "Ajustar postes",
+     "Perfil do montante"
+    ],
+    "“Ajustar postes” leva-o à lista de perfis do prumo. Escolha tubo, barra chata ou redondo. No computador, clicar num prumo do modelo abre a mesma lista."
+   ],
+   [
+    [
+     "Espessura da parede (mm)",
+     "Perfil do corrimão",
+     "Perfil da barra de enchimento"
+    ],
+    "Nos tubos escreva em “Espessura da parede (mm)” a espessura real do perfil que vai usar. A barra chata maciça não tem este campo. O corrimão é a pega de cima, a barra de enchimento é a barra fina entre dois prumos."
+   ],
+   [
+    [
+     "Afastamento dos montantes (máx.)",
+     "Folga entre barras (máx.)"
+    ],
+    "Indica-se o afastamento máximo, não o número de prumos: a aplicação distribui-os. Experimente 3000 mm de comprimento e 1200 mm de afastamento e olhe de frente. “Folga entre barras (máx.)” só afeta as barras."
+   ],
+   [
+    [
+     "Lista de corte",
+     "Perfil",
+     "Qtd."
+    ],
+    "Confirme perfil e quantidade na linha dos prumos. 40×20 e 20×40 são posições diferentes. Se o perfil não estiver na lista, não use um parecido."
+   ],
+   [
+    [
+     "Projeto guardado (antigo)",
+     "Perfil do montante do guarda-corpo",
+     "Montante do vidro (tubo inox)"
+    ],
+    "Um projeto antigo pode mostrar em “Projeto guardado (antigo)” um perfil que já não existe. Copie o ficheiro antes de mudar. Na escada use “Perfil do montante do guarda-corpo”, no guarda-corpo de vidro “Montante do vidro (tubo inox)”."
+   ]
+  ]
+ },
+ {
+  "id": "ferforje",
+  "group": "Perguntas frequentes",
+  "title": "Como escolho barras e enfeites de ferro forjado?",
+  "steps": [
+   [
+    [
+     "Guarda-corpo de ferro forjado",
+     "Modelo (desenho pronto)",
+     "Montado sobre"
+    ],
+    "Nos guarda-corpos escolha “Guarda-corpo de ferro forjado” e aplique um modelo. Em “Montado sobre” indique laje ou muro. Leia de novo os perfis depois de mudar de modelo."
+   ],
+   [
+    [
+     "Ajustar postes",
+     "Perfil do montante",
+     "Afastamento dos montantes (máx.)"
+    ],
+    "Com “Ajustar postes” define o perfil e o afastamento máximo. O resultado está na linha dos prumos da lista de corte."
+   ],
+   [
+    [
+     "Barra decorativa de ferro forjado",
+     "Como guardado (quantidade por vão)",
+     "Densidade de varões decorados (ornamentos por m²)"
+    ],
+    "Escolha a barra decorativa e os enfeites por m². Num projeto antigo, “Como guardado (quantidade por vão)” mantém o número anterior. Confirme a distribuição de frente."
+   ],
+   [
+    [
+     "Bola de remate (montantes de extremidade e de canto)",
+     "Nenhuma",
+     "Bola com casquilho (Déco Fer Forgé, soldada)"
+    ],
+    "“Bola com casquilho (Déco Fer Forgé, soldada)” põe a esfera nos prumos de ponta e de canto, “Nenhuma” retira-a."
+   ],
+   [
+    [
+     "Ornamento intermédio de ferro forjado (entre duas barras)",
+     "Ornamentos intermédios por vão",
+     "Friso de ferro forjado (sob a travessa superior)"
+    ],
+    "Escolha em separado o enfeite entre duas barras, a quantidade por vão e o friso sob a travessa superior. Se surgir um aviso de folga, mude o enfeite."
+   ],
+   [
+    [
+     "Descida de escada — barra de voluta duplo coração",
+     "Guarda-corpo de varanda — voluta S + friso",
+     "Guarda-corpo de varanda — uma barra reta, uma ondulada",
+     "Guarda-corpo de varanda — duas barras retas, uma ondulada",
+     "Guarda-corpo de varanda — barra de voluta S",
+     "Sobre muro — barra de vaso"
+    ],
+    "Modelos prontos: lanço inclinado, volutas em S com friso, barras onduladas, voluta grande em S e barras de vaso sobre muro. Depois indique a sua inclinação e as medidas do muro."
+   ]
+  ]
+ },
+ {
+  "id": "missing",
+  "group": "Perguntas frequentes",
+  "title": "Falta alguma medida ou peça?",
+  "steps": [
+   [
+    [
+     "Controlo",
+     "Problemas a corrigir",
+     "Dados em falta"
+    ],
+    "Abra o separador “Controlo”. Leia primeiro o que há a corrigir e depois os dados em falta. Clicar numa linha leva ao campo. Sem modelo válido as saídas ficam fechadas."
+   ],
+   [
+    [
+     "Espessuras de parede",
+     "Espessuras fabricadas (EN 10219):"
+    ],
+    "Esta secção só aparece se for precisa uma espessura. Clique num valor fabricado, outro clique retira-o. Um campo vazio usa o valor normal em cinzento. Se mostrar um ponto de interrogação, escreva-o você."
+   ],
+   [
+    [
+     "Lista de corte",
+     "Peças cortadas / fabricadas",
+     "Artigos comprados / encomenda"
+    ],
+    "As peças a cortar e os artigos a comprar estão em tabelas separadas. Parafusos, ancoragens e soldaduras não estão nesta lista curta, mas no dossier de fabrico."
+   ],
+   [
+    [
+     "… linhas não incluídas",
+     "Dossier de fabrico",
+     "Compras"
+    ],
+    "“… linhas não incluídas” indica vidro, produtos acabados e fixações fora do cálculo. Leia-os no pacote “Compras” de “Dossier de fabrico” e junte-os você ao orçamento. O programa não controla o armazém."
+   ],
+   [
+    [
+     "Controlos de software aprovados",
+     "Sobre",
+     "Não verificado"
+    ],
+    "Abra e leia a lista dos controlos aprovados. Em “Sobre”, a linha “Não verificado” diz o que fica de fora: resistência, soldaduras e ancoragens. Peça a aprovação de um técnico antes de fabricar."
+   ]
+  ]
+ },
+ {
+  "id": "slope",
+  "group": "Guarda-corpos e vidro",
+  "title": "Como faço um guarda-corpo inclinado ou com canto?",
+  "image": "guide-slope",
+  "steps": [
+   [
+    [
+     "Guarda-corpo de varanda",
+     "Forma em planta"
+    ],
+    "Escolha primeiro a planta. Reta para um lanço que sobe, L ou U para um guarda-corpo horizontal com cantos, planta livre para unir troços diferentes."
+   ],
+   [
+    [
+     "Reta",
+     "Ângulo de inclinação (escada, sentido +/−)",
+     "Comprimento horizontal do lanço (linha dos focinhos: piso inferior à borda do patamar)"
+    ],
+    "Com “Reta” escreva 32 em “Ângulo de inclinação (escada, sentido +/−)”. O campo da largura passa a “Comprimento horizontal do lanço (linha dos focinhos: piso inferior à borda do patamar)”. Escreva aí o comprimento horizontal, por exemplo 3000. Não indique o comprimento inclinado do corrimão: a aplicação calcula-o."
+   ],
+   [
+    [
+     "Frente",
+     "Altura",
+     "Cotas"
+    ],
+    "Olhe de frente. Se subir para o lado errado, escreva −32. O limite é ±45°. Com 0 a largura volta a ser entre faces exteriores dos prumos."
+   ],
+   [
+    [
+     "L (um canto)",
+     "Largura (faces exteriores dos montantes)",
+     "Último lado (exterior a exterior)",
+     "Sentido da volta no canto"
+    ],
+    "Para “L (um canto)” indique 3000 de largura e 1200 no último lado, e escolha o sentido. Confirme o canto de 90° por cima. As plantas L e U não têm campo de inclinação."
+   ],
+   [
+    [
+     "U (dois cantos)",
+     "Primeiro lado (exterior a exterior)",
+     "Largura (faces exteriores dos montantes)",
+     "Último lado (exterior a exterior)"
+    ],
+    "Para “U (dois cantos)” indique por ordem 2000, 4000 e 2000. O primeiro e o último valor são os lados. Todas as medidas são exteriores."
+   ],
+   [
+    [
+     "Planta livre",
+     "Planta (mm, volta R/L, @ângulo inclinação)"
+    ],
+    "O primeiro exemplo é horizontal com duas voltas à direita. No segundo, dois lanços inclinados juntam-se a um patamar. Com inclinação, os comprimentos vão de eixo a eixo. O lado de passagem fica à direita do avanço. Veja de lado a ligação do patamar de mudança de direção aos degraus."
+   ],
+   [
+    [
+     "Planta (mm, volta R/L, @ângulo inclinação)",
+     "Planta"
+    ],
+    "R vira 90° à direita, L à esquerda. @32 é a inclinação e não faz canto em planta. Começa-se e acaba-se com um comprimento. Cada comprimento vai de 300 a 20000 mm. Um texto errado não é aplicado e fica a última planta válida."
+   ],
+   [
+    [
+     "Ligação com chapa de base",
+     "Por cima (na laje)",
+     "Lateral (topo da laje / viga de escada)",
+     "Embutido (no betão)",
+     "Forma da flange de base",
+     "Barra chata de ligação de módulos"
+    ],
+    "Escolha onde se fixa o prumo. Embutido entra no betão e muda o comprimento de corte. “Barra chata de ligação de módulos” só aparece em guarda-corpos compridos com junção de módulos. Para o prumo de canto em aço é escolhido o menor tubo quadrado disponível que cubra a união."
+   ],
+   [
+    [
+     "Perfil do corrimão",
+     "Orientação do corrimão (perfil retangular)",
+     "Posição do corrimão (em relação ao montante)"
+    ],
+    "Escolha o perfil do corrimão. “Orientação do corrimão (perfil retangular)” só aparece em perfis retangulares, “Posição do corrimão (em relação ao montante)” só se as profundidades forem diferentes. Confirme o bordo interior por cima."
+   ],
+   [
+    [
+     "Pormenores de união nos cantos e mudanças de piso",
+     "Transferir CSV (pormenores de união)",
+     "Transferir DXF (desenho das uniões)"
+    ],
+    "Em plantas com cantos esta secção está no fim das saídas. Dá o corte e o ângulo de cada canto. Tire a tabela em CSV e o desenho em DXF. Na planta em Z, os cortes em meia-esquadria do corrimão central são paralelos. A face exterior muda de lado entre as extremidades. Leia o comprimento na lista de corte."
+   ]
+  ]
+ },
+ {
+  "id": "well",
+  "group": "Guarda-corpos e vidro",
+  "title": "Guarda-corpo da bomba de escada em vários pisos",
+  "steps": [
+   [
+    [
+     "Caixa de escada de vários pisos",
+     "Pisos servidos (incl. rés-do-chão)",
+     "Altura do piso"
+    ],
+    "Escolha “Caixa de escada de vários pisos” como planta. O rés do chão conta: 3 dá duas passagens de piso. Este produto dá só o guarda-corpo. Para a escada use o produto escada."
+   ],
+   [
+    [
+     "Espelho",
+     "Cobertor",
+     "Largura da caixa de escada"
+    ],
+    "Indique espelho, cobertor e largura da bomba. Exemplo: 175, 280 e 1000 mm. O espelho real, o ângulo e o comprimento do lanço estão na linha de informação."
+   ]
+  ]
+ },
+ {
+  "id": "aluminium",
+  "group": "Guarda-corpos e vidro",
+  "title": "Guarda-corpo de alumínio e enchimento de chapa",
+  "steps": [
+   [
+    [
+     "Guarda-corpo de alumínio",
+     "Modelo (desenho pronto)",
+     "Forma em planta"
+    ],
+    "Escolha “Guarda-corpo de alumínio”. As listas só têm perfis de alumínio e os modelos deste produto. As plantas são como no guarda-corpo de aço."
+   ],
+   [
+    [
+     "Ligação com chapa de base",
+     "Perfil do corrimão",
+     "Perfil da barra de enchimento"
+    ],
+    "Escolha montagem sobre a laje, no topo, embutida ou na parede. Defina corrimão e enchimento. Com enchimento horizontal confirme o sentido no modelo."
+   ],
+   [
+    [
+     "Painel de chapa em altura total (sem barras)",
+     "Altura do painel de chapa inferior (0 = nenhum)",
+     "Padrão do painel de chapa (corte laser)"
+    ],
+    "“Painel de chapa em altura total (sem barras)” retira todas as barras e põe uma chapa a toda a altura. Para chapa só em baixo, deixe a caixa vazia e escreva um valor em “Altura do painel de chapa inferior (0 = nenhum)”. Depois escolha o padrão. Se a chapa não couber, os prumos podem aproximar-se: leia de novo a quantidade."
+   ]
+  ]
+ },
+ {
+  "id": "glass",
+  "group": "Guarda-corpos e vidro",
+  "title": "Guarda-corpo de vidro e encomenda do vidro",
+  "steps": [
+   [
+    [
+     "Guarda-corpo de vidro",
+     "Sistema de fixação",
+     "Perfil U de base (embutido)",
+     "Fixação pontual (aranha)",
+     "Com montantes: montante inox + pinça de vidro",
+     "Caixilho de aço: tubo quadrado + pinça de vidro"
+    ],
+    "Escolha “Guarda-corpo de vidro”. Em “Sistema de fixação” indique perfil de base, fixação pontual, prumos ou armação de aço. Os campos por baixo mudam com o sistema."
+   ],
+   [
+    [
+     "Perfil de base",
+     "Montante do vidro (tubo inox)",
+     "Perfil do caixilho (tubo quadrado de aço)",
+     "Extremidade junto à parede",
+     "Montagem do caixilho"
+    ],
+    "Escolha o perfil de base, o tubo dos prumos ou, na armação, o tubo e a ponta encostada à parede. Esquerda e direita leem-se de frente."
+   ],
+   [
+    [
+     "Tipo de vidro",
+     "Cor do vidro",
+     "Perfil do corrimão"
+    ],
+    "Escolha vidro, tom e corrimão. Clique num vidro do modelo para ler código, medidas e folgas. Sem medida documentada da ligação, o comprimento do tubo do corrimão é dado pelo eixo. O dossier fica em rascunho. Não corte por essa medida."
+   ],
+   [
+    [
+     "Suporte (onde a fixação é aparafusada)",
+     "Produto de fixação",
+     "Produto de ancoragem"
+    ],
+    "Escolha primeiro o suporte onde se aparafusa, depois a fixação e a ancoragem. Não encomende enquanto uma linha esperar escolha. Se o diâmetro de um furo ficar por definir por falta de escolha do produto, o documento do vidro fica em rascunho."
+   ],
+   [
+    [
+     "Código do fabricante do produto de fixação (como na ficha)",
+     "Ancoragem: fabricante + nome + tamanho (ex. fischer RM II 10 + RG M10 × 130)",
+     "Furo no vidro Ø",
+     "Furo no betão Ø",
+     "Profundidade de furação",
+     "Profundidade de ancoragem",
+     "Binário de aperto"
+    ],
+    "Com a opção de perito escreve você o código, a ancoragem e os furos. Tire os valores da ficha do fabricante. Confirme os valores manuais antes da encomenda."
+   ],
+   [
+    [
+     "Encomenda de vidro",
+     "Distribuição",
+     "Lista de vidros CSV",
+     "Corte de vidro DXF"
+    ],
+    "Nas saídas leia códigos, medidas e furos. Os furos são cotados a partir do canto inferior esquerdo do vidro. “Lista de vidros CSV” dá a lista, “Corte de vidro DXF” o desenho de corte. Se faltar um diâmetro, suspenda a encomenda."
+   ]
+  ]
+ },
+ {
+  "id": "door",
+  "group": "Portas, janelas e vedações",
+  "title": "Porta de duas folhas",
+  "steps": [
+   [
+    [
+     "Porta / Portão",
+     "Tipo de porta",
+     "Largura (aro exterior a exterior)",
+     "Altura (aro exterior a exterior)"
+    ],
+    "Escolha “Porta / Portão” e deixe a porta de serviço em “Tipo de porta”. Largura e altura são por fora do aro, por exemplo 1800 × 2100 mm. A passagem livre é menor: clique no aro para a ler."
+   ],
+   [
+    [
+     "Número de folhas",
+     "Divisão das folhas (principal / secundária)",
+     "Sentido de abertura (visto de fora)"
+    ],
+    "Escolha o número de folhas e a parte da folha principal. O sentido de abertura vê-se de fora. Com uma folha a mesma lista define também o lado das dobradiças."
+   ],
+   [
+    [
+     "Tipo de perfil do aro",
+     "Perfil do aro (face vista)",
+     "Profundidade do aro (na parede)",
+     "Espessura da folha",
+     "Perfil do quadro interior da folha (quadrado)"
+    ],
+    "Num aro de tubo, a face e a profundidade estão nas definições avançadas. Num tubo com aba estas medidas vêm do perfil. Confirme à parte o aro interior da folha."
+   ],
+   [
+    [
+     "Tipo de enchimento",
+     "Envidraçado",
+     "Cota inferior do vidro (travessa intermédia, desde o piso)",
+     "Tipo de vidro",
+     "Altura da faixa superior aberta"
+    ],
+    "Escolha o enchimento. Com meio vidro indique a cota inferior do vidro. A altura da faixa aberta em cima está nas definições avançadas. Se o vidro não couber, leia o aviso. Confira a cota inferior do vidro e a espessura da folha após o ajuste."
+   ],
+   [
+    [
+     "Puxador exterior",
+     "Sistema de fecho",
+     "Altura do puxador / barra antipânico",
+     "Abrir porta",
+     "Fechar porta"
+    ],
+    "Escolha puxador, fechadura e altura. Mova a folha com “Abrir porta” e “Fechar porta”. Veja de cima que nada bate."
+   ]
+  ]
+ },
+ {
+  "id": "gate",
+  "group": "Portas, janelas e vedações",
+  "title": "Portão de jardim e portão de correr",
+  "steps": [
+   [
+    [
+     "Tipo de porta",
+     "Vão livre (faces interiores dos pilares)",
+     "Altura do portão (solo ao topo da folha)",
+     "Folga inferior (solo – base da folha)"
+    ],
+    "Em “Tipo de porta” escolha o portão de jardim ou o de correr. Meça a passagem entre as faces interiores dos pilares, por exemplo 3500 mm. A altura vai do chão ao topo da folha, por exemplo 1700 mm."
+   ],
+   [
+    [
+     "Perfil do pilar",
+     "Montagem do pilar",
+     "Perfil do quadro da folha",
+     "Zona de chapa cheia em baixo, desde a base da folha (travessas incl.; 0 = nenhuma)"
+    ],
+    "Perfil e montagem dos pilares, aro da folha e zona cheia em baixo estão nas definições avançadas. Ponha 0 se não quiser zona cheia."
+   ],
+   [
+    [
+     "Perfil da barra de enchimento",
+     "Afastamento das barras (eixo a eixo)",
+     "Padrão de corte laser",
+     "Zona do padrão"
+    ],
+    "Com barras o afastamento é de eixo a eixo. Com chapa laser escolha o padrão e a zona. Se a chapa inferior ou os varões não couberem, confira o aviso e a altura do rodapé."
+   ],
+   [
+    [
+     "Motorizado (cremalheira + motor + fotocélula + pirilampo)",
+     "Abertura",
+     "Folha principal",
+     "Folha secundária"
+    ],
+    "“Motorizado (cremalheira + motor + fotocélula + pirilampo)” só aparece no portão de correr e junta o motor à lista. O cursor “Abertura” move a folha. Com duas folhas cada uma tem o seu cursor."
+   ]
+  ]
+ },
+ {
+  "id": "storefront",
+  "group": "Portas, janelas e vedações",
+  "title": "Montra de três vãos",
+  "steps": [
+   [
+    [
+     "Montra / Entrada envidraçada",
+     "Número de vãos (incl. porta)",
+     "Posição da porta",
+     "Largura livre do vão da porta",
+     "Altura da porta (piso à travessa)"
+    ],
+    "Escolha “Montra / Entrada envidraçada”. Exemplo: 3200 × 2700 mm, 3 vãos com a porta, porta ao centro, largura livre 1000, altura 2100 mm. Os vãos contam-se da esquerda para a direita."
+   ],
+   [
+    [
+     "Perfil do caixilho",
+     "Face vista do perfil",
+     "Profundidade do perfil"
+    ],
+    "Escolha o perfil da estrutura. A face e a profundidade só se escrevem à mão no tubo."
+   ],
+   [
+    [
+     "Altura da bandeira (0 = resto)",
+     "Altura da porta (piso à travessa)"
+    ],
+    "Em “Altura da bandeira (0 = resto)”, 0 deixa para o vidro a altura que sobra sobre a porta. Se escrever um valor, a altura da porta é calculada. Para definir você a porta volte a 0."
+   ],
+   [
+    [
+     "Automático",
+     "Manual",
+     "Adicionar vão",
+     "Eliminar vão"
+    ],
+    "“Automático” divide os vãos por igual. Para larguras próprias escolha “Manual”. Se a soma não bater certo aparece a diferença: corrija as larguras."
+   ],
+   [
+    [
+     "Mover montante para a esquerda",
+     "Mover montante para a direita",
+     "Travessa",
+     "Eliminar travessa"
+    ],
+    "As setas movem um montante sem mudar a soma dos dois vãos vizinhos. Junte “Travessa” e escreva a cota. Apague ou mova uma travessa que estorve."
+   ],
+   [
+    [
+     "Sentido de abertura (visto de fora)",
+     "Abrir porta"
+    ],
+    "Escolha o lado das dobradiças e a abertura, e abra a porta para testar. Acima de 4000 mm de largura, a divisão do aro em módulos de transporte exige montantes intermédios bem colocados. Confira a posição e os avisos."
+   ]
+  ]
+ },
+ {
+  "id": "window",
+  "group": "Portas, janelas e vedações",
+  "title": "Janela e divisória envidraçada",
+  "steps": [
+   [
+    [
+     "Janela / Divisória envidraçada",
+     "Altura do peitoril (piso à base do caixilho)",
+     "Número de vãos"
+    ],
+    "Escolha “Janela / Divisória envidraçada”. Exemplo: 1600 × 1400 mm, 2 vãos. “Altura do peitoril (piso à base do caixilho)” vai do chão à parte de baixo do aro, por exemplo 900 mm."
+   ],
+   [
+    [
+     "Abertura das folhas",
+     "Vãos (da esquerda para a direita, largura livre)",
+     "Fixo"
+    ],
+    "As folhas abrem para dentro ou para fora. Ponha cada vão em “Fixo” ou com dobradiças. Se não houver espaço entre os montantes da folha, surge um aviso de folha estreita. Alargue o vão."
+   ]
+  ]
+ },
+ {
+  "id": "fence",
+  "group": "Portas, janelas e vedações",
+  "title": "Vedação no chão ou sobre muro",
+  "steps": [
+   [
+    [
+     "Vedação",
+     "Comprimento da vedação (eixos dos postes de extremidade)",
+     "Altura (solo ao topo da travessa superior)"
+    ],
+    "Escolha “Vedação”. O comprimento vai entre os eixos dos postes das pontas, por exemplo 6000 mm. A altura vai do chão ao topo da travessa superior, por exemplo 1500 mm."
+   ],
+   [
+    [
+     "Vedação sobre muro",
+     "Altura do muro",
+     "Espessura do muro",
+     "Altura (topo do muro ao topo da travessa superior)"
+    ],
+    "Em “Vedação sobre muro” indique primeiro a altura e a espessura do muro, por exemplo 600 e 200 mm. A altura da vedação mede-se do topo do muro."
+   ],
+   [
+    [
+     "Montagem do pilar",
+     "Afastamento dos montantes (máx.)"
+    ],
+    "No chão o poste é embutido ou fixado com placa. Sobre muro não há essa escolha. Depois de mudar o afastamento leia de novo postes e vãos."
+   ],
+   [
+    [
+     "Perfil do poste da vedação",
+     "Saliência do poste acima da travessa superior",
+     "Barra chata da travessa da vedação (inferior e superior)",
+     "Borda inferior da travessa inferior da vedação (desde a base)"
+    ],
+    "Indique o perfil do poste, quanto passa acima da travessa, a barra chata das travessas e a cota da travessa inferior."
+   ],
+   [
+    [
+     "Perfil da barra",
+     "Afastamento entre eixos das barras (máx.)",
+     "Disposição das barras",
+     "Variante de disposição (caniço)",
+     "Saliência da barra acima da travessa superior (todas à mesma cota, máx. 50)",
+     "Saliência da barra abaixo da travessa inferior"
+    ],
+    "Indique o perfil e o afastamento máximo das barras entre eixos. No padrão de canas, “Variante de disposição (caniço)” muda a disposição. As barras têm comprimentos diferentes: tire-os da lista de corte."
+   ],
+   [
+    [
+     "Fixo",
+     "Dobradiças à esquerda",
+     "Dobradiças à direita",
+     "Abrir folhas",
+     "Fechar folhas"
+    ],
+    "Cada vão pode ser fixo ou de abrir. Experimente as folhas com “Abrir folhas” e “Fechar folhas”."
+   ]
+  ]
+ },
+ {
+  "id": "mezzanine",
+  "group": "Estruturas, movimento e chapa",
+  "title": "Mezanino e guarda-corpo de bordo",
+  "steps": [
+   [
+    [
+     "Mezanino",
+     "Largura",
+     "Profundidade",
+     "Altura acima do piso"
+    ],
+    "Escolha “Mezanino”. Exemplo: 3000 × 2000 mm, altura ao chão 2400 mm. Clique no piso e num pilar para ler as medidas."
+   ],
+   [
+    [
+     "Sistema portante",
+     "Lado traseiro (lado da parede)",
+     "Bordo traseiro",
+     "Ligação da escora à parede (abaixo da viga)"
+    ],
+    "Escolha pilares ou escoras à parede. Se nenhuma parede fechar o bordo de trás, indique-o. “Ligação da escora à parede (abaixo da viga)” só aparece com escoras."
+   ],
+   [
+    [
+     "Número de pilares (filas frontal e traseira)",
+     "Número de pilares frontais",
+     "Auto · 3–5 m",
+     "Adicionar pilar",
+     "Distância frontal"
+    ],
+    "Com “Auto · 3–5 m”, a distância entre eixos não ultrapassa 5 m. Pode ficar abaixo do objetivo de 3 m. “Adicionar pilar” acrescenta um pilar. Leia a distância em “Distância frontal”. Em projetos antigos, confira o número de pilares após mudar a regra de distribuição."
+   ],
+   [
+    [
+     "Ancorado à parede (sem pilares traseiros)",
+     "Auto · 3–5 m",
+     "Adicionar pilar",
+     "Pilares (fila traseira)"
+    ],
+    "Com 3000 mm de largura, “Auto · 3–5 m” dá 2 pilares à frente a 2600 mm. Com “Adicionar pilar” passam a 3, a 1300 mm. Com “Pilares (fila traseira)” junta-se a fila de trás: 4 pilares em automático. Não é um cálculo de cargas. Estas distâncias referem-se às secções predefinidas do exemplo."
+   ],
+   [
+    [
+     "Perfil da viga principal (quadrado)",
+     "Perfil da vigota",
+     "Afastamento das vigotas (máx.)",
+     "Pavimento",
+     "Espessura do pavimento"
+    ],
+    "Indique os perfis das vigas e vigotas, o afastamento das vigotas, o tipo e a espessura do piso."
+   ],
+   [
+    [
+     "Guarda-corpo da borda frontal",
+     "Guarda-corpos das bordas laterais",
+     "Altura do guarda-corpo",
+     "Controlo"
+    ],
+    "Ligue em separado os guarda-corpos da frente e dos lados e indique a altura. O separador “Controlo” diz que bordos não estão protegidos. Um pilar não protege um bordo. Se surgir um aviso sobre a patilha de um prumo redondo, escolha um prumo de face plana."
+   ]
+  ]
+ },
+ {
+  "id": "walk",
+  "group": "Estruturas, movimento e chapa",
+  "title": "Escolher partes da escada e teste de passagem",
+  "steps": [
+   [
+    [
+     "Partes",
+     "Lanço do rés-do-chão",
+     "Patamar do 1.º piso",
+     "Lanço do piso superior",
+     "Patamar do 2.º piso",
+     "Guarda-corpos"
+    ],
+    "A linha “Partes” por cima do modelo só mostra as partes que existem. Clique num nome para ver as medidas e outra vez para o largar."
+   ],
+   [
+    [
+     "Mostrar / ocultar (vista 3D, lista de corte, DXF)",
+     "Limpar seleção"
+    ],
+    "A caixa ao lado do nome esconde a parte em 3D, na lista de corte e no DXF. As medições e o dossier cobrem sempre a escada toda. Se faltarem linhas marque tudo."
+   ],
+   [
+    [
+     "Camadas de cotas:",
+     "Cotas principais",
+     "Lanços",
+     "Patamar / plataforma",
+     "Eixos dos pilares",
+     "Guarda-corpo",
+     "Ângulo de inclinação",
+     "Furos"
+    ],
+    "Visível com as cotas ligadas. Ligue a camada de que precisa: comprimento do lanço, cota do patamar, eixos dos pilares, guarda-corpo, inclinação ou furos."
+   ],
+   [
+    [
+     "🚶 Pessoa",
+     "▲ Subir",
+     "▼ Descer",
+     "▶ Andar",
+     "◀ Voltar",
+     "■ Parar",
+     "Posição"
+    ],
+    "“🚶 Pessoa” põe uma pessoa no modelo. Na escada ande com “▲ Subir” e “▼ Descer”, num guarda-corpo horizontal com “▶ Andar” e “◀ Voltar”. Arraste “Posição” até ao ponto que quiser."
+   ],
+   [
+    [
+     "Teste de passagem",
+     "Controlo"
+    ],
+    "Clique na linha do resultado para abrir os controlos: pé-direito, peças no caminho, superfície de apoio, corrimão contínuo. Se a superfície tiver falhas, mostre primeiro as partes escondidas. Não é um cálculo de resistência."
+   ]
+  ]
+ },
+ {
+  "id": "pergola",
+  "group": "Estruturas, movimento e chapa",
+  "title": "Pérgola encostada à parede",
+  "steps": [
+   [
+    [
+     "Pérgola / Alpendre",
+     "Tipo de pérgola",
+     "Cobertura"
+    ],
+    "Escolha “Pérgola / Alpendre”, o tipo e a cobertura. O tipo independente tem também pilares atrás. Com um sistema pronto desaparecem os campos da estrutura de aço."
+   ],
+   [
+    [
+     "Largura",
+     "Profundidade (parede à borda da cobertura)",
+     "Altura frontal (sob a viga)",
+     "Inclinação da cobertura",
+     "Balanço frontal (desde a face exterior do pilar)"
+    ],
+    "Exemplo: largura 4000, profundidade 3000, sob a viga 2500, inclinação 5°, balanço à frente 150 mm. A profundidade vai da parede à ponta do telhado. Confirme de lado."
+   ],
+   [
+    [
+     "Número de pilares frontais",
+     "Perfil do pilar",
+     "Perfil da viga",
+     "Perfil do caibro",
+     "Afastamento dos caibros (máx.)"
+    ],
+    "O número de pilares pode ficar automático. Os perfis estão nas definições avançadas. “Afastamento dos caibros (máx.)” só aparece nas coberturas que precisam."
+   ],
+   [
+    [
+     "Espessura do painel",
+     "Vidro (laminado de segurança)",
+     "Caleira + tubo de queda",
+     "Lado do tubo de queda"
+    ],
+    "Escolha a espessura do painel ou do vidro. Ligue a caleira e o lado do tubo de queda. No policarbonato leia os avisos de inclinação e comprimento da placa."
+   ]
+  ]
+ },
+ {
+  "id": "roof",
+  "group": "Estruturas, movimento e chapa",
+  "title": "Telhado móvel e fechos laterais",
+  "steps": [
+   [
+    [
+     "Número de módulos lado a lado",
+     "Altura livre (sob o caixilho)",
+     "Direção das lâminas",
+     "Sentido de abertura das lâminas",
+     "Folga à parede (revestimento compósito, 0 = nenhuma)"
+    ],
+    "Num sistema pronto indique a altura de passagem e o número de módulos. Surge um aviso se um módulo passar o limite do produto. “Direção das lâminas” muda o vão das lâminas."
+   ],
+   [
+    [
+     "Abrir as lâminas",
+     "Fechar as lâminas",
+     "Ângulo das lâminas",
+     "Recolhimento",
+     "Recolher a tela",
+     "Fechar a tela"
+    ],
+    "“Abrir as lâminas” e “Fechar as lâminas” mostram as posições extremas, “Ângulo das lâminas” um ângulo intermédio. Se o ângulo estiver bloqueado ponha “Recolhimento” a 0 %. Um telhado de tela mostra “Recolher a tela” e “Fechar a tela”."
+   ],
+   [
+    [
+     "Fecho frontal — módulo 1",
+     "Fecho frontal — módulo 2",
+     "Fecho posterior — módulo 1",
+     "Fecho posterior — módulo 2"
+    ],
+    "Estes campos aparecem a partir de 2 módulos. Cada módulo pode ter o seu fecho. Os campos de trás só existem na pérgola independente."
+   ],
+   [
+    [
+     "Fecho frontal",
+     "Fecho lateral esquerdo",
+     "Fecho lateral direito",
+     "Fecho traseiro",
+     "Pilar intermédio (para fechos laterais)",
+     "Prumo divisório lateral (50 × 50)"
+    ],
+    "Escolha o fecho de cada lado: estore, tela, mosquiteira ou vidro. “Pilar intermédio (para fechos laterais)” e “Prumo divisório lateral (50 × 50)” dividem um vão largo conforme o limite do produto."
+   ],
+   [
+    [
+     "Abrir os fechos",
+     "Fechar os fechos",
+     "Fecho frontal",
+     "Fecho esquerdo",
+     "Fecho direito",
+     "Fecho traseiro"
+    ],
+    "“Abrir os fechos” e “Fechar os fechos” movem todos os fechos. Com os cursores baixa em parte um só lado. Sem cursor, esse lado não tem produto móvel."
+   ],
+   [
+    [
+     "Abrir lâminas",
+     "Fechar lâminas",
+     "Abertura das lâminas",
+     "Largura máx. do módulo de lâminas (limite)",
+     "Classe de vento do estore (EN 13659)",
+     "Vidro guilhotina"
+    ],
+    "Mova as lâminas com “Abrir lâminas” e “Fechar lâminas”. O limite de largura e a classe de vento estão nas definições avançadas. No vidro guilhotina escolha também o vidro."
+   ],
+   [
+    [
+     "Iluminação LED (sob a pérgola)",
+     "Potência LED (VENUS TC)"
+    ],
+    "Marque “Iluminação LED (sob a pérgola)” e escolha a potência se for oferecida. O sistema e a quantidade estão na linha de informação. Se o sistema não tiver LED, a opção desliga-se. A fita perimetral divide-se nas vigas entre módulos."
+   ]
+  ]
+ },
+ {
+  "id": "custom",
+  "group": "Estruturas, movimento e chapa",
+  "title": "O meu próprio sistema de lâminas",
+  "steps": [
+   [
+    [
+     "Cobertura de lâminas — o meu sistema (fabricante)",
+     "Nome do sistema (o seu produto)",
+     "Secção do pilar (quadrada, mm)",
+     "Altura do caixilho",
+     "Largura da viga do caixilho"
+    ],
+    "Escolha “Cobertura de lâminas — o meu sistema (fabricante)” como cobertura. Indique o nome do produto e as medidas do pilar e do aro pela ficha do fabricante. Os valores ficam neste navegador: confirme-os no trabalho seguinte."
+   ],
+   [
+    [
+     "Largura da lâmina",
+     "Espessura da lâmina",
+     "Lâminas por módulo (0 = calcular pela largura)",
+     "Rotação máxima das lâminas"
+    ],
+    "Indique largura e espessura da lâmina, número por módulo e rotação máxima. Com 0, a aplicação divide o vão livre perpendicular às lâminas pela largura de uma lâmina e arredonda para cima."
+   ],
+   [
+    [
+     "Largura máxima do módulo",
+     "Profundidade máxima",
+     "Altura máxima de passagem",
+     "Posição do pilar intermédio",
+     "Pilar junto à parede"
+    ],
+    "Indique a largura do módulo, a profundidade e a passagem máximas do produto. Escolha o lugar do pilar intermédio e do pilar junto à parede."
+   ],
+   [
+    [
+     "Folga do vidro em relação ao vão (largura e altura)",
+     "Número de painéis de vidro deslizantes",
+     "Abertura do vidro deslizante"
+    ],
+    "No vidro de correr escolha folga, número de painéis e abertura. Confirme os painéis de frente."
+   ]
+  ]
+ },
+ {
+  "id": "sheet",
+  "group": "Estruturas, movimento e chapa",
+  "title": "Quinagem de chapa e planificação",
+  "steps": [
+   [
+    [
+     "Chapa quinada (quinadora)",
+     "Forma",
+     "T — tira + patilha quinada",
+     "L — uma quinagem",
+     "U — duas quinagens no mesmo sentido",
+     "Z — duas quinagens em sentidos opostos"
+    ],
+    "Escolha “Chapa quinada (quinadora)” e a forma: T tira com aba, L uma dobra, U duas dobras para o mesmo lado, Z duas dobras opostas."
+   ],
+   [
+    [
+     "Espessura da chapa",
+     "Raio interior de quinagem (vazio: referência da ferramenta)",
+     "Quantidade",
+     "Comprimento da tira (A)",
+     "Largura da tira (B)",
+     "Largura da patilha (C)",
+     "Comprimento da patilha (D)"
+    ],
+    "Exemplo T: espessura 1, quantidade 1, tira 150 × 20, aba 80 × 70 mm. Sem raio usa-se a referência da ferramenta. Compare-a com a sua ferramenta."
+   ],
+   [
+    [
+     "Comprimento da quinagem (W)",
+     "1.ª aba (A)",
+     "2.ª aba (B)",
+     "3.ª aba (C)",
+     "Ângulo de quinagem (rotação, 90 = esquadro)",
+     "Sentido da quinagem"
+    ],
+    "Exemplo U: comprimento da dobra 200, abas 40, 60 e 40 mm. 90° é em esquadria. Confirme o sentido na peça 3D. As abas são medidas exteriores."
+   ],
+   [
+    [
+     "Desenho livre (2D)",
+     "Desenho 2D",
+     "PL",
+     "Orto"
+    ],
+    "Escolha “Desenho livre (2D)” e passe a “Desenho 2D”. Com “PL” marque o contorno e feche-o no primeiro ponto. “Orto” mantém as linhas horizontais ou verticais. Pode indicar a direção e escrever o comprimento."
+   ],
+   [
+    [
+     "BEND",
+     "Ângulo",
+     "Para cima",
+     "Para baixo",
+     "Eliminar dobra"
+    ],
+    "Com “BEND” marque as duas pontas da dobra nos bordos. Clique na linha para mudar ângulo e sentido. “Eliminar dobra” retira a dobra escolhida. Se as faces se cruzarem, encurte uma aba ou abra o ângulo."
+   ],
+   [
+    [
+     "Texto do desenho (comandos)",
+     "Peça 3D",
+     "Ficha de dobragem (PDF)",
+     "DXF corte laser (só chapa)"
+    ],
+    "No texto, PL é o contorno e B uma dobra. “Ficha de dobragem (PDF)” dá medidas, planificação e tabela de dobras. “DXF corte laser (só chapa)” dá o contorno de corte da planificação."
+   ]
+  ]
+ },
+ {
+  "id": "cut",
+  "group": "Oficina, compras e cliente",
+  "title": "Ler a lista de corte",
+  "steps": [
+   [
+    [
+     "Lista de corte",
+     "Código",
+     "Peça",
+     "Perfil",
+     "Comprimento de corte (mm)",
+     "Qtd."
+    ],
+    "Cada linha dá código, peça, perfil, comprimento de corte e quantidade. Por baixo está o local. O código é o mesmo do desenho da peça no dossier de fabrico."
+   ],
+   [
+    [
+     "Comprimento total (mm)",
+     "Qtd. em toda a estrutura"
+    ],
+    "O comprimento total está no CSV e no PDF: 800 mm × 3 peças = 2400 mm. Se escondeu partes da escada, a quantidade aparece “visível / total”. As barras a comprar estão nas medições."
+   ],
+   [
+    [
+     "Corte das pontas (início / fim)",
+     "Furos"
+    ],
+    "Cortes em ângulo e furos estão por baixo da linha. “≠” assinala uma peça que parece igual mas tem outros furos ou outra forma. Não as misture. Em cortes mistos, confira em que face está a aresta curta."
+   ],
+   [
+    [
+     "Peças cortadas / fabricadas",
+     "Artigos comprados / encomenda",
+     "Fornecimento / operação"
+    ],
+    "Em cima estão as peças da oficina, em baixo as compras. No CSV e no PDF isso está na coluna “Fornecimento / operação”."
+   ],
+   [
+    [
+     "Notas da lista",
+     "Dossier de fabrico"
+    ],
+    "As notas explicam a medida: lado comprido nos cortes em ângulo, largura × comprimento × espessura na chapa. Soldaduras, parafusos e ancoragens estão em “Dossier de fabrico”. Leia o ângulo real da extremidade inclinada do corrimão no desenho da peça. Confira o corte lateral no pormenor A ou B."
+   ],
+   [
+    [
+     "Descarregar CSV",
+     "Descarregar PDF"
+    ],
+    "A versão gratuita só oferece PDF. No período de teste e na subscrição há dois botões acima da lista. “Descarregar CSV” dá a tabela, “Descarregar PDF” uma lista A3 horizontal. Um botão cinzento quer dizer que o cálculo continua. Descarregue de novo depois de mudar uma medida."
+   ]
+  ]
+ },
+ {
+  "id": "pdf",
+  "group": "Oficina, compras e cliente",
+  "title": "Onde descarrego o PDF?",
+  "steps": [
+   [
+    [
+     "Grátis",
+     "PDF",
+     "Lista de corte"
+    ],
+    "Na versão gratuita há dois botões por baixo das medidas: “PDF” para o dossier de fabrico e “Lista de corte” para a lista de corte. Os dois PDF têm marca de água."
+   ],
+   [
+    [
+     "Dossier de fabrico",
+     "Descarregar PDF"
+    ],
+    "Clique em “Dossier de fabrico” em cima. Quando aparecer o número de páginas na secção aberta, clique em “Descarregar PDF”."
+   ],
+   [
+    [
+     "Lista de corte",
+     "Descarregar PDF"
+    ],
+    "Abra o separador “Lista de corte” à direita. “Descarregar PDF” está por cima da lista."
+   ],
+   [
+    [
+     "Criar orçamento",
+     "Transferir PDF"
+    ],
+    "Clique em “Criar orçamento” em cima e indique cliente e preços. “Transferir PDF” está no fundo da janela."
+   ],
+   [
+    [
+     "Onde estão os botões no telemóvel?",
+     "Dossier de fabrico",
+     "Descarregar PDF"
+    ],
+    "No telemóvel toque em “Dossier de fabrico” por baixo do nome do produto. Na secção aberta toque em “Descarregar PDF”."
+   ],
+   [
+    [
+     "Chapa quinada (quinadora)",
+     "Ficha de dobragem (PDF)"
+    ],
+    "Escolha o produto “Chapa quinada (quinadora)”. “Ficha de dobragem (PDF)” em cima leva-o ao botão para descarregar."
+   ]
+  ]
+ },
+ {
+  "id": "pack",
+  "group": "Oficina, compras e cliente",
+  "title": "Dossier de fabrico e pacotes",
+  "steps": [
+   [
+    [
+     "Dossier de fabrico",
+     "Referência do projeto",
+     "Nome do projeto",
+     "Cliente",
+     "Obra",
+     "Revisão"
+    ],
+    "“Dossier de fabrico” em cima abre a secção. Indique por baixo a referência, o cliente, a obra e a revisão. Se uma medida mudar, mude também a revisão."
+   ],
+   [
+    [
+     "Pacote",
+     "Dossier completo",
+     "Corte",
+     "Furação"
+    ],
+    "“Dossier completo” tem tudo. “Corte” escolhe as páginas de corte, “Furação” as de furação. O dossier fica em rascunho se o diâmetro de um furo for desconhecido ou um corte de extremidade não estiver modelado."
+   ],
+   [
+    [
+     "Soldadura / subconjunto",
+     "Montagem em obra",
+     "Compras"
+    ],
+    "“Soldadura / subconjunto” dá os subconjuntos, “Montagem em obra” a montagem em obra, “Compras” a lista de compras. Pode escolher vários pacotes."
+   ],
+   [
+    [
+     "Grupos de peças",
+     "selecionar tudo",
+     "Descarregar PDF",
+     "Idioma"
+    ],
+    "Nos grupos de peças, ✓ entra no ficheiro e ○ não. “selecionar tudo” volta a ligá-los todos. O ficheiro sai no idioma da lista “Idioma”. O número no botão para descarregar é o das páginas."
+   ]
+  ]
+ },
+ {
+  "id": "modules",
+  "group": "Oficina, compras e cliente",
+  "title": "Transporte e plano de módulos",
+  "steps": [
+   [
+    [
+     "Plano de módulos",
+     "Módulos",
+     "Uniões em obra",
+     "Sequência de montagem",
+     "Verificações"
+    ],
+    "Nas saídas dos guarda-corpos de aço e alumínio. Leia medidas e peso dos módulos, ligações em obra, ordem de montagem e controlos. O peso do módulo considera o volume da peça do corrimão."
+   ],
+   [
+    [
+     "Limites de transporte e obra",
+     "Comprimento máx. do módulo (desenvolvido, com retornos)",
+     "Largura máx. do módulo",
+     "Altura máx. do módulo",
+     "Peso máx. do módulo"
+    ],
+    "Indique comprimento, largura, altura e peso máximos de um módulo. O comprimento inicial é 3000 mm e inclui os retornos dos cantos."
+   ],
+   [
+    [
+     "Área de carga do veículo",
+     "Comprimento",
+     "Largura",
+     "Altura",
+     "Largura da abertura de carga",
+     "Altura da abertura de carga"
+    ],
+    "Indique em separado as medidas interiores do veículo e a abertura de carga. Se ficar vazio, o veículo não é verificado."
+   ],
+   [
+    [
+     "Meio de movimentação",
+     "Transportado à mão",
+     "Número de pessoas",
+     "Carga por pessoa",
+     "Grua / empilhador",
+     "Capacidade"
+    ],
+    "Para levar à mão indique pessoas e carga por pessoa; com grua ou empilhador, a capacidade."
+   ],
+   [
+    [
+     "Percurso em obra (pela ordem de passagem)",
+     "Adicionar",
+     "Remover",
+     "Porta",
+     "Curva de corredor",
+     "Patamar de escada",
+     "Elevador"
+    ],
+    "Junte as passagens da obra por ordem e com medidas. Um percurso vazio ou uma medida em falta não é verificado."
+   ],
+   [
+    [
+     "Documentos do módulo (CSV)",
+     "DXF"
+    ],
+    "“Documentos do módulo (CSV)” dá todas as listas de módulos num ficheiro. “DXF” ao lado de um módulo descarrega o desenho dele."
+   ],
+   [
+    [
+     "não verificável",
+     "Limite de peso",
+     "Acesso à obra",
+     "Modelo = lista de corte = documentos"
+    ],
+    "“não verificável” não quer dizer aprovado. Para “Limite de peso” complete as espessuras, para “Acesso à obra” o percurso. “Modelo = lista de corte = documentos” verifica se desenhos e listas vêm do mesmo modelo."
+   ]
+  ]
+ },
+ {
+  "id": "export",
+  "group": "Oficina, compras e cliente",
+  "title": "Ficheiros DXF, STL e laser",
+  "steps": [
+   [
+    [
+     "Descarregar DXF (alçado frontal 2D)",
+     "Descarregar DXF (planta 2D)",
+     "Descarregar STL (modelo 3D, mm)"
+    ],
+    "Os DXF estão em mm. A planta de cima só existe na escada, pérgola, montra e janela. “Descarregar STL (modelo 3D, mm)” dá o modelo em 3D. Confirme uma medida conhecida no programa que o abrir."
+   ],
+   [
+    [
+     "Adicionar padrão a partir de um DXF próprio",
+     "Ficheiro DXF",
+     "Código (ex. CIMS-3040)",
+     "Nome (opcional)",
+     "Adicionar",
+     "Remover"
+    ],
+    "Abra “Adicionar padrão a partir de um DXF próprio” por baixo do campo do padrão. Escolha um DXF que possa usar, escreva um código como CIMS-3040 e clique em “Adicionar”. O padrão fica neste navegador. As linhas abertas não são aceites. Um valor numérico inválido leva à rejeição de todo o padrão."
+   ],
+   [
+    [
+     "DXF corte laser (só chapa)",
+     "… posições, um ficheiro cada",
+     "Descarregar DXF (chapas de fecho)"
+    ],
+    "O ficheiro laser só tem as linhas de corte da chapa. Cada posição é um ficheiro com código e quantidade no nome. A avaliação permite um DXF por dia: só desce a primeira posição."
+   ]
+  ]
+ },
+ {
+  "id": "takeoff",
+  "group": "Oficina, compras e cliente",
+  "title": "Medições e plano de corte das barras",
+  "image": "metre",
+  "steps": [
+   [
+    [
+     "Medições / Orçamento",
+     "peso líquido",
+     "superfície exterior pintura / galvanização",
+     "barras"
+    ],
+    "No separador “Medições / Orçamento” leia o peso líquido, a superfície a tratar e as barras a comprar. O raio dos cantos dos tubos não conta: o peso fica cerca de 3 % acima do catálogo. Se os cortes da barra da escada não forem paralelos, o plano de corte usa a face mais comprida."
+   ],
+   [
+    [
+     "Definições (origem do preço, comprimento da barra, corte da serra)",
+     "Comprimento da barra",
+     "Corte da serra"
+    ],
+    "Em “Definições (origem do preço, comprimento da barra, corte da serra)” indique o seu comprimento de barra e o corte da serra. Com uma perda de serra positiva, uma barra de 6000 mm não chega para 3000 + 3000 mm."
+   ],
+   [
+    [
+     "Plano de corte de barras",
+     "Aproveitamento",
+     "sobra",
+     "Descarregar CSV"
+    ],
+    "Clique num perfil da tabela para ver as peças de cada barra. “sobra” é o resto. As peças maiores que a barra estão à parte. “Descarregar CSV” dá a tabela das medições. As pontas inclinadas podem exigir mais material do que o comprimento de corte indicado. Pontas paralelas no mesmo sentido podem partilhar um corte."
+   ]
+  ]
+ },
+ {
+  "id": "prices",
+  "group": "Oficina, compras e cliente",
+  "title": "Preços do fornecedor",
+  "steps": [
+   [
+    [
+     "Tabela de preços do fornecedor",
+     "Definições (origem do preço, comprimento da barra, corte da serra)",
+     "Carregar de ficheiro",
+     "Colar",
+     "Aplicar lista"
+    ],
+    "Em “Definições (origem do preço, comprimento da barra, corte da serra)” carregue um ficheiro ou cole do Excel e clique em “Aplicar lista”. Colunas: perfil, preço, unidade (barra, m ou kg), comprimento (mm). É indicado quantas linhas não se leram."
+   ],
+   [
+    [
+     "Ligação de preços (CSV / JSON, p. ex. Google Sheets publicado)",
+     "Atualizar preços",
+     "€/barra"
+    ],
+    "Com uma ligação CSV ou JSON, “Atualizar preços” vai lá buscar os preços, senão pede um ficheiro. Se a ligação falhar ficam os preços antigos. Veja a idade da lista."
+   ],
+   [
+    [
+     "Preço geral do material (fora da tabela)",
+     "Pintura / galvanização",
+     "Tempo de mão de obra",
+     "Preço por hora",
+     "Total (sem IVA)"
+    ],
+    "Indique o preço por kg do material fora da lista, por m² da superfície, e horas e tarifa da mão de obra. Campos vazios não contam. Vidro, produtos acabados e fixações não estão incluídos."
+   ]
+  ]
+ },
+ {
+  "id": "quote",
+  "group": "Oficina, compras e cliente",
+  "title": "Orçamento para o cliente com medidas",
+  "steps": [
+   [
+    [
+     "Criar orçamento",
+     "Cliente",
+     "Obra",
+     "Nome do projeto",
+     "Referência do projeto",
+     "Orçamento n.º",
+     "Validade em dias"
+    ],
+    "Clique em “Criar orçamento” em cima. Indique cliente, obra, projeto, referência, número e validade. A quinagem e os dez tipos novos de escada não têm orçamento."
+   ],
+   [
+    [
+     "Preencher a partir do cálculo",
+     "Adicionar item",
+     "Remover item"
+    ],
+    "“Preencher a partir do cálculo” cria as linhas pelas medições e substitui o que escreveu: clique aí primeiro. Depois junte o que falta com “Adicionar item”. O ✕ no fim apaga a linha."
+   ],
+   [
+    [
+     "Descrição",
+     "Quantidade",
+     "Preço unitário (€)",
+     "Valor sem IVA (€)",
+     "Total (sem IVA)"
+    ],
+    "Indique quantidade 2 e preço 125. Se “Valor sem IVA (€)” ficar vazio são calculados 250 €. Um valor escrito à mão substitui o cálculo."
+   ],
+   [
+    [
+     "IVA",
+     "Sem IVA",
+     "Notas"
+    ],
+    "Escolha a taxa de IVA. “Sem IVA” mostra só o total sem IVA. Junte prazo e pagamento nas notas."
+   ],
+   [
+    [
+     "Detalhes do pedido",
+     "Cor da estrutura",
+     "Cor do painel",
+     "Vidro",
+     "LED",
+     "Revestimento",
+     "Motor / comando",
+     "Comandos",
+     "Embalagem",
+     "Fecho do vidro deslizante",
+     "Fecho central"
+    ],
+    "Só aparecem os campos próprios do produto. Indique cores, vidro, luz, motor, embalagem e fechaduras. Saem na folha de desenho."
+   ],
+   [
+    [
+     "Imagens dos perfis (máx. 3)",
+     "Perfil do prumo"
+    ],
+    "Carregue até três imagens de perfis e dê-lhes nome. Saem na folha de desenho."
+   ],
+   [
+    [
+     "A sua empresa",
+     "Empresa",
+     "Morada",
+     "Telefone",
+     "E-mail",
+     "NIF",
+     "Web",
+     "Redes sociais",
+     "Logo"
+    ],
+    "O nome, os contactos e o logótipo da sua empresa exigem subscrição. Na versão gratuita e na avaliação o orçamento leva os dados da Ozerlabs."
+   ],
+   [
+    [
+     "Unidade de desenho",
+     "Transferir PDF"
+    ],
+    "Escolha mm ou cm para o desenho e clique em “Transferir PDF”. Se faltar um preço leia o aviso ao lado do botão. O orçamento é A3 horizontal, no idioma da aplicação."
+   ]
+  ]
+ },
+ {
+  "id": "print",
+  "group": "Oficina, compras e cliente",
+  "title": "Impressão e último controlo",
+  "steps": [
+   [
+    [
+     "Descarregar PDF",
+     "Transferir PDF"
+    ],
+    "A lista de corte e o orçamento são A3 horizontal (420 × 297 mm). Escolha A3 na impressora."
+   ],
+   [
+    [
+     "Papel",
+     "A4 (todas as folhas A4)",
+     "A3 (conjuntos grandes em A3)"
+    ],
+    "No dossier de fabrico escolhe você o papel. “A4 (todas as folhas A4)” põe todas as páginas em A4, “A3 (conjuntos grandes em A3)” os conjuntos grandes em A3."
+   ],
+   [
+    [
+     "Dossier de fabrico",
+     "Descarregar PDF"
+    ],
+    "Imprima a 100 %. Não meça o desenho com a régua: vale a cota escrita. Compare as quantidades com a lista no ecrã."
+   ]
+  ]
+ },
+ {
+  "id": "draw",
+  "group": "Desenho CAD livre",
+  "title": "Primeiro desenho 2D",
+  "image": "draw",
+  "steps": [
+   [
+    [
+     "Desenho CAD",
+     "Novo",
+     "Produtos"
+    ],
+    "“Desenho CAD” abre o ecrã de desenho. “Novo” começa um desenho vazio, “Produtos” volta aos produtos. O desenho fica guardado sozinho neste navegador. Este ecrã exige subscrição ou a avaliação."
+   ],
+   [
+    [
+     "Guardar",
+     "Abrir",
+     "DXF"
+    ],
+    "“Guardar” (Ctrl+S) grava um ficheiro .cimsdraw.json com cotas editáveis. “Abrir” (Ctrl+O) abre esse ficheiro, um DXF ou um STEP. “DXF” transforma as cotas em linhas e texto no ficheiro exportado."
+   ],
+   [
+    [
+     "Retângulo",
+     "Confirmar (Enter)",
+     "Cancelar (Esc)"
+    ],
+    "Escreva REC e carregue em Enter. Escreva 0,0 e Enter, depois @200,100 e Enter. Sai um retângulo de 200 × 100 mm. O botão direito vale Enter, Esc cancela."
+   ],
+   [
+    [
+     "Deslocar (mão)",
+     "Mostrar tudo",
+     "Ecrã inteiro",
+     "Sair do ecrã inteiro"
+    ],
+    "Mova com “Deslocar (mão)” ou o botão do meio, aproxime com a roda. Um duplo clique do meio ou “Mostrar tudo” mostra o desenho todo."
+   ],
+   [
+    [
+     "Janela",
+     "Tudo"
+    ],
+    "Escreva Z e carregue em Enter. Para “Janela” marque dois cantos, “Tudo” volta ao desenho inteiro."
+   ]
+  ]
+ },
+ {
+  "id": "resize",
+  "group": "Desenho CAD livre",
+  "title": "Mudar uma medida num DXF ou STEP",
+  "steps": [
+   [
+    [
+     "SolidWorks",
+     "DXF",
+     "STEP"
+    ],
+    "No SolidWorks guarde o desenho técnico como DXF ASCII 1:1 e a peça ou a montagem como STEP. Os ficheiros SLDPRT, SLDASM e SLDDRW não abrem diretamente."
+   ],
+   [
+    [
+     "Abrir",
+     "Unidade do ficheiro",
+     "Frente",
+     "Topo",
+     "Direita",
+     "Abrir desenho"
+    ],
+    "Escolha o ficheiro com “Abrir”. No DXF confirme a unidade e uma medida conhecida. No STEP escolha vista de frente, de cima ou da direita: só as arestas visíveis passam a desenho 2D. “Abrir desenho” substitui o desenho atual, Ctrl+Z recupera-o. Os elementos DXF com números ilegíveis são ignorados. Confira a quantidade no aviso."
+   ],
+   [
+    [
+     "Redimensionar",
+     "Cota de referência"
+    ],
+    "Com várias vistas selecione primeiro a que vai mudar. Sem seleção muda o desenho todo. Clique em “Redimensionar”. Tome como referência a medida total ou uma cota horizontal ou vertical."
+   ],
+   [
+    [
+     "Número de vãos",
+     "Posição do limite",
+     "Nova medida (mm)",
+     "Aplicar"
+    ],
+    "Ponha a linha laranja num espaço vazio. Cada zona delimitada pelas linhas de corte deve conter elementos do desenho. Ao passar de 2440 mm para 2640 mm, cada um dos 5 espaços aumenta 40 mm. A linha não deve cortar um círculo. Confirme depois os textos fixos."
+   ],
+   [
+    [
+     "Guardar",
+     "DXF"
+    ],
+    "Se for mudar cotas mais tarde, guarde com “Guardar” em .cimsdraw.json. Num ficheiro “DXF” as cotas são linhas e texto. O modelo 3D de origem não muda."
+   ]
+  ]
+ },
+ {
+  "id": "entities",
+  "group": "Desenho CAD livre",
+  "title": "Desenhar, escrever e cotar",
+  "steps": [
+   [
+    [
+     "Linha",
+     "Polilinha"
+    ],
+    "L desenha linhas soltas, PL linhas unidas. @100,0 vai 100 mm para a direita, @100<30 vai 100 mm a 30°. Também pode indicar a direção e escrever só o comprimento. Enter termina."
+   ],
+   [
+    [
+     "Fechar",
+     "Anular",
+     "Círculo",
+     "Diâmetro"
+    ],
+    "Numa linha unida “Fechar” volta ao primeiro ponto, “Anular” retira o último passo. Para um círculo escreva C, o centro e o raio. Para o diâmetro clique em “Diâmetro”: 20 mm de diâmetro são 10 mm de raio."
+   ],
+   [
+    [
+     "Arco",
+     "Centro",
+     "Texto"
+    ],
+    "Com A marque início, ponto intermédio e fim do arco. Três pontos alinhados não dão arco. “Centro” começa pelo centro. Com T dê posição, altura, ângulo e texto."
+   ],
+   [
+    [
+     "Cota linear",
+     "Cota alinhada"
+    ],
+    "DLI escreve a distância horizontal ou vertical, DAL o comprimento real de um lado inclinado. No retângulo de exemplo deve ler 200 e 100."
+   ],
+   [
+    [
+     "Cota de raio",
+     "Cota de diâmetro",
+     "Escala de cotagem",
+     "Altura do texto"
+    ],
+    "DRA escreve o raio, DDI o diâmetro. Se o texto for pequeno aumente “Escala de cotagem” ou “Altura do texto”. Confirme uma cota que perdeu a ligação ao objeto."
+   ]
+  ]
+ },
+ {
+  "id": "modify",
+  "group": "Desenho CAD livre",
+  "title": "Editar objetos",
+  "steps": [
+   [
+    [
+     "Mover",
+     "Copiar"
+    ],
+    "M move, CO copia. Selecione os objetos, Enter, e marque ponto base e destino. Ao copiar pode marcar mais destinos, Enter termina."
+   ],
+   [
+    [
+     "Rodar",
+     "Escalar"
+    ],
+    "RO roda a seleção à volta de um ponto base. SC escala: 2 duplica, 0.5 reduz a metade."
+   ],
+   [
+    [
+     "Espelhar",
+     "Sim",
+     "Não"
+    ],
+    "Para MI dê o eixo com dois pontos. À pergunta sobre o original, “Sim” apaga a primeira forma, “Não” mantém as duas."
+   ],
+   [
+    [
+     "Deslocamento paralelo",
+     "Aparar"
+    ],
+    "Para O escreva a distância e marque objeto e lado. Com TR clique no pedaço a tirar. Uma forma fechada precisa de pelo menos duas interseções."
+   ],
+   [
+    [
+     "Apagar",
+     "Apagar seleção (Del)",
+     "Anular",
+     "Refazer"
+    ],
+    "E ou Del apaga a seleção. Ctrl+Z anula, Ctrl+Y repete. Se um objeto não se deixa escolher, a sua camada está bloqueada."
+   ],
+   [
+    [
+     "Polígono",
+     "Área"
+    ],
+    "Escreva POL, depois 6, 0,0 e 100: um hexágono com vértices a 100 mm do centro. Com AA clique numa forma fechada e leia área e perímetro."
+   ],
+   [
+    [
+     "Matriz",
+     "Matriz polar",
+     "Decompor"
+    ],
+    "Escreva AR, depois ALL para escolher tudo, e Enter outra vez. Ponha 3 colunas, 2 linhas, 220 e 240 mm: 6 objetos com o original. AP distribui à volta de um centro, o total inclui o original. X decompõe uma polilinha."
+   ],
+   [
+    [
+     "Prolongar",
+     "Arredondar",
+     "Chanfrar"
+    ],
+    "EX prolonga a ponta clicada até ao limite. F pede o raio do canto, CHA a distância igual nos dois lados. Clique em cada linha do lado que fica."
+   ],
+   [
+    [
+     "Unir",
+     "Distância"
+    ],
+    "Com J converta uma cadeia contínua da mesma camada numa polilinha. Ramificações e segmentos repetidos impedem a união. DI dá a distância, as diferenças X e Y e o ângulo entre dois pontos."
+   ]
+  ]
+ },
+ {
+  "id": "snap",
+  "group": "Desenho CAD livre",
+  "title": "Captura e alinhamento",
+  "steps": [
+   [
+    [
+     "GRELHA",
+     "PASSO",
+     "Passo da grelha",
+     "ORTHO"
+    ],
+    "F7 mostra ou oculta a grelha. Verifique primeiro o estado do botão. F9 prende o cursor ao passo. F8 desenha só na horizontal e na vertical. Se não conseguir desenhar inclinado desligue F8."
+   ],
+   [
+    [
+     "CAPTURA",
+     "Tipos de captura",
+     "Extremidade",
+     "Ponto médio",
+     "Centro",
+     "Interseção"
+    ],
+    "F3 liga ou desliga a captura de objetos. Verifique primeiro o estado do botão. A seta ao lado escolhe os pontos a capturar. Espere pela marca antes de clicar."
+   ],
+   [
+    [
+     "Perpendicular",
+     "Quadrante",
+     "Tangente",
+     "Mais próximo"
+    ],
+    "“Perpendicular” acha o pé da perpendicular, “Quadrante” os quatro pontos principais do círculo, “Tangente” o ponto de tangência, “Mais próximo” o ponto mais perto do cursor."
+   ],
+   [
+    [
+     "POLAR",
+     "Ângulo polar",
+     "RASTREIO"
+    ],
+    "F10 prende o cursor a múltiplos de 15, 30, 45 ou 90°. Com F11 espere um momento num ponto capturado e alinhe na horizontal ou na vertical."
+   ]
+  ]
+ },
+ {
+  "id": "holes",
+  "group": "Desenho CAD livre",
+  "title": "Distribuir furos e tabela de coordenadas",
+  "steps": [
+   [
+    [
+     "Disposição dos furos",
+     "Diâmetro do furo",
+     "Ø personalizado",
+     "Único"
+    ],
+    "Escreva HOLE. Escolha um parafuso ou o seu diâmetro com “Ø personalizado”. Para medir de um canto escreva R, marque o canto e escreva @20,20."
+   ],
+   [
+    [
+     "Grelha",
+     "Filas",
+     "Colunas",
+     "Espaçamento X",
+     "Espaçamento Y"
+    ],
+    "Ponha 2 linhas, 3 colunas, 60 e 40 mm, primeiro centro em @20,20: seis furos. Cresce para a direita e para cima, um valor negativo inverte o sentido."
+   ],
+   [
+    [
+     "Flange (PCD)",
+     "PCD (Ø)",
+     "Quantidade",
+     "Ângulo inicial"
+    ],
+    "“PCD (Ø)” é o diâmetro do círculo dos furos, não o do furo. Ponha quantidade e primeiro ângulo e marque o centro."
+   ],
+   [
+    [
+     "Ao longo de uma linha",
+     "Quantidade",
+     "Distância ao bordo",
+     "Terminar (Esc)"
+    ],
+    "Ponha quantidade e distância ao bordo e escolha a linha. Os furos começam à mesma distância das duas pontas. Numa linha curta não são colocados."
+   ],
+   [
+    [
+     "Escolher R",
+     "Números dos furos e marca R no desenho",
+     "Cotas por coordenadas",
+     "Tabela de furos (CSV)"
+    ],
+    "“Escolher R” define o canto de onde se mede. “Números dos furos e marca R no desenho” mostra os números, “Cotas por coordenadas” escreve as cotas X e Y, “Tabela de furos (CSV)” descarrega a tabela."
+   ]
+  ]
+ },
+ {
+  "id": "layers",
+  "group": "Desenho CAD livre",
+  "title": "Camadas, perfis e 3D",
+  "steps": [
+   [
+    [
+     "Camadas",
+     "Nova camada",
+     "Adicionar",
+     "Camada atual para novos objetos",
+     "Cor (clique para alterar)"
+    ],
+    "Escreva o nome da camada e clique em “Adicionar”. Um clique no nome torna-a atual, um duplo clique muda o nome. As linhas novas vão para a camada atual, as cotas para a das cotas. Ao tornar uma camada atual, ela fica visível e desbloqueada."
+   ],
+   [
+    [
+     "Visível",
+     "Bloqueada (sem seleção nem edição)",
+     "Eliminar camada vazia",
+     "Camada"
+    ],
+    "O olho esconde a camada, o cadeado impede alterações. Antes de a ocultar ou bloquear, torne outra camada atual. Só pode apagar uma camada vazia que não seja a atual nem tenha o nome 0. Com a lista “Camada” passa um objeto escolhido para outra camada."
+   ],
+   [
+    [
+     "Plano de trabalho",
+     "Topo (planta)",
+     "Frente (alçado)",
+     "Lateral",
+     "Cota de nível",
+     "Espessura"
+    ],
+    "Escolha o plano e a cota da camada. Sem perfil uma forma fechada é uma chapa com a espessura “Espessura”, uma forma lá dentro é um furo."
+   ],
+   [
+    [
+     "Perfil",
+     "Tubo retangular",
+     "Barra chata",
+     "Tubo redondo",
+     "Quadrado maciço",
+     "Redondo maciço",
+     "Rodar secção 90°"
+    ],
+    "Numa camada com perfil cada linha é o eixo de uma barra. Escolha a secção e rode-a com “Rodar secção 90°”. Arcos e círculos contam como barras curvadas. As barras que não se podem cortar ficam fora da lista. Confira a camada indicada."
+   ],
+   [
+    [
+     "3D",
+     "Isométrica",
+     "Topo",
+     "Frente",
+     "Lateral"
+    ],
+    "“3D” mostra o desenho em peças sólidas, arraste para rodar. Se nada aparecer feche a forma ou dê um perfil à camada."
+   ],
+   [
+    [
+     "Lista de corte (CSV)",
+     "Comprimento",
+     "Comprimento ao eixo",
+     "Ângulos das extremidades",
+     "Raio de curvatura R"
+    ],
+    "Numa barra reta, “Comprimento” indica o comprimento da aresta maior e “Comprimento ao eixo” o do eixo. Em arcos e círculos, ambos dão o comprimento do arco no eixo. Os ângulos são em relação ao eixo: 90° é direito, 45° é meia-esquadria. Não se soma soldadura nem corte da serra."
+   ],
+   [
+    [
+     "Laser",
+     "Cortar",
+     "Marcar",
+     "Nenhuma",
+     "DXF laser"
+    ],
+    "Dê uma função a cada camada: “Cortar” é cortada, “Marcar” só marcada, “Nenhuma” fica de fora. Textos e cotas nunca entram no ficheiro laser. Com linhas abertas una as pontas."
+   ]
+  ]
+ },
+ {
+  "id": "licence",
+  "group": "Licença e ajuda",
+  "title": "Avaliação, subscrição e código de licença",
+  "steps": [
+   [
+    [
+     "Grátis",
+     "Avaliação",
+     "Licenciado"
+    ],
+    "O botão em cima mostra o seu estado. A versão gratuita e a avaliação dão por dia e por conta Google 1 DXF, 1 PDF, 1 lista de corte e 1 orçamento. A lista de corte gratuita só sai em PDF. No período de teste, CSV e PDF partilham a quota de listas de corte. Renova à meia-noite, hora de Paris. A subscrição não tem limite."
+   ],
+   [
+    [
+     "Teste grátis de 14 dias sem cartão"
+    ],
+    "A avaliação dura 14 dias, sem cartão, uma vez por conta. Abre todos os produtos, guardar e o desenho CAD e retira a marca de água. O limite diário mantém-se."
+   ],
+   [
+    [
+     "Assinatura mensal",
+     "Assinatura anual",
+     "Termos e privacidade"
+    ],
+    "Leia o preço e o período. Paga numa página da Stripe e a subscrição começa sozinha ao voltar. Pode cancelar quando quiser."
+   ],
+   [
+    [
+     "Código de licença",
+     "Aplicar código",
+     "Copiar código de licença"
+    ],
+    "Noutro computador cole o código em “Código de licença” e clique em “Aplicar código”. Com subscrição copie o seu código com “Copiar código de licença” e guarde-o."
+   ],
+   [
+    [
+     "Gerir assinatura"
+    ],
+    "Cartão, faturas e cancelamento tratam-se na Stripe com este botão. Os seus projetos não são apagados quando a subscrição acaba."
+   ],
+   [
+    [
+     "Tentar novamente",
+     "Licenciado"
+    ],
+    "Se o pagamento não foi confirmado não pague outra vez: clique em “Tentar novamente”. Sem internet só abre uma licença paga já verificada neste navegador."
+   ]
+  ]
+ },
+ {
+  "id": "help",
+  "group": "Licença e ajuda",
+  "title": "Comunicar um problema e limites dos controlos",
+  "steps": [
+   [
+    [
+     "Mais opções",
+     "Sobre",
+     "Versão",
+     "Verificado para este produto",
+     "Não verificado"
+    ],
+    "Clique em “Mais opções” e depois em “Sobre”. Lá está o que é verificado no produto. Resistência, soldaduras e ancoragens não são calculadas em nenhum produto."
+   ],
+   [
+    [
+     "Condições de utilização e venda",
+     "Política de privacidade",
+     "Comunicar um erro / sugestão"
+    ],
+    "“Comunicar um erro / sugestão” abre um e-mail com a versão e o código do documento no assunto. Junte as medidas, os passos e o texto do aviso. Endereço: contact@ozerlabs.com."
+   ]
+  ]
+ },
+ {
+  "id": "display",
+  "group": "Problemas de imagem",
+  "title": "Vista 3D lenta ou chão preto",
+  "steps": [
+   [
+    [
+     "Guardar, abrir e anular"
+    ],
+    "Guarde primeiro. Na versão gratuita as medidas voltam ao início ao recarregar a página."
+   ],
+   [
+    [
+     "Rodar o modelo e medir entre dois pontos",
+     "Cotas",
+     "Soldaduras"
+    ],
+    "Feche outros programas pesados. Desligue “Cotas” e “Soldaduras” e rode outra vez o modelo."
+   ],
+   [
+    [
+     "Comunicar um problema e limites dos controlos"
+    ],
+    "Se o problema continuar, recarregue a página e abra o projeto. Se não resolver, comunique e tape os dados do cliente na imagem."
+   ]
+  ]
+ }
+]

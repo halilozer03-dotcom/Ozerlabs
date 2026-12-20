@@ -1,0 +1,275 @@
+i: Guide d’utilisation d’Ozerlabs CAD | Chercher dans le guide | Montant, escalier, DXF… | Sommaire | Aucun résultat. Essayez un mot plus court. | Copier le lien | Copié | Agrandir l’écran | Fermer | Effacer la recherche | Résultats | Ouvrir CAD | Langue | Étapes terminées | Retirer les coches | Chapitre précédent | Chapitre suivant | Cherchez un produit ou un bouton et cochez les étapes faites. Les noms entre guillemets sont ceux des boutons à l’écran. | Les cotes d’exemple servent à s’exercer. Avant de fabriquer, vérifiez les cotes sur chantier, les données du fabricant et la révision du document.
+g: Démarrage et écran | Questions fréquentes | Garde-corps et verre | Portes, fenêtres et clôtures | Structures, mouvement et tôle | Atelier, achats et client | Dessin CAO libre | Licence et aide | Problèmes d’affichage
+#start Créer un premier projet pas à pas
+L’application s’ouvre avec un compte Google. La session reste ouverte après la fermeture du navigateur. Le menu {2} permet de changer de compte ou de se déconnecter. Si un travail n’est pas enregistré, l’application demande d’abord.
+La version gratuite ne contient que le garde-corps de balcon, dont vous modifiez la largeur et la hauteur. Pour les autres produits, l’enregistrement et le dessin CAO, cliquez sur {3} ou abonnez-vous.
+Cliquez sur le nom du produit en haut. Dans {2}, choisissez {3}. Un clic à l’extérieur ou Échap ferme le menu.
+{1} mène à la première case de cote. Pour un plan droit, tapez 2400 puis Entrée. Toutes les cotes sont en mm : 2,4 mètres s’écrivent 2400. En version gratuite, une saisie incorrecte rétablit la valeur précédente. Vérifiez la cote après Entrée.
+Le bouton d’état en haut ouvre l’onglet {1}. Lisez les alertes et corrigez-les. Les boutons de téléchargement sont dans l’onglet {2}.
+L’onglet {1} donne les longueurs et les quantités. L’onglet {2} donne les barres à acheter et le coût. Pour le document client, cliquez sur {3}.
+La liste des langues en haut change l’écran et les documents : PDF, CSV et DXF sortent dans la langue choisie à ce moment. Il n’y a pas de réglage séparé pour les documents.
+#mobile Où sont les boutons sur téléphone ?
+Touchez le nom du produit sous le modèle et choisissez dans la liste. {2} est tout en haut, le pliage de tôle tout en bas. {3} agrandit le modèle.
+Sous le nom du produit se trouvent l’état, {2} et {1}. L’enregistrement, l’ouverture et l’annulation sont dans {3}.
+Sur ordinateur, ce sont les onglets du panneau de droite. Les flèches gauche et droite passent d’un onglet à l’autre. Sur téléphone, les mêmes sections se suivent sous les cotes : faites défiler vers le bas.
+#project Enregistrer, ouvrir et annuler
+Cliquez sur {1}. {2} (Ctrl+S) écrit le travail dans un fichier .cims.json, {3} (Ctrl+O) le rouvre. Enregistrer et ouvrir demandent un abonnement ou l’essai. Si une valeur a été remplacée à l’ouverture, l’application le signale. Vérifiez ces champs.
+La liste {1} reste dans ce navigateur. {2} ajoute une ligne, {3} écrase le travail ouvert. Pour continuer sur un autre appareil, enregistrez dans un fichier.
+{1} supprime la ligne après confirmation. {2} efface toutes les cotes de ce produit. Enregistrez d’abord dans un fichier.
+{1} annule la dernière modification, {2} la rétablit. Une flèche grisée indique qu’il n’y a plus d’étape dans ce sens.
+#settings Modifier les cotes, le modèle et la couleur
+Les champs peu utilisés sont dans {1}. {3} ouvre tous les modèles, {4} referme la liste. Certains champs n’apparaissent qu’après le choix correspondant.
+Cliquez sur une image pour l’agrandir, {1} applique le modèle. Un modèle change plusieurs cotes : relisez-les ensuite.
+Cliquez sur {1}. Dans la ligne {2}, tapez « largeur 2200 » puis cliquez sur {3}. La réponse à côté indique la valeur appliquée. Le pliage et le dessin CAO ont leurs propres commandes.
+Choisissez d’abord la famille et la dimension extérieure, puis {6}. Exemple : tube 40×20, épaisseur 2 mm. Contrôlez sur le modèle le sens d’un profil rectangulaire.
+Choisissez une couleur prête ou ouvrez {2}. {3} retire le filtre. Tapez RAL 7016 ou #383E42 dans la case du code et cliquez sur {4}. La couleur à l’écran n’est pas identique au nuancier.
+Les marches d’escalier et le panneau sandwich de la pergola ont leur propre couleur. Ces champs n’existent que pour ces produits.
+#view Tourner le modèle et mesurer entre deux points
+En {1}, faites glisser pour tourner, molette ou deux doigts pour zoomer. Les vues fixes servent à contrôler séparément la façade, le plan et le côté.
+{1} ou un double clic montre tout le modèle. {2} l’agrandit, {3} revient. Si la vue ne se charge pas, cliquez sur {4}.
+{1} affiche les cotes, {2} les cordons de soudure. {3} masque les arêtes et la grille du sol. Cliquez sur un côté ou une pièce pour voir ses cotes détaillées.
+Cliquez sur {1}, puis sur deux points. Repères : □ angle, △ milieu d’arête, ⧖ sur l’arête, × face. Échap efface la mesure. Désactivez le bouton à la fin.
+#stairs Comment créer un escalier ?
+Dans le menu des produits, choisissez {3} sous {2}. Pour un simple garde-corps rampant, saisissez un angle de pente dans le garde-corps de balcon.
+Cliquez sur une des images de {1}. {2} et {3} donnent tous les documents. Les limites des dix autres types sont au chapitre suivant.
+Saisissez la hauteur de sol fini à sol fini et la hauteur de marche maximale. Exemple : 3432 mm et 156 mm donnent 22 hauteurs. Une hauteur est la montée verticale d’une marche.
+Saisissez le giron et la largeur libre entre les deux limons. L’exemple prend 280 et 1500 mm. Lisez la hauteur réelle dans la ligne d’information.
+Pour le type en U, choisissez le sens en montant la volée basse. Avec 11 hauteurs en bas, il en reste 11 sur 22 en haut. La volée basse mesure alors 10 marches × 280 = 2800 mm en plan.
+Saisissez la profondeur du palier et le jour entre les volées. L’exemple prend 1450 et 130 mm. Le profil du garde-corps peut changer le jour minimal.
+S’il y a une plateforme à l’arrivée, cochez {1} puis saisissez sa profondeur et sa largeur. {4} est le côté ouvert, devant la porte. Vérifiez-le en vue de dessus. Sur un escalier standard sans palier haut ouvert avec l’ancienne règle, vérifiez la règle de la platine d’about supérieure.
+Saisissez la hauteur de la tôle de limon, l’épaisseur des marches et la section du poteau porteur. Ce profil ne change pas les montants du garde-corps.
+Saisissez la hauteur du garde-corps, le profil des montants, leur entraxe maximal et le vide maximal entre barreaux.
+Corrigez les alertes et comparez les lignes de {2} avec le modèle. Cliquez ensuite sur {3} et téléchargez le lot {4}.
+#plans Les 12 types d’escalier et leurs documents
+{1} montre 12 images. Un clic reconstruit les cotes pour ce type. Enregistrez votre travail avant de changer de type.
+Ces deux types donnent la liste de débit, le métré, le dossier de fabrication, le devis, le DXF et le STL.
+Ces quatre types donnent la liste de débit, le métré, le DXF et le STL. Dossier de fabrication et devis : PAS ENCORE DISPONIBLES.
+Ces six types donnent seulement le DXF et le STL. Dossier de fabrication, devis, liste de débit et métré : PAS ENCORE DISPONIBLES. Les longueurs courbes à l’écran sont mesurées sur l’axe, sans perte au pli ni coupe d’extrémité. Ne débitez rien avec ces longueurs.
+{3} et {4} sont de simples aperçus 3D. Les choisir ferme les documents de fabrication. Pour les obtenir, choisissez {2}.
+Ces champs apparaissent selon le type. L’application calcule un champ laissé à 0. Après une modification, relisez les alertes de norme et la hauteur du limon.
+Ces dix types portent la mention {2} : ne fabriquez pas avant d’avoir vérifié les assemblages et la résistance. Une partie masquée dans la ligne {1} n’entre ni dans le DXF ni dans le STL. Le test de marche n’existe pas pour ces types.
+Cet onglet place les tôles de rive et les platines des paliers sur les tôles en stock. Saisissez le format, la marge et l’écart, puis prenez le DXF ou {6}. Si l’écran indique un brouillon de contrôle, n’envoyez pas à la découpe.
+#posts Où sont les montants du garde-corps de balcon ?
+Choisissez {1} dans le menu des produits. {2} sert à saisir la largeur.
+{1} mène à la liste des profils de montant. Choisissez un tube, un plat ou un rond. Sur ordinateur, un clic sur un montant du modèle ouvre la même liste.
+Pour un tube, saisissez dans {1} l’épaisseur réelle du profil employé. Un plat plein n’a pas ce champ. La main courante est la prise du haut, le barreau est la barre fine entre deux montants.
+On saisit l’entraxe maximal, pas le nombre de montants : l’application les répartit. Essayez 3000 mm de long et 1200 mm d’entraxe, puis regardez de face. {2} ne concerne que les barreaux.
+Contrôlez le profil et la quantité sur la ligne des montants. 40×20 et 20×40 sont deux sens différents. Si la section voulue n’est pas proposée, n’en prenez pas une voisine.
+Un ancien projet peut montrer sous {1} un profil qui n’est plus proposé. Copiez le fichier avant de changer. Pour l’escalier utilisez {2}, pour le garde-corps en verre {3}.
+#ferforje Comment choisir les barreaux et décors en fer forgé ?
+Dans les garde-corps, choisissez {1} et appliquez un modèle. Dans {3}, indiquez dalle ou muret. Relisez les profils après un changement de modèle.
+{1} sert à régler le profil et l’entraxe maximal. Lisez le résultat sur la ligne des montants de la liste de débit.
+Choisissez le barreau décoré et le nombre de décors par m². Dans un ancien projet, {2} garde l’ancien nombre. Contrôlez la répartition de face.
+{3} pose la boule sur les montants d’extrémité et d’angle, {2} la retire.
+Choisissez séparément le décor entre deux barreaux, le nombre par travée et la frise sous la lisse haute. Si une alerte de vide apparaît, changez de décor.
+Modèles prêts : volée rampante, volutes en S avec frise, barreaux ondulés, grande volute en S et barreaux vase sur muret. Saisissez ensuite votre pente et les cotes de votre mur.
+#missing Manque-t-il une cote ou une pièce ?
+Ouvrez l’onglet {1}. Lisez d’abord les points à corriger, puis les informations manquantes. Un clic sur une ligne mène au champ. Sans modèle valide, les documents restent fermés.
+Cette section n’apparaît que si une épaisseur est nécessaire. Cliquez sur une valeur fabriquée, un second clic l’enlève. Un champ vide prend la valeur standard affichée en gris. S’il montre un point d’interrogation, saisissez la valeur.
+Les pièces à couper et les articles à acheter sont dans deux tableaux. Boulons, ancrages et soudures ne sont pas dans cette liste courte : ils sont dans le dossier de fabrication.
+{1} indique le verre, les produits finis et la visserie hors calcul. Lisez-les dans le lot {3} du {2} et ajoutez-les vous-même au devis. Le logiciel ne gère pas le stock.
+Ouvrez et lisez la liste des contrôles réussis. Dans {2}, la ligne {3} indique ce qui est hors périmètre : résistance, soudures et ancrages. Faites valider par une personne qualifiée avant de fabriquer.
+#slope Comment faire un garde-corps rampant ou en angle ?
+Choisissez d’abord le plan. Droit pour une volée qui monte de profil, L ou U pour un garde-corps horizontal avec angles, plan libre pour relier des tronçons différents.
+Avec {1}, tapez 32 dans {2}. Le champ de largeur devient {3}. Saisissez-y la longueur horizontale, par exemple 3000. Ne saisissez pas la longueur rampante : l’application la calcule.
+Regardez de face. Si la pente monte du mauvais côté, tapez −32. La limite est ±45°. À 0, la largeur redevient la cote entre faces extérieures des montants.
+Pour {1}, saisissez 3000 en largeur et 1200 pour le dernier côté, puis le sens. Contrôlez l’angle de 90° en vue de dessus. Les plans L et U n’ont pas de champ de pente.
+Pour {1}, saisissez dans l’ordre 2000, 4000 et 2000. La première et la dernière valeur sont les retours. Toutes les cotes sont hors tout.
+Le premier exemple est un plan horizontal avec deux angles à droite. Dans le second, deux volées rampantes rejoignent un palier. En plan rampant, les longueurs vont d’axe à axe. Le côté de passage est à droite du sens de marche. Vérifiez de côté la jonction du palier tournant avec les marches.
+R tourne de 90° à droite, L à gauche. @32 est la pente et ne crée pas d’angle en plan. Un plan commence et finit par une longueur. Chaque longueur va de 300 à 20000 mm. Un texte faux n’est pas appliqué, le dernier plan valide reste.
+Choisissez la fixation du montant. En pose scellée, le montant entre dans le béton et sa longueur de coupe change. {6} n’apparaît que sur un long garde-corps avec jonction de modules. Pour le poteau d’angle en acier, le plus petit tube carré de stock couvrant la jonction est retenu.
+Choisissez la section de la main courante. {2} n’apparaît que pour un profil rectangulaire, {3} que si les profondeurs diffèrent. Contrôlez le bord intérieur de dessus.
+Pour les plans avec angles, cette section est en bas des sorties. Elle donne la coupe et l’angle à chaque angle. Prenez le tableau en CSV et le dessin en DXF. En plan en Z, les coupes d’onglet de la main courante centrale sont parallèles. La face extérieure change de côté d’un bout à l’autre. Relevez la longueur dans la liste de débit.
+#well Garde-corps d’une trémie sur plusieurs étages
+Choisissez {1} comme forme de plan. Le nombre de niveaux comprend le rez-de-chaussée : 3 donne deux passages d’étage. Ce produit ne fournit que le garde-corps. Pour l’escalier, utilisez le produit escalier.
+Saisissez la hauteur de marche, le giron et la largeur du jour. Exemple : 175, 280 et 1000 mm. Lisez la hauteur réelle, l’angle et la longueur de volée dans la ligne d’information.
+#aluminium Garde-corps aluminium et remplissage en tôle
+Choisissez {1}. Les listes ne contiennent que des profils aluminium et les modèles de ce produit. Les formes de plan sont celles du garde-corps acier.
+Choisissez la pose sur dalle, en nez de dalle, encastrée ou murale. Réglez la main courante et le remplissage. Pour un remplissage horizontal, contrôlez le sens sur le modèle.
+{1} retire tous les barreaux et pose une tôle pleine hauteur. Pour une tôle basse seulement, laissez cette case vide et saisissez une valeur dans {2}. Choisissez ensuite le motif. Si la tôle ne passe pas, les montants peuvent se rapprocher : relisez la quantité.
+#glass Garde-corps en verre et commande de vitrage
+Choisissez {1}. Dans {2}, prenez profilé bas, pince ponctuelle, montants ou cadre acier. Les champs suivants changent avec le système.
+Choisissez le profilé bas, le tube des montants, ou la section du cadre et l’extrémité contre mur. La gauche et la droite se lisent de face.
+Choisissez le verre, sa teinte et la main courante. Cliquez sur un vitrage pour lire son repère, ses dimensions et ses jeux. Sans cote de raccord documentée pour le tube de main courante, la longueur affichée est celle de l’axe. Le dossier reste en brouillon. Ne coupez pas à cette cote.
+Choisissez d’abord le support où se visse la fixation, puis la fixation et l’ancrage. Ne commandez pas tant qu’une ligne attend un choix. Si le diamètre de perçage reste inconnu faute de produit choisi, le document du vitrage reste en brouillon.
+Avec l’option expert, vous saisissez la référence, l’ancrage et les perçages. Prenez les valeurs dans la fiche du fabricant. Vérifiez les valeurs saisies à la main avant de commander.
+Dans les sorties, lisez les repères, les dimensions et les trous. Les trous sont cotés depuis l’angle bas gauche du verre. {3} donne la liste, {4} le dessin de découpe. Suspendez la commande si un diamètre manque.
+#door Porte à deux vantaux
+Choisissez {1} et gardez la porte de service dans {2}. Largeur et hauteur sont hors tout du dormant, par exemple 1800 × 2100 mm. Le passage libre est plus petit : cliquez sur le dormant pour le lire.
+Choisissez le nombre de vantaux et la part du vantail principal. Le sens d’ouverture se lit de l’extérieur. Avec un seul vantail, la même liste donne aussi le côté des paumelles.
+Pour un dormant en tube, la face vue et la profondeur sont dans les réglages détaillés. Avec un tube à ailette, ces cotes viennent du profil. Contrôlez à part le cadre intérieur du vantail.
+Choisissez le remplissage. En demi-vitrage, saisissez le niveau bas du verre. La hauteur de la bande ouverte en haut est dans les réglages détaillés. Si le vitrage ne passe pas, lisez l’alerte. Vérifiez la hauteur d’allège et l’épaisseur du vantail après correction.
+Choisissez la poignée, la serrure et la hauteur. Faites bouger le vantail avec {4} et {5}. Regardez de dessus que rien ne se touche.
+#gate Portail battant et portail coulissant
+Dans {1}, choisissez le portail battant ou coulissant. Mesurez le passage entre les faces intérieures des poteaux, par exemple 3500 mm. La hauteur va du sol au haut du vantail, par exemple 1700 mm.
+La section et la pose des poteaux, le cadre du vantail et la partie basse pleine sont dans les réglages détaillés. Mettez 0 pour supprimer la partie pleine.
+Avec des barreaux, l’écartement est d’axe à axe. Avec une tôle laser, choisissez le motif et la zone. Si la tôle basse ou les barreaux ne passent pas, vérifiez l’alerte et la hauteur du soubassement.
+{1} n’apparaît que pour le coulissant et ajoute la motorisation à la liste. Le curseur {2} déplace le vantail. Avec deux vantaux, chacun a son curseur.
+#storefront Vitrine à trois travées
+Choisissez {1}. Exemple : 3200 × 2700 mm, 3 travées avec la porte, porte au centre, largeur libre 1000, hauteur 2100 mm. Les travées se comptent de gauche à droite.
+Choisissez le profil du châssis. La face et la profondeur ne se saisissent à la main que pour le tube.
+Dans {1}, 0 laisse au vitrage la hauteur restante au-dessus de la porte. Si vous saisissez une valeur, la hauteur de porte est calculée. Pour fixer vous-même la porte, remettez 0.
+{1} répartit les travées à égalité. Pour vos propres largeurs, choisissez {2}. Si le total ne convient pas, l’écart s’affiche : corrigez les largeurs.
+Les flèches déplacent un montant sans changer le total des deux travées voisines. Ajoutez une {3} et saisissez son niveau. Supprimez ou déplacez une traverse en conflit.
+Choisissez le côté des paumelles et le sens, puis ouvrez la porte pour essayer. Au-delà de 4000 mm de large, la division en modules de transport exige des montants intermédiaires bien placés. Vérifiez leur position et les alertes.
+#window Fenêtre et cloison vitrée
+Choisissez {1}. Exemple : 1600 × 1400 mm, 2 travées. {2} va du sol au dessous du châssis, par exemple 900 mm.
+Les vantaux ouvrent vers l’intérieur ou l’extérieur. Réglez chaque travée sur {3} ou sur un côté de paumelles. Si les montants du vantail ne laissent plus de place, une alerte signale un vantail trop étroit. Élargissez la travée.
+#fence Clôture au sol ou sur muret
+Choisissez {1}. La longueur va d’axe à axe des poteaux d’extrémité, par exemple 6000 mm. La hauteur va du sol au-dessus de la lisse haute, par exemple 1500 mm.
+Pour {1}, saisissez d’abord la hauteur et l’épaisseur du muret, par exemple 600 et 200 mm. La hauteur de clôture part du dessus du muret.
+Au sol, le poteau est scellé ou posé sur platine. Sur muret, ce choix n’existe pas. Après un changement d’entraxe, relisez le nombre de poteaux et de travées.
+Saisissez la section du poteau, son dépassement, le plat des lisses et le niveau de la lisse basse.
+Saisissez le profil et l’entraxe maximal des barreaux. En disposition roseaux, {4} change l’arrangement. Les barreaux ont des longueurs différentes : prenez-les dans la liste de débit.
+Chaque travée peut être fixe ou ouvrante. Essayez les vantaux avec {4} et {5}.
+#mezzanine Mezzanine et garde-corps de rive
+Choisissez {1}. Exemple : 3000 × 2000 mm, hauteur du plancher 2400 mm. Cliquez sur le plancher et sur un poteau pour lire leurs cotes.
+Choisissez des poteaux ou des consoles au mur. Si aucun mur ne ferme le bord arrière, indiquez-le. {4} n’apparaît que pour les consoles.
+Avec {3}, l’entraxe maximal est de 5 m. Il peut descendre sous la cible de 3 m. {4} ajoute un poteau. Lisez l’entraxe sous {5}. Dans un ancien projet, recomptez les poteaux après un changement de règle d’implantation.
+Pour 3000 mm de large, {2} donne 2 poteaux avant à 2600 mm d’entraxe. {3} en met 3, à 1300 mm. Avec {4}, la rangée arrière s’ajoute : 4 poteaux au total en automatique. Ce n’est pas un calcul de charge. Ces entraxes correspondent aux sections par défaut de l’exemple.
+Saisissez la section des poutres et des solives, l’entraxe des solives, le type et l’épaisseur du plancher.
+Activez séparément les garde-corps avant et latéraux et saisissez la hauteur. L’onglet {4} cite les bords non protégés. Un poteau ne protège pas un bord. Si une alerte concerne la patte d’un poteau rond, choisissez un poteau à face plane.
+#walk Choisir une partie d’escalier et test de marche
+La ligne {1} au-dessus du modèle ne montre que les parties existantes. Un clic sur un nom affiche ses cotes, un second clic la libère.
+La case à côté du nom masque la partie en 3D, dans la liste de débit et dans le DXF. Le métré et le dossier de fabrication couvrent toujours tout l’escalier. S’il manque des lignes, recochez tout.
+Visible quand les cotes sont affichées. Activez la couche utile : longueur de volée, niveau de palier, axes de poteaux, garde-corps, pente ou trous.
+{1} place une personne sur le modèle. Dans l’escalier, utilisez {2} et {3}, sur un garde-corps horizontal {4} et {5}. Faites glisser {7} pour la placer où vous voulez.
+Cliquez sur la ligne de résultat pour ouvrir les contrôles : échappée, pièce sur le passage, surface de marche, continuité de la main courante. Si la surface est interrompue, réaffichez d’abord les parties masquées. Ce test n’est pas un calcul de résistance.
+#pergola Pergola adossée
+Choisissez {1}, puis le type et la couverture. Le type autoportant a aussi des poteaux arrière. Avec un système du commerce, les champs de l’ossature acier disparaissent.
+Exemple : largeur 4000, profondeur 3000, sous poutre 2500, pente 5°, débord avant 150 mm. La profondeur va du mur au bout du toit. Contrôlez de côté.
+Le nombre de poteaux peut rester automatique. Les profils sont dans les réglages détaillés. {5} n’apparaît que pour les couvertures qui en ont besoin.
+Choisissez l’épaisseur du panneau ou du verre. Activez la gouttière et le côté de la descente. Pour le polycarbonate, lisez les alertes de pente et de longueur de plaque.
+#roof Toit mobile et fermetures latérales
+Pour un système du commerce, saisissez la hauteur de passage et le nombre de modules. Une alerte apparaît si un module dépasse la limite du produit. {3} change la portée des lames.
+{1} et {2} montrent les positions extrêmes, {3} règle un angle intermédiaire. Si l’angle est verrouillé, mettez {4} à 0 %. Un toit en toile affiche {5} et {6}.
+Ces champs apparaissent à partir de 2 modules. Chaque module peut avoir sa fermeture. Les champs arrière n’existent que pour la pergola autoportante.
+Choisissez la fermeture de chaque face : volet, store, moustiquaire ou verre. {5} et {6} divisent une grande ouverture selon la limite du produit.
+{1} et {2} déplacent toutes les fermetures. Les curseurs abaissent une seule face en partie. Sans curseur, cette face n’a pas de produit mobile.
+Bougez les persiennes avec {1} et {2}. La largeur limite et la classe de vent sont dans les réglages détaillés. Pour un vitrage guillotine, choisissez aussi le verre.
+Cochez {1} et choisissez la puissance si elle est proposée. Lisez le système et la quantité dans la ligne d’information. Sans LED prévue pour ce système, l’option se désactive. Le ruban périphérique se divise aux poutres entre modules.
+#custom Mon propre système de toit à lames
+Choisissez {1} comme couverture. Saisissez le nom du produit et les cotes du poteau et du cadre d’après la fiche du fabricant. Ces valeurs restent dans ce navigateur : contrôlez-les au projet suivant.
+Saisissez la largeur et l’épaisseur de lame, le nombre par module et la rotation maximale. Avec 0, l’application divise l’ouverture libre perpendiculaire aux lames par la largeur d’une lame et arrondit à l’entier supérieur.
+Saisissez la largeur de module, la profondeur et le passage maximaux du produit. Choisissez la place du poteau intermédiaire et du poteau côté mur.
+Pour le verre coulissant, choisissez le jeu, le nombre de panneaux et l’ouverture. Contrôlez le nombre de panneaux de face.
+#sheet Pliage de tôle et développé
+Choisissez {1} et la forme : T bande avec patte, L un pli, U deux plis du même côté, Z deux plis opposés.
+Exemple T : épaisseur 1, quantité 1, bande 150 × 20, patte 80 × 70 mm. Sans rayon saisi, la référence de l’outil est utilisée. Comparez-la avec votre outil.
+Exemple U : longueur de pli 200, ailes 40, 60 et 40 mm. 90° est un pli d’équerre. Contrôlez le sens sur la pièce 3D. Les ailes sont en cotes extérieures.
+Choisissez {1} et passez en {2}. Avec {3}, cliquez le contour et fermez-le au premier point. {4} garde les lignes horizontales ou verticales. Vous pouvez indiquer la direction et taper la longueur.
+Avec {1}, montrez les deux bouts du pli sur les bords. Cliquez sur la ligne pour changer l’angle et le sens. {5} retire le pli choisi. Si les faces se traversent, raccourcissez une aile ou ouvrez l’angle.
+Dans le texte, PL est le contour et B un pli. {3} donne les cotes, le développé et le tableau des plis. {4} donne le contour de découpe du développé.
+#cut Lire la liste de débit
+Chaque ligne donne le repère, la pièce, le profil, la longueur de coupe et la quantité. La ligne dessous donne l’emplacement. Le repère est celui du plan de pièce dans le dossier de fabrication.
+La longueur totale est dans le CSV et le PDF : 800 mm × 3 pièces = 2400 mm. Si vous avez masqué des parties d’escalier, la quantité s’écrit « visible / total ». Le nombre de barres à acheter est dans le métré.
+Les coupes d’angle et les trous sont sous la ligne. « ≠ » signale une pièce d’aspect identique mais avec d’autres trous ou une autre forme. Ne les mélangez pas. En coupe mixte, vérifiez sur quelle face se trouve le petit côté.
+En haut les pièces coupées à l’atelier, en bas les achats. Dans le CSV et le PDF, la colonne {3} l’indique à chaque ligne.
+Les notes expliquent la mesure : grand côté pour une coupe biaise, largeur × longueur × épaisseur pour une tôle. Soudures, boulons et ancrages sont dans le {2}. Lisez l’angle réel du bout incliné de la main courante sur le dessin de pièce. Vérifiez la coupe de profil au détail A ou B.
+En version gratuite, seul le PDF est disponible. En essai ou avec un abonnement, deux boutons se trouvent au-dessus de la liste. {1} donne le tableau, {2} une liste A3 paysage. Un bouton grisé signifie que le calcul est en cours. Téléchargez de nouveau après un changement de cote.
+#pdf Où télécharger le PDF ?
+Dans la version gratuite, deux boutons se trouvent sous les cotes : {2} pour le dossier de fabrication, {3} pour la liste de débit. Les deux portent un filigrane.
+Cliquez sur {1} en haut. Quand le nombre de pages s’affiche dans la section ouverte, cliquez sur {2}.
+Ouvrez l’onglet {1} à droite. {2} est au-dessus de la liste.
+Cliquez sur {1} en haut, saisissez le client et les prix. {2} est en bas de la fenêtre.
+Sur téléphone, touchez {2} sous le nom du produit. Dans la section ouverte, touchez {3}.
+Choisissez le produit {1}. {2} en haut mène au bouton de téléchargement.
+#pack Dossier de fabrication et lots
+{1} en haut ouvre la section. Saisissez dessous la référence, le client, le chantier et la révision. Si une cote change, changez aussi la révision.
+{2} contient tout. {3} choisit les pages de débit, {4} les pages de perçage. Le dossier reste en brouillon si un diamètre de perçage est inconnu ou si une coupe d’extrémité n’est pas modélisée.
+{1} donne les sous-ensembles, {2} la pose sur chantier, {3} la liste d’achats. Vous pouvez choisir plusieurs lots.
+Dans les groupes de pièces, ✓ entre dans le fichier, ○ n’y entre pas. {2} les réactive tous. Le fichier sort dans la langue de la liste {4}. Le nombre sur le bouton de téléchargement est le nombre de pages.
+#modules Transport et plan de modules
+Dans les sorties des garde-corps acier et aluminium. Lisez la taille et le poids des modules, les jonctions sur chantier, l’ordre de montage et les contrôles. Le poids du module tient compte du volume de la pièce de main courante.
+Saisissez la longueur, la largeur, la hauteur et le poids maximaux d’un module. La longueur par défaut est 3000 mm, retours d’angle compris.
+Saisissez séparément les cotes intérieures du véhicule et son ouverture de chargement. Un véhicule vide n’est pas contrôlé.
+Pour un portage à la main, saisissez le nombre de personnes et la charge par personne. Pour une grue ou un chariot, la capacité.
+Ajoutez les passages du chantier dans l’ordre avec leurs cotes. Un trajet vide ou une cote manquante n’est pas contrôlé.
+{1} donne toutes les listes de modules dans un fichier. Le bouton {2} à côté d’un module télécharge son dessin.
+{1} ne veut pas dire réussi. Pour {2}, complétez les épaisseurs, pour {3} le trajet. {4} contrôle que dessins et listes viennent du même modèle.
+#export Fichiers DXF, STL et laser
+Les DXF sont en mm. Le plan de dessus n’existe que pour l’escalier, la pergola, la vitrine et la fenêtre. {3} donne le modèle en 3D. Contrôlez une cote connue dans le logiciel qui l’ouvre.
+Ouvrez {1} sous le champ du motif. Choisissez un DXF que vous avez le droit d’utiliser, tapez un code comme CIMS-3040 et cliquez sur {5}. Le motif reste dans ce navigateur. Les lignes ouvertes ne sont pas reprises. Une valeur numérique incorrecte fait rejeter tout le motif.
+Le fichier laser ne contient que les contours de la tôle. Chaque repère est un fichier, avec repère et quantité dans le nom. L’essai autorise un DXF par jour : seul le premier repère est téléchargé.
+#takeoff Métré et plan de coupe des barres
+Dans l’onglet {1}, lisez le poids net, la surface à traiter et le nombre de barres à acheter. Le rayon d’angle des tubes est ignoré : le poids dépasse le catalogue d’environ 3 %. Si les coupes du barreau d’escalier ne sont pas parallèles, le plan de débit retient la face longue.
+Dans {1}, saisissez votre longueur de barre et votre trait de scie. Avec un trait de scie non nul, une barre de 6000 mm ne suffit pas pour 3000 + 3000 mm.
+Cliquez sur un profil du tableau pour voir les pièces de chaque barre. {3} est le reste. Les pièces plus longues que la barre sont citées à part. {4} donne le tableau du métré. Avec des bouts inclinés, le brut nécessaire peut dépasser la longueur indiquée. Des bouts parallèles de même sens peuvent partager une coupe.
+#prices Prix du fournisseur
+Dans {2}, chargez un fichier ou collez depuis Excel puis cliquez sur {5}. Colonnes : section, prix, unité (barre, m ou kg), longueur (mm). Le nombre de lignes illisibles est affiché.
+Avec un lien CSV ou JSON, {2} y prend les prix, sinon il demande un fichier. Si le lien est illisible, les anciens prix restent. Contrôlez l’âge de la liste.
+Saisissez un prix au kg pour la matière hors liste, au m² pour la surface, des heures et un taux horaire pour la main-d’œuvre. Un champ vide n’est pas compté. Verre, produits finis et visserie ne sont pas compris.
+#quote Devis client avec cotes
+Cliquez sur {1} en haut. Saisissez le client, le chantier, le projet, la référence, le numéro et la validité. Le pliage et les dix nouveaux types d’escalier n’ont pas de devis.
+{1} crée les lignes depuis le métré et remplace votre saisie : commencez par là. Ajoutez ensuite ce qui manque avec {2}. Le ✕ en fin de ligne la supprime.
+Saisissez une quantité de 2 et un prix de 125. Si {4} reste vide, 250 € sont calculés. Un montant saisi remplace le calcul.
+Choisissez le taux de TVA. {2} n’affiche que le total hors TVA. Ajoutez le délai et le paiement dans les notes.
+Seuls les champs utiles au produit apparaissent. Saisissez couleurs, verre, éclairage, moteur, emballage et serrures. Ils sont imprimés sur la feuille de dessin.
+Chargez jusqu’à trois images de section et nommez-les. Elles figurent sur la feuille de dessin.
+Le nom, les coordonnées et le logo de votre entreprise demandent un abonnement. En version gratuite et en essai, le devis porte les coordonnées d’Ozerlabs.
+Choisissez mm ou cm pour le dessin et cliquez sur {2}. Si une ligne n’a pas de prix, lisez le message à côté du bouton. Le devis est en A3 paysage, dans la langue de l’application.
+#print Impression et dernier contrôle
+La liste de débit et le devis sont en A3 paysage (420 × 297 mm). Choisissez A3 sur l’imprimante.
+Pour le dossier de fabrication, vous choisissez le papier. {2} met toutes les pages en A4, {3} met les grands ensembles en A3.
+Imprimez à l’échelle 100 %. Ne mesurez pas le dessin à la règle : prenez la cote écrite. Comparez les quantités avec la liste à l’écran.
+#draw Premier dessin 2D
+{1} ouvre l’écran de dessin. {2} commence un dessin vide, {3} revient aux produits. Le dessin est gardé automatiquement dans ce navigateur. Cet écran demande un abonnement ou l’essai.
+{1} (Ctrl+S) écrit un fichier .cimsdraw.json où les cotes restent modifiables. {2} (Ctrl+O) ouvre ce fichier, un DXF ou un STEP. {3} transforme les cotes en lignes et en texte dans le fichier exporté.
+Tapez REC puis Entrée. Tapez 0,0 puis Entrée, ensuite @200,100 puis Entrée. Vous obtenez un rectangle de 200 × 100 mm. Le clic droit vaut Entrée, Échap annule.
+Déplacez la vue avec {1} ou le bouton du milieu, zoomez avec la molette. Un double clic du milieu ou {2} montre tout le dessin.
+Tapez Z puis Entrée. Pour {1}, montrez deux coins, {2} revient au dessin entier.
+#resize Changer une cote dans un fichier DXF ou STEP
+Dans SolidWorks, enregistrez la mise en plan en DXF ASCII 1:1, la pièce ou l’assemblage en STEP. Les fichiers SLDPRT, SLDASM et SLDDRW ne s’ouvrent pas directement.
+Choisissez le fichier avec {1}. Pour un DXF, contrôlez l’unité et une cote connue. Pour un STEP, choisissez la vue de face, de dessus ou de droite : seules les arêtes visibles deviennent un dessin 2D. {6} remplace le dessin en cours, Ctrl+Z le rétablit. Les éléments DXF dont une valeur numérique est illisible sont ignorés. Vérifiez le nombre indiqué dans l’alerte.
+S’il y a plusieurs vues, sélectionnez d’abord celle à modifier. Sans sélection, tout le dessin change. Cliquez sur {1}. Prenez comme référence la cote hors tout ou une cote horizontale ou verticale.
+Placez la ligne orange dans un vide. Chaque zone délimitée par les lignes de coupe doit contenir un élément du dessin. De 2440 mm à 2640 mm, chacun des 5 intervalles augmente de 40 mm. La ligne ne doit pas couper un cercle. Contrôlez ensuite les textes fixes.
+Pour modifier les cotes plus tard, gardez le fichier .cimsdraw.json avec {1}. Dans un fichier {2}, les cotes sont des lignes et du texte. Le modèle 3D d’origine ne change pas.
+#entities Dessiner, écrire et coter
+L trace des lignes séparées, PL une ligne continue. @100,0 va de 100 mm à droite, @100<30 de 100 mm à 30°. Vous pouvez aussi montrer la direction et taper la longueur. Entrée termine.
+Dans une ligne continue, {1} revient au premier point, {2} retire la dernière étape. Pour un cercle, tapez C puis le centre et le rayon. Pour un diamètre, cliquez sur {4} : 20 mm de diamètre font 10 mm de rayon.
+Avec A, montrez le début, un point intermédiaire et la fin de l’arc. Trois points alignés ne donnent pas d’arc. {2} part du centre. Avec T, donnez la position, la hauteur, l’angle et le texte.
+DLI écrit la distance horizontale ou verticale, DAL la longueur réelle d’un côté biais. Sur le rectangle d’exemple, lisez 200 et 100.
+DRA écrit le rayon, DDI le diamètre. Si le texte est trop petit, augmentez {3} ou {4}. Contrôlez une cote qui a perdu son lien avec l’objet.
+#modify Modifier les objets
+M déplace, CO copie. Choisissez les objets, Entrée, puis le point de base et la cible. En copie, vous pouvez montrer d’autres cibles, Entrée termine.
+RO tourne la sélection autour d’un point de base. SC met à l’échelle : 2 double, 0.5 divise par deux.
+Pour MI, donnez l’axe avec deux points. À la question sur la source, {2} efface la première forme, {3} garde les deux.
+Pour O, tapez la distance, puis montrez l’objet et le côté. Avec TR, cliquez la partie à enlever. Une forme fermée demande au moins deux intersections.
+E ou Suppr efface la sélection. Ctrl+Z annule, Ctrl+Y rétablit. Si un objet ne se sélectionne pas, son calque est verrouillé.
+Tapez POL, puis 6, 0,0 et 100 : un hexagone dont les sommets sont à 100 mm du centre. Avec AA, cliquez une forme fermée pour lire l’aire et le périmètre.
+Tapez AR, puis ALL pour tout choisir, et encore Entrée. Saisissez 3 colonnes, 2 rangées, 220 et 240 mm : 6 objets avec l’original. AP répartit autour d’un centre, le total comprend l’original. X décompose une polyligne.
+EX prolonge l’extrémité cliquée jusqu’à la limite. F demande le rayon, CHA la distance égale sur les deux côtés. Cliquez chaque ligne du côté à garder.
+Avec J, réunissez une chaîne continue du même calque en une polyligne. Évitez les embranchements et les segments en double. DI donne la distance, les écarts X et Y et l’angle entre deux points.
+#snap Accrochage et alignement
+F7 affiche ou masque la grille. Vérifiez d’abord l’état du bouton. F9 bloque le curseur sur le pas. F8 ne trace qu’à l’horizontale et à la verticale. Si vous ne pouvez pas tracer en biais, désactivez F8.
+F3 active ou désactive l’accrochage aux objets. Vérifiez d’abord l’état du bouton. La flèche à côté choisit les points à accrocher. Attendez le repère avant de cliquer.
+{1} trouve le pied de la perpendiculaire, {2} les quatre points principaux du cercle, {3} le point de tangence, {4} le point le plus proche du curseur.
+F10 bloque le curseur sur des multiples de 15, 30, 45 ou 90°. Avec F11, attendez sur un point accroché, puis alignez-vous à l’horizontale ou à la verticale.
+#holes Répartir des trous et tableau de coordonnées
+Tapez TROU. Choisissez une vis ou votre diamètre avec {3}. Pour coter depuis un angle, tapez R, montrez l’angle, puis tapez @20,20.
+Saisissez 2 rangées, 3 colonnes, 60 et 40 mm, premier centre à @20,20 : six trous. La grille va vers la droite et le haut, un écart négatif inverse le sens.
+{2} est le diamètre du cercle de perçage, pas celui du trou. Saisissez le nombre et le premier angle, puis montrez le centre.
+Saisissez le nombre et la distance au bord, puis choisissez la ligne. Les trous commencent à égale distance des deux bouts. Une ligne trop courte est refusée.
+{1} choisit l’angle d’origine des cotes. {2} montre les numéros, {3} écrit les cotes X et Y, {4} télécharge le tableau.
+#layers Calques, profils et 3D
+Tapez le nom du calque et cliquez sur {3}. Un clic sur le nom le rend courant, un double clic le renomme. Les nouvelles lignes vont dans le calque courant, les cotes dans celui des cotes. Le calque rendu courant devient visible et se déverrouille.
+L’œil masque le calque, le cadenas bloque la modification. Pour le masquer ou le verrouiller, rendez d’abord un autre calque courant. Seul un calque vide, non courant et autre que 0 peut être supprimé. La liste {4} envoie un objet choisi dans un autre calque.
+Choisissez le plan et le niveau du calque. Sans profil, une forme fermée devient une tôle de l’épaisseur {6}, une forme à l’intérieur devient un trou.
+Dans un calque avec profil, chaque ligne est l’axe d’une barre. Choisissez la section, tournez-la avec {7}. Arcs et cercles sont des barres cintrées. Les barres impossibles à couper sont exclues de la liste. Vérifiez le calque indiqué.
+{1} montre le dessin en pièces pleines, faites glisser pour tourner. Si rien n’apparaît, fermez la forme ou donnez un profil au calque.
+Sur une barre droite, {2} donne la longueur du grand côté et {3} celle de l’axe. Pour un arc ou un cercle, les deux donnent la longueur développée à l’axe. Les angles se lisent par rapport à l’axe : 90° est droit, 45° un onglet. Ni retrait de soudure ni trait de scie ne sont ajoutés.
+Donnez un rôle à chaque calque : {2} est découpé, {3} seulement marqué, {4} reste hors du fichier. Textes et cotes n’entrent pas dans le fichier laser. Si des lignes sont ouvertes, joignez leurs bouts.
+#licence Essai, abonnement et code de licence
+Le bouton en haut indique votre état. La version gratuite et l’essai donnent par jour et par compte Google 1 DXF, 1 PDF, 1 liste de débit et 1 devis. En version gratuite, la liste de débit existe uniquement en PDF. En essai, le CSV et le PDF partagent le même quota de listes de débit. Le compteur repart à minuit, heure de Paris. L’abonnement n’a pas de limite.
+L’essai dure 14 jours, sans carte, une fois par compte. Il ouvre tous les produits, l’enregistrement et le dessin CAO, et retire le filigrane. Le quota par jour reste valable.
+Lisez le prix et la durée. Le paiement se fait sur une page Stripe, l’abonnement s’active tout seul au retour. Vous pouvez résilier à tout moment.
+Sur un autre ordinateur, collez le code dans {1} et cliquez sur {2}. Avec un abonnement, copiez votre code avec {3} et gardez-le.
+Carte, factures et résiliation se gèrent sur une page Stripe avec ce bouton. Vos projets ne sont pas effacés à la fin de l’abonnement.
+Si le paiement n’a pas pu être vérifié, ne payez pas deux fois : cliquez sur {1}. Sans internet, seule une licence payée déjà vérifiée dans ce navigateur s’ouvre.
+#help Signaler un problème et limites des contrôles
+Cliquez sur {1}, puis {2}. La fenêtre indique ce qui est contrôlé pour le produit. Aucun produit ne comporte de calcul de résistance, de soudure ou d’ancrage.
+{3} ouvre un e-mail avec la version et le code du document dans l’objet. Ajoutez les cotes, les étapes suivies et le texte de l’alerte. Adresse : contact@ozerlabs.com.
+#display Vue 3D lente ou sol noir
+Enregistrez d’abord votre travail. En version gratuite, les cotes reviennent au départ quand la page est rechargée.
+Fermez les autres programmes lourds. Désactivez {2} et {3}, puis tournez de nouveau le modèle.
+Si le problème reste, rechargez la page et ouvrez votre projet. Sinon signalez-le, en masquant les données du client sur la capture.

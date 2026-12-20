@@ -1,8 +1,8 @@
 export const CAD_GUIDE = 'ozerlabs-cad-guide'
 export const guideTitle = {
   tr: 'Ozerlabs CAD kullanım kılavuzu',
-  en: 'Ozerlabs CAD user manual',
-  fr: 'Manuel d’utilisation d’Ozerlabs CAD',
+  en: 'Ozerlabs CAD user guide',
+  fr: 'Guide d’utilisation d’Ozerlabs CAD',
 }
 
 export const posts = [
