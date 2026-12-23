@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { posts } from '../content/blog.js'
 import { BLOG_LABELS } from './BlogShared.jsx'
@@ -6,7 +6,8 @@ import Logo from './Logo.jsx'
 import Icon from './Icon.jsx'
 import { SOCIAL_PROFILES, CONTACT_EMAIL } from '../content/links.js'
 import { BENDIQ_PATH } from '../content/bendiqPage.js'
-import { contentLang } from '../i18n/locales.js'
+import { contentLang, CORE_LANGS, localeOf } from '../i18n/locales.js'
+import { pathIn } from '../i18n/urlLang.js'
 
 /**
  * Sosyal hesaplar tek yerden yönetilir: src/content/links.js.
@@ -23,7 +24,8 @@ const SOCIAL_LINKS = [
 ]
 
 export default function Footer() {
-  const { lang, t } = useLanguage()
+  const { lang, setLang, t } = useLanguage()
+  const { pathname } = useLocation() // ön eksiz (basename düşülmüş)
   const blogLabels = BLOG_LABELS[lang] || BLOG_LABELS.en
   const postLang = contentLang(lang) // yazılar fr/en/tr; ek dilde İngilizcesi
 
@@ -143,6 +145,26 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <span>{t.footer.copyright}</span>
+          {/* Kendi adresi olan diller: arama motoru da bu bağlantılardan geçer.
+              Tıklamada setLang çalışır ki seçim hatırlansın. */}
+          <nav className="footer__langs" aria-label={t.nav.language}>
+            {CORE_LANGS.map((code) => (
+              <a
+                key={code}
+                href={pathIn(pathname, code)}
+                lang={code}
+                hrefLang={code}
+                aria-current={code === lang ? 'true' : undefined}
+                onClick={(e) => {
+                  if (e.metaKey || e.ctrlKey || e.shiftKey) return
+                  e.preventDefault()
+                  setLang(code)
+                }}
+              >
+                {localeOf(code).label}
+              </a>
+            ))}
+          </nav>
           <Link to={{ pathname: '/', hash: '#iletisim' }}>{t.footer.cta}</Link>
         </div>
       </div>

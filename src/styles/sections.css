@@ -1536,6 +1536,15 @@ a.contact-detail:hover {
   transition: color var(--dur-fast) var(--ease-out);
 }
 
+.footer__langs {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.footer__langs a[aria-current] {
+  color: var(--text);
+}
+
 .footer__bottom a:hover {
   color: var(--text);
 }
