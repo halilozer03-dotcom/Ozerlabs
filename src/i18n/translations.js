@@ -10,6 +10,7 @@ export const translations = {
       description:
         'Sites web, applications iOS/Android et systèmes assistés par IA. De la conception à la mise en ligne, un seul interlocuteur — sans intermédiaire, sans mauvaise surprise.',
     },
+    notFound: { title: "Page introuvable", text: "L'adresse a changé ou contient une erreur.", home: "Retour à l'accueil" },
     nav: {
       cadShowcase: 'CAD',
       bendiq: 'BENDIQ',
@@ -21,6 +22,7 @@ export const translations = {
       blog: 'Blog',
       contact: 'Contact',
       cta: 'Devis gratuit',
+      ctaTrial: "Essai gratuit",
       menu: 'Menu',
       close: 'Fermer le menu',
       home: "Retour à l'accueil",
@@ -85,7 +87,7 @@ export const translations = {
       eyebrow: 'Ozerlabs CAD · notre logiciel de métallerie',
       title: 'Pas une simple vue 3D : les documents pour fabriquer',
       sub: "Le métallier saisit ses cotes. Ozerlabs CAD modélise l'ouvrage en 3D, puis sort la liste de débit, le dossier de fabrication PDF et les fichiers DXF pour AutoCAD et la découpe laser.",
-      video: "Démonstration de Ozerlabs CAD : garde-corps en U à panneaux de tôle découpée au laser, vu sur 360°, puis garde-corps fer forgé, aluminium et verre, porte, devanture, clôture, grille sur muret, mezzanine, essai de circulation dans l'escalier et pergola fermée par des stores zip.",
+      video: "Démonstration d’Ozerlabs CAD : garde-corps en U à panneaux de tôle découpée au laser, vu sur 360°, puis garde-corps fer forgé, aluminium et verre, porte, devanture, clôture, grille sur muret, mezzanine, essai de circulation dans l'escalier et pergola fermée par des stores zip.",
       outputsTitle: "Ce que l'atelier reçoit",
       outputs: [
         { icon: 'list', title: 'Liste de débit', formats: 'CSV · PDF', text: "Chaque pièce avec son repère, son profil, sa longueur de débit en mm et sa quantité. Coupes d'extrémité (droite, biais, onglet, gueule de loup) et perçages indiqués ; achats et soudures ont leur propre liste." },
@@ -110,7 +112,7 @@ export const translations = {
       },
       model: {
         title: 'Manipulez Ozerlabs CAD en 3D',
-        text: "Le vrai visualiseur de Ozerlabs CAD, avec les 11 ouvrages de la vidéo. Choisissez un ouvrage, faites-le pivoter, affichez ou masquez les cotes et les soudures, passez en vue de face ou de dessus, mesurez. Les garde-corps acier, fer forgé, aluminium et verre sont fixés en nez de dalle, la clôture sur platines ; l'escalier monte d'un étage (rez-de-chaussée → étage).",
+        text: "Le vrai visualiseur d’Ozerlabs CAD, avec les 11 ouvrages de la vidéo. Choisissez un ouvrage, faites-le pivoter, affichez ou masquez les cotes et les soudures, passez en vue de face ou de dessus, mesurez. Les garde-corps acier, fer forgé, aluminium et verre sont fixés en nez de dalle, la clôture sur platines ; l'escalier monte d'un étage (rez-de-chaussée → étage).",
         note: 'Démonstration en lecture seule : la saisie des cotes et les exports sont réservés à la version complète.',
         frameTitle: 'Visualiseur 3D Ozerlabs CAD',
       },
@@ -121,7 +123,7 @@ export const translations = {
           { key: 'dossier', caption: 'Couverture : état du dossier et sommaire', alt: 'Page de couverture du dossier de fabrication : état du dossier, pièces à fabriquer et sommaire' },
           { key: 'platine', caption: 'Platine : trous cotés en X/Y', alt: 'Plan de la platine de pied 120 × 120 × 10 avec quatre trous Ø13 et leurs cotes X/Y' },
           { key: 'module', caption: 'Module soudé : repères et soudures', alt: 'Plan du module de garde-corps soudé, repères dans des bulles, cotes 980, 980 et 2080 mm' },
-          { key: 'laser', caption: 'Autre projet, tôle découpée au laser, 940 × 770 mm', alt: 'Tôle SP-01 du garde-corps, 940 × 770 mm, avec ses 73 découpes : calques TOLE et TOLE-PERCAGE du DXF de Ozerlabs CAD' },
+          { key: 'laser', caption: 'Autre projet, tôle découpée au laser, 940 × 770 mm', alt: 'Tôle SP-01 du garde-corps, 940 × 770 mm, avec ses 73 découpes : calques TOLE et TOLE-PERCAGE du DXF d’Ozerlabs CAD' },
         ],
       },
       types: {
@@ -235,6 +237,7 @@ export const translations = {
       description:
         'Websites, iOS/Android apps and AI-assisted systems. From design to launch, a single point of contact — no middlemen, no surprise invoices.',
     },
+    notFound: { title: "Page not found", text: "The address has changed or contains a mistake.", home: "Back to home" },
     nav: {
       cadShowcase: 'CAD',
       bendiq: 'BENDIQ',
@@ -246,6 +249,7 @@ export const translations = {
       blog: 'Blog',
       contact: 'Contact',
       cta: 'Free Quote',
+      ctaTrial: "Free trial",
       menu: 'Menu',
       close: 'Close menu',
       home: 'Back to home',
@@ -460,6 +464,7 @@ export const translations = {
       description:
         'Web sitesi, iOS/Android uygulaması ve yapay zekâ destekli sistemler. Tasarımdan yayına kadar tek elden — aracı yok, sürpriz maliyet yok.',
     },
+    notFound: { title: "Sayfa bulunamadı", text: "Adres değişmiş ya da yanlış yazılmış olabilir.", home: "Ana sayfaya dön" },
     nav: {
       cadShowcase: 'CAD',
       bendiq: 'BENDIQ',
@@ -471,6 +476,7 @@ export const translations = {
       blog: 'Blog',
       contact: 'İletişim',
       cta: 'Ücretsiz Teklif Al',
+      ctaTrial: "Ücretsiz dene",
       menu: 'Menü',
       close: 'Menüyü kapat',
       home: 'Ana sayfaya dön',

@@ -1,4 +1,4 @@
-import { useParams, Link, Navigate } from 'react-router-dom'
+import { useParams, Link } from 'react-router-dom'
 import { marked } from 'marked'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
@@ -10,6 +10,9 @@ import { BLOG_LABELS } from './BlogShared.jsx'
 import { contentLang } from '../i18n/locales.js'
 import manuals from '../content/cadGuide/interface.json'
 import { useLocation } from 'react-router-dom'
+import { cadPage, CAD_APP } from '../content/cadPage.js'
+import { bendiqPage, BENDIQ_PATH } from '../content/bendiqPage.js'
+import NotFound from './NotFound.jsx'
 import Icon from './Icon.jsx'
 
 const Manual = lazy(() => import('./CadManual.jsx'))
@@ -35,11 +38,16 @@ export default function BlogPost() {
   // kalıcı hale getirirdi.
   // Hook koşulsuz ve erken return'ün ÜSTÜNDE çağrılır — hook sırası değişmez.
   useDocumentMeta(
-    localized ? blogPostTitle(localized.title) : t.meta?.title,
+    localized ? blogPostTitle(localized) : t.meta?.title,
     localized ? localized.excerpt : t.meta?.description,
   )
 
-  if (!post) return <Navigate to="/blog" replace />
+  if (!post) return <NotFound />
+
+  // Yazı bir ürünü anlatıyorsa sondaki eylem o ürünün denemesidir; web işi
+  // teklifi yalnız stüdyo yazılarında kalır (bkz. blog.js product).
+  const cad = post.product === 'cad' ? cadPage[contentLang(lang)] : null
+  const bendiq = post.product === 'bendiq' ? bendiqPage[lang] || bendiqPage.en : null
 
   return (
     <main className="section blog-page" id="main">
@@ -81,13 +89,23 @@ export default function BlogPost() {
             Okuyucu buraya geldiyse konuya zaten ilgili. */}
         <aside className="post-cta">
           <div>
-            <h2 className="post-cta__title">{labels.ctaTitle}</h2>
-            <p className="post-cta__text">{labels.ctaText}</p>
+            <h2 className="post-cta__title">{(cad || bendiq)?.final.title || labels.ctaTitle}</h2>
+            <p className="post-cta__text">{(cad || bendiq)?.final.sub || labels.ctaText}</p>
           </div>
-          <Link to={{ pathname: '/', hash: '#iletisim' }} className="btn btn--primary">
-            {labels.ctaBtn}
-            <Icon name="arrow-right" size={16} className="btn__icon" />
-          </Link>
+          {cad ? (
+            <a href={CAD_APP} target="_blank" rel="noopener noreferrer" className="btn btn--primary">
+              {cad.hero.cta}
+              <Icon name="arrow-up-right" size={16} className="btn__icon" />
+            </a>
+          ) : (
+            <Link
+              to={bendiq ? { pathname: BENDIQ_PATH, hash: '#platformlar' } : { pathname: '/', hash: '#iletisim' }}
+              className="btn btn--primary"
+            >
+              {bendiq ? t.nav.ctaTrial : labels.ctaBtn}
+              <Icon name="arrow-right" size={16} className="btn__icon" />
+            </Link>
+          )}
         </aside>
 
         <Link to="/blog" className="btn btn--secondary btn--sm">

@@ -10,6 +10,7 @@ export const site = {
     description:
       "Site-uri web, aplicații iOS/Android și sisteme cu IA. De la proiect la lansare, un singur interlocutor: fără intermediari, fără surprize.",
   },
+  notFound: { title: "Pagina nu a fost găsită", text: "Adresa s-a schimbat sau conține o greșeală.", home: "Înapoi la pagina principală" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "Blog",
     contact: "Contact",
     cta: "Ofertă gratuită",
+    ctaTrial: "Probă gratuită",
     menu: "Meniu",
     close: "Închide meniul",
     home: "Înapoi la pagina principală",

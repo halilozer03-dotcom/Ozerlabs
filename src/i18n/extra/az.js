@@ -11,6 +11,7 @@ export const site = {
     description:
       "Veb saytlar, iOS/Android tətbiqləri və süni intellektlə işləyən sistemlər. Layihədən yayına qədər tək əlaqə şəxsi: vasitəçi yoxdur, sürpriz yoxdur.",
   },
+  notFound: { title: "Səhifə tapılmadı", text: "Ünvan dəyişib və ya səhv yazılıb.", home: "Ana səhifəyə qayıt" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -22,6 +23,7 @@ export const site = {
     blog: "Bloq",
     contact: "Əlaqə",
     cta: "Pulsuz təklif",
+    ctaTrial: "Pulsuz sınayın",
     menu: "Menyu",
     close: "Menyunu bağla",
     home: "Ana səhifəyə qayıt",

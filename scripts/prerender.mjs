@@ -5,17 +5,20 @@
  * yüzden her adres aynı <head>'i ve aynı kanonik etiketi alıyordu: Google
  * blog sayfalarını ana sayfanın kopyası sayıp dizine almıyordu.
  *
- * Bu betik taze dist/index.html'i kabuk olarak alır, YALNIZCA <head> içindeki
+ * Bu betik taze dist/index.html'i kabuk olarak alır, <head> içindeki
  * adres/başlık/açıklama sinyallerini rotaya göre değiştirir ve her rota için
- * gerçek bir dosya yazar. Gövdeye (<div id="root">) dokunmaz — üç dilin tek
- * URL'de çalışma anında seçilmesi davranışı aynen korunur.
+ * gerçek bir dosya yazar. Gövdeyi (<div id="root">) src/entry-server.jsx ile
+ * Fransızca çizip yerleştirir (23.12.2026): JS çalıştırmayan tarayıcılar
+ * (Bing, paylaşım ve yapay zekâ botları) boş sayfa görüyordu. Tarayıcıda React
+ * bu gövdenin yerine ziyaretçinin dilindeki kendi çizimini koyar.
  *
  * Rota listesi ve sitemap src/content/blog.js'ten türetilir; yeni yazı
  * eklendiğinde başka hiçbir dosyaya dokunmak gerekmez.
  */
-import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readFile, writeFile, mkdir, rm } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
+import { build as viteBuild } from 'vite'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const DIST = join(HERE, '..', 'dist')
@@ -50,7 +53,7 @@ function swapOnce(html, pattern, replacement, label) {
   return html.replace(pattern, () => replacement)
 }
 
-function pageHtml(shell, { url, title, description }) {
+function pageHtml(shell, { url, title, description, image, ld, body }) {
   const t = esc(title)
   const d = esc(description)
   let out = shell
@@ -62,8 +65,31 @@ function pageHtml(shell, { url, title, description }) {
   out = swapOnce(out, /<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${d}" />`, 'og:description')
   out = swapOnce(out, /<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${t}" />`, 'twitter:title')
   out = swapOnce(out, /<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${d}" />`, 'twitter:description')
-  return out
+  if (image) {
+    out = swapOnce(out, /<meta property="og:image" content="[^"]*" \/>/, `<meta property="og:image" content="${image}" />`, 'og:image')
+    out = swapOnce(out, /<meta name="twitter:image" content="[^"]*" \/>/, `<meta name="twitter:image" content="${image}" />`, 'twitter:image')
+  }
+  if (ld) {
+    const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')
+    out = swapOnce(out, /<\/head>/, `  <script type="application/ld+json">${json}</script>\n  </head>`, '</head>')
+  }
+  return withBody(out, body)
 }
+
+function withBody(html, body) {
+  if (!body || !/<h1[\s>]/.test(body)) throw new Error('prerender: çizilen gövde boş ya da h1 yok')
+  return swapOnce(html, /<div id="root"><\/div>/, `<div id="root">${body}</div>`, '#root')
+}
+
+const crumbs = (...items) => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
+})
+const faqLd = (items) => ({
+  '@type': 'FAQPage',
+  mainEntity: items.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+})
+
 
 /**
  * Kardeş .html dosyası yazılır (dist/blog.html, dist/blog/<slug>.html).
@@ -79,6 +105,15 @@ async function writePage(relPath, html) {
 
 const shell = await readFile(join(DIST, 'index.html'), 'utf8')
 const blogSection = translations[LANG].sections.blog
+
+/* Gövde çizicisi: aynı bileşenler Node için derlenir, iş bitince silinir. */
+const SSR_DIR = join(HERE, '..', 'node_modules', '.ozerlabs-ssr')
+await viteBuild({
+  root: join(HERE, '..'),
+  logLevel: 'warn',
+  build: { ssr: 'src/entry-server.jsx', outDir: SSR_DIR, emptyOutDir: true, copyPublicDir: false },
+})
+const { render } = await import(new URL(`file:///${join(SSR_DIR, 'entry-server.js').replace(/\\/g, '/').replace(/^\//, '')}`).href)
 
 const REPO = join(HERE, '..')
 
@@ -422,6 +457,8 @@ const routes = [
     url: `${ORIGIN}${BENDIQ_PATH}`,
     title: bendiqPage[LANG].meta.title,
     description: bendiqPage[LANG].meta.description,
+    image: `${ORIGIN}/og-bendiq.jpg`,
+    ld: [faqLd(bendiqPage[LANG].faq.items), crumbs([BRAND, `${ORIGIN}/`], ['BENDIQ', `${ORIGIN}${BENDIQ_PATH}`])],
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -430,6 +467,8 @@ const routes = [
     url: `${ORIGIN}${CAD_PATH}`,
     title: cadPage[LANG].meta.title,
     description: cadPage[LANG].meta.description,
+    image: `${ORIGIN}/og-cad.jpg`,
+    ld: [faqLd(cadPage[LANG].faq.items), crumbs([BRAND, `${ORIGIN}/`], ['Ozerlabs CAD', `${ORIGIN}${CAD_PATH}`])],
     priority: '0.9',
     changefreq: 'monthly',
   },
@@ -444,17 +483,47 @@ const routes = [
   ...posts.map((p) => ({
     path: `blog/${p.slug}`,
     url: `${ORIGIN}/blog/${p.slug}`,
-    title: blogPostTitle(p[LANG].title),
+    title: blogPostTitle(p[LANG]),
     description: p[LANG].excerpt,
     lastmod: p.date,
+    image: p.product && `${ORIGIN}/og-${p.product}.jpg`,
+    ld: [
+      {
+        '@type': 'BlogPosting',
+        headline: p[LANG].title,
+        description: p[LANG].excerpt,
+        datePublished: p.date,
+        inLanguage: LANG,
+        mainEntityOfPage: `${ORIGIN}/blog/${p.slug}`,
+        image: `${ORIGIN}/${p.product ? `og-${p.product}` : 'og-image'}.jpg`,
+        author: { '@id': `${ORIGIN}/#studio` },
+        publisher: { '@id': `${ORIGIN}/#studio` },
+      },
+      crumbs([BRAND, `${ORIGIN}/`], [blogSection.title, `${ORIGIN}/blog`], [p[LANG].title, `${ORIGIN}/blog/${p.slug}`]),
+    ],
     priority: '0.6',
     changefreq: 'monthly',
   })),
 ]
 
 for (const r of routes) {
-  await writePage(r.path, pageHtml(shell, r))
+  await writePage(r.path, pageHtml(shell, { ...r, body: await render(`/${r.path}`) }))
 }
+
+/* Ana sayfa: <head> kabuğun kendisi, yalnız gövde yerleştirilir. */
+await writeFile(join(DIST, 'index.html'), withBody(shell, await render('/')), 'utf8')
+
+/* Bilinmeyen adres: gerçek 404 (wrangler.toml not_found_handling). Kanonik
+   adres taşımaz, dizine girmez. */
+const nf = translations[LANG].notFound
+let notFound = pageHtml(shell, {
+  url: `${ORIGIN}/404`,
+  title: `${nf.title} — ${BRAND}`,
+  description: nf.text,
+  body: await render('/404'),
+})
+notFound = swapOnce(notFound, /<link rel="canonical" href="[^"]*" \/>/, '<meta name="robots" content="noindex" />', 'canonical')
+await writePage('404', notFound)
 
 /* Adresi değişmiş yazılar: sayfa üretilir ama kanonik YENİ adresi gösterir.
    Sitemap'e girmez. Gerçek 301 için Cloudflare Redirect Rule gerekir. */
@@ -464,8 +533,9 @@ for (const [oldSlug, newSlug] of Object.entries(LEGACY_SLUGS)) {
   if (!target) throw new Error(`prerender: LEGACY_SLUGS hedefi bulunamadı: ${newSlug}`)
   await writePage(`blog/${oldSlug}`, pageHtml(shell, {
     url: `${ORIGIN}/blog/${newSlug}`,
-    title: blogPostTitle(target[LANG].title),
+    title: blogPostTitle(target[LANG]),
     description: target[LANG].excerpt,
+    body: await render(`/blog/${newSlug}`),
   }))
   aliasCount += 1
 }
@@ -501,6 +571,15 @@ ${entries
 `
 
 await writeFile(join(DIST, 'sitemap.xml'), sitemap, 'utf8')
+
+/* Adresi değişen yazılar sunucuda da kalıcı yönlenir (301). */
+const redirects = await readFile(join(DIST, '_redirects'), 'utf8')
+await writeFile(
+  join(DIST, '_redirects'),
+  redirects.trimEnd() + '\n' + Object.entries(LEGACY_SLUGS).map(([o, n]) => `/blog/${o} /blog/${n} 301\n`).join(''),
+  'utf8',
+)
+await rm(SSR_DIR, { recursive: true, force: true })
 
 console.log(
   `prerender: ${routes.length} rota + ${aliasCount} eski adres yazıldı, sitemap ${entries.length} URL ile üretildi`,

@@ -7,8 +7,9 @@ import HeroVisual from './HeroVisual.jsx'
 
 // İki sütunda önce metin sütunu okunur. Tek sütunda ürünler
 // doğrudan ana eylemi izler. Sekme sırasını da DOM belirler.
-const columns = window.matchMedia('(min-width: 1024px)')
+const columns = typeof window === 'undefined' ? null : window.matchMedia('(min-width: 1024px)')
 const hasColumns = () => columns.matches
+const serverColumns = () => false
 function subscribeColumns(onChange) {
   columns.addEventListener('change', onChange)
   return () => columns.removeEventListener('change', onChange)
@@ -16,7 +17,7 @@ function subscribeColumns(onChange) {
 
 export default function Hero() {
   const { t } = useLanguage()
-  const wide = useSyncExternalStore(subscribeColumns, hasColumns)
+  const wide = useSyncExternalStore(subscribeColumns, hasColumns, serverColumns)
   const [line1, line2, line3] = t.hero.titleLines
 
   // Güven göstergeleri sitede zaten var olan bilgilerden gelir —

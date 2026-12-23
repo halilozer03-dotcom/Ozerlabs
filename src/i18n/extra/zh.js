@@ -9,6 +9,7 @@ export const site = {
     description:
       "网站、iOS/Android 应用和 AI 辅助系统。从设计到上线只有一位对接人：没有中间商，没有意外。",
   },
+  notFound: { title: "未找到页面", text: "网址已更改或输入有误。", home: "返回首页" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -20,6 +21,7 @@ export const site = {
     blog: "博客",
     contact: "联系",
     cta: "免费报价",
+    ctaTrial: "免费试用",
     menu: "菜单",
     close: "关闭菜单",
     home: "返回首页",

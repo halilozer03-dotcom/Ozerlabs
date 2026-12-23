@@ -224,9 +224,13 @@ export default function CadPage() {
               </ul>
               <p className="bq-platform__note">{p.price.free}</p>
               <div className="card__foot">
-                <OutLink href={CAD_APP} className="btn btn--secondary btn--full">
+                <OutLink href={CAD_APP} className="btn btn--primary btn--full">
                   {p.price.cta}
                 </OutLink>
+                <p className="cad-price__trust">
+                  <Icon name="shield" size={16} />
+                  {p.price.trust}
+                </p>
               </div>
             </Reveal>
 

@@ -17,7 +17,9 @@ main = "worker/index.js"
 
 [assets]
 directory = "./dist"
-not_found_handling = "single-page-application"
+# Her adresin kendi HTML'i derlemede yazılır (scripts/prerender.mjs); bilinmeyen
+# adres dist/404.html ile gerçek 404 döner (eskiden 200 + boş gövdeydi).
+not_found_handling = "404-page"
 binding = "ASSETS"
 # /showcase/*: tanıtım videosu için bayt aralığı (206) — varlık sunucusu Range'i
 # yok sayıyor, iOS Safari aralıksız videoyu oynatmıyor (worker/index.js).

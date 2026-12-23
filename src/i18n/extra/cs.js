@@ -10,6 +10,7 @@ export const site = {
     description:
       "Webové stránky, aplikace pro iOS/Android a systémy s AI. Od návrhu po spuštění jeden kontakt: bez prostředníků a bez překvapení.",
   },
+  notFound: { title: "Stránka nenalezena", text: "Adresa se změnila nebo obsahuje chybu.", home: "Zpět na úvod" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "Blog",
     contact: "Kontakt",
     cta: "Nabídka zdarma",
+    ctaTrial: "Vyzkoušet zdarma",
     menu: "Menu",
     close: "Zavřít menu",
     home: "Zpět na úvod",

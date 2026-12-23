@@ -3,6 +3,8 @@ import { translations } from './translations.js'
 import { LANG_CODES, localeOf } from './locales.js'
 import { isLoaded, loadLocale } from './registry.js'
 
+const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect
+
 const LanguageContext = createContext(null)
 const SUPPORTED = LANG_CODES
 
@@ -163,7 +165,7 @@ export function LanguageProvider({ children }) {
   }
 
   // İlk boyamada da ürünler ve metin doğru yönde yer alsın.
-  useLayoutEffect(() => {
+  useIsoLayoutEffect(() => {
     belgeyeYaz(etkin)
   }, [etkin])
 

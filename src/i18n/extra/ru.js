@@ -10,6 +10,7 @@ export const site = {
     description:
       "Сайты, приложения для iOS/Android и системы с ИИ. От проекта до запуска — один контакт: без посредников и без сюрпризов.",
   },
+  notFound: { title: "Страница не найдена", text: "Адрес изменился или содержит ошибку.", home: "На главную" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "Блог",
     contact: "Контакты",
     cta: "Бесплатная смета",
+    ctaTrial: "Попробовать",
     menu: "Меню",
     close: "Закрыть меню",
     home: "На главную",

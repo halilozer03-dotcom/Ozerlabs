@@ -5,14 +5,41 @@
    özgü düzen var. Ham renk yok, token.
    ============================================================ */
 
-/* Hero tek sütun: masaüstü ekran karesi yatay (1200×720), telefon
-   cihaz çerçevesine sığmaz — metnin altında tam genişlik. */
+/* Hero: geniş ekranda metin solda, gerçek uygulama ekranı sağda ve kenara
+   doğru büyür; dar ekranda kare düğmelerin altında tam genişlik. */
 .cad-hero__inner {
   grid-template-columns: minmax(0, 1fr);
 }
 
 .cad-hero .hero__copy {
   max-width: var(--container-read);
+}
+
+@media (min-width: 1024px) {
+  .cad-hero__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: var(--space-12);
+    align-items: center;
+  }
+
+  .cad-hero .hero__title {
+    font-size: var(--fs-h1);
+  }
+}
+
+/* Ücret kartındaki iade / iptal satırı */
+.cad-price__trust {
+  display: flex;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 0;
+  font-size: var(--fs-sm);
+  color: var(--text-soft);
+}
+
+.cad-price__trust svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--data);
 }
 
 .cad-langnote {
