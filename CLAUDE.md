@@ -27,11 +27,11 @@ güncellenir.
 | Yol | `C:\Users\halil\Ozerlabs` |
 | Remote | `github.com/halilozer03-dotcom/Ozerlabs.git` (main) |
 | Yığın | React 18 · react-router-dom 7 · Vite 5 · marked (blog) · sharp (marka scripti) |
-| Yayın | Cloudflare, `wrangler.toml` → `wild-firefly-6ee1`, SPA fallback, `./dist` |
+| Yayın | Cloudflare, `wrangler.toml` → `wild-firefly-6ee1`, `./dist`; bilinmeyen adres gerçek 404 (§6) |
 | Dev sunucu | `ozerlabs-dev` (preview_start ile). Proje içi `.claude/launch.json` 5199 der ama cwd genelde `C:\Users\halil` olduğu için oradaki launch.json okunur; 5199'u BENDIQ tuttuğundan OzerLabs **5200**'e tanımlandı (`cwd` alanıyla) |
-| Diller | **18 dil** (11.12.2026) — liste BENDIQ Android/iPhone ile aynı, tek kaynak `src/i18n/locales.js`; fa ve ar sağdan sola. fr (varsayılan) · en · tr tam içerik (`translations.js`, `bendiqPage.js`); diğer 15 dil `src/i18n/extra/<kod>.js`. Açılış dili ziyaretçinin **ülkesine** göre; kullanıcının açık seçimi `localStorage: ozerlabs-lang-v2` (ayrıntı §4) |
-| Sayfalar | `/` (yedi bölüm) · `/blog` · `/blog/:slug`; eski slug kalıcı yönlendirmede |
-| İletişim | `mailto:` ile — sunucu yok, form verisi hiçbir yere gönderilmez |
+| Diller | **18 dil** (11.12.2026) — liste BENDIQ Android/iPhone ile aynı, tek kaynak `src/i18n/locales.js`; fa ve ar sağdan sola. fr (varsayılan) · en · tr tam içerik (`translations.js`, `bendiqPage.js`); diğer 15 dil `src/i18n/extra/<kod>.js`. fr kök adreste, en `/en/…`, tr `/tr/…`; ek 15 dil ön eksiz adreste ziyaretçiye göre (ayrıntı §4) |
+| Sayfalar | `/` (yedi bölüm) · `/bendiq` · `/cad` · `/blog` · `/blog/:slug`, üçü de fr / en / tr; eski slug 301 |
+| İletişim | Form `POST /api/contact` (`worker/index.js`, Cloudflare Email Routing → ozer.labs@gmail.com); hata olursa `mailto:` yedeği |
 
 Ana sayfa sırası (20.12.2026)
 Hero (BENDIQ ve Ozerlabs CAD yan yana) → Projeler (öne çıkan kart BENDIQ) → Hizmetler →
@@ -93,6 +93,12 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
   CTA'sı bunun dışındadır. Kart içi CTA'lar kaldırıldı — aynı çağrı sayfada
   yedi kez geçiyordu (`Services.jsx`, `Pricing.jsx`).
   **İstisna** Ozerlabs CAD bölümünün tek düğmesi ürün sayfasına gider.
+- **Ürün sayfasında başlık düğmesi web teklifi değil deneme (23.12.2026).** `/cad` ve
+  CAD yazılarında → `cad.ozerlabs.com`, `/bendiq` ve BENDIQ yazılarında →
+  `/bendiq#platformlar` (`Nav.jsx productOf`, metin `nav.ctaTrial` 18 dilde; telefonda
+  da görünür). Yazı sonundaki düğme de aynı kurala uyar: `blog.js` → `product`
+  (`'cad'` / `'bendiq'`; stüdyo yazısında alan yok, "Teklif al" kalır). Yeni ürün yazısına
+  `product` yazılmazsa okuyucu yanlış yere gider.
 - Blog önizlemesi ana sayfadan kaldırıldı, footer'a indi: ziyaretçiyi
   dönüşümden uzaklaştıran tek bölümdü (`App.jsx`, `Footer.jsx`).
 - "En çok tercih edilen" rozeti kaldırıldı: üç seçenekli solo stüdyoda
@@ -103,7 +109,11 @@ Yeni bir görev bunlardan birini bozuyorsa **önce nedenini söyle**, sonra doku
 **Ozerlabs CAD** (eski adı METALIQ) (16.11 kararı; 18 dilde değiştirildi). Kendi sayfası **`/cad`**
 (`CadPage.jsx`, metin + doğrulama notları `src/content/cadPage.js`, kareler `public/cad/<dil>/`,
 prerender 12. denetim). Birincil eylem `cad.ozerlabs.com` (14 gün kartsız deneme), ikincil Microsoft
-Store. Ana sayfa bölümünün tek eylemi ve proje kartı artık `/cad`'e gider, menüde "CAD".
+Store. **Deneme şartları uygulamayla aynı yazılır (23.12.2026):** denemede bütün ürünler
+açık ve filigransız, ama günde 1 DXF, 1 PDF, 1 kesim listesi, 1 teklif; sonrasında ücretsiz
+sürüm yalnız balkon korkuluğu, filigranlı PDF; ilk ödeme 14 gün içinde iade. "Tam 14 gün"
+ve "ekranda tasarım ücretsiz kalır" YAZILMAZ. Uygulamada kota ya da iade değişirse
+`cadPage.js` + `blog.js` üç dilde birlikte güncellenir. Ana sayfa bölümünün tek eylemi ve proje kartı artık `/cad`'e gider, menüde "CAD".
 Fiyat **lansman fiyatı** (19 € / ay, 190 € / yıl; kullanıcı: "yalnız lansmana özel olduğunu vurgula") —
 bitiş tarihi / sayaç yazılmaz. Autodesk karşılaştırması kaynak + tarihle (autodesk.com/fr, 15.12.2026);
 fiyat değişirse cadPage.js + blog yazısı birlikte güncellenir. Canlı adrese bağlanmama kararı
@@ -174,7 +184,8 @@ bu tarihten beri TARİHÇEDİR (3D vitrin iframe'i hâlâ salt görüntüleme).
   etmiyor; her kart "ne alıyorum" + teslim süresi verir (`Pricing.jsx`).
 - İletişim formunda bütçe alanı **zorunlu değil** ve ilk seçenek "Henüz
   bilmiyorum" — zorunlu bütçe alanı form terkini yükseltir (`Contact.jsx`).
-- Form `mailto:` ile çalışır; kullanıcı verisi sunucuya gitmez.
+- Form `/api/contact`'a gider ve e-posta olarak iletilir; mesaj saklanmaz, günlüğe yazılmaz.
+  Gönderim başarısızsa `mailto:` açılır (`Contact.jsx`).
 
 **Erişilebilirlik (zorunlu, pazarlığa kapalı)**
 - Skip link, `:focus-visible` halkaları, `aria-current`, çekmece için
@@ -183,7 +194,20 @@ bu tarihten beri TARİHÇEDİR (3D vitrin iframe'i hâlâ salt görüntüleme).
 
 ## 4. İçerik ve metin
 
-**Açılış dili — öncelik sırası (`LanguageContext.jsx`):**
+**Dil adresleri (23.12.2026, kullanıcı: "Ayrı adres aç") — tek kaynak `src/i18n/urlLang.js`.**
+- fr kök adreste (`/cad`), en `/en/cad`, tr `/tr/cad`. Ön ek yönlendiricinin `basename`'idir:
+  bileşenler ön eksiz yol yazar (`<Link to="/cad">`), elle `/en` eklenmez. Ham `<a href="/…">`
+  basename'den geçmez; blog metnindeki bağlantıları `BlogPost.jsx` ön ekler.
+- Ön ekli adreste dil **adresten** gelir; seçim, ülke ve tarayıcı dili bakılmaz.
+- Ön eksiz adres insana aşağıdaki sırayla uyarlanır (18 dil). **Botlara uyarlanmaz**
+  (`isBot`): herkese giden Fransızca HTML'i görürler, yoksa ABD'den gelen Googlebot
+  Fransızca adresi İngilizce sayardı.
+- Dil seçici ve altbilgideki dil bağlantıları aynı sayfanın o dildeki adresine gider.
+- `index.html`'deki `lang-wait` betiği bu kuralı elle tekrarlar (yanlış dil bir an görünmesin
+  diye gövdeyi gizler); `urlLang.js` değişirse o da değişir.
+- Öteki 15 dilin adresi yoktur: görsel, kılavuz ve blog o dillerde İngilizce.
+
+**Açılış dili (ön eksiz adres) — öncelik sırası (`LanguageContext.jsx`):**
 kullanıcının açık seçimi > **ülke** > tarayıcı dili > fr.
 
 - Ülke kendi origin'imizden okunur: Cloudflare her sitede `/cdn-cgi/trace`
@@ -223,9 +247,10 @@ kullanıcının açık seçimi > **ülke** > tarayıcı dili > fr.
 - Ton: sakin, net, işini bilen. Abartı, ünlem, "en iyi / lider / devrim" yok.
 - Sıra: Clarity > Cleverness · Value > Features · Specificity > Generic ·
   Proof > Promises · Outcome > Jargon.
-- Blog yazıları `src/content/blog.js` içinde, dil başına `title/excerpt/content`.
-  Yeni yazı → `public/sitemap.xml` güncellenir. Slug değişirse eski slug
-  `App.jsx` içinde kalıcı yönlendirmeye bağlanır (paylaşılan linkler kırılmaz).
+- Blog yazıları `src/content/blog.js` içinde, dil başına `title/excerpt/content`; başlık
+  uzunsa arama sonucu için kısa `metaTitle` (h1 uzun kalır). Ürün yazısına `product`.
+  Site haritası kendiliğinden üretilir. Slug değişirse eski slug `redirects.js` →
+  `LEGACY_SLUGS`'a yazılır (paylaşılan linkler kırılmaz).
 
 ## 5. UI ve tasarım sistemi
 
@@ -238,6 +263,7 @@ kullanıcının açık seçimi > **ülke** > tarayıcı dili > fr.
 - Camgöbeği (`--data`) aksan değil: yalnızca ölçü, veri ve rakam.
 - Birincil buton neon dolgu + **koyu** metin (kontrast 7,2:1). Beyaz metin
   kullanma — 2,7:1'e düşer.
+- Soluk metin (`--text-muted`) her zeminde en az 4,5:1 (23.12.2026'da #7F90A7'ye açıldı).
 - Yeni bir değer gerekiyorsa önce token ölçeğinde karşılığı aranır; ölçek ancak
   gerçekten gerekiyorsa ve gerekçesiyle genişletilir.
 
@@ -247,50 +273,60 @@ kullanıcının açık seçimi > **ülke** > tarayıcı dili > fr.
   gitmez. Yalnızca iki dosya preload edilir, latin-ext bilerek edilmez.
 - Her `<img>` `width`/`height` taşır (CLS). Hero görseli `loading="eager"` +
   `fetchpriority="high"`, geri kalanı `lazy`.
-- Ölçülen derleme (2026-08-23): `js 300.73 kB / gzip 100.82 kB`,
-  `css 43.39 kB / gzip 8.80 kB`, süre ~0,76 sn. Belirgin artış gerekçe ister.
+- Ölçülen derleme (2026-12-23): ana paket `js 560 kB / gzip 187 kB`, `css 71 kB / gzip 13 kB`. Belirgin artış
+  gerekçe ister. (2026-08-23'te js 300,73 kB / gzip 100,82 kB'ydi; blog metni ve ürün
+  sayfaları ana pakette.)
+- İlk ekrandaki `Reveal` içeriği hiç gizlenmez (`useReveal.js`), yalnız aşağıdakiler belirir.
 
-**Rota başına canonical — 2026-08-23'te kuruldu, bozulmamalı.**
-Site tek `dist/index.html` ile sunulduğu için (Cloudflare SPA fallback) her
-adres aynı `<head>`'i alıyordu: `/blog` ve `/blog/:slug` ana sayfanın canonical
-etiketini taşıyor, Google da onları "Alternate page with proper canonical tag"
-sayıp **dizine almıyordu**. 08-08'den 08-23'e kadar blog hiç dizine girmedi.
+**Her adresin kendi HTML'i derlemede yazılır (canonical 2026-08-23, gövde + dil 2026-12-23).**
+Nedeni: tek `index.html` sunulurken Google blogu ana sayfanın kopyası sayıp dizine
+almıyordu (08-08 → 08-23); gövde boş olduğu için JS çalıştırmayan botlar da boş sayfa
+görüyordu.
 
 - `npm run build` = `vite build && node scripts/prerender.mjs`. **Sıra
   zorunlu:** `vite build` her seferinde `dist/`i boşaltır, prerender sonra
   çalışmalı. Betiği tek başına veya önce çalıştırmak çıktıyı sessizce siler.
-- `prerender.mjs` taze `dist/index.html`'i kabuk alır ve **yalnızca `<head>`**
-  içindeki canonical, og:url, title, description, og:title, og:description,
-  twitter:title, twitter:description alanlarını rotaya göre değiştirip
-  `dist/blog.html` + `dist/blog/<slug>.html` yazar. **Gövdeye dokunmaz** —
-  üç dilin tek URL'de çalışma anında seçilmesi aynen korunur.
-- Alt dizin `index.html` değil **kardeş `.html`** yazılır: Cloudflare'in
-  varsayılan `html_handling` modu bunları slash'sız adreste 200 ile sunar,
-  `/blog/` biçimi 307 ile kanonik biçime döner. Bu yüzden `wrangler.toml`'da
-  **`main`, `run_worker_first`, `html_handling` yoktur ve eklenmez** — site
-  salt statik varlık sunumu olarak kalır. (Dosyadaki tek ek ayar
-  `workers_dev = false`; gerekçesi §11'de.)
+- `prerender.mjs` her sayfayı **fr, en, tr** olarak yazar: gövdeyi `src/entry-server.jsx`
+  çizer; `<head>`'de html lang, title, description, canonical, og / twitter, paylaşım görseli,
+  karşılıklı `hreflang` (fr, en, tr, x-default = ön eksiz adres) ve sayfanın yapısal verisi
+  (SSS, `BlogPosting`, kırıntı) değişir. Sayfa listesi `pagesIn(l)`'dir: yeni sayfa tek
+  yere eklenir, üç dil ve site haritası kendiliğinden gelir.
+- Tarayıcıda React bu gövdeyi hydrate etmez, `createRoot` ile yerine kendi çizimini koyar
+  (dil farklı olabilir). Bileşenler Node'da da çizilir: modül düzeyinde ya da çizim sırasında
+  `window` / `document` okunmaz, `useLayoutEffect` yerine dosyalardaki `useIsoLayoutEffect`.
+- Paylaşım görselleri `public/og-cad*.jpg`, `og-bendiq*.jpg` (fr eksiz, `-en`, `-tr`); üzerinde
+  yazı olduğu için dil başına ayrıdır, eksikse derleme kırılır.
+- Alt dizin `index.html` değil **kardeş `.html`** yazılır (`dist/en/cad.html`): Cloudflare'in
+  varsayılan `html_handling` modu bunları slash'sız adreste 200 ile sunar, `/blog/`
+  biçimi 307 ile kanonik biçime döner; `html_handling` eklenmez.
+- `wrangler.toml`: `main` + dizi biçiminde `run_worker_first = ["/api/*", "/showcase/*"]`
+  (form ve video aralığı). **`run_worker_first = true` yapılmaz** — sayfalar salt statik kalır.
+  `not_found_handling = "404-page"`: bilinmeyen adres `dist/404.html`, `/en` ve `/tr`
+  altında kendi dilindeki 404.html ile gerçek 404 döner (`NotFound.jsx`, noindex).
+- `public/_redirects`: eski `/showcase/metaliq/*`, büyük harfli `/CAD` `/BENDIQ`, `/fr/*` → kök;
+  eski yazı adreslerini prerender ekler. `public/_headers`: güvenlik başlıkları; `/assets/*`
+  ve `/fonts/*` kalıcı önbellek — `/fonts` içindeki dosya değişecekse adı da değişmeli.
 - `swapOnce()` her kalıp için **tam bir** eşleşme bekler; sıfır veya birden
   fazla eşleşmede derleme kırılır. `index.html`'in `<head>` şablonu
   değiştirilirse derleme burada durur — sessiz yanlış çıktı üretilmez.
 - **`sitemap.xml` artık üretilir**, elle tutulmaz (`public/sitemap.xml` silindi).
-  Rota listesi ve sitemap `src/content/blog.js`'ten türer: **yeni yazı eklemek
-  için yalnızca `blog.js`'e satır eklenir**, başka hiçbir dosyaya dokunulmaz.
+  **Yeni yazı eklemek için yalnızca `blog.js`'e satır eklenir**, başka hiçbir
+  dosyaya dokunulmaz; adresi üç dilde çıkar.
 - Adresi değişen yazılar tek kaynakta: `src/content/redirects.js` → `LEGACY_SLUGS`.
-  Aynı liste hem `App.jsx`'teki istemci yönlendirmesini hem eski adres için
-  kanonik hedefi **yeni** yazıyı gösteren statik sayfayı besler.
+  Aynı liste `dist/_redirects`'teki 301'i, `App.jsx`'teki istemci yönlendirmesini ve
+  yedek statik sayfayı besler.
+
 **Sekme başlığı — tek sözleşme (2026-08-24).** `src/hooks/useDocumentMeta.js`
 başlığı ve açıklamayı yazan **tek** mekanizmadır ve **cleanup'ı yoktur**.
 Kural: **başlığın sahibi rotadır.** `<Routes>` aynı anda tek rota bileşeni
 bağlar, o bileşen kendi başlığını kendi yazar:
 `Home` → `t.meta`, `BlogList` → `blogListTitle(...)`, `BlogPost` → yazının
-başlığı, eşleşmeyen adres → `DefaultMeta` (yalnız `<head>` sahipliği, gövde
-çıktısı yok, 404 sayfası **değil**).
+başlığı, eşleşmeyen adres ve olmayan yazı → `NotFound`.
 - Bileşenler ayrılırken "varsayılana dönmez". Eski sözleşme bunu yapıyordu ve
   o varsayılan `siteMeta.js`'ten gelen **sabit Fransızca** metindi: Türkçe
   okuyan ziyaretçi blogdan çıkınca sekmede Fransızca başlık kalıyordu. Kök
-  neden buydu; `siteMeta.js` **silindi**, `vite.config.js`'teki `define`
-  bloğu da onunla birlikte kaldırıldı.
+  neden buydu; `siteMeta.js` **silindi** (`vite.config.js`'teki `define` bloğu
+  duruyor ama kaynakta kullanılmıyor).
 - `t.meta?.title` erişimi **optional chaining ile** yazılır: eksik bir çeviri
   anahtarı en fazla başlığın güncellenmemesine yol açsın, beyaz ekran değil.
 
@@ -313,32 +349,39 @@ kırar** (üçü de bozularak test edildi):
 5. 18 dilin anahtar/tip şeması ayrışırsa (bir dilde eksik anahtar; ek dil
    paketi eksik ya da `guideLangNote` / `langNote` boş)
 6. bir blog yazısı fr/en/tr'den birinde eksikse
+7–12. sosyal profil / JSON-LD ayrışması, BENDIQ, kılavuz, ölçüm turu, blog etiketleri ve
+   `/cad` metin + kare denetimleri (betikteki numaralı açıklamalar)
+13. çizilen bir gövde boşsa ya da h1'i yoksa; ürün paylaşım görseli eksikse
 - `npm run deploy` = `build && wrangler deploy`. **Bayat `dist` yayına
   çıkmasın diye** eklendi; elle `npx wrangler deploy` çağırmadan önce
   `npm run build` çalıştırılmış olmalı.
 - **Canonical'a JS ile dokunulmaz.** SPA gezinmesinde canonical ilk yüklenen
   sayfanın adresinde kalır; bu bilinçlidir ve crawler için zararsızdır
   (Googlebot istemci gezinmesi yapmaz, her URL'i sıfırdan yükler).
-- `hreflang` hâlâ **yok**: ön koşulu dil başına ayrı URL'dir.
+- `hreflang` var (23.12.2026): yalnız fr / en / tr. Ek dile adres açılmadan o dil eklenmez.
 
 ## 7. Doğrulama protokolü — "tamam" demeden önce
 
 1. `npm run build` — hata yoksa ve bundle boyutu beklenen aralıktaysa geç.
-   Son satır **prerender özetini** yazmalı (`N rota + N eski adres yazıldı,
-   sitemap N URL ile üretildi`). Çıkmadıysa prerender çalışmamıştır.
+   Son satır **prerender özetini** yazmalı (`3 dilde N sayfa + N eski adres
+   yazıldı, sitemap N URL ile üretildi`). Çıkmadıysa prerender çalışmamıştır.
 1b. Rota/SEO'ya dokunan her değişiklikte, deploy sonrası **canonical ölçülür**:
    ```
-   for p in / /blog /blog/bendiq-hikayesi; do printf "%-45s " "$p"; \
+   for p in / /cad /en/cad /tr/cad /en/blog /blog/bendiq-hikayesi; do printf "%-45s " "$p"; \
      curl -s "https://ozerlabs.com$p" | grep -o 'rel="canonical" href="[^"]*"'; done
    ```
    Her satır **kendi adresini** yazmalı ve sayfa başına **tam 1** canonical
    olmalı. Deploy hemen sonrası edge önbelleği birkaç dakika eski sürümü
    sunabilir (ölçüldü) — karışık sonuç görülürse ölçüm birkaç dakika sonra
    tekrarlanır, `?cb=<rastgele>` ile gerçek dosya doğrudan kontrol edilebilir.
+   Yeni açılan adres bu sürede 404 de verebilir (23.12.2026'da ölçüldü).
+1c. 404, 301, `_headers` ve Worker'ı `vite` göstermez: `npm run build` sonrası
+   `wrangler dev` ile bakılır (preview_start'a geçici giriş).
 2. `preview_start` → `ozerlabs-dev` (port 5199). Bash ile sunucu başlatma.
 3. `read_console_messages` (hata var mı) + `read_page` (içerik ve yapı).
 4. **Dil kontrolü:** fr, en, tr her zaman; metin değiştiyse en az bir ek dil
-   ve bir sağdan sola dil (fa veya ar). Dil seçici (`<select>`) ile geçilir.
+   ve bir sağdan sola dil (fa veya ar). Dil seçici (`<select>`) ile geçilir; fr / en / tr
+   geçişinde adres de değişmeli.
 5. Etkileşim değiştiyse: çekmece aç/kapa, Escape, form gönderimi.
 6. Mobil görünüm kendi ekranında telefon modunda: `resize_window`
    `width: 384, height: 832`, iş bitince `preset: "desktop"`; hayalet görüntü
@@ -414,11 +457,14 @@ görüntüsü ve açıklaması" (08-15).
   Tarayıcıda ölçüldü: ana sayfada FR/EN/TR geçişinde başlık ve açıklama üç
   dilde de değişiyor; TR'deyken yazı → `/blog` → ana sayfa gezinmesinde
   sekmede Türkçe başlık kalıyor (eski hatada Fransızca kalıyordu).
-- `hreflang` **bilinçli olarak yok**: üç dil tek URL'de sunuluyor, ayrı adres
-  olmadan hreflang yanlış sinyal olur. Dil başına URL'ye geçilirse eklenir.
+- (TARİHÇE, 23.12.2026'da değişti) `hreflang` yoktu: üç dil tek URL'deydi. Bugünkü
+  yapı §4 ve §6'da.
 - Bunlar **tespit**tir; kullanıcı istemeden düzeltme yapılmaz.
 
-## 11. Canonical/indeksleme düzeltmesi (2026-08-23) — durum
+## 11. Canonical/indeksleme düzeltmesi (2026-08-23) — TARİHÇE
+
+(23.12.2026: SPA fallback, tek URL'de üç dil ve her rotada aynı JSON-LD kalktı; geçerli
+yapı §4 ve §6'da. `www` ve `workers.dev` kararları hâlâ geçerli.)
 
 **ÇÖZÜLDÜ ve canlıda ölçüldü.** Google Search Console "Doğru standart etikete
 sahip alternatif sayfa" uyarısının kök nedeni bulundu (sabit canonical, §6) ve
@@ -465,10 +511,6 @@ kullanılmıyor, isteniyorsa `preview_urls = true` ile geri açılır.
    5/5 doğru gelmeden **basılmaz**; erken basılırsa Google ilk örneklemede
    sorunu görüp doğrulamayı anında başarısıza düşürür.
 
-**Bu düzeltmenin kapsamadığı (ayrı konular):** üç dilin tek URL'de kalması
-çokdilli görünürlüğü çözmez — Googlebot yalnızca kendi IP'sine düşen tek dil
-varyantını görür. JSON-LD bloğu her rotada aynı kalır (blog yazısı için
-`BlogPosting` olmalıydı) — bugüne göre gerileme değil, bilinçli kapsam dışı.
-`ozer-bend-privacy/index.html` depoda var ama `dist/`e girmiyor; ozerlabs.com
-üzerindeki o adres SPA fallback'e düşüyor (Play Store'daki gerçek link GitHub
-Pages'i gösteriyor, bu yüzden acil değil).
+**O gün kapsam dışı kalanlar 23.12.2026'da çözüldü:** dil başına adres, `BlogPosting`
+yapısal verisi, 404. `ozer-bend-privacy/index.html` `dist/`e girmez, ozerlabs.com üzerindeki
+o adres 404 döner; gerçek bağlantı GitHub Pages'tedir.
