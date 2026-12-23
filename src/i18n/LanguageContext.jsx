@@ -2,6 +2,7 @@ import { createContext, useContext, useState, useEffect, useLayoutEffect } from 
 import { translations } from './translations.js'
 import { LANG_CODES, localeOf } from './locales.js'
 import { isLoaded, loadLocale } from './registry.js'
+import { isBot, langOfPath, pathIn } from './urlLang.js'
 
 const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect
 
@@ -92,7 +93,7 @@ const COUNTRY_LANG = {
 // A shared guide link may specify a reading language without overwriting
 // the visitor's saved preference.
 function guideLang() {
-  if (!/^\/blog\/ozerlabs-cad-guide\/?$/.test(window.location.pathname)) return null
+  if (!/^(\/en|\/tr)?\/blog\/ozerlabs-cad-guide\/?$/.test(window.location.pathname)) return null
   const code = new URLSearchParams(window.location.search).get('lang')
   return SUPPORTED.includes(code) ? code : ['hi', 'nl'].includes(code) ? 'en' : null
 }
@@ -123,7 +124,10 @@ function tarayiciDili() {
    görünüp sonra değişmez. */
 export function baslangicDili() {
   if (typeof window === 'undefined') return 'fr'
-  return guideLang() || okuSecim() || tarayiciDili() || 'fr'
+  const adres = guideLang() || langOfPath(window.location.pathname)
+  if (adres) return adres
+  if (isBot(navigator.userAgent)) return 'fr'
+  return okuSecim() || tarayiciDili() || 'fr'
 }
 
 export function preloadInitialLang() {
@@ -138,14 +142,29 @@ function belgeyeYaz(code) {
   document.documentElement.dir = loc.dir || 'ltr'
 }
 
-export function LanguageProvider({ children }) {
-  const [lang, setLangState] = useState(baslangicDili)
+/** `initial` yalnız derlemede (entry-server.jsx) verilir. */
+export function LanguageProvider({ children, initial }) {
+  const [lang, setLangState] = useState(() => initial || baslangicDili())
   // Paketi gelmemiş dilde İngilizceye düşülür (yalnız ağ hatasında olur).
   const etkin = isLoaded(lang) ? lang : 'en'
 
   // Açık seçim kalıcıdır ve ülke tespitini kalıcı olarak devre dışı bırakır.
   const setLang = (code) => {
     if (!SUPPORTED.includes(code)) return
+    // Seçilen dilin kendi adresi başkaysa oraya gidilir (/cad ↔ /en/cad).
+    const hedef = pathIn(window.location.pathname, code)
+    if (hedef !== window.location.pathname) {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, code)
+      } catch {
+        /* depolama yoksa adresin dili yine geçerlidir; ek dilde tarayıcı dili */
+      }
+      const url = new URL(window.location.href)
+      url.pathname = hedef
+      if (guideLang()) url.searchParams.set('lang', code)
+      window.location.assign(url.href)
+      return
+    }
     if (guideLang()) {
       const url = new URL(window.location.href)
       url.searchParams.set('lang', code)
@@ -171,7 +190,7 @@ export function LanguageProvider({ children }) {
 
   // Ülkeye göre dil — yalnızca kullanıcı henüz kendi seçimini yapmadıysa.
   useEffect(() => {
-    if (guideLang() || okuSecim()) return
+    if (guideLang() || langOfPath(window.location.pathname) || okuSecim() || isBot(navigator.userAgent)) return
 
     const controller = new AbortController()
 

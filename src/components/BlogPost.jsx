@@ -1,4 +1,4 @@
-import { useParams, Link } from 'react-router-dom'
+import { useParams, useHref, Link } from 'react-router-dom'
 import { marked } from 'marked'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { useDocumentMeta } from '../hooks/useDocumentMeta.js'
@@ -19,6 +19,7 @@ const Manual = lazy(() => import('./CadManual.jsx'))
 
 export default function BlogPost() {
   const { slug } = useParams()
+  const root = useHref('/') // '/', '/en' ya da '/tr'
   const { lang, t } = useLanguage()
   const post = posts.find((p) => p.slug === slug)
   // Yazılar fr/en/tr: ek dilde İngilizcesi gösterilir ve bu açıkça yazılır.
@@ -80,7 +81,7 @@ export default function BlogPost() {
                   {manual.title} →
                 </Link>
               )}
-              <div className="prose" dangerouslySetInnerHTML={{ __html: marked.parse(localized.content) }} />
+              <div className="prose" dangerouslySetInnerHTML={{ __html: marked.parse(localized.content).replaceAll('href="/', `href="${root === '/' ? '' : root}/`) }} />
             </>
           )}
         </article>

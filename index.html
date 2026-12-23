@@ -3,24 +3,26 @@
      pazarla (areaServed FR, € fiyatlar, Fransa konumu) aynıdır. Türkçeydi:
      arama motoruna ve paylaşım önizlemesine yanlış pazarın dili gidiyordu.
      Ziyaretçinin kendi dili çalışma anında LanguageContext ile ayarlanır.
-     hreflang bilerek eklenmedi: 18 dil (src/i18n/locales.js) tek URL'de
-     sunuluyor, ayrı adresler olmadan hreflang doğru olmayan bir sinyal olur.
+     hreflang'i prerender ekler: fr / en / tr kendi adresinde (src/i18n/urlLang.js),
+     öteki 15 dil ön eksiz adreste çalışma anında seçilir, adresi yoktur.
      JSON-LD availableLanguage = yanıt verdiğimiz diller (fr/en/tr), sitenin
      çeviri dilleri değil. -->
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <!-- Gövde derlemede Fransızca çizilir (scripts/prerender.mjs). Ziyaretçinin
-         dili Fransızca değilse bu metin bir an görünüp değişmesin: gövde React
+    <!-- Gövde derlemede adresin dilinde çizilir (scripts/prerender.mjs). Ziyaretçinin
+         dili farklıysa bu metin bir an görünüp değişmesin: gövde React
          çizene kadar gizli kalır (JS yüklenmezse 4 sn sonra yine görünür).
          Seçim sırası LanguageContext.jsx baslangicDili ile aynı. -->
     <script>
       (function (d) {
         var l
         try { l = localStorage.getItem('ozerlabs-lang-v2') } catch (e) {}
-        var guide = location.pathname.indexOf('/blog/ozerlabs-cad-guide') === 0 && /[?&]lang=(\w\w)/.exec(location.search)
+        var own = (/^\/(en|tr)(?=\/|$)/.exec(location.pathname) || [])[1]
+        var guide = location.pathname.indexOf('/blog/ozerlabs-cad-guide') >= 0 && /[?&]lang=(\w\w)/.exec(location.search)
+        if (!guide && (own || /bot|crawl|spider|slurp|google-inspectiontool|facebookexternalhit/i.test(navigator.userAgent))) return
         l = guide ? guide[1] : l || (navigator.languages && navigator.languages[0]) || navigator.language || 'fr'
-        if (l.slice(0, 2).toLowerCase() === 'fr') return
+        if (l.slice(0, 2).toLowerCase() === d.lang) return
         d.classList.add('lang-wait')
         setTimeout(function () { d.classList.remove('lang-wait') }, 4000)
       })(document.documentElement)

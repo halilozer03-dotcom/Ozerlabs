@@ -8,7 +8,7 @@
  * Bu betik taze dist/index.html'i kabuk olarak alır, <head> içindeki
  * adres/başlık/açıklama sinyallerini rotaya göre değiştirir ve her rota için
  * gerçek bir dosya yazar. Gövdeyi (<div id="root">) src/entry-server.jsx ile
- * Fransızca çizip yerleştirir (23.12.2026): JS çalıştırmayan tarayıcılar
+ * adresin dilinde (fr kökte, en /en, tr /tr) çizip yerleştirir (23.12.2026): JS çalıştırmayan tarayıcılar
  * (Bing, paylaşım ve yapay zekâ botları) boş sayfa görüyordu. Tarayıcıda React
  * bu gövdenin yerine ziyaretçinin dilindeki kendi çizimini koyar.
  *
@@ -32,6 +32,8 @@ const { BRAND, blogListTitle, blogPostTitle } = await import(
   new URL('../src/content/brand.js', import.meta.url).href
 )
 
+const OG_LOCALE = { fr: 'fr_FR', en: 'en_US', tr: 'tr_TR' }
+
 const esc = (s) =>
   String(s)
     .replace(/&/g, '&amp;')
@@ -53,7 +55,7 @@ function swapOnce(html, pattern, replacement, label) {
   return html.replace(pattern, () => replacement)
 }
 
-function pageHtml(shell, { url, title, description, image, ld, body }) {
+function pageHtml(shell, { url, title, description, image, ld, body, lang = LANG, alternates }) {
   const t = esc(title)
   const d = esc(description)
   let out = shell
@@ -65,6 +67,15 @@ function pageHtml(shell, { url, title, description, image, ld, body }) {
   out = swapOnce(out, /<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${d}" />`, 'og:description')
   out = swapOnce(out, /<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${t}" />`, 'twitter:title')
   out = swapOnce(out, /<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${d}" />`, 'twitter:description')
+  if (lang !== LANG) {
+    out = swapOnce(out, /<html lang="fr">/, `<html lang="${lang}">`, 'html lang')
+    out = swapOnce(out, /<meta property="og:locale" content="[^"]*" \/>/, `<meta property="og:locale" content="${OG_LOCALE[lang]}" />`, 'og:locale')
+    out = swapOnce(out, new RegExp(`<meta property="og:locale:alternate" content="${OG_LOCALE[lang]}" />`), `<meta property="og:locale:alternate" content="${OG_LOCALE.fr}" />`, 'og:locale:alternate')
+  }
+  if (alternates) {
+    const links = alternates.map((a) => `<link rel="alternate" hreflang="${a.lang}" href="${a.url}" />`).join('\n    ')
+    out = swapOnce(out, /(?=<meta property="og:type")/, `${links}\n    `, 'og:type')
+  }
   if (image) {
     out = swapOnce(out, /<meta property="og:image" content="[^"]*" \/>/, `<meta property="og:image" content="${image}" />`, 'og:image')
     out = swapOnce(out, /<meta name="twitter:image" content="[^"]*" \/>/, `<meta name="twitter:image" content="${image}" />`, 'twitter:image')
@@ -104,7 +115,7 @@ async function writePage(relPath, html) {
 }
 
 const shell = await readFile(join(DIST, 'index.html'), 'utf8')
-const blogSection = translations[LANG].sections.blog
+const { pathIn } = await import(new URL('../src/i18n/urlLang.js', import.meta.url).href)
 
 /* Gövde çizicisi: aynı bileşenler Node için derlenir, iş bitince silinir. */
 const SSR_DIR = join(HERE, '..', 'node_modules', '.ozerlabs-ssr')
@@ -450,84 +461,100 @@ for (const l of EXTRA_LANGS) {
   if (!translations[l].cadShowcase.pageNote.trim()) throw new Error(`prerender: translations.${l}.cadShowcase.pageNote boş — ek dilde /cad sayfasının İngilizce olduğu yazılmalı`)
 }
 
-/* Dizine girmesi istenen rotalar — sitemap de bu listeden üretilir. */
-const routes = [
-  {
-    path: BENDIQ_PATH.slice(1),
-    url: `${ORIGIN}${BENDIQ_PATH}`,
-    title: bendiqPage[LANG].meta.title,
-    description: bendiqPage[LANG].meta.description,
-    image: `${ORIGIN}/og-bendiq.jpg`,
-    ld: [faqLd(bendiqPage[LANG].faq.items), crumbs([BRAND, `${ORIGIN}/`], ['BENDIQ', `${ORIGIN}${BENDIQ_PATH}`])],
-    priority: '0.9',
-    changefreq: 'monthly',
-  },
-  {
-    path: CAD_PATH.slice(1),
-    url: `${ORIGIN}${CAD_PATH}`,
-    title: cadPage[LANG].meta.title,
-    description: cadPage[LANG].meta.description,
-    image: `${ORIGIN}/og-cad.jpg`,
-    ld: [faqLd(cadPage[LANG].faq.items), crumbs([BRAND, `${ORIGIN}/`], ['Ozerlabs CAD', `${ORIGIN}${CAD_PATH}`])],
-    priority: '0.9',
-    changefreq: 'monthly',
-  },
-  {
-    path: 'blog',
-    url: `${ORIGIN}/blog`,
-    title: blogListTitle(blogSection.title),
-    description: blogSection.sub,
-    priority: '0.8',
-    changefreq: 'weekly',
-  },
-  ...posts.map((p) => ({
-    path: `blog/${p.slug}`,
-    url: `${ORIGIN}/blog/${p.slug}`,
-    title: blogPostTitle(p[LANG]),
-    description: p[LANG].excerpt,
-    lastmod: p.date,
-    image: p.product && `${ORIGIN}/og-${p.product}.jpg`,
-    ld: [
-      {
-        '@type': 'BlogPosting',
-        headline: p[LANG].title,
-        description: p[LANG].excerpt,
-        datePublished: p.date,
-        inLanguage: LANG,
-        mainEntityOfPage: `${ORIGIN}/blog/${p.slug}`,
-        image: `${ORIGIN}/${p.product ? `og-${p.product}` : 'og-image'}.jpg`,
-        author: { '@id': `${ORIGIN}/#studio` },
-        publisher: { '@id': `${ORIGIN}/#studio` },
-      },
-      crumbs([BRAND, `${ORIGIN}/`], [blogSection.title, `${ORIGIN}/blog`], [p[LANG].title, `${ORIGIN}/blog/${p.slug}`]),
-    ],
-    priority: '0.6',
-    changefreq: 'monthly',
-  })),
-]
+/* Dizine girmesi istenen sayfalar, verilen dilde — sitemap de bu listeden üretilir.
+   path ön eksizdir ('/cad'); adres pathIn ile dile göre kurulur. */
+const abs = (path, l) => ORIGIN + pathIn(path, l)
+// Paylaşım görselinde yazı var: her ana dilin kendi görseli (fr'ninki ek almaz).
+const og = (product, l) => `${ORIGIN}/og-${product}${l === LANG ? '' : `-${l}`}.jpg`
 
-for (const r of routes) {
-  await writePage(r.path, pageHtml(shell, { ...r, body: await render(`/${r.path}`) }))
+function pagesIn(l) {
+  const T = translations[l]
+  const blog = T.sections.blog
+  const home = [BRAND, abs('/', l)]
+  return [
+    { path: '/', title: T.meta.title, description: T.meta.description, priority: '1.0', changefreq: 'monthly' },
+    {
+      path: BENDIQ_PATH,
+      ...bendiqPage[l].meta,
+      image: og('bendiq', l),
+      ld: [faqLd(bendiqPage[l].faq.items), crumbs(home, ['BENDIQ', abs(BENDIQ_PATH, l)])],
+      priority: '0.9',
+      changefreq: 'monthly',
+    },
+    {
+      path: CAD_PATH,
+      ...cadPage[l].meta,
+      image: og('cad', l),
+      ld: [faqLd(cadPage[l].faq.items), crumbs(home, ['Ozerlabs CAD', abs(CAD_PATH, l)])],
+      priority: '0.9',
+      changefreq: 'monthly',
+    },
+    { path: '/blog', title: blogListTitle(blog.title), description: blog.sub, priority: '0.8', changefreq: 'weekly' },
+    ...posts.map((p) => {
+      const path = `/blog/${p.slug}`
+      return {
+        path,
+        title: blogPostTitle(p[l]),
+        description: p[l].excerpt,
+        lastmod: p.date,
+        image: p.product && og(p.product, l),
+        ld: [
+          {
+            '@type': 'BlogPosting',
+            headline: p[l].title,
+            description: p[l].excerpt,
+            datePublished: p.date,
+            inLanguage: l,
+            mainEntityOfPage: abs(path, l),
+            image: p.product ? og(p.product, l) : `${ORIGIN}/og-image.jpg`,
+            author: { '@id': `${ORIGIN}/#studio` },
+            publisher: { '@id': `${ORIGIN}/#studio` },
+          },
+          crumbs(home, [blog.title, abs('/blog', l)], [p[l].title, abs(path, l)]),
+        ],
+        priority: '0.6',
+        changefreq: 'monthly',
+      }
+    }),
+  ]
 }
 
-/* Ana sayfa: <head> kabuğun kendisi, yalnız gövde yerleştirilir. */
-await writeFile(join(DIST, 'index.html'), withBody(shell, await render('/')), 'utf8')
+/* Karşılıklı dil bağlantıları: her sayfada üçü de, ön eksiz adres x-default. */
+const alternatesOf = (path) => [
+  ...CORE_LANGS.map((l) => ({ lang: l, url: abs(path, l) })),
+  { lang: 'x-default', url: abs(path, LANG) },
+]
 
-/* Bilinmeyen adres: gerçek 404 (wrangler.toml not_found_handling). Kanonik
-   adres taşımaz, dizine girmez. */
-const nf = translations[LANG].notFound
-let notFound = pageHtml(shell, {
-  url: `${ORIGIN}/404`,
-  title: `${nf.title} — ${BRAND}`,
-  description: nf.text,
-  body: await render('/404'),
-})
-notFound = swapOnce(notFound, /<link rel="canonical" href="[^"]*" \/>/, '<meta name="robots" content="noindex" />', 'canonical')
-await writePage('404', notFound)
+for (const p of posts.filter((x) => x.product)) {
+  for (const l of CORE_LANGS) await readFile(join(DIST, og(p.product, l).slice(ORIGIN.length + 1)))
+}
 
-/* Adresi değişmiş yazılar: sayfa üretilir ama kanonik YENİ adresi gösterir.
-   Sitemap'e girmez. Gerçek 301 için Cloudflare Redirect Rule gerekir. */
+const entries = []
 let aliasCount = 0
+for (const lang of CORE_LANGS) {
+  const file = (path) => (path === '/' ? pathIn('/', lang).slice(1) || 'index' : pathIn(path, lang).slice(1))
+  for (const p of pagesIn(lang)) {
+    const url = abs(p.path, lang)
+    const alternates = alternatesOf(p.path)
+    await writePage(file(p.path), pageHtml(shell, { ...p, url, lang, alternates, body: await render(p.path, lang) }))
+    entries.push({ ...p, loc: url, alternates })
+  }
+
+  /* Bilinmeyen adres: gerçek 404 (wrangler.toml not_found_handling; Cloudflare
+     klasörün en yakın 404.html'ini verir). Kanonik adresi yok, dizine girmez. */
+  const nf = translations[lang].notFound
+  const notFound = pageHtml(shell, {
+    url: abs('/404', lang),
+    lang,
+    title: `${nf.title} — ${BRAND}`,
+    description: nf.text,
+    body: await render('/404', lang),
+  })
+  await writePage(file('/404'), swapOnce(notFound, /<link rel="canonical" href="[^"]*" \/>/, '<meta name="robots" content="noindex" />', 'canonical'))
+}
+
+/* Adresi değişmiş yazılar: _redirects 301 verir; sayfa yedek olarak kanonik
+   YENİ adresle üretilir. Sitemap'e girmez. */
 for (const [oldSlug, newSlug] of Object.entries(LEGACY_SLUGS)) {
   const target = posts.find((p) => p.slug === newSlug)
   if (!target) throw new Error(`prerender: LEGACY_SLUGS hedefi bulunamadı: ${newSlug}`)
@@ -535,29 +562,19 @@ for (const [oldSlug, newSlug] of Object.entries(LEGACY_SLUGS)) {
     url: `${ORIGIN}/blog/${newSlug}`,
     title: blogPostTitle(target[LANG]),
     description: target[LANG].excerpt,
-    body: await render(`/blog/${newSlug}`),
+    body: await render(`/blog/${newSlug}`, LANG),
   }))
   aliasCount += 1
 }
 
-/* Sitemap aynı listeden üretilir — elle güncellenecek ikinci bir liste yok. */
-const entries = [
-  { loc: `${ORIGIN}/`, changefreq: 'monthly', priority: '1.0' },
-  ...routes.map((r) => ({
-    loc: r.url,
-    lastmod: r.lastmod,
-    changefreq: r.changefreq,
-    priority: r.priority,
-  })),
-]
-
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entries
   .map((e) =>
     [
       '  <url>',
       `    <loc>${e.loc}</loc>`,
+      ...e.alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.lang}" href="${a.url}" />`),
       e.lastmod ? `    <lastmod>${e.lastmod}</lastmod>` : null,
       `    <changefreq>${e.changefreq}</changefreq>`,
       `    <priority>${e.priority}</priority>`,
@@ -582,5 +599,5 @@ await writeFile(
 await rm(SSR_DIR, { recursive: true, force: true })
 
 console.log(
-  `prerender: ${routes.length} rota + ${aliasCount} eski adres yazıldı, sitemap ${entries.length} URL ile üretildi`,
+  `prerender: ${CORE_LANGS.length} dilde ${entries.length} sayfa + ${aliasCount} eski adres yazıldı, sitemap ${entries.length} URL ile üretildi`,
 )

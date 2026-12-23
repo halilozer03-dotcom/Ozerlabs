@@ -20,6 +20,7 @@ import CadPage from './components/CadPage.jsx'
 import { CAD_PATH } from './content/cadPage.js'
 import { LEGACY_SLUGS } from './content/redirects.js'
 import { useDocumentMeta } from './hooks/useDocumentMeta.js'
+import { langOfPath, prefixOf } from './i18n/urlLang.js'
 
 /**
  * Rota değişiminde konumlandırma:
@@ -34,7 +35,8 @@ function ScrollManager() {
     const behavior = reduce ? 'auto' : 'smooth'
 
     if (!hash) {
-      window.scrollTo({ top: 0, behavior: 'auto' })
+      // 'auto' CSS'teki yumuşak kaydırmaya uyar: yeni sayfa ortadan açılıp yukarı kayıyordu.
+      window.scrollTo({ top: 0, behavior: 'instant' })
       return
     }
 
@@ -146,7 +148,7 @@ export function AppShell() {
 export default function App() {
   return (
     <LanguageProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={prefixOf(langOfPath(window.location.pathname)) || undefined}>
         <AppShell />
       </BrowserRouter>
     </LanguageProvider>

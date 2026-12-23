@@ -3,3 +3,7 @@
 /Bendiq /bendiq 301
 /CAD /cad 301
 /Cad /cad 301
+/fr / 301
+/fr/* /:splat 301
+/EN /en 301
+/TR /tr 301
