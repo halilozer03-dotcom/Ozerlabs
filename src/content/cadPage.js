@@ -7,11 +7,16 @@
      "Dessin CAO libre en 2D / 3D, avec import et export DXF", "Vos projets
      restent sur votre ordinateur", "Interface en 16 langues", "doivent être
      vérifiés par un professionnel".
-   - cims-cad master (cad-tool/DEVAM_NOTU.md, 14.12.2026) satış modeli CANLI:
-     kartsız 14 gün tam sürüm Google girişiyle (hesap başına bir kez); sonra
-     ekranda tasarım + FİLİGRANLI PDF ücretsiz; DXF / CSV / STL / kayıt yalnız
-     deneme ya da abonelik. Stripe 19 € / ay, 190 € / yıl. Vergi davranışı
-     belirtilmemiş → HT/TTC iddiası YOK.
+   - Satış modeli (23.12.2026'da cims-cad master kodundan okundu:
+     lisans-worker/src/index.js /export, engine/license.js meteredKind,
+     i18n quota.rule / lic.freeText; 17.12'den beri canlı): Google girişi zorunlu.
+     Deneme 14 gün, kartsız, hesap başına bir kez: bütün ürünler + kayıt +
+     CAD çizim açık, filigran yok, ama GÜNDE 1 DXF, 1 PDF, 1 kesim listesi,
+     1 teklif. Abonelikte sınır yok. Ücretsiz sürüm: yalnız balkon korkuluğu ve
+     temel ölçüler, PDF filigranlı. "Tam 14 gün" / "ekranda tasarım ücretsiz
+     kalır" YAZILMAZ (eski model). İade: ilk ödeme 14 gün içinde tam iade
+     (cad.ozerlabs.com/conditions.html). Stripe 19 € / ay, 190 € / yıl. Vergi
+     davranışı belirtilmemiş → HT/TTC iddiası YOK.
    - "Tarif de lancement / yalnız lansmana özel" kullanıcı kararı (15.12.2026,
      birebir: "bu ücretlerin sadece lansmana özel olduğunu vurgula"). Bitiş
      tarihi YOK, sayaç YOK (sahte aciliyet yasak); sonraki fiyat yazılmaz.
@@ -43,16 +48,16 @@ export const CAD_MOBILE_H = 1039
 export const cadPage = {
   fr: {
     meta: {
-      title: 'Ozerlabs CAD — Logiciel CAO métallerie : garde-corps, escalier, portail',
+      title: 'Logiciel CAO métallerie : garde-corps, escalier | Ozerlabs CAD',
       description:
-        "Logiciel de CAO pour serruriers-métalliers : des cotes au modèle 3D, liste de débit, plan de coupe, devis, dossier de fabrication PDF et DXF laser. Sur ordinateur et téléphone, 14 jours d'essai gratuit.",
+        "Logiciel CAO pour métalliers : vos cotes donnent le modèle 3D, la liste de débit, le devis, le PDF d'atelier et le DXF laser. Essai gratuit 14 jours, sans carte.",
     },
     hero: {
       launch: 'Tarif de lancement : 19 € / mois',
       eyebrow: 'Logiciel de CAO pour la serrurerie-métallerie',
       title: "Des cotes aux documents d'atelier,",
       accent: 'sans redessiner',
-      sub: 'Saisissez vos cotes, vérifiez le modèle 3D et ajoutez vos prix au devis. Les PDF gratuits portent un filigrane. Enregistrement, DXF, CSV et STL avec essai ou abonnement.',
+      sub: "Garde-corps, escaliers, portails, pergolas : saisissez les cotes, Ozerlabs CAD sort le modèle 3D, la liste de débit, le devis, le dossier de fabrication PDF et le DXF pour le laser.",
       cta: 'Essayer 14 jours gratuitement',
       ctaStore: 'Microsoft Store',
       trust: [
@@ -150,7 +155,8 @@ export const cadPage = {
         { name: 'Mensuel', price: '19 €', per: '/ mois' },
         { name: 'Annuel', price: '190 €', per: '/ an', note: '2 mois offerts' },
       ],
-      free: "Après l'essai, sans abonnement : la conception à l'écran et le dossier PDF avec filigrane restent gratuits. DXF, CSV, STL et enregistrement des projets : pendant l'essai ou avec l'abonnement.",
+      free: "Essai de 14 jours : tous les ouvrages, enregistrement et dessin CAO, sans filigrane, avec par jour 1 DXF, 1 PDF, 1 liste de débit et 1 devis. Avec l'abonnement, exports sans limite. Version gratuite ensuite : garde-corps de balcon seulement, PDF avec filigrane.",
+      trust: 'Sans engagement, résiliable à tout moment. Premier paiement remboursé sur simple demande sous 14 jours.',
       cta: 'Essayer 14 jours gratuitement',
       compareTitle: 'Comparez avec un abonnement de CAO généraliste',
       cols: ['Logiciel', 'Par mois', 'Par an'],
@@ -175,8 +181,10 @@ export const cadPage = {
       title: 'Questions fréquentes',
       items: [
         { q: 'Faut-il savoir utiliser AutoCAD ?', a: 'Non. Pour les ouvrages du menu, vous saisissez des cotes, le dessin se fait tout seul. Le mode Dessin CAO libre, avec des commandes classiques (L, PL, REC, C…), sert pour les pièces hors catalogue.' },
-        { q: 'Est-ce que ça marche sur téléphone ?', a: "Oui, dans le navigateur du téléphone, sans installation. Sur ordinateur, ouvrez cad.ozerlabs.com ou installez l'application depuis le Microsoft Store." },
-        { q: "Que se passe-t-il après les 14 jours d'essai ?", a: "Rien n'est débité : il n'y a pas de carte à saisir. Vous gardez la conception à l'écran et le PDF avec filigrane. Pour les DXF, CSV, STL et l'enregistrement, l'abonnement est de 19 € par mois ou 190 € par an." },
+        { q: 'Est-ce que ça marche sur téléphone ?', a: "Oui, dans le navigateur du téléphone, sans installation. Sur ordinateur, ouvrez cad.ozerlabs.com ou installez l'application depuis le Microsoft Store (Windows) ou le Snap Store (Linux)." },
+        { q: "Que se passe-t-il après les 14 jours d'essai ?", a: "Rien n'est débité : il n'y a pas de carte à saisir. Vous gardez la version gratuite, limitée au garde-corps de balcon, avec PDF filigrané. Pour tous les ouvrages, l'enregistrement et des exports sans limite, l'abonnement est de 19 € par mois ou 190 € par an. Vos projets ne sont pas effacés." },
+        { q: "L'essai est-il limité ?", a: "Tous les ouvrages et toutes les fonctions sont ouverts, sans filigrane. Le nombre de fichiers est limité : 1 DXF, 1 PDF, 1 liste de débit et 1 devis par jour. L'abonnement lève cette limite." },
+        { q: 'Puis-je être remboursé ?', a: "Oui. Le premier paiement est remboursé intégralement sur simple demande à contact@ozerlabs.com dans les 14 jours suivant l'achat. L'abonnement se résilie à tout moment et s'arrête à la fin de la période payée." },
         { q: 'Pourquoi un prix aussi bas ?', a: "C'est le tarif de lancement d'Ozerlabs CAD. Ces prix sont réservés au lancement." },
         { q: 'Quels fichiers puis-je sortir ?', a: 'Liste de débit en CSV et PDF, dossier de fabrication PDF (A4 / A3), DXF des pièces, DXF de découpe laser avec la tôle seule, modèle 3D en STL.' },
         { q: 'Mes projets sont-ils envoyés sur un serveur ?', a: "Non, ils restent sur votre ordinateur, dans le navigateur. Pour les changer d'appareil, enregistrez le fichier du projet et ouvrez-le sur l'autre." },
@@ -184,7 +192,7 @@ export const cadPage = {
     },
     final: {
       title: "Essayez-le sur votre prochain chantier",
-      sub: "14 jours complets, sans carte bancaire. Tarif de lancement ensuite : 19 € par mois ou 190 € par an.",
+      sub: "14 jours d'essai avec tous les ouvrages, sans carte bancaire. Tarif de lancement ensuite : 19 € par mois ou 190 € par an.",
       cta: 'Ouvrir Ozerlabs CAD',
       contact: 'Une question ? Écrivez-nous',
     },
@@ -192,16 +200,16 @@ export const cadPage = {
 
   en: {
     meta: {
-      title: 'Ozerlabs CAD — CAD software for metal fabricators: railings, stairs, gates',
+      title: 'CAD software for metal fabrication: railings, stairs | Ozerlabs CAD',
       description:
-        'CAD software for metal fabricators: from dimensions to a 3D model, cut list, bar cutting plan, quote, PDF fabrication file and laser DXF. On computer and phone, 14-day free trial.',
+        'CAD software for metal fabricators: enter dimensions, get the 3D model, cut list, quote, shop PDF and laser DXF. Free 14-day trial, no credit card.',
     },
     hero: {
       launch: 'Launch price: €19 / month',
       eyebrow: 'CAD software for metal fabrication',
       title: 'From dimensions to shop documents,',
       accent: 'without redrawing',
-      sub: 'Enter dimensions, review the 3D model and add your prices to the quote. Free PDFs carry a watermark. Saving projects and exporting DXF, CSV or STL require a trial or subscription.',
+      sub: 'Railings, stairs, gates, pergolas: enter the dimensions and Ozerlabs CAD produces the 3D model, the cut list, the quote, the PDF fabrication file and the DXF for the laser.',
       cta: 'Try it free for 14 days',
       ctaStore: 'Microsoft Store',
       trust: [
@@ -299,7 +307,8 @@ export const cadPage = {
         { name: 'Monthly', price: '€19', per: '/ month' },
         { name: 'Yearly', price: '€190', per: '/ year', note: '2 months free' },
       ],
-      free: 'After the trial, without a subscription: designing on screen and the watermarked PDF stay free. DXF, CSV, STL and saving projects: during the trial or with a subscription.',
+      free: '14-day trial: every job type, saving and CAD drawing, no watermark, with 1 DXF, 1 PDF, 1 cut list and 1 quote per day. With a subscription, exports are unlimited. Free version afterwards: balcony railing only, watermarked PDF.',
+      trust: 'No commitment, cancel anytime. First payment refunded on request within 14 days.',
       cta: 'Try it free for 14 days',
       compareTitle: 'Compare with a general-purpose CAD subscription',
       cols: ['Software', 'Per month', 'Per year'],
@@ -324,8 +333,10 @@ export const cadPage = {
       title: 'Frequently asked questions',
       items: [
         { q: 'Do I need to know AutoCAD?', a: 'No. For the jobs in the menu you enter dimensions and the drawing is made for you. The free CAD Drawing mode, with classic commands (L, PL, REC, C…), is for parts outside the catalogue.' },
-        { q: 'Does it work on a phone?', a: 'Yes, in the phone’s browser, with nothing to install. On a computer, open cad.ozerlabs.com or install the app from the Microsoft Store.' },
-        { q: 'What happens after the 14-day trial?', a: 'Nothing is charged: there is no card to enter. You keep designing on screen and the watermarked PDF. For DXF, CSV, STL and saving, the subscription is €19 a month or €190 a year.' },
+        { q: 'Does it work on a phone?', a: 'Yes, in the phone’s browser, with nothing to install. On a computer, open cad.ozerlabs.com or install the app from the Microsoft Store (Windows) or the Snap Store (Linux).' },
+        { q: 'What happens after the 14-day trial?', a: 'Nothing is charged: there is no card to enter. You keep the free version, limited to the balcony railing, with a watermarked PDF. For every job type, saving and unlimited exports, the subscription is €19 a month or €190 a year. Your projects are not deleted.' },
+        { q: 'Is the trial limited?', a: 'Every job type and feature is open, with no watermark. The number of files is limited: 1 DXF, 1 PDF, 1 cut list and 1 quote per day. The subscription removes this limit.' },
+        { q: 'Can I get a refund?', a: 'Yes. The first payment is refunded in full on request to contact@ozerlabs.com within 14 days of purchase. You can cancel anytime; the subscription ends at the end of the paid period.' },
         { q: 'Why is the price so low?', a: 'It is the launch price of Ozerlabs CAD. These prices are reserved for the launch.' },
         { q: 'Which files can I export?', a: 'Cut list as CSV and PDF, PDF fabrication file (A4 / A3), DXF of the parts, laser-cutting DXF with the sheet only, 3D model as STL.' },
         { q: 'Are my projects sent to a server?', a: 'No, they stay on your computer, in the browser. To move to another device, save the project file and open it there.' },
@@ -333,7 +344,7 @@ export const cadPage = {
     },
     final: {
       title: 'Try it on your next job',
-      sub: 'A full 14 days, no credit card. Launch price afterwards: €19 a month or €190 a year.',
+      sub: 'A 14-day trial with every job type, no credit card. Launch price afterwards: €19 a month or €190 a year.',
       cta: 'Open Ozerlabs CAD',
       contact: 'A question? Write to us',
     },
@@ -341,16 +352,16 @@ export const cadPage = {
 
   tr: {
     meta: {
-      title: 'Ozerlabs CAD — Metal imalat CAD programı: korkuluk, merdiven, kapı',
+      title: 'Metal imalat CAD programı: korkuluk, merdiven | Ozerlabs CAD',
       description:
-        'Metal imalatçıları için CAD programı: ölçüden 3D modele, kesim listesi, boy profil kesim planı, teklif, PDF imalat dosyası ve lazer DXF. Bilgisayarda ve telefonda, 14 gün ücretsiz deneme.',
+        'Metal imalatçıları için CAD programı: ölçüyü girin, 3D model, kesim listesi, teklif, imalat PDF’i ve lazer DXF çıksın. 14 gün ücretsiz deneme, kart gerekmez.',
     },
     hero: {
       launch: 'Lansman fiyatı: ayda 19 €',
       eyebrow: 'Metal imalatı için CAD programı',
       title: 'Ölçüden atölye belgelerine,',
       accent: 'yeniden çizmeden',
-      sub: 'Ölçüleri girin, 3B modeli kontrol edin ve teklife fiyatlarınızı ekleyin. Ücretsiz PDF’ler filigranlıdır. Proje kaydı, DXF, CSV ve STL için deneme veya abonelik gerekir.',
+      sub: 'Korkuluk, merdiven, kapı, pergola: ölçüleri girin, Ozerlabs CAD 3D modeli, kesim listesini, teklifi, PDF imalat dosyasını ve lazer için DXF’i çıkarsın.',
       cta: '14 gün ücretsiz deneyin',
       ctaStore: 'Microsoft Store',
       trust: [
@@ -448,7 +459,8 @@ export const cadPage = {
         { name: 'Aylık', price: '19 €', per: '/ ay' },
         { name: 'Yıllık', price: '190 €', per: '/ yıl', note: '2 ay bedava' },
       ],
-      free: 'Denemeden sonra abonelik olmadan: ekranda tasarım ve filigranlı PDF ücretsiz kalır. DXF, CSV, STL ve proje kaydı: deneme süresince ya da abonelikle.',
+      free: '14 günlük deneme: bütün ürünler, proje kaydı ve CAD çizimi, filigransız; günde 1 DXF, 1 PDF, 1 kesim listesi ve 1 teklif. Abonelikte çıktı sınırı yoktur. Sonrasında ücretsiz sürüm: yalnız balkon korkuluğu, filigranlı PDF.',
+      trust: 'Taahhüt yok, istediğiniz zaman iptal. İlk ödeme 14 gün içinde talep üzerine iade edilir.',
       cta: '14 gün ücretsiz deneyin',
       compareTitle: 'Genel amaçlı bir CAD aboneliğiyle karşılaştırın',
       cols: ['Program', 'Aylık', 'Yıllık'],
@@ -473,8 +485,10 @@ export const cadPage = {
       title: 'Sık sorulan sorular',
       items: [
         { q: 'AutoCAD bilmek gerekir mi?', a: 'Hayır. Menüdeki işlerde ölçüleri girersiniz, çizim kendiliğinden oluşur. Klasik komutlarla (L, PL, REC, C…) çalışan serbest CAD Çizim modu katalog dışı parçalar içindir.' },
-        { q: 'Telefonda çalışır mı?', a: "Evet, telefonun tarayıcısında, kurulum gerekmeden. Bilgisayarda cad.ozerlabs.com'u açın ya da uygulamayı Microsoft Store'dan kurun." },
-        { q: '14 günlük denemeden sonra ne olur?', a: 'Hiçbir ücret çekilmez: girilen bir kart yoktur. Ekranda tasarım ve filigranlı PDF sizde kalır. DXF, CSV, STL ve kayıt için abonelik ayda 19 € ya da yılda 190 €.' },
+        { q: 'Telefonda çalışır mı?', a: "Evet, telefonun tarayıcısında, kurulum gerekmeden. Bilgisayarda cad.ozerlabs.com'u açın ya da uygulamayı Microsoft Store'dan (Windows) ya da Snap Store'dan (Linux) kurun." },
+        { q: '14 günlük denemeden sonra ne olur?', a: 'Hiçbir ücret çekilmez: girilen bir kart yoktur. Yalnız balkon korkuluğunu içeren, PDF’i filigranlı ücretsiz sürüm sizde kalır. Bütün ürünler, kayıt ve sınırsız çıktı için abonelik ayda 19 € ya da yılda 190 €. Projeleriniz silinmez.' },
+        { q: 'Denemede sınır var mı?', a: 'Bütün ürünler ve özellikler açıktır, filigran yoktur. Dosya sayısı sınırlıdır: günde 1 DXF, 1 PDF, 1 kesim listesi ve 1 teklif. Abonelik bu sınırı kaldırır.' },
+        { q: 'Paramı geri alabilir miyim?', a: 'Evet. İlk ödeme, satın almadan sonraki 14 gün içinde contact@ozerlabs.com adresine yazmanız yeterli, tamamı iade edilir. Aboneliği istediğiniz an iptal edersiniz; ödenen dönemin sonunda biter.' },
         { q: 'Fiyat neden bu kadar düşük?', a: 'Bu, Ozerlabs CAD lansman fiyatıdır. Bu fiyatlar yalnız lansmana özeldir.' },
         { q: 'Hangi dosyaları alabilirim?', a: 'CSV ve PDF kesim listesi, PDF imalat dosyası (A4 / A3), parçaların DXF\'i, yalnız sacı içeren lazer kesim DXF\'i, STL 3D model.' },
         { q: 'Projelerim bir sunucuya gönderiliyor mu?', a: 'Hayır, bilgisayarınızda, tarayıcıda kalır. Başka cihaza geçmek için proje dosyasını kaydedip orada açarsınız.' },
@@ -482,7 +496,7 @@ export const cadPage = {
     },
     final: {
       title: 'Bir sonraki işinizde deneyin',
-      sub: 'Tam 14 gün, kart gerekmez. Sonrasında lansman fiyatı: ayda 19 € ya da yılda 190 €.',
+      sub: 'Bütün ürünlerle 14 gün deneme, kart gerekmez. Sonrasında lansman fiyatı: ayda 19 € ya da yılda 190 €.',
       cta: "Ozerlabs CAD'i aç",
       contact: 'Sorunuz mu var? Yazın',
     },

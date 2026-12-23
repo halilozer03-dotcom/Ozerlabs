@@ -5,12 +5,9 @@ import { preloadHero } from './components/HeroVisual.jsx'
 import { baslangicDili, preloadInitialLang } from './i18n/LanguageContext.jsx'
 import './index.css'
 
-// Beliren-içerik animasyonunun başlangıç (gizli) hâlini yalnızca JS
-// gerçekten çalışıyorsa aç. Aksi hâlde bölümler opacity:0'da kalırdı.
-if (typeof IntersectionObserver !== 'undefined') {
-  document.documentElement.classList.add('js-reveal')
-}
-
+// HTML gövdesi derlemede Fransızca çizilmiş gelir (scripts/prerender.mjs).
+// Bilerek hydrate edilmez: ziyaretçinin dili farklı olabilir, React kendi
+// çizimini ilk commit'te bu gövdenin yerine koyar.
 if (window.location.pathname === '/') preloadHero(baslangicDili())
 
 // Dil sağlayıcısı App içinde kuruluyor — burada ikinci kez sarmalamaya gerek yok.

@@ -10,6 +10,7 @@ export const site = {
     description:
       "Situs web, aplikasi iOS/Android, dan sistem berbasis AI. Dari desain hingga tayang, satu kontak saja: tanpa perantara, tanpa kejutan.",
   },
+  notFound: { title: "Halaman tidak ditemukan", text: "Alamat telah berubah atau salah ketik.", home: "Kembali ke beranda" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "Blog",
     contact: "Kontak",
     cta: "Penawaran gratis",
+    ctaTrial: "Coba gratis",
     menu: "Menu",
     close: "Tutup menu",
     home: "Kembali ke beranda",

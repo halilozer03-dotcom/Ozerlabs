@@ -1,5 +1,6 @@
-import { useEffect } from 'react'
+import { useEffect, useLayoutEffect } from 'react'
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
+import NotFound from './components/NotFound.jsx'
 import { LanguageProvider, useLanguage } from './i18n/LanguageContext.jsx'
 
 import Nav from './components/Nav.jsx'
@@ -51,20 +52,6 @@ function ScrollManager() {
   return null
 }
 
-/**
- * Hiçbir rota eşleşmediğinde devreye girer (bilinmeyen adres — Cloudflare SPA
- * fallback yüzünden uygulama yine de açılır). Ekrana hiçbir şey basmaz;
- * bilinmeyen adresin gövde davranışı bugünküyle birebir aynı kalır. Tek işi
- * sekmede bir önceki sayfanın başlığının kalmasını engellemek: sitenin
- * varsayılan başlığını ziyaretçinin dilinde yazar. Böylece HER rota durumunda
- * başlığın tek ve belirli bir sahibi olur.
- */
-function DefaultMeta() {
-  const { t } = useLanguage()
-  useDocumentMeta(t.meta?.title, t.meta?.description)
-  return null
-}
-
 function SkipLink() {
   const { t } = useLanguage()
   return (
@@ -108,10 +95,24 @@ function Home() {
   )
 }
 
-export default function App() {
+/* useLayoutEffect sunucuda (derlemede çizim) uyarı verir ve çalışmaz. */
+const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect
+
+/**
+ * Yönlendiriciden bağımsız gövde: tarayıcıda App (BrowserRouter), derlemede
+ * src/entry-server.jsx (StaticRouter) sarar.
+ */
+export function AppShell() {
+  /* Beliren-içerik animasyonunun gizli hâli ilk çizimden sonra, boyamadan önce
+     açılır: ekranda görünen parçalar useReveal'de çoktan "görünür" işaretlidir,
+     HTML'den gelen içerik sönüp yeniden belirmez. */
+  useIsoLayoutEffect(() => {
+    if (typeof IntersectionObserver !== 'undefined') document.documentElement.classList.add('js-reveal')
+    document.documentElement.classList.remove('lang-wait')
+  }, [])
+
   return (
-    <LanguageProvider>
-      <BrowserRouter>
+      <>
         <ScrollManager />
         <SkipLink />
         <Nav />
@@ -135,11 +136,18 @@ export default function App() {
             />
           ))}
           <Route path="/blog/:slug" element={<BlogPost />} />
-          {/* Yalnızca <head> sahipliği için — gövde çıktısı yok, bkz. DefaultMeta.
-              404 sayfası EKLEMEZ: bilinmeyen adresin görünen davranışı aynı kalır. */}
-          <Route path="*" element={<DefaultMeta />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />
+      </>
+  )
+}
+
+export default function App() {
+  return (
+    <LanguageProvider>
+      <BrowserRouter>
+        <AppShell />
       </BrowserRouter>
     </LanguageProvider>
   )

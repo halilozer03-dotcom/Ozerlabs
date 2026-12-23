@@ -34,6 +34,6 @@ export default defineConfig({
     __SITE_DESCRIPTION__: JSON.stringify(indexMeta.description),
   },
   build: {
-    assetsDir: '', // tüm dosyalar dist/ kökünde, alt klasör yok — mobil yüklemede kolaylık için
+    assetsDir: 'assets', // adında özet olan dosyalar tek klasörde: public/_headers onları kalıcı önbelleğe alır
   },
 })

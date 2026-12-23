@@ -3,6 +3,9 @@ import { Link, useLocation } from 'react-router-dom'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { LOCALES, localeOf } from '../i18n/locales.js'
 import { useScrolled, useActiveSection, useBodyScrollLock } from '../hooks/useScrollState.js'
+import { CAD_APP, CAD_PATH } from '../content/cadPage.js'
+import { BENDIQ_PATH } from '../content/bendiqPage.js'
+import { posts } from '../content/blog.js'
 import Logo from './Logo.jsx'
 import Icon from './Icon.jsx'
 
@@ -24,6 +27,35 @@ const SECTION_IDS = NAV_ITEMS.filter((i) => i.section).map((i) => i.section)
 const toTarget = (item) =>
   item.path ? item.path : { pathname: '/', hash: `#${item.section}` }
 
+/* Ürün sayfasında ve ürün yazısında başlık düğmesi web işi teklifi değil o
+   ürünün denemesidir: CAD → uygulama, BENDIQ → platform seçimi (/bendiq). */
+function productOf(pathname) {
+  if (pathname.startsWith(CAD_PATH)) return 'cad'
+  if (pathname.startsWith(BENDIQ_PATH)) return 'bendiq'
+  return posts.find((p) => pathname === `/blog/${p.slug}`)?.product
+}
+
+function NavCta({ product, t, className, onClick }) {
+  if (product === 'cad') {
+    return (
+      <a href={CAD_APP} target="_blank" rel="noopener noreferrer" className={className} onClick={onClick}>
+        {t.nav.ctaTrial}
+        <Icon name="arrow-up-right" size={16} className="btn__icon" />
+      </a>
+    )
+  }
+  return (
+    <Link
+      to={product ? { pathname: BENDIQ_PATH, hash: '#platformlar' } : { pathname: '/', hash: '#iletisim' }}
+      className={className}
+      onClick={onClick}
+    >
+      {product ? t.nav.ctaTrial : t.nav.cta}
+      <Icon name="arrow-right" size={16} className="btn__icon" />
+    </Link>
+  )
+}
+
 export default function Nav() {
   const { lang, setLang, t } = useLanguage()
   const location = useLocation()
@@ -33,6 +65,7 @@ export default function Nav() {
   const closeRef = useRef(null)
 
   const isHome = location.pathname === '/'
+  const product = productOf(location.pathname)
   const activeSection = useActiveSection(SECTION_IDS, isHome && !open)
 
   useBodyScrollLock(open)
@@ -88,7 +121,7 @@ export default function Nav() {
 
   return (
     <>
-      <header className="nav" data-solid={String(solid)}>
+      <header className="nav" data-solid={String(solid)} data-product={product || undefined}>
         <div className="container nav__inner">
           <Link to="/" className="brand-link" aria-label={t.nav.home}>
             <Logo />
@@ -110,13 +143,7 @@ export default function Nav() {
           <div className="nav__right">
             {langSwitch(false)}
 
-            <Link
-              to={{ pathname: '/', hash: '#iletisim' }}
-              className="btn btn--primary btn--sm nav__cta"
-            >
-              {t.nav.cta}
-              <Icon name="arrow-right" size={16} className="btn__icon" />
-            </Link>
+            <NavCta product={product} t={t} className="btn btn--primary btn--sm nav__cta" />
 
             <button
               ref={burgerRef}
@@ -168,14 +195,7 @@ export default function Nav() {
 
             <div className="drawer__foot">
               {langSwitch(true)}
-              <Link
-                to={{ pathname: '/', hash: '#iletisim' }}
-                className="btn btn--primary btn--full"
-                onClick={() => setOpen(false)}
-              >
-                {t.nav.cta}
-                <Icon name="arrow-right" size={16} className="btn__icon" />
-              </Link>
+              <NavCta product={product} t={t} className="btn btn--primary btn--full" onClick={() => setOpen(false)} />
             </div>
           </div>
         </div>

@@ -1,8 +1,10 @@
-import { useState, useLayoutEffect, useRef, lazy, Suspense } from 'react'
+import { useState, useEffect, useLayoutEffect, useRef, lazy, Suspense } from 'react'
 import { chapterLinks } from '../content/cadGuide/search.js'
 import languages from '../content/cadGuide/interface.json'
 import { quick, related, examples as typed } from '../content/cadGuide/map.js'
 import '../styles/cadManual.css'
+
+const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect
 
 const loaders = import.meta.glob('../content/cadGuide/??.json')
 const books = Object.fromEntries(Object.keys(languages).map(lang => [
@@ -35,7 +37,7 @@ function Reader({ lang, book, intro, images, switchLanguage }) {
   const results = chapterLinks(book, search, lang)
   const shot = (image) => images?.[lang]?.[image] || '/cad/' + lang + '/' + image + '.webp'
 
-  useLayoutEffect(() => {
+  useIsoLayoutEffect(() => {
     const restore = () => {
       const anchor = window.location.hash.slice(1)
       if (anchor) document.getElementById(anchor)?.scrollIntoView({ behavior: 'instant' })

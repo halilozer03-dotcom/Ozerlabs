@@ -10,6 +10,7 @@ export const site = {
     description:
       "Strony internetowe, aplikacje iOS/Android i systemy wspierane przez AI. Od projektu do publikacji jedna osoba kontaktowa: bez pośredników i bez niespodzianek.",
   },
+  notFound: { title: "Nie znaleziono strony", text: "Adres się zmienił lub zawiera błąd.", home: "Wróć na stronę główną" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "Blog",
     contact: "Kontakt",
     cta: "Bezpłatna wycena",
+    ctaTrial: "Wypróbuj",
     menu: "Menu",
     close: "Zamknij menu",
     home: "Wróć na stronę główną",

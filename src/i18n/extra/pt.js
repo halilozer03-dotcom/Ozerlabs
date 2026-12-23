@@ -10,6 +10,7 @@ export const site = {
     description:
       "Sites, apps iOS/Android e sistemas com IA. Do design à publicação, um único interlocutor: sem intermediários, sem surpresas.",
   },
+  notFound: { title: "Página não encontrada", text: "O endereço mudou ou contém um erro.", home: "Voltar ao início" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "Blog",
     contact: "Contato",
     cta: "Orçamento grátis",
+    ctaTrial: "Teste grátis",
     menu: "Menu",
     close: "Fechar o menu",
     home: "Voltar ao início",

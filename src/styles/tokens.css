@@ -172,7 +172,7 @@
   --border-strong: var(--ink-500);
   --text: #E8EEF7;
   --text-soft: #93A3B8;
-  --text-muted: #6E7F96; /* base üstünde 4,8:1 */
+  --text-muted: #7F90A7; /* base 6,0:1 · raise 5,4:1 · marka tonlu çip 4,5:1 */
   --brand: var(--brand-600);
   --brand-contrast: var(--ink-950); /* neon dolgu üstüne KOYU metin */
   --brand-tint: var(--brand-100);

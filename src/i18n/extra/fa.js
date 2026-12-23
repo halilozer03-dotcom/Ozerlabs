@@ -12,6 +12,7 @@ export const site = {
     description:
       "وب‌سایت، اپلیکیشن iOS/Android و سامانه‌های مبتنی بر هوش مصنوعی. از طراحی تا انتشار، فقط یک طرف گفت‌وگو: بدون واسطه و بدون غافلگیری.",
   },
+  notFound: { title: "صفحه پیدا نشد", text: "نشانی تغییر کرده یا اشتباه است.", home: "بازگشت به صفحهٔ اصلی" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -23,6 +24,7 @@ export const site = {
     blog: "وبلاگ",
     contact: "تماس",
     cta: "پیش‌فاکتور رایگان",
+    ctaTrial: "آزمایش رایگان",
     menu: "منو",
     close: "بستن منو",
     home: "بازگشت به صفحه اصلی",

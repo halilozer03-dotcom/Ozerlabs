@@ -9,6 +9,7 @@ export const site = {
     description:
       'Websites, iOS/Android-Apps und KI-gestützte Systeme. Vom Entwurf bis zum Livegang ein einziger Ansprechpartner — ohne Zwischenhändler, ohne böse Überraschungen.',
   },
+  notFound: { title: "Seite nicht gefunden", text: "Die Adresse hat sich geändert oder enthält einen Fehler.", home: "Zur Startseite" },
   nav: {
     cadShowcase: 'CAD',
     bendiq: 'BENDIQ',
@@ -20,6 +21,7 @@ export const site = {
     blog: 'Blog',
     contact: 'Kontakt',
     cta: 'Kostenloses Angebot',
+    ctaTrial: "Kostenlos testen",
     menu: 'Menü',
     close: 'Menü schließen',
     home: 'Zur Startseite',

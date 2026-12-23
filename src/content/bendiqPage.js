@@ -75,7 +75,7 @@ export const bendiqPage = {
     meta: {
       title: 'BENDIQ — Calcul de pliage et simulation 4D pour presse plieuse',
       description:
-        "Développé et perte au pli calibrés sur votre presse plieuse, ordre de pliage, contrôle de collision 4D, DXF, gabarit 1:1 et PDF. Sur Android, iPhone, iPad, Windows et Linux. Essai gratuit sans carte sur Android, iPhone et Windows.",
+        "Calculez le développé et la perte au pli de votre presse plieuse, l'ordre de pliage et les collisions en 4D. DXF, gabarit 1:1, PDF. Essai gratuit sans carte.",
     },
     /* Ek dillerde kılavuz İngilizce gösterilir; bu satır onu söyler. Kılavuz
        fr/en/tr'de kendi dilinde olduğu için burada boş (gösterilmez). */
@@ -230,7 +230,7 @@ export const bendiqPage = {
     meta: {
       title: 'BENDIQ — Press brake bending calculator and 4D simulation',
       description:
-        'Flat pattern and bend deduction calibrated on your own press brake, bend sequence, 4D collision check, DXF, 1:1 template and PDF. On Android, iPhone, iPad, Windows and Linux. Free trial with no card on Android, iPhone and Windows.',
+        'Flat pattern and bend deduction for your own press brake, bend sequence and 4D collision check. DXF, 1:1 template, PDF. Free trial with no card.',
     },
     guideLangNote: '',
     hero: {
@@ -383,7 +383,7 @@ export const bendiqPage = {
     meta: {
       title: 'BENDIQ — Abkant büküm hesabı ve 4D simülasyon',
       description:
-        'Kendi abkantınıza kalibre edilmiş açınım ve büküm payı, büküm sırası, 4D çarpışma kontrolü, DXF, 1:1 şablon ve PDF. Android, iPhone, iPad, Windows ve Linux’ta. Android, iPhone ve Windows’ta kartsız ücretsiz deneme.',
+        'Kendi abkantınıza göre açınım ve büküm payı, büküm sırası, 4D çarpışma kontrolü. DXF, 1:1 şablon, PDF. Kartsız ücretsiz deneme.',
     },
     guideLangNote: '',
     hero: {

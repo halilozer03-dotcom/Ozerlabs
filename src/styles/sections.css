@@ -173,6 +173,18 @@
   display: none;
 }
 
+/* Ürün sayfasında deneme düğmesi telefonda da başlıkta kalır: sayfa uzun,
+   aradaki bölümlerde başka eylem yok. Yer açmak için logonun yazısı gizlenir. */
+.nav[data-product] .nav__cta {
+  display: inline-flex;
+}
+
+@media (max-width: 639px) {
+  .nav[data-product] .brand__word {
+    display: none;
+  }
+}
+
 /* ---------- Dil seçici (segment) ----------
    Dar ekranda başlıkta yer yok: seçici çekmeceye taşınır. */
 .nav__right .lang {
@@ -2549,4 +2561,8 @@ a.contact-detail:hover {
 /* Arapça sağdan sola: ileri/dış bağlantı okları aynalanır. */
 [dir='rtl'] .btn__icon {
   transform: scaleX(-1);
+}
+
+.not-found__actions {
+  margin-top: var(--space-8);
 }

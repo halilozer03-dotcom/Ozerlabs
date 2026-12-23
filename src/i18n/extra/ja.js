@@ -10,6 +10,7 @@ export const site = {
     description:
       "Webサイト、iOS/Androidアプリ、AIを活用したシステム。設計から公開まで窓口はひとり。仲介なし、想定外もなし。",
   },
+  notFound: { title: "ページが見つかりません", text: "アドレスが変更されたか、間違っています。", home: "ホームに戻る" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "ブログ",
     contact: "お問い合わせ",
     cta: "無料見積もり",
+    ctaTrial: "無料で試す",
     menu: "メニュー",
     close: "メニューを閉じる",
     home: "トップへ戻る",

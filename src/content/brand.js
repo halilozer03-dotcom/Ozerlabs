@@ -26,4 +26,10 @@ export const BRAND = 'OzerLabs'
    anında yazar. Ayrışırlarsa sekme başlığı gezinme yönüne göre değişir —
    sessiz hata. Kalıbın tek kopyası burada. */
 export const blogListTitle = (sectionTitle) => `${sectionTitle} — ${BRAND}`
-export const blogPostTitle = (postTitle) => `${postTitle} — ${BRAND} Blog`
+/* Yazının arama başlığı: `metaTitle` varsa o (h1 uzun kalır, arama sonucunda
+   kırpılan başlık kısa olur); marka eki yalnız toplam 60 karakteri aşmazsa eklenir. */
+export const blogPostTitle = (post) => {
+  const base = post.metaTitle || post.title
+  const full = `${base} — ${BRAND}`
+  return full.length <= 60 ? full : base
+}

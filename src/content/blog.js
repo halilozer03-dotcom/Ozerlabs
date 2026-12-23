@@ -8,6 +8,7 @@ export const guideTitle = {
 export const posts = [
   {
     slug: CAD_GUIDE,
+    product: 'cad',
     date: '2026-12-17',
     tr: {
       title: guideTitle.tr,
@@ -30,9 +31,11 @@ export const posts = [
      autodesk.com/fr fiyatları 15.12.2026). Fiyat değişirse burası da güncellenir. */
   {
     slug: 'ozerlabs-cad-logiciel-cao-metallerie',
+    product: 'cad',
     date: '2026-12-15',
     fr: {
       title: 'Ozerlabs CAD : le logiciel de CAO pour serruriers-métalliers — à quoi il sert, pour qui, combien',
+      metaTitle: 'Logiciel CAO serrurerie-métallerie : usages et prix',
       excerpt:
         "Garde-corps, escaliers, portails, clôtures, mezzanines, pergolas : vous saisissez les cotes, Ozerlabs CAD sort le modèle 3D, la liste de débit, le devis et le dossier de fabrication. Sur ordinateur et téléphone, au tarif de lancement de 19 € par mois.",
       content: `
@@ -68,9 +71,9 @@ Ozerlabs CAD s'ouvre dans le navigateur, à l'adresse [cad.ozerlabs.com](https:/
 
 ## Combien ça coûte
 
-- **14 jours d'essai complet**, avec un compte Google, **sans carte bancaire**.
+- **14 jours d'essai avec tous les ouvrages**, avec un compte Google, **sans carte bancaire** (1 DXF, 1 PDF, 1 liste de débit et 1 devis par jour).
 - Ensuite, **tarif de lancement : 19 € par mois ou 190 € par an**. Ces prix sont réservés au lancement.
-- Sans abonnement, la conception à l'écran et le PDF avec filigrane restent gratuits.
+- Sans abonnement, une version gratuite reste ouverte : garde-corps de balcon seulement, PDF avec filigrane.
 
 Pour comparer : sur autodesk.com/fr, le 15 décembre 2026, AutoCAD LT est affiché à 582 € par an et AutoCAD à 2 226 € par an (abonnement annuel, TVA estimée incluse). Ce sont des logiciels de CAO généralistes, pas des équivalents fonction par fonction — mais l'écart de prix est là : sur un an, Ozerlabs CAD coûte près de 12 fois moins qu'AutoCAD.
 
@@ -83,6 +86,7 @@ Les documents doivent être vérifiés par un professionnel avant fabrication : 
     },
     en: {
       title: 'Ozerlabs CAD: CAD software for metal fabricators — what it does, who it is for, what it costs',
+      metaTitle: 'CAD software for metal fabricators: uses and price',
       excerpt:
         'Railings, staircases, gates, fences, mezzanines, pergolas: enter the dimensions and Ozerlabs CAD outputs the 3D model, cut list, quote and fabrication file. On computer and phone, at a launch price of €19 a month.',
       content: `
@@ -118,9 +122,9 @@ Ozerlabs CAD opens in the browser at [cad.ozerlabs.com](https://cad.ozerlabs.com
 
 ## What it costs
 
-- **A full 14-day trial** with a Google account, **no credit card**.
+- **A 14-day trial with every job type**, with a Google account, **no credit card** (1 DXF, 1 PDF, 1 cut list and 1 quote per day).
 - Then the **launch price: €19 a month or €190 a year**. These prices are reserved for the launch.
-- Without a subscription, designing on screen and the watermarked PDF stay free.
+- Without a subscription, a free version stays open: balcony railing only, watermarked PDF.
 
 For comparison: on autodesk.com/fr, on 15 December 2026, AutoCAD LT is listed at €582 a year and AutoCAD at €2,226 a year (yearly subscription, estimated VAT included). They are general-purpose CAD programs, not feature-for-feature equivalents — but the price gap is real: over a year, Ozerlabs CAD costs almost 12 times less than AutoCAD.
 
@@ -133,6 +137,7 @@ Documents must be checked by a professional before fabrication: the software doe
     },
     tr: {
       title: 'Ozerlabs CAD: metal imalatçıları için CAD programı — ne işe yarar, kimler için, ne kadar',
+      metaTitle: 'Metal imalatçıları için CAD programı ve fiyatı',
       excerpt:
         'Korkuluk, merdiven, kapı, çit, asma kat, pergola: ölçüleri girersiniz, Ozerlabs CAD 3D modeli, kesim listesini, teklifi ve imalat dosyasını çıkarır. Bilgisayarda ve telefonda, ayda 19 € lansman fiyatıyla.',
       content: `
@@ -168,9 +173,9 @@ Ozerlabs CAD tarayıcıda, [cad.ozerlabs.com](https://cad.ozerlabs.com/) adresin
 
 ## Ne kadar
 
-- Google hesabıyla, **kart gerekmeden 14 gün tam deneme**.
+- Google hesabıyla, **kart gerekmeden bütün ürünlerle 14 gün deneme** (günde 1 DXF, 1 PDF, 1 kesim listesi ve 1 teklif).
 - Sonra **lansman fiyatı: ayda 19 € ya da yılda 190 €**. Bu fiyatlar yalnız lansmana özeldir.
-- Abonelik olmadan ekranda tasarım ve filigranlı PDF ücretsiz kalır.
+- Abonelik olmadan ücretsiz sürüm açık kalır: yalnız balkon korkuluğu, filigranlı PDF.
 
 Karşılaştırma için: autodesk.com/fr'de, 15 Aralık 2026'da AutoCAD LT yılda 582 €, AutoCAD yılda 2 226 € (yıllık abonelik, tahmini KDV dahil) olarak görünüyor. Bunlar genel amaçlı CAD programlarıdır, özellik özellik karşılığı değildir — ama fiyat farkı ortada: bir yılda Ozerlabs CAD, AutoCAD'den yaklaşık 12 kat daha ucuz.
 
@@ -184,9 +189,11 @@ Belgeler imalattan önce bir uzman tarafından kontrol edilmelidir: program daya
   },
   {
     slug: 'ozerlabs-cad-interface-visite-guidee',
+    product: 'cad',
     date: '2026-12-15',
     fr: {
       title: "Visite guidée de l'interface d'Ozerlabs CAD : cotes, 3D, liste de débit, devis",
+      metaTitle: "Visite guidée de l'interface d'Ozerlabs CAD",
       excerpt:
         "Où se trouvent les cotes, la 3D, la liste de débit, le métré et le dossier de fabrication ? Un tour de l'écran d'Ozerlabs CAD, zone par zone, sur ordinateur puis sur téléphone.",
       content: `
@@ -228,6 +235,7 @@ Essai de 14 jours sans carte bancaire, puis tarif de lancement à 19 € par moi
     },
     en: {
       title: 'A guided tour of the Ozerlabs CAD interface: dimensions, 3D, cut list, quote',
+      metaTitle: 'A guided tour of the Ozerlabs CAD interface',
       excerpt:
         'Where are the dimensions, the 3D, the cut list, the take-off and the fabrication file? A tour of the Ozerlabs CAD screen, area by area, on a computer and then on a phone.',
       content: `
@@ -269,6 +277,7 @@ A 14-day trial with no credit card, then a launch price of €19 a month. [Open 
     },
     tr: {
       title: 'Ozerlabs CAD arayüzü adım adım: ölçüler, 3D, kesim listesi, teklif',
+      metaTitle: 'Ozerlabs CAD arayüzü adım adım',
       excerpt:
         'Ölçüler, 3D, kesim listesi, metraj ve imalat dosyası nerede? Ozerlabs CAD ekranını bölge bölge geziyoruz: önce bilgisayarda, sonra telefonda.',
       content: `
@@ -311,9 +320,11 @@ Kart gerekmeden 14 gün deneme, sonra ayda 19 € lansman fiyatı. [Ozerlabs CAD
   },
   {
     slug: 'liste-de-debit-plan-de-coupe-chutes',
+    product: 'cad',
     date: '2026-12-15',
     fr: {
       title: 'Liste de débit et plan de coupe des barres : moins de chutes, un devis plus juste',
+      metaTitle: 'Liste de débit et plan de coupe : moins de chutes',
       excerpt:
         "Combien de barres de 6 m commander pour un garde-corps, et combien de chute ? Exemple chiffré avec la liste de débit et le plan de coupe d'Ozerlabs CAD.",
       content: `
@@ -355,6 +366,7 @@ Essayez sur votre propre ouvrage : 14 jours sans carte bancaire, puis tarif de l
     },
     en: {
       title: 'Cut list and bar cutting plan: less offcut waste, a more accurate quote',
+      metaTitle: 'Cut list and bar cutting plan: less waste',
       excerpt:
         'How many 6 m bars should you order for a railing, and how much will end up as offcuts? A worked example with the Ozerlabs CAD cut list and cutting plan.',
       content: `
@@ -396,6 +408,7 @@ Try it on your own job: 14 days with no credit card, then a launch price of €1
     },
     tr: {
       title: 'Kesim listesi ve boy profil kesim planı: daha az fire, daha doğru teklif',
+      metaTitle: 'Kesim listesi ve kesim planı: daha az fire',
       excerpt:
         'Bir korkuluk için kaç boy 6 m profil sipariş etmeli, ne kadarı fire olur? Ozerlabs CAD kesim listesi ve kesim planıyla rakamlı örnek.',
       content: `
@@ -438,9 +451,11 @@ Kendi işinizde deneyin: kart gerekmeden 14 gün, sonra ayda 19 € lansman fiya
   },
   {
     slug: 'perte-au-pli-pli-essai',
+    product: 'bendiq',
     date: '2026-10-25',
     fr: {
       title: "Perte au pli : mesurez-la sur votre presse plieuse avec un seul pli d'essai",
+      metaTitle: "Perte au pli : la mesurer avec un pli d'essai",
       excerpt:
         "Les tableaux de perte au pli sont des moyennes. Votre presse, votre tôle et votre matrice ont leur propre valeur — un pli d'essai, un pied à coulisse et une soustraction suffisent pour la trouver.",
       content: `
@@ -490,6 +505,7 @@ Une perte au pli mesurée ne sert que si on la retrouve le jour où on en a beso
     },
     en: {
       title: "Bend Deduction: Measure It on Your Own Press Brake With One Test Bend",
+      metaTitle: "Bend deduction: measure it with one test bend",
       excerpt:
         "Bend deduction charts are averages. Your press, your sheet and your die have their own value — one test bend, a caliper and a subtraction are enough to find it.",
       content: `
@@ -539,6 +555,7 @@ A measured bend deduction is only useful if you can find it on the day you need 
     },
     tr: {
       title: "Büküm Payı: Kendi Abkantınızda Tek Test Bükümüyle Ölçün",
+      metaTitle: "Büküm payı: tek test bükümüyle ölçün",
       excerpt:
         "Büküm payı tabloları ortalamadır. Sizin abkantınızın, sacınızın ve kalıbınızın kendi değeri var — bulmak için bir test bükümü, bir kumpas ve bir çıkarma yeterli.",
       content: `
@@ -770,9 +787,10 @@ Aklınızda bir proje varsa birkaç satırla anlatın — netleşmemiş olsa bil
   },
   {
     slug: 'bendiq-hikayesi',
+    product: 'bendiq',
     date: '2026-07-20',
     fr: {
-      title: "L'histoire d'BENDIQ : une app de calcul de pliage de tôle",
+      title: "L'histoire de BENDIQ : une app de calcul de pliage de tôle",
       excerpt: "D'un tableur de calcul manuel à une application Android complète avec aperçu 3D — comment est né BENDIQ, et pourquoi construire un produit soi-même reste un pari qui vaut le coup.",
       content: `
 Tous les projets chez OzerLabs ne sont pas des sites pour des clients. **BENDIQ** est un produit propre, né d'un besoin concret : les professionnels du pliage de tôle calculent encore souvent leurs facteurs K et leurs développés à la main ou sur un tableur approximatif.

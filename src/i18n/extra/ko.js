@@ -10,6 +10,7 @@ export const site = {
     description:
       "웹사이트, iOS/Android 앱, AI 기반 시스템. 설계부터 출시까지 담당자는 한 명: 중개자도, 예상 밖의 일도 없습니다.",
   },
+  notFound: { title: "페이지를 찾을 수 없습니다", text: "주소가 변경되었거나 잘못되었습니다.", home: "홈으로 돌아가기" },
   nav: {
     cadShowcase: "CAD",
     bendiq: "BENDIQ",
@@ -21,6 +22,7 @@ export const site = {
     blog: "블로그",
     contact: "문의",
     cta: "무료 견적",
+    ctaTrial: "무료 체험",
     menu: "메뉴",
     close: "메뉴 닫기",
     home: "홈으로",
